@@ -1,0 +1,99 @@
+{
+ "family": "winged_quadruped",
+ "roles": {
+  "leg_front_r": [
+   "bone_6",
+   "bone_7",
+   "bone_8",
+   "bone_9",
+   "bone_10"
+  ],
+  "leg_hind_r": [
+   "bone_40",
+   "bone_41",
+   "bone_42",
+   "bone_43"
+  ],
+  "leg_hind_l": [
+   "bone_36",
+   "bone_37",
+   "bone_38",
+   "bone_39"
+  ],
+  "head": [
+   "bone_19"
+  ],
+  "tail": [
+   "bone_34",
+   "bone_35"
+  ],
+  "spine": [
+   "bone_0",
+   "bone_1",
+   "bone_2",
+   "bone_16",
+   "bone_17",
+   "bone_18"
+  ],
+  "wing_l": [
+   "wing_l_1",
+   "wing_l_2",
+   "wing_l_3"
+  ],
+  "wing_r": [
+   "wing_r_1",
+   "wing_r_2",
+   "wing_r_3"
+  ]
+ },
+ "family_bones_missing": [
+  "leg_front_l"
+ ],
+ "legs_rigged": 3,
+ "arms_rigged": 0,
+ "root": {
+  "name": "root"
+ },
+ "rig_engine": "UniRig via TRELLIS Studio (creature mode)",
+ "added_wings": [
+  {
+   "side": "l",
+   "bones": [
+    "wing_l_1",
+    "wing_l_2",
+    "wing_l_3"
+   ],
+   "vertices": 19388,
+   "shoulder": [
+    0.3269609808921814,
+    0.7356784343719482,
+    1.2221413850784302
+   ],
+   "tip": [
+    -0.11190805584192276,
+    -0.3757719099521637,
+    1.2238004207611084
+   ]
+  },
+  {
+   "side": "r",
+   "bones": [
+    "wing_r_1",
+    "wing_r_2",
+    "wing_r_3"
+   ],
+   "vertices": 28135,
+   "shoulder": [
+    -0.3811512291431427,
+    -0.004740468692034483,
+    1.2221413850784302
+   ],
+   "tip": [
+    -0.570359468460083,
+    1.5232707262039185,
+    2.1823878288269043
+   ]
+  }
+ ],
+ "convention": "Blender: forward -Y, up +Z, creature left = +X; root bone at ground origin carries root motion"
+}

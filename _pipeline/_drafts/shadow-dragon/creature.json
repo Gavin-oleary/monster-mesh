@@ -1,0 +1,233 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "shadow-dragon",
+ "index_id": "shadow-dragon-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Young Red Shadow Dragon",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/440",
+    "statblock_sha256": "eb8dfb3e3f297c62a56248729b0ffd938aa3ee4cb2d6db10b3f38b7c57d0eb60",
+    "role": "primary"
+   }
+  ],
+  "creature_type": "dragon",
+  "size_category": "L",
+  "cr": "13"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 610,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "shadow-dragon.lore.03",
+     "source_id": "wiki-Shadow_dragon",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "shadow-dragon.lore.01",
+    "text": "Dark, translucent-scaled dragon that blends into darkness; horns point backward, spines fringe the neck, and the tail has a swimming fin.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "shadow-dragon.lore.01",
+     "source_id": "wiki-Shadow_dragon",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "shadow-dragon.lore.04",
+    "text": "Often mistaken for a black dragon.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "shadow-dragon.lore.04",
+     "source_id": "wiki-Shadow_dragon",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Shadow dragon (young)",
+   "default": true,
+   "statblocks": [
+    "MM"
+   ],
+   "asset_key": "creature.shadow_dragon.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "climb": 40,
+   "fly": 80
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_shadow_breath",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Shadow Breath",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "shadow-dragon.lore.02",
+    "text": "Crafty and devious, as clever as a gold dragon.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "shadow-dragon.lore.02",
+     "source_id": "wiki-Shadow_dragon",
+     "locator": "Personality"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "shadow-dragon.lore.json",
+  "source_sha256": "0ab0a06eb52126412d5ba3f823d7f925615b8e6cf06a73628fed7bd3af0e31a3",
+  "fact_ids": [
+   "shadow-dragon.lore.01",
+   "shadow-dragon.lore.02",
+   "shadow-dragon.lore.03",
+   "shadow-dragon.lore.04",
+   "shadow-dragon.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "winged_quadruped",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

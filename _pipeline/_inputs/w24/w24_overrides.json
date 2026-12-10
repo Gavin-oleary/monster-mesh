@@ -1,0 +1,111 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 24 provisional overrides (Claude, 2026-12-10); facts from _lore_interim/w24. Tier B: 5e art and wash bg keyed.",
+ "notes": {
+  "chuul": "Chuul, 270 cm length.",
+  "blink-dog": "Blink dog, 120 cm length.",
+  "death-dog": "Death dog, 180 cm length."
+ },
+ "creatures": {
+  "chuul": {
+   "family": "many_legged",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 270,
+     "fact_id": "chuul.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Chuul",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "chitin",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "blink-dog": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 120,
+     "fact_id": "blink-dog.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Blink dog",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "death-dog": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 180,
+     "fact_id": "death-dog.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Death dog",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  }
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Helmed Horror",
+ "slug": "helmed-horror",
+ "index_id": "helmed-horror-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Helmed Horror",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/219",
+   "statblock_sha256": "99450cdfd65adb6aa0e357da4aaf26de39e3b863b1023e261239837a4c799387",
+   "size": [
+    "M"
+   ],
+   "type": "construct",
+   "cr": "4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Helmed Horror",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/241",
+   "statblock_sha256": "f2946e0d3021bdf6fed7dd9ca19360efe666078b9f05b12526a4cccd8267bedf",
+   "size": [
+    "M"
+   ],
+   "type": "construct",
+   "cr": "4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Helmed_horror",
+   "kind": "fr_wiki",
+   "title": "Helmed horror",
+   "url": "https://forgottenrealms.fandom.com/wiki/Helmed_horror",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Helmed Horror",
+   "present": true,
+   "chars": 1171,
+   "images": [
+    "bestiary/MM/Helmed Horror.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Helmed Horror",
+   "present": true,
+   "chars": 1205,
+   "images": [
+    "bestiary/XMM/Helmed Horror.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "helmed-horror.lore.01",
+   "category": "appearance",
+   "text": "An empty suit of plate armour with magical light flickering between the joints; visor nearly always down.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Helmed_horror",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monsters of Faerûn",
+     "Lost Empires of Faerûn"
+    ]
+   }
+  },
+  {
+   "id": "helmed-horror.lore.02",
+   "category": "appearance",
+   "text": "Often carries a greatsword or blade and shield; reference shows spiked black-and-red plate.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Helmed_horror",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monsters of Faerûn",
+     "Lost Empires of Faerûn"
+    ]
+   }
+  },
+  {
+   "id": "helmed-horror.lore.03",
+   "category": "scale",
+   "text": "Medium construct; modelled about 6 ft (183 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Helmed_horror",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "helmed-horror.lore.04",
+   "category": "behaviour",
+   "text": "Fights intelligently, can fly and imbue its weapon with elemental power; follows its commands relentlessly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Helmed_horror",
+    "locator": "Abilities/Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monsters of Faerûn",
+     "Lost Empires of Faerûn"
+    ]
+   }
+  },
+  {
+   "id": "helmed-horror.lore.05",
+   "category": "habitat",
+   "text": "Guards specific places, often outliving its creator.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Helmed_horror",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monsters of Faerûn"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Helmed_horror"
+  ],
+  "scale": [
+   "wiki-Helmed_horror"
+  ],
+  "behaviour": [
+   "wiki-Helmed_horror"
+  ],
+  "habitat": [
+   "wiki-Helmed_horror"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

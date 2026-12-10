@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "brass-dragon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v002\\SM_brass-dragon.glb",
+  "sha256": "022dc172afc7b285918180b35fa3194f794aee9b59f35e707b8b0fc5fdc080c6"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "43be6fb52830a1d30d70f08b8f0d029a26fb805cd7d6b4f576781b22ac88319e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "2d4d85d91f633d1a228558ee94e70d12f5bc52fc5a8bca0dfc7644f2ac326284",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "cb29c59690e31821974695882ee3c87dce9a175723d42778c39b84426f90e31c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "df6281d423d2094fa7806e45e4740567d0b8d09c460f4e63d743ecc4e64f1e2d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "463243961630f6f70b6e3b86535a60420cd3cacef5860fd04478253c0b02a117",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "08d669081406c99cc6b487c2b99c120e60f4ec984fb14b14f643784071b5da14",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "5f2121a2df27d83f18ccaf53112d8f24bb1d3c1ae6d13948c29340df1eeb1622",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  1100.5,
+  1200.0,
+  1072.8
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "cloud-giant",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "sha256": "9487c285d8e0544fe9abce9a4ab796d822953e245f2016ef2f55a620ddb4ab2d",
+  "tris": 377235,
+  "non_manifold_edges": 142037,
+  "boundary_edges": 142037,
+  "shells": 8241,
+  "largest_shell_faces": 11630
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003",
+  "slug": "cloud-giant",
+  "measure": "height",
+  "target_cm": 732.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+  "voxel_m": 0.018196329016322323
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 370441,
+  "bbox_cm": [
+   476.53,
+   552.24,
+   732.01
+  ],
+  "origin_z_min_cm": -0.015,
+  "measure": "height",
+  "measured_cm": 732.01,
+  "target_cm": 732.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\textures\\T_cloud-giant_BC_raw.png",
+   "px": 4096,
+   "sha256": "cc7527a165a73f99bf48aa471268a0a76247ef0aae3178efbca13f898a55eaf1"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\textures\\T_cloud-giant_BC.png",
+   "px": 4096,
+   "sha256": "ce4a02d68b7521965f654890dd18cde5e499984bcc15fabbc85ec4819e38267d"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\textures\\T_cloud-giant_N.png",
+   "px": 4096,
+   "sha256": "597cbcda789a8e91ab5510eed343a5403c18c3054222759d88d22773510acd76"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\textures\\T_cloud-giant_ORM.png",
+   "px": 4096,
+   "sha256": "0fc1152fa1df7e2cdc6a121bf9cd41fc6c8955801eb3bd95c2f98e7b8b103bce"
+  }
+ },
+ "delight": {
+  "lum_up": 0.47352102398872375,
+  "lum_down": 0.07239837944507599,
+  "ratio_up_over_down": 6.54,
+  "bc_srgb_p02_p98": [
+   0.0,
+   239.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5545245409011841,
+    "lum_down": 0.07398160547018051,
+    "ratio_up_over_down": 7.495,
+    "bc_srgb_p02_p98": [
+     0.0,
+     213.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4605,
+    -0.5111,
+    -0.3482,
+    -0.2809,
+    0.2931,
+    1.1657,
+    -0.5972,
+    -1.0796,
+    -0.7949,
+    -0.5338,
+    -0.1049,
+    0.3623,
+    -0.54,
+    -0.9697,
+    -1.0769,
+    -0.5958,
+    -0.2481,
+    -0.2452,
+    -0.4191,
+    -0.3644,
+    -0.7336,
+    -0.4069,
+    -0.6505,
+    -0.2895,
+    0.2209,
+    0.5069,
+    -0.3856,
+    -0.2252,
+    -0.7123,
+    -0.5359,
+    0.0196,
+    0.7674,
+    0.1567,
+    -0.1975,
+    -0.6076,
+    -0.6744,
+    -0.4357,
+    0.2488,
+    -0.1629,
+    -0.2271,
+    -0.0222,
+    0.5218,
+    -0.2234,
+    -0.2418,
+    -0.2697,
+    -0.4544,
+    0.0233,
+    0.7128,
+    -0.3392,
+    -0.1212,
+    -0.3122,
+    -0.5382,
+    -0.8301,
+    0.1444,
+    -0.5834,
+    -0.3206,
+    -0.2596,
+    -0.1496,
+    -0.596,
+    0.2512,
+    -0.4629,
+    -0.3456,
+    0.563,
+    0.5566,
+    0.3503,
+    0.3516,
+    -0.0104,
+    0.8186,
+    1.0414,
+    1.1303,
+    1.1062,
+    0.9517
+   ],
+   "shade_p05_p95": [
+    0.509,
+    3.096
+   ],
+   "after": {
+    "lum_up": 0.47352102398872375,
+    "lum_down": 0.07239837944507599,
+    "ratio_up_over_down": 6.54,
+    "bc_srgb_p02_p98": [
+     0.0,
+     239.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+    "ref_mean_srgb": [
+     94.7,
+     92.9,
+     90.8
+    ],
+    "before_mean_srgb": [
+     59.0,
+     58.5,
+     57.8
+    ],
+    "spread_gain": [
+     0.708,
+     0.7,
+     0.7
+    ],
+    "after": {
+     "lum_up": 0.5363243818283081,
+     "lum_down": 0.25489991903305054,
+     "ratio_up_over_down": 2.104,
+     "bc_srgb_p02_p98": [
+      52.0,
+      220.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\SM_cloud-giant.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\SM_cloud-giant.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.31,
+  "orient_scale": 4.82,
+  "remesh_decimate": 8.38,
+  "uv": 0.84,
+  "bake_emit": 18.23,
+  "bake_normal": 4.78,
+  "bake_objnormal": 5.3,
+  "bake_ao": 6.26,
+  "delight_check": 7.7,
+  "export": 1.58,
+  "renders": 1.08
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

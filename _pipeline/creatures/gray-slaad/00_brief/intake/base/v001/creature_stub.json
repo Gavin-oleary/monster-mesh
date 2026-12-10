@@ -1,0 +1,222 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "gray-slaad",
+ "index_id": "gray-slaad-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Gray Slaad",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/202",
+    "statblock_sha256": "e48d8d2ae20ce106aa7745ef4c9fd769406b3cbd0f3457a6ff47a65cbad1ec6a",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/223",
+    "statblock_sha256": "396ce696c259e8f7766cecd8f6c14be8e8f5fde2aab2176a90de015d6cb27bb3",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "aberration",
+  "size_category": "M",
+  "cr": "9"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 183,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "gray-slaad.lore.03",
+     "source_id": "wiki-Gray_slaad",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "hunched_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 91.5
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "gray-slaad.lore.01",
+    "text": "Small, lean frog-like humanoid with long clawed fingers and grey skin.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "gray-slaad.lore.01",
+     "source_id": "wiki-Gray_slaad",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "skin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Gray slaad",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.gray_slaad.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite (Slaad Form Only)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claws",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claws (Slaad Form Only)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_greatsword",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Greatsword",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_chaos_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Chaos Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "gray-slaad.lore.02",
+    "text": "Swift and serves death slaadi.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "gray-slaad.lore.02",
+     "source_id": "wiki-Gray_slaad",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "gray-slaad.lore.json",
+  "source_sha256": "60c0e03b29370fee40e155ddf1756fea64fb3420055ebc9f294d5f5fc03074cf",
+  "fact_ids": [
+   "gray-slaad.lore.01",
+   "gray-slaad.lore.02",
+   "gray-slaad.lore.03",
+   "gray-slaad.lore.04",
+   "gray-slaad.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

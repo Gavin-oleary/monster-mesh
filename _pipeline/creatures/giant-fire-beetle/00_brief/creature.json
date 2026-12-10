@@ -1,0 +1,207 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "giant-fire-beetle",
+ "index_id": "giant-fire-beetle-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Giant Fire Beetle",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/167",
+    "statblock_sha256": "0684cf629b9e0d767d2382a498f8de4494f6616451479ca689317a543c2d21ba",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/181",
+    "statblock_sha256": "5d61b27073eafee0895c8042b3d9431cae24a801b2f074880840209d05d4f6fb",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "beast",
+  "size_category": "S",
+  "cr": "0"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 60,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-fire-beetle.lore.03",
+     "source_id": "wiki-Giant_fire_beetle",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 60.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "giant-fire-beetle.lore.01",
+    "text": "Smallest of the giant beetles, with glowing glands that shed light.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-fire-beetle.lore.01",
+     "source_id": "wiki-Giant_fire_beetle",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "chitin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Giant fire beetle",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.giant_fire_beetle.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "climb": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "giant-fire-beetle.lore.02",
+    "text": "Its glowing glands keep shining for days after it dies and are used as light sources.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-fire-beetle.lore.02",
+     "source_id": "wiki-Giant_fire_beetle",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "giant-fire-beetle.lore.json",
+  "source_sha256": "dc3ec0b87c229e0a760d5a0800eac9325fe47073b5cd987541e699f54454181c",
+  "fact_ids": [
+   "giant-fire-beetle.lore.01",
+   "giant-fire-beetle.lore.02",
+   "giant-fire-beetle.lore.03",
+   "giant-fire-beetle.lore.04",
+   "giant-fire-beetle.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "S",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

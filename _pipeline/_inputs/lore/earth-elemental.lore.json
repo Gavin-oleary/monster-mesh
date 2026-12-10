@@ -1,0 +1,229 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-08",
+ "creature": "Earth Elemental",
+ "slug": "earth-elemental",
+ "index_id": "earth-elemental-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Earth Elemental",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/124",
+   "statblock_sha256": "d6c029e790f35124216ffc57d75295b9fd7d4774b819650d29d25f7d16d670fa",
+   "size": [
+    "L"
+   ],
+   "type": "elemental",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Earth Elemental",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/138",
+   "statblock_sha256": "a193f92d92c80899d8ac2a10b9e0f79ee9837bbe03baaacd48f1ea2f510e42cc",
+   "size": [
+    "L"
+   ],
+   "type": "elemental",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Earth_elemental",
+   "kind": "fr_wiki",
+   "title": "Earth elemental",
+   "url": "https://forgottenrealms.fandom.com/wiki/Earth_elemental",
+   "revid": 1094744,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1094744",
+   "retrieved": "2026-12-08",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Earth Elemental",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Earth Elemental",
+   "present": true,
+   "chars": 1695,
+   "images": [
+    "bestiary/XMM/Earth Elemental.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "earth-elemental.lore.01",
+   "category": "appearance",
+   "text": "Plods like a walking hill; vaguely humanoid with club-like arms of jagged stone and a head of dirt and stone.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Elementals",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "earth-elemental.lore.02",
+   "category": "appearance",
+   "text": "Bodies set with chunks of metal, gems, crystals, striations or living plants; each is distinct.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Earth Elemental",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "earth-elemental.lore.03",
+   "category": "scale",
+   "text": "Large in 5e; the wiki gives 4-40 ft across all sizes. ASOT uses a provisional 366 cm height for the Large form.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Earth_elemental",
+    "locator": "infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094744",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3 4th edition",
+     "Monster Manual 3.5",
+     "Oriental Adventures (3rd edition)",
+     "Monstrous Manual",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "earth-elemental.lore.04",
+   "category": "behaviour",
+   "text": "Glides through unworked earth and stone like liquid; tremorsense pinpoints foes on the ground.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Elementals",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "earth-elemental.lore.05",
+   "category": "behaviour",
+   "text": "Slams foes with brute strength; a living siege weapon against stone and earth.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Earth_elemental",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094744",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "earth-elemental.lore.06",
+   "category": "habitat",
+   "text": "Elemental Plane of Earth; on the Material Plane where conjured or near fault lines and magic ore.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Earth Elemental",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "earth-elemental.lore.07",
+   "category": "history",
+   "text": "The Soul of Frostsilver haunts the Frostsilver Mines near Waterdeep.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Earth_elemental",
+    "locator": "History",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094744",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Homeland/MMP (1990)",
+     "game/Warriors of Waterdeep"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM"
+  ],
+  "scale": [
+   "wiki-Earth_elemental"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "wiki-Earth_elemental"
+  ],
+  "habitat": [
+   "5et-fluff-XMM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": [
+   "wiki-Earth_elemental"
+  ]
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses"
+ ],
+ "notes": []
+}

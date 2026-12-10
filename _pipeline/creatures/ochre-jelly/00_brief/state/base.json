@@ -1,0 +1,1028 @@
+{
+  "schema_version": 2,
+  "character": "ochre-jelly",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:31:09.476939+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 4952,
+            "sha256": "e984a7b0ce2b923d884edd3093e5b7b60a20225440dd5ca4ce586ecce8b784b7"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "d3d1649236697ff93b5fff270db9b6cb2f9b77c332221d97bbec880591b70832"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T05:31:09.483763+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "faf22708b2864280fe9295477dfe145941b9a976b7b9701ccbb5ece9e252e193",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:31:09.490952+00:00",
+          "fingerprint": "faf22708b2864280fe9295477dfe145941b9a976b7b9701ccbb5ece9e252e193",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "faf22708b2864280fe9295477dfe145941b9a976b7b9701ccbb5ece9e252e193"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:31:09.512309+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 4952,
+            "sha256": "e984a7b0ce2b923d884edd3093e5b7b60a20225440dd5ca4ce586ecce8b784b7"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1760,
+            "sha256": "92e94094a6b8806d7393f68ce26cd39925384db2c84bc8114095925738b36101"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 4888,
+            "sha256": "9845f07b8d5c98ed4449867be695ffc2c6566a8ed36cb579d102894ff387a23a"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "faf22708b2864280fe9295477dfe145941b9a976b7b9701ccbb5ece9e252e193"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T05:31:09.530525+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "1979f2a5f74a620ae3cf351d1a85a822e2c6450fedbde5406cc1744be9bb00e1",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:31:09.553297+00:00",
+          "fingerprint": "1979f2a5f74a620ae3cf351d1a85a822e2c6450fedbde5406cc1744be9bb00e1",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "1979f2a5f74a620ae3cf351d1a85a822e2c6450fedbde5406cc1744be9bb00e1"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:38.745192+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 549,
+            "sha256": "12f3c47ec370a076edc54b9f0a08deb6c721f98b59379154390f50b4bb3dd143"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "1979f2a5f74a620ae3cf351d1a85a822e2c6450fedbde5406cc1744be9bb00e1"
+          }
+        },
+        "notes": "Wave 7-10 look approved by Gavin (thread message)",
+        "validation": {
+          "at": "2026-12-10T03:31:38.782248+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "79286dbf324cfe3dc6e72da59cf42d33582fb1733f602c3113e6831efd706ad3",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+          "at": "2026-12-10T03:31:38.885762+00:00",
+          "fingerprint": "79286dbf324cfe3dc6e72da59cf42d33582fb1733f602c3113e6831efd706ad3",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "79286dbf324cfe3dc6e72da59cf42d33582fb1733f602c3113e6831efd706ad3"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:38.986563+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\candidate_manifest.json",
+            "bytes": 3266,
+            "sha256": "75f6bcd8c5834e829aa46ee1a5bb714255bbf16864a74890700341caf99dd2e1"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\SM_ochre-jelly.glb",
+            "bytes": 50051412,
+            "sha256": "a13e4a23885c60f6d7d8a28cb71f1ad8f133ea50af2be0cc8e910258c8c5fc6f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\front.png",
+            "bytes": 718726,
+            "sha256": "fb0ea71e7b88e94a2c1f52b3acb994b0af141f5cb11ff7033d1bb91d1258cd7d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\side_left.png",
+            "bytes": 642021,
+            "sha256": "43b7c68d2b5976bc530010e8009a9532d7794ccc2580f661a57abffcb892e616"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\back.png",
+            "bytes": 682329,
+            "sha256": "096beace6049602025454be60759d4b3710ef96f06c43feb0c8547099eea7080"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\three_quarter_front.png",
+            "bytes": 693492,
+            "sha256": "a0075cb60721e6da88b8d172ee2b01dc8cb52f1c1f9371d8974edc3c9e0dc984"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\head_front.png",
+            "bytes": 1032628,
+            "sha256": "44ed3a39b1b8a2762e0a9ed153f77141a967e47db7b7b2b5ef12c86fec5dba0d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\head_side.png",
+            "bytes": 704677,
+            "sha256": "039f909ff89ed8923891d31f54496968f1d34181c8ad7ea4c16545e887c8458d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\top.png",
+            "bytes": 879862,
+            "sha256": "d4186fa419d34d62aed2bf755a78d0b52d561b4133b0fa8e485649287223905f"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "79286dbf324cfe3dc6e72da59cf42d33582fb1733f602c3113e6831efd706ad3"
+          }
+        },
+        "notes": "3D-first gap-fill views v001",
+        "validation": {
+          "at": "2026-12-10T03:31:39.074591+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "1e95bdfab5140805c9a49c97098f6b19256f4308a4e07931d736dcb0d8e5e570",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:31:39.207984+00:00",
+          "fingerprint": "1e95bdfab5140805c9a49c97098f6b19256f4308a4e07931d736dcb0d8e5e570",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "1e95bdfab5140805c9a49c97098f6b19256f4308a4e07931d736dcb0d8e5e570"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:39.372828+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3583,
+            "sha256": "6cb233f023a134da59e5234723314eaf8d9c09619d7a2c7b8857f45b0c06e373"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5187,
+            "sha256": "045c10f68830da0c50dd24ec630cf6c6978b18976a01dc7375ae5079a76705e9"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\SM_ochre-jelly.glb",
+            "bytes": 50051412,
+            "sha256": "a13e4a23885c60f6d7d8a28cb71f1ad8f133ea50af2be0cc8e910258c8c5fc6f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\front.png",
+            "bytes": 718726,
+            "sha256": "fb0ea71e7b88e94a2c1f52b3acb994b0af141f5cb11ff7033d1bb91d1258cd7d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\side_left.png",
+            "bytes": 642021,
+            "sha256": "43b7c68d2b5976bc530010e8009a9532d7794ccc2580f661a57abffcb892e616"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\back.png",
+            "bytes": 682329,
+            "sha256": "096beace6049602025454be60759d4b3710ef96f06c43feb0c8547099eea7080"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\three_quarter_front.png",
+            "bytes": 693492,
+            "sha256": "a0075cb60721e6da88b8d172ee2b01dc8cb52f1c1f9371d8974edc3c9e0dc984"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\head_front.png",
+            "bytes": 1032628,
+            "sha256": "44ed3a39b1b8a2762e0a9ed153f77141a967e47db7b7b2b5ef12c86fec5dba0d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\head_side.png",
+            "bytes": 704677,
+            "sha256": "039f909ff89ed8923891d31f54496968f1d34181c8ad7ea4c16545e887c8458d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\views\\base\\v001\\top.png",
+            "bytes": 879862,
+            "sha256": "d4186fa419d34d62aed2bf755a78d0b52d561b4133b0fa8e485649287223905f"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "1e95bdfab5140805c9a49c97098f6b19256f4308a4e07931d736dcb0d8e5e570"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-10T03:31:39.535277+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d511fde6e79da126cd5638eacdbcdd543269c9d16dbebd9b2258a7140f7db61f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+          "at": "2026-12-10T03:31:39.786599+00:00",
+          "fingerprint": "d511fde6e79da126cd5638eacdbcdd543269c9d16dbebd9b2258a7140f7db61f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d511fde6e79da126cd5638eacdbcdd543269c9d16dbebd9b2258a7140f7db61f"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:39.948891+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 121,
+            "sha256": "2dff5d5393237f922864bc068c2ce2a3a97a58d5b6f435dc7d1973a46f1c568d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "d511fde6e79da126cd5638eacdbcdd543269c9d16dbebd9b2258a7140f7db61f"
+          }
+        },
+        "notes": "MM 5e art keyed; route G (small shadow slab known issue)",
+        "validation": {
+          "at": "2026-12-10T03:31:40.106618+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "a0a84f05f3d8313a083f07e9ac9d6141266fa28730788f11ce2817ab5d2db75c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:31:40.432268+00:00",
+          "fingerprint": "a0a84f05f3d8313a083f07e9ac9d6141266fa28730788f11ce2817ab5d2db75c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a0a84f05f3d8313a083f07e9ac9d6141266fa28730788f11ce2817ab5d2db75c"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:40.702155+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 392,
+            "sha256": "7c4e02649e00c3c09c99d160976c918bf9a413f09e6723d5e850a2698ef9ca26"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 48304908,
+            "sha256": "3d479513590000beb53d83363a87866a89f124342c85f986dbcfd1a97bbb279f"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 48304908,
+            "sha256": "3d479513590000beb53d83363a87866a89f124342c85f986dbcfd1a97bbb279f"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "a0a84f05f3d8313a083f07e9ac9d6141266fa28730788f11ce2817ab5d2db75c"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 0, colour-matched)",
+        "validation": {
+          "at": "2026-12-10T03:31:40.975739+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "33d43bffa602e7f8a8c8e6063b0173702b765125b43bc41ba08c621b5d6c92d4",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:31:41.395813+00:00",
+          "fingerprint": "33d43bffa602e7f8a8c8e6063b0173702b765125b43bc41ba08c621b5d6c92d4",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "33d43bffa602e7f8a8c8e6063b0173702b765125b43bc41ba08c621b5d6c92d4"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-10T03:31:41.777952+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\SM_ochre-jelly.glb",
+            "bytes": 50051412,
+            "sha256": "a13e4a23885c60f6d7d8a28cb71f1ad8f133ea50af2be0cc8e910258c8c5fc6f"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\SM_ochre-jelly.blend",
+            "bytes": 49326435,
+            "sha256": "c49dc13e9af0e6c481df31bcc1bf6f91d6b3c716db92b7aa3d326033eee7509e"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\mesh_report.json",
+            "bytes": 6047,
+            "sha256": "cb34672492697c2f5c241d995ffe2730485e99ea33c9a0ade670868390e473fb"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\textures\\T_ochre-jelly_BC.png",
+            "bytes": 13431750,
+            "sha256": "e2646eb6ec0cd83a7017ebd5e1cf26a926a9d8ee1c44d6db46823a0070bd8e00"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 48304908,
+            "sha256": "3d479513590000beb53d83363a87866a89f124342c85f986dbcfd1a97bbb279f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\textures\\T_ochre-jelly_BC_raw.png",
+            "bytes": 12805772,
+            "sha256": "bb0e0c71ecb6002ad323c7e76f3475ae2d7982021160e1277043e58b8c23d811"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\textures\\T_ochre-jelly_BC.png",
+            "bytes": 13431750,
+            "sha256": "e2646eb6ec0cd83a7017ebd5e1cf26a926a9d8ee1c44d6db46823a0070bd8e00"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\textures\\T_ochre-jelly_N.png",
+            "bytes": 12491619,
+            "sha256": "6f440c2eaf23693088b33d8dfaeb83d70db77584dac52de904f906837ce715bd"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v001\\textures\\T_ochre-jelly_ORM.png",
+            "bytes": 14400534,
+            "sha256": "49668aa22a733cd15844f94f0f8623af4e47ffdcc6121ee75388abd71c30e9a8"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "33d43bffa602e7f8a8c8e6063b0173702b765125b43bc41ba08c621b5d6c92d4"
+          }
+        },
+        "notes": "finished v001",
+        "validation": {
+          "at": "2026-12-10T03:31:42.169084+00:00",
+          "errors": [
+            "MF-1 one closed piece (attachments are separate variant meshes): finished/shells=2 eq 1"
+          ],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=4.052 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 183.2] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "bde3bbe3c3ec23b2e89e87108275d1939729006d1ced2fd36b92815d5388d344",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "bde3bbe3c3ec23b2e89e87108275d1939729006d1ced2fd36b92815d5388d344"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-10T03:41:25.631553+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\SM_ochre-jelly.glb",
+            "bytes": 49311060,
+            "sha256": "898a6fc8fcf3b6c0092226f2a1d44c629f4d31a0fb4e02c43b64415d1c6d6d1b"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\SM_ochre-jelly.blend",
+            "bytes": 49229057,
+            "sha256": "946ebc6c682b4b41b5b74d2c37fddaf80a35dee9937d6cc153a6baf68e9b77be"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\mesh_report.json",
+            "bytes": 6077,
+            "sha256": "798e3cc03f527f52e07833befcdd9df772ff6b40f1aa3f5704467e0f5d6ac847"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\textures\\T_ochre-jelly_BC.png",
+            "bytes": 12878427,
+            "sha256": "3a4412ef085af8b8ba78c1f0abbe03ec40142ba87de5664e2f867461c32e9d20"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\08_review\\base\\w09\\v002\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 48304908,
+            "sha256": "3d479513590000beb53d83363a87866a89f124342c85f986dbcfd1a97bbb279f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\textures\\T_ochre-jelly_BC_raw.png",
+            "bytes": 12050410,
+            "sha256": "a3d5eb7a4e2fe1e2e1a32c8f398ac722cb57f098c4322cda7d766601ddfb3499"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\textures\\T_ochre-jelly_BC.png",
+            "bytes": 12878427,
+            "sha256": "3a4412ef085af8b8ba78c1f0abbe03ec40142ba87de5664e2f867461c32e9d20"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\textures\\T_ochre-jelly_N.png",
+            "bytes": 12345809,
+            "sha256": "8c74acfdb55ea7580a2698ee598a5fe89f368d020b17dda1029637fa9434f9df"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\textures\\T_ochre-jelly_ORM.png",
+            "bytes": 14475155,
+            "sha256": "753f7f6902a79de303223e0fcf56b61dc40031979dc74041117054733600eced"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "33d43bffa602e7f8a8c8e6063b0173702b765125b43bc41ba08c621b5d6c92d4"
+          }
+        },
+        "notes": "finished v003",
+        "validation": {
+          "at": "2026-12-10T03:41:25.971537+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=4.565 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 168.4] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "af2394679d73bafb2a6ca3241e81a93a2fc765bfdf432eb7ac2160edc1a85e26",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+          "at": "2026-12-10T03:41:27.085901+00:00",
+          "fingerprint": "af2394679d73bafb2a6ca3241e81a93a2fc765bfdf432eb7ac2160edc1a85e26",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "af2394679d73bafb2a6ca3241e81a93a2fc765bfdf432eb7ac2160edc1a85e26"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T04:18:43.622562+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\SKM_OchreJelly.blend",
+            "bytes": 54497386,
+            "sha256": "0c86f8587bb6357e0e3bc62c0ed5aabe32490e9f12c28db0e83f41014b4e6d33"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 624,
+            "sha256": "f159f408969a10fbce33071ee378b9946f244a3fa772932a4523746e3e1a144e"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "c5a9f3e823caa5a6d650d12b10fe714d1b09ae3130b30b144b27f1654b1e117d"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 290269,
+            "sha256": "bd3c763d962e80b7a3386b396c59e35e478d94e4ed4d7d5ee2b7bbba5a0ec261"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 2,
+            "fingerprint": "af2394679d73bafb2a6ca3241e81a93a2fc765bfdf432eb7ac2160edc1a85e26"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-10T04:18:44.089892+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "e8d9370e20306aa09bf7b60c9ec9aac06ab1188d8d3383a17a234b617e98685d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T04:18:44.997233+00:00",
+          "fingerprint": "e8d9370e20306aa09bf7b60c9ec9aac06ab1188d8d3383a17a234b617e98685d",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e8d9370e20306aa09bf7b60c9ec9aac06ab1188d8d3383a17a234b617e98685d"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T04:18:45.613842+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 6336,
+            "sha256": "43959b0c96056b9fd692c440a0c784ce4d8d17598f2f980201194ab8be81c410"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\SKM_OchreJelly.blend",
+            "bytes": 54497386,
+            "sha256": "0c86f8587bb6357e0e3bc62c0ed5aabe32490e9f12c28db0e83f41014b4e6d33"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\review\\OchreJelly_motion_proof.mp4",
+            "bytes": 849619,
+            "sha256": "59f8bc977018eebdaf10348563b4e17ea03237601823ad89f4ba4852772652e6"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\SKM_OchreJelly.glb",
+            "bytes": 53154220,
+            "sha256": "19ff70aa1c052e59c3449c1fbd1b2ed63d1c71f56c86f8989f0f011d24eb10a4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\studio_unirig_a1\\ochre-jelly_rig_unirig.glb",
+            "bytes": 53079160,
+            "sha256": "63c6f7dbd1de65d2766ecc810324b4e0e91c24fa00170f9dadde4acca36feaba"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "e8d9370e20306aa09bf7b60c9ec9aac06ab1188d8d3383a17a234b617e98685d"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-10T04:18:46.366480+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "555521fc8fd55358c5d3c14f75e37aabc0261e0c1f18ecaed8ae30277db1b132",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "555521fc8fd55358c5d3c14f75e37aabc0261e0c1f18ecaed8ae30277db1b132"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T05:31:09.468656+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T05:31:09.476969+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:31:09.483771+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T05:31:09.490973+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:31:09.512369+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:31:09.530535+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T05:31:09.553310+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:38.745192+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:38.782248+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:38.798818+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:38.817101+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:38.832369+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:38.885762+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:31:38.986563+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:39.074591+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:39.207984+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:39.372828+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:39.535277+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:39.786599+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:31:39.948891+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:40.106618+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:40.432268+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:40.702155+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:40.975739+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:41.395813+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:41.777952+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:42.169084+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [
+        "MF-1 one closed piece (attachments are separate variant meshes): finished/shells=2 eq 1"
+      ],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=4.052 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 183.2] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:41:25.631553+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 2
+    },
+    {
+      "time": "2026-12-10T03:41:25.971537+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=4.565 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 168.4] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:41:26.120298+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:41:26.260364+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:41:26.399392+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:41:26.538045+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:41:27.085901+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T04:18:43.622562+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T04:18:44.089892+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-10T04:18:44.997233+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T04:18:45.613842+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T04:18:46.366480+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "79286dbf324cfe3dc6e72da59cf42d33582fb1733f602c3113e6831efd706ad3",
+      "version": 1,
+      "at": "2026-12-10T03:31:38.798195+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "79286dbf324cfe3dc6e72da59cf42d33582fb1733f602c3113e6831efd706ad3",
+      "version": 1,
+      "at": "2026-12-10T03:31:38.817101+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "79286dbf324cfe3dc6e72da59cf42d33582fb1733f602c3113e6831efd706ad3",
+      "version": 1,
+      "at": "2026-12-10T03:31:38.832369+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "af2394679d73bafb2a6ca3241e81a93a2fc765bfdf432eb7ac2160edc1a85e26",
+      "version": 2,
+      "at": "2026-12-10T03:41:26.120298+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "af2394679d73bafb2a6ca3241e81a93a2fc765bfdf432eb7ac2160edc1a85e26",
+      "version": 2,
+      "at": "2026-12-10T03:41:26.260364+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "af2394679d73bafb2a6ca3241e81a93a2fc765bfdf432eb7ac2160edc1a85e26",
+      "version": 2,
+      "at": "2026-12-10T03:41:26.399392+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "af2394679d73bafb2a6ca3241e81a93a2fc765bfdf432eb7ac2160edc1a85e26",
+      "version": 2,
+      "at": "2026-12-10T03:41:26.538045+00:00"
+    }
+  ]
+}

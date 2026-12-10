@@ -1,0 +1,1324 @@
+{
+  "schema_version": 2,
+  "character": "flameskull",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T20:46:07.723638+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5673,
+            "sha256": "1ed6d5f731083ed25e498ceb50a97d0403c03596dd1fec79a6d9cbc213ebe529"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "323df26ee2c44602a974dbda46162eb82aa940997b103850cab5c5877fe63067"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-08T20:46:07.731070+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "7191ec82119c43b0841661b192778f49c6d9dcbace6a2db56014713f379848c1",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T20:46:07.737974+00:00",
+          "fingerprint": "7191ec82119c43b0841661b192778f49c6d9dcbace6a2db56014713f379848c1",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "7191ec82119c43b0841661b192778f49c6d9dcbace6a2db56014713f379848c1"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T20:46:07.755395+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5673,
+            "sha256": "1ed6d5f731083ed25e498ceb50a97d0403c03596dd1fec79a6d9cbc213ebe529"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1913,
+            "sha256": "f407ab3529d654de22db223d19cc3204d76faa58a98c1d7d9e47437e6d926c5a"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 7138,
+            "sha256": "0f331dffb5f22007e267a506a19753d7d084f8d91dc6948f74b8dbd50c77b392"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "7191ec82119c43b0841661b192778f49c6d9dcbace6a2db56014713f379848c1"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-08T20:46:07.772705+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "9eaf00e4c98fbcb2fe71b8703ef822abeb28eeef8634afbd52b1c1b930fd067a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T20:46:07.792986+00:00",
+          "fingerprint": "9eaf00e4c98fbcb2fe71b8703ef822abeb28eeef8634afbd52b1c1b930fd067a",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "9eaf00e4c98fbcb2fe71b8703ef822abeb28eeef8634afbd52b1c1b930fd067a"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:19:15.823834+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 544,
+            "sha256": "27e04934f822b3f946671a68f813490f0f83d31ca61cfe3aaec8655ba7991b6e"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\base\\w02\\w02_flameskull_look.jpg",
+            "bytes": 81276,
+            "sha256": "8bf3ae73d2dd294d1a1a9296bffcb45e1c9db31000ddd8e603cb97855fae355e"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "9eaf00e4c98fbcb2fe71b8703ef822abeb28eeef8634afbd52b1c1b930fd067a"
+          }
+        },
+        "notes": "Wave-2 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T01:19:15.847613+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e3995bbe7de0f5cd00ad4c9d7f410e3aa6bd086d8162a8270cf7475fb1b7743b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+          "at": "2026-12-09T01:19:15.912225+00:00",
+          "fingerprint": "e3995bbe7de0f5cd00ad4c9d7f410e3aa6bd086d8162a8270cf7475fb1b7743b",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e3995bbe7de0f5cd00ad4c9d7f410e3aa6bd086d8162a8270cf7475fb1b7743b"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:19:15.985509+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\candidate_manifest.json",
+            "bytes": 3252,
+            "sha256": "66fa3f97f674f9fae8815e0b2bea1cfb30ed7e5daa8e3206b66f10ad85c63351"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\base\\w02\\w02_flameskull_look.jpg",
+            "bytes": 81276,
+            "sha256": "8bf3ae73d2dd294d1a1a9296bffcb45e1c9db31000ddd8e603cb97855fae355e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\SM_flameskull.glb",
+            "bytes": 40796388,
+            "sha256": "08caa2d57192734c806a6d38d76bd56ba97cf0ea57e044fed078aec8dc46f55a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\front.png",
+            "bytes": 830796,
+            "sha256": "766103eb8900b3795cf23e0e2c6497b052573f407c642b9b9c1e2dec2ae14781"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\side_left.png",
+            "bytes": 879033,
+            "sha256": "4735dcb46b949e4df25bba71f0b1f67ee123767f41912ec80e8a818642e9b238"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\back.png",
+            "bytes": 705910,
+            "sha256": "5c079b60d2c5ad9de1f1e7300db3e88129aa7d0c28c8aea95089664d8ac1f14c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\three_quarter_front.png",
+            "bytes": 917093,
+            "sha256": "fa5c727248bb5ebd5c7f90f55cec1b4955eb4db829c2d47802bf5c9bc183cd2a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\head_front.png",
+            "bytes": 1455621,
+            "sha256": "214eb54cf1a4372ff8cec7423b8988e22b94d8a98aebeb316d369291b261aa1c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\head_side.png",
+            "bytes": 758452,
+            "sha256": "5f9eecba68da16fa5c63b69db841370b711c691115a8d7777807598db259a1ad"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\top.png",
+            "bytes": 1056151,
+            "sha256": "de3a1c2a58cae134f88eae1e91e379911d673ef203f95720833fb0f8f53fdf88"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "e3995bbe7de0f5cd00ad4c9d7f410e3aa6bd086d8162a8270cf7475fb1b7743b"
+          }
+        },
+        "notes": "3D-first gap-fill views v008",
+        "validation": {
+          "at": "2026-12-09T01:19:16.058126+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "9af8bece95f2ef9caf3c45a8a2568e589565091bf73ebc6d6d6cebd3e2f43731",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:19:16.151261+00:00",
+          "fingerprint": "9af8bece95f2ef9caf3c45a8a2568e589565091bf73ebc6d6d6cebd3e2f43731",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "9af8bece95f2ef9caf3c45a8a2568e589565091bf73ebc6d6d6cebd3e2f43731"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:19:16.279852+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3569,
+            "sha256": "12ee125994a6878f49d366c299f82460d5a13acd9912025898a00842a4bcefae"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5907,
+            "sha256": "aa8a349336a33f2e5b945009713b61971aff5e68a9784fbbb94fa896bd7bc5dc"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\base\\w02\\w02_flameskull_look.jpg",
+            "bytes": 81276,
+            "sha256": "8bf3ae73d2dd294d1a1a9296bffcb45e1c9db31000ddd8e603cb97855fae355e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\SM_flameskull.glb",
+            "bytes": 40796388,
+            "sha256": "08caa2d57192734c806a6d38d76bd56ba97cf0ea57e044fed078aec8dc46f55a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\front.png",
+            "bytes": 830796,
+            "sha256": "766103eb8900b3795cf23e0e2c6497b052573f407c642b9b9c1e2dec2ae14781"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\side_left.png",
+            "bytes": 879033,
+            "sha256": "4735dcb46b949e4df25bba71f0b1f67ee123767f41912ec80e8a818642e9b238"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\back.png",
+            "bytes": 705910,
+            "sha256": "5c079b60d2c5ad9de1f1e7300db3e88129aa7d0c28c8aea95089664d8ac1f14c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\three_quarter_front.png",
+            "bytes": 917093,
+            "sha256": "fa5c727248bb5ebd5c7f90f55cec1b4955eb4db829c2d47802bf5c9bc183cd2a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\head_front.png",
+            "bytes": 1455621,
+            "sha256": "214eb54cf1a4372ff8cec7423b8988e22b94d8a98aebeb316d369291b261aa1c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\head_side.png",
+            "bytes": 758452,
+            "sha256": "5f9eecba68da16fa5c63b69db841370b711c691115a8d7777807598db259a1ad"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v008\\top.png",
+            "bytes": 1056151,
+            "sha256": "de3a1c2a58cae134f88eae1e91e379911d673ef203f95720833fb0f8f53fdf88"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "9af8bece95f2ef9caf3c45a8a2568e589565091bf73ebc6d6d6cebd3e2f43731"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T01:19:16.405058+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c9fca6198532225d2576111e4e9226a77d402cb6fc2591c07f08a98bd21e0ebb",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+          "at": "2026-12-09T01:19:16.599063+00:00",
+          "fingerprint": "c9fca6198532225d2576111e4e9226a77d402cb6fc2591c07f08a98bd21e0ebb",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c9fca6198532225d2576111e4e9226a77d402cb6fc2591c07f08a98bd21e0ebb"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:19:16.727525+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 118,
+            "sha256": "97eb474541927e7f714184e2b15a554f324a10748022fcfae8ee9e4521280db6"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "c9fca6198532225d2576111e4e9226a77d402cb6fc2591c07f08a98bd21e0ebb"
+          }
+        },
+        "notes": "4e art, flames keyed out (flames become VFX); route G",
+        "validation": {
+          "at": "2026-12-09T01:19:16.855345+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "5510c48a217544121ce7ecae35c91a7d9b53a06f20dd23563b06a974666ff137",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:19:17.099207+00:00",
+          "fingerprint": "5510c48a217544121ce7ecae35c91a7d9b53a06f20dd23563b06a974666ff137",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "5510c48a217544121ce7ecae35c91a7d9b53a06f20dd23563b06a974666ff137"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:19:17.338535+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 465,
+            "sha256": "0643c6d716f99e636d3bef5bfacab40d8af1785a0ce71d2c2d7045f8570aadc9"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\02_generation\\jobs\\base\\spark_pixal_a3\\model.glb",
+            "bytes": 59016276,
+            "sha256": "cf16fb2c2b5552c0b1a235c3a03b9a3aa37e433999538d86d0d316587703c019"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\base\\w02\\w02_flameskull_look.jpg",
+            "bytes": 81276,
+            "sha256": "8bf3ae73d2dd294d1a1a9296bffcb45e1c9db31000ddd8e603cb97855fae355e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\02_generation\\jobs\\base\\spark_pixal_a3\\model.glb",
+            "bytes": 59016276,
+            "sha256": "cf16fb2c2b5552c0b1a235c3a03b9a3aa37e433999538d86d0d316587703c019"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "5510c48a217544121ce7ecae35c91a7d9b53a06f20dd23563b06a974666ff137"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 0, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T01:19:17.543639+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ad618ef97b5ecb828d22081225987e60146c4599f88a10186e088142e9d73d14",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:19:17.874664+00:00",
+          "fingerprint": "ad618ef97b5ecb828d22081225987e60146c4599f88a10186e088142e9d73d14",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ad618ef97b5ecb828d22081225987e60146c4599f88a10186e088142e9d73d14"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:19:18.224572+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\SM_flameskull.glb",
+            "bytes": 40796388,
+            "sha256": "08caa2d57192734c806a6d38d76bd56ba97cf0ea57e044fed078aec8dc46f55a"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\SM_flameskull.blend",
+            "bytes": 45351595,
+            "sha256": "c059e487a4267db6db58d9d2d72ab82725857c111b1de529641350fb8c0ba97a"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\mesh_report.json",
+            "bytes": 5988,
+            "sha256": "38294faaf873e5e3f6bce73edfb847a16f56189820c8f1da33ed25d8d112f278"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\textures\\T_flameskull_BC.png",
+            "bytes": 15350969,
+            "sha256": "08b35cf5cea15f58b269a3fb3c2efd3832b28e23c93ac6245bf36584a49d3d79"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\base\\w02\\w02_flameskull_look.jpg",
+            "bytes": 81276,
+            "sha256": "8bf3ae73d2dd294d1a1a9296bffcb45e1c9db31000ddd8e603cb97855fae355e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\02_generation\\jobs\\base\\spark_pixal_a3\\model.glb",
+            "bytes": 59016276,
+            "sha256": "cf16fb2c2b5552c0b1a235c3a03b9a3aa37e433999538d86d0d316587703c019"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\textures\\T_flameskull_BC_raw.png",
+            "bytes": 13497692,
+            "sha256": "db2e0aa3a0e04f5867ae5ca374b35915dbaca6282ec80e432485303a436ec518"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\textures\\T_flameskull_BC.png",
+            "bytes": 15350969,
+            "sha256": "08b35cf5cea15f58b269a3fb3c2efd3832b28e23c93ac6245bf36584a49d3d79"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\textures\\T_flameskull_N.png",
+            "bytes": 11467075,
+            "sha256": "90caee321841b06c524515d2a22a110431aca4ffb1d2796c119e03f68da89a31"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v008\\textures\\T_flameskull_ORM.png",
+            "bytes": 10457276,
+            "sha256": "6fb2e9e7be0a0ef691d7cd3e203335d49b0af2bd077f4b44e1f637e4e3f92099"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "ad618ef97b5ecb828d22081225987e60146c4599f88a10186e088142e9d73d14"
+          }
+        },
+        "notes": "finished v008",
+        "validation": {
+          "at": "2026-12-09T01:19:18.575546+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=4.271 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 158.1] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "987ad7efbf4fa4f886e402fa86a814e2841ab933fface5037c50563ae63ce8cc",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+          "at": "2026-12-09T01:19:19.700113+00:00",
+          "fingerprint": "987ad7efbf4fa4f886e402fa86a814e2841ab933fface5037c50563ae63ce8cc",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "987ad7efbf4fa4f886e402fa86a814e2841ab933fface5037c50563ae63ce8cc"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:18:02.705594+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\SKM_Flameskull.blend",
+            "bytes": 42108031,
+            "sha256": "9b065871d887b5780ba472a9384cf724676000415572b6ae31736c315ab4c844"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 402,
+            "sha256": "55801a8029d61eacc870ebedc265f6a6e6731abb11c58f3bd6c3be813cb46a88"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 201,
+            "sha256": "21582966bdb7f87c7c52ce009d9ca12b4d8ccccd5288ea0e4ac418e8d1615dd3"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 88280,
+            "sha256": "3db9d687f384f8654864b946b73903782bb462578c4e8967adfafc56bd22b659"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "987ad7efbf4fa4f886e402fa86a814e2841ab933fface5037c50563ae63ce8cc"
+          }
+        },
+        "notes": "procedural hover rig (rig_hover.py) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T04:18:03.107710+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "1719707a0ab0e1340b1ba7b80d1c736eef914d4a0f38e4ce5b1390f0a90fe6b9",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:18:03.858120+00:00",
+          "fingerprint": "1719707a0ab0e1340b1ba7b80d1c736eef914d4a0f38e4ce5b1390f0a90fe6b9",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "1719707a0ab0e1340b1ba7b80d1c736eef914d4a0f38e4ce5b1390f0a90fe6b9"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:18:04.355605+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7746,
+            "sha256": "8a812305813fa84624a5d2afc13d5af2333d5b1326d9071f8adcc9f20d9ab784"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\SKM_Flameskull.blend",
+            "bytes": 42108031,
+            "sha256": "9b065871d887b5780ba472a9384cf724676000415572b6ae31736c315ab4c844"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\review\\Flameskull_motion_proof.mp4",
+            "bytes": 284822,
+            "sha256": "b0672093262529d1d49bc832b3641d076fe30336169d2c61a6793df63fe0a466"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\SKM_Flameskull.glb",
+            "bytes": 42285904,
+            "sha256": "d0ea860541b385af193c211a203879dda5dc1bb7ca43fa9e54849f2e913f95e5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\procedural_a1\\flameskull_rig.glb",
+            "bytes": 42257704,
+            "sha256": "693e42db212977e8180bea7f85cf12a0979037cf5fc6dccad4ec7e21ff6811f2"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "1719707a0ab0e1340b1ba7b80d1c736eef914d4a0f38e4ce5b1390f0a90fe6b9"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T04:18:04.842342+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "b7a0505d3dbf00241b9c6e26a398da5173190945c85c9c4ff4c17ce681f0c538",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+          "at": "2026-12-09T04:18:25.417099+00:00",
+          "fingerprint": "b7a0505d3dbf00241b9c6e26a398da5173190945c85c9c4ff4c17ce681f0c538",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b7a0505d3dbf00241b9c6e26a398da5173190945c85c9c4ff4c17ce681f0c538"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:18:25.995270+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\packages\\base\\v001\\SKM_Flameskull.fbx",
+            "bytes": 9056156,
+            "sha256": "7e384f0779816b120a91cdbd8fd1e15fef25fde3a53f11f25644000212a10d4e"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 4160,
+            "sha256": "6c09ca1fd9f376bcec496db07cbaee8031275f52bd72fb560aa7cbd71422729d"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 557,
+            "sha256": "46c325f91df9ee94dae01a93e1f5cea538f6d7f24b664bf10661aeda18cedb11"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\packages\\base\\v001\\SKM_Flameskull.fbx",
+            "bytes": 9056156,
+            "sha256": "7e384f0779816b120a91cdbd8fd1e15fef25fde3a53f11f25644000212a10d4e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\packages\\base\\v001\\textures\\T_flameskull_BC.png",
+            "bytes": 15350969,
+            "sha256": "08b35cf5cea15f58b269a3fb3c2efd3832b28e23c93ac6245bf36584a49d3d79"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\packages\\base\\v001\\textures\\T_flameskull_N.png",
+            "bytes": 11467075,
+            "sha256": "90caee321841b06c524515d2a22a110431aca4ffb1d2796c119e03f68da89a31"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\packages\\base\\v001\\textures\\T_flameskull_ORM.png",
+            "bytes": 10457276,
+            "sha256": "6fb2e9e7be0a0ef691d7cd3e203335d49b0af2bd077f4b44e1f637e4e3f92099"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7746,
+            "sha256": "8a812305813fa84624a5d2afc13d5af2333d5b1326d9071f8adcc9f20d9ab784"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\SKM_Flameskull.blend",
+            "bytes": 42108031,
+            "sha256": "9b065871d887b5780ba472a9384cf724676000415572b6ae31736c315ab4c844"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\07_rig\\base\\motion_proof_v001\\SKM_Flameskull.glb",
+            "bytes": 42285904,
+            "sha256": "d0ea860541b385af193c211a203879dda5dc1bb7ca43fa9e54849f2e913f95e5"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "b7a0505d3dbf00241b9c6e26a398da5173190945c85c9c4ff4c17ce681f0c538"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-09T04:18:26.587573+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ec05ecb5803b71c9a0f9048929ba4084f956a5aaffbe1f81ac2e98711d22ae00",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:18:27.638042+00:00",
+          "fingerprint": "ec05ecb5803b71c9a0f9048929ba4084f956a5aaffbe1f81ac2e98711d22ae00",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ec05ecb5803b71c9a0f9048929ba4084f956a5aaffbe1f81ac2e98711d22ae00"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-09T04:18:28.227106+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\unreal\\base\\v001\\flameskull_import_report.json",
+            "bytes": 2383,
+            "sha256": "180642ba7594ddcd8a70a5b4ce8123bca3635c9efa5a7275fc446591649bb6c8"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\unreal\\base\\v001\\flameskull_engine_check.json",
+            "bytes": 1448,
+            "sha256": "1f21ad1b5e904da2421c115b75e2d98af4380efa4f04bd78d10c3c981823aed9"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\unreal\\base\\v001\\flameskull.png",
+            "bytes": 2028999,
+            "sha256": "4460ed0f0e2c2a340d74b9811e7e310d3d4923a9811b5e8c5c38bd4df04d4b9a"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "ec05ecb5803b71c9a0f9048929ba4084f956a5aaffbe1f81ac2e98711d22ae00"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/Flameskull); lineup lineup_v001",
+        "validation": {
+          "at": "2026-12-09T04:18:28.821286+00:00",
+          "errors": [
+            "UE-5 actor forward is +X: forward_ok=False eq True"
+          ],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "626aeeafc26c31974cb570dee46503697aaabe4f454c9053088b9ceb40f65b85",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "626aeeafc26c31974cb570dee46503697aaabe4f454c9053088b9ceb40f65b85"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-09T04:48:25.981921+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\flameskull_import_report.json",
+            "bytes": 2383,
+            "sha256": "180642ba7594ddcd8a70a5b4ce8123bca3635c9efa5a7275fc446591649bb6c8"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\flameskull_engine_check.json",
+            "bytes": 1444,
+            "sha256": "e56f5123b9fd3edb57101622088e12c07635c083820c9b8d4c07fa3d22a182e1"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\flameskull.png",
+            "bytes": 2100778,
+            "sha256": "02fded4a0b8b1f6f15cc00f8cb785e36a6c30585f0e5b694694f296d634a7da8"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "ec05ecb5803b71c9a0f9048929ba4084f956a5aaffbe1f81ac2e98711d22ae00"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/Flameskull); lineup lineup_v003 (re-recorded from unreal_stage_rec2 after a failed validation)",
+        "validation": {
+          "at": "2026-12-09T04:48:26.583481+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "90f899dd3b299e4a40cd2cf1050c83a212b0cbc59db200bad49063be065548b5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin approved wave-2 motion + Unreal staging card 2026-12-09T04:14:57Z; facing fixed via per-creature mesh_yaw, lineup_v003 forward_ok true",
+          "at": "2026-12-09T04:48:27.785956+00:00",
+          "fingerprint": "90f899dd3b299e4a40cd2cf1050c83a212b0cbc59db200bad49063be065548b5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "90f899dd3b299e4a40cd2cf1050c83a212b0cbc59db200bad49063be065548b5"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-09T04:57:42.010012+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 7053,
+            "sha256": "4b3069c53fbcfdfc4ddb1486d203328878ae490de7c1f4e3b2d489f896dda139"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 2,
+            "fingerprint": "90f899dd3b299e4a40cd2cf1050c83a212b0cbc59db200bad49063be065548b5"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-09T04:57:42.635241+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "1af3415c2f62e129230a60b07d3d1bd6e64df938e2e3b1223860bce9d531b9ec",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "1af3415c2f62e129230a60b07d3d1bd6e64df938e2e3b1223860bce9d531b9ec"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-08T20:46:07.714757+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-08T20:46:07.723678+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T20:46:07.731081+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T20:46:07.737986+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T20:46:07.755443+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T20:46:07.772715+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T20:46:07.792999+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:19:15.823873+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:19:15.847623+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:19:15.857218+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T01:19:15.866578+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T01:19:15.875776+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T01:19:15.912240+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T01:19:15.985558+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:19:16.058136+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:19:16.151284+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:19:16.279896+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:19:16.405069+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:19:16.599089+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T01:19:16.727558+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:19:16.855354+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:19:17.099217+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:19:17.338588+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:19:17.543649+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:19:17.874686+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:19:18.224628+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:19:18.575556+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=4.271 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 158.1] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T01:19:18.722748+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T01:19:18.866702+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T01:19:19.006003+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T01:19:19.147707+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T01:19:19.700136+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:18:02.705640+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:03.107726+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:18:03.858132+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:18:04.355657+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:04.842353+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:18:24.374254+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:24.469440+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:24.556039+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:25.417109+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:18:25.995321+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:26.587583+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:18:27.638052+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:18:28.227142+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:28.821295+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [
+        "UE-5 actor forward is +X: forward_ok=False eq True"
+      ],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:48:25.981975+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-09T04:48:26.583491+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:48:26.594657+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:48:26.605192+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:48:26.615891+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:48:27.785971+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:57:42.010061+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:57:42.635254+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+      "fingerprint": "e3995bbe7de0f5cd00ad4c9d7f410e3aa6bd086d8162a8270cf7475fb1b7743b",
+      "version": 1,
+      "at": "2026-12-09T01:19:15.857202+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+      "fingerprint": "e3995bbe7de0f5cd00ad4c9d7f410e3aa6bd086d8162a8270cf7475fb1b7743b",
+      "version": 1,
+      "at": "2026-12-09T01:19:15.866566+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+      "fingerprint": "e3995bbe7de0f5cd00ad4c9d7f410e3aa6bd086d8162a8270cf7475fb1b7743b",
+      "version": 1,
+      "at": "2026-12-09T01:19:15.875761+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+      "fingerprint": "987ad7efbf4fa4f886e402fa86a814e2841ab933fface5037c50563ae63ce8cc",
+      "version": 1,
+      "at": "2026-12-09T01:19:18.722735+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+      "fingerprint": "987ad7efbf4fa4f886e402fa86a814e2841ab933fface5037c50563ae63ce8cc",
+      "version": 1,
+      "at": "2026-12-09T01:19:18.866686+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+      "fingerprint": "987ad7efbf4fa4f886e402fa86a814e2841ab933fface5037c50563ae63ce8cc",
+      "version": 1,
+      "at": "2026-12-09T01:19:19.005978+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T01:18:53Z: chose 'Approve the flameskull' on 'Approve the flameskull look (solid skull from the 4e art, flames as VFX)?' (review sheet _batches/w02/w02_flameskull_look.jpg)",
+      "fingerprint": "987ad7efbf4fa4f886e402fa86a814e2841ab933fface5037c50563ae63ce8cc",
+      "version": 1,
+      "at": "2026-12-09T01:19:19.147693+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "b7a0505d3dbf00241b9c6e26a398da5173190945c85c9c4ff4c17ce681f0c538",
+      "version": 1,
+      "at": "2026-12-09T04:18:24.374238+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "b7a0505d3dbf00241b9c6e26a398da5173190945c85c9c4ff4c17ce681f0c538",
+      "version": 1,
+      "at": "2026-12-09T04:18:24.469424+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "b7a0505d3dbf00241b9c6e26a398da5173190945c85c9c4ff4c17ce681f0c538",
+      "version": 1,
+      "at": "2026-12-09T04:18:24.556023+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin approved wave-2 motion + Unreal staging card 2026-12-09T04:14:57Z; facing fixed via per-creature mesh_yaw, lineup_v003 forward_ok true",
+      "fingerprint": "90f899dd3b299e4a40cd2cf1050c83a212b0cbc59db200bad49063be065548b5",
+      "version": 2,
+      "at": "2026-12-09T04:48:26.594645+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin approved wave-2 motion + Unreal staging card 2026-12-09T04:14:57Z; facing fixed via per-creature mesh_yaw, lineup_v003 forward_ok true",
+      "fingerprint": "90f899dd3b299e4a40cd2cf1050c83a212b0cbc59db200bad49063be065548b5",
+      "version": 2,
+      "at": "2026-12-09T04:48:26.605182+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin approved wave-2 motion + Unreal staging card 2026-12-09T04:14:57Z; facing fixed via per-creature mesh_yaw, lineup_v003 forward_ok true",
+      "fingerprint": "90f899dd3b299e4a40cd2cf1050c83a212b0cbc59db200bad49063be065548b5",
+      "version": 2,
+      "at": "2026-12-09T04:48:26.615881+00:00"
+    }
+  ]
+}

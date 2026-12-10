@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "xorn",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "sha256": "be3c6007d7efa467a3daec0b790e2694009ee81115074df47e321a9a83e98ced",
+  "tris": 394144,
+  "non_manifold_edges": 165336,
+  "boundary_edges": 165336,
+  "shells": 9782,
+  "largest_shell_faces": 3989
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002",
+  "slug": "xorn",
+  "measure": "height",
+  "target_cm": 152.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.jpg",
+  "voxel_m": 0.003951164475560915
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 271027,
+  "bbox_cm": [
+   128.07,
+   158.88,
+   152.02
+  ],
+  "origin_z_min_cm": -0.008,
+  "measure": "height",
+  "measured_cm": 152.02,
+  "target_cm": 152.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\textures\\T_xorn_BC_raw.png",
+   "px": 4096,
+   "sha256": "879a83a92022a53f4363c477da678262325060d36379c5c66ed77df1b515ccf4"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\textures\\T_xorn_BC.png",
+   "px": 4096,
+   "sha256": "750dcc03c53436d9e30738afd590b3ae5ab9c05c38221f92d4d499e8f1dc1745"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\textures\\T_xorn_N.png",
+   "px": 4096,
+   "sha256": "a463e502936feeca0491f90e93c876f4d4173d9c04efabd8420fae8b79cff3d6"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\textures\\T_xorn_ORM.png",
+   "px": 4096,
+   "sha256": "b204059fd9c3bf52bc546285640c0469c30939db5869fda37763b6a139568838"
+  }
+ },
+ "delight": {
+  "lum_up": 0.07193100452423096,
+  "lum_down": 0.009562426246702671,
+  "ratio_up_over_down": 7.522,
+  "bc_srgb_p02_p98": [
+   0.0,
+   30.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.053081806749105453,
+    "lum_down": 0.006053749937564135,
+    "ratio_up_over_down": 8.768,
+    "bc_srgb_p02_p98": [
+     0.0,
+     33.8
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.5597,
+    0.0,
+    -0.4537,
+    -0.3162,
+    -0.7306,
+    -0.6174,
+    0.3288,
+    -0.2227,
+    -0.5039,
+    -0.5227,
+    -0.5884,
+    -0.4608,
+    0.223,
+    -0.4077,
+    -0.4228,
+    -0.5556,
+    -0.4797,
+    -0.3815,
+    0.2012,
+    -0.5264,
+    -0.3502,
+    -0.3917,
+    -0.4078,
+    -0.2551,
+    0.123,
+    -0.6933,
+    -0.3831,
+    -0.3766,
+    -0.2978,
+    -0.1056,
+    0.0121,
+    -0.5061,
+    -0.4047,
+    -0.3594,
+    -0.1519,
+    0.006,
+    -0.1374,
+    -0.3799,
+    -0.5068,
+    -0.2173,
+    -0.0733,
+    0.1465,
+    -0.2527,
+    -0.4869,
+    -0.5721,
+    -0.1559,
+    -0.0367,
+    0.2514,
+    -0.3627,
+    -0.6016,
+    -0.4622,
+    -0.1426,
+    0.0408,
+    0.3383,
+    -0.4631,
+    -0.6175,
+    -0.5028,
+    -0.225,
+    0.2048,
+    0.4341,
+    -0.5398,
+    -0.6269,
+    -0.4274,
+    -0.0762,
+    0.3146,
+    0.5373,
+    -0.5475,
+    -0.5802,
+    -0.237,
+    0.0181,
+    0.5068,
+    0.9135
+   ],
+   "shade_p05_p95": [
+    0.578,
+    1.75
+   ],
+   "after": {
+    "lum_up": 0.07193100452423096,
+    "lum_down": 0.009562426246702671,
+    "ratio_up_over_down": 7.522,
+    "bc_srgb_p02_p98": [
+     0.0,
+     30.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.jpg",
+    "ref_mean_srgb": [
+     108.3,
+     66.7,
+     61.4
+    ],
+    "before_mean_srgb": [
+     23.5,
+     2.7,
+     2.1
+    ],
+    "spread_gain": [
+     1.546,
+     1.6,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.3639698028564453,
+     "lum_down": 0.2663709223270416,
+     "ratio_up_over_down": 1.366,
+     "bc_srgb_p02_p98": [
+      64.1,
+      112.1
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\SM_xorn.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\SM_xorn.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.18,
+  "orient_scale": 7.03,
+  "remesh_decimate": 16.78,
+  "uv": 0.6,
+  "bake_emit": 19.85,
+  "bake_normal": 5.15,
+  "bake_objnormal": 5.83,
+  "bake_ao": 7.27,
+  "delight_check": 8.25,
+  "export": 1.24,
+  "renders": 0.75
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "hellwasp",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "1741c7c1b7d7d91e77286e888e3d3bdf32dfeb74155dc874f9ec5bb318749f90",
+  "tris": 374843,
+  "non_manifold_edges": 216257,
+  "boundary_edges": 216257,
+  "shells": 21608,
+  "largest_shell_faces": 6377
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001",
+  "slug": "hellwasp",
+  "measure": "length",
+  "target_cm": 240.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.005966095835101079
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 2,
+  "largest_shell_faces": 194280,
+  "bbox_cm": [
+   226.52,
+   240.01,
+   168.71
+  ],
+  "origin_z_min_cm": -0.005,
+  "measure": "length",
+  "measured_cm": 240.01,
+  "target_cm": 240.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\textures\\T_hellwasp_BC_raw.png",
+   "px": 4096,
+   "sha256": "84df845c278e97f38bc861aa9a14a3f84f486b78ec611c9302e8ae82f97c946c"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\textures\\T_hellwasp_BC.png",
+   "px": 4096,
+   "sha256": "647484f6a37fc88d6f152505b2e7425fe5940c196c82cad1f1db437827c39ca3"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\textures\\T_hellwasp_N.png",
+   "px": 4096,
+   "sha256": "ae1233fab005ba7267bc74067ccb6ba4aa62435167aa87b69782bca1d28e8efb"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\textures\\T_hellwasp_ORM.png",
+   "px": 4096,
+   "sha256": "75b345d7e966e7bde56ff65ea1070a11e0e80e112b688eab2b82bc429ff23590"
+  }
+ },
+ "delight": {
+  "lum_up": 0.27410417795181274,
+  "lum_down": 0.03502238169312477,
+  "ratio_up_over_down": 7.827,
+  "bc_srgb_p02_p98": [
+   0.0,
+   160.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.19516679644584656,
+    "lum_down": 0.033469416201114655,
+    "ratio_up_over_down": 5.831,
+    "bc_srgb_p02_p98": [
+     0.0,
+     164.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.9551,
+    -1.1066,
+    -0.295,
+    0.1274,
+    0.0989,
+    0.2836,
+    -1.6025,
+    -0.9712,
+    -0.4846,
+    0.0025,
+    0.0717,
+    0.1742,
+    -0.7881,
+    -1.1359,
+    -0.6412,
+    -0.4174,
+    -0.1277,
+    -0.0257,
+    -0.1825,
+    -0.8466,
+    -0.6954,
+    -0.6712,
+    -0.1803,
+    0.2573,
+    -0.5275,
+    -0.5645,
+    -0.6925,
+    -0.5836,
+    -0.0655,
+    0.6766,
+    -0.0268,
+    -0.6822,
+    -0.6484,
+    -0.4855,
+    -0.0412,
+    0.7279,
+    0.5401,
+    -0.6958,
+    -0.7068,
+    0.1007,
+    0.7553,
+    0.3929,
+    0.4379,
+    -0.3011,
+    -0.2138,
+    0.1883,
+    0.7413,
+    -0.0899,
+    0.5305,
+    -0.4144,
+    -0.3083,
+    -0.118,
+    -0.0484,
+    -0.4962,
+    0.4522,
+    -0.1563,
+    -0.492,
+    -0.5697,
+    -0.4429,
+    -0.8772,
+    -0.6785,
+    0.0442,
+    -0.4924,
+    -0.7359,
+    -0.6453,
+    -1.0115,
+    -1.6962,
+    -0.7889,
+    -0.3867,
+    -0.5679,
+    -0.7446,
+    -1.0447
+   ],
+   "shade_p05_p95": [
+    0.364,
+    2.099
+   ],
+   "after": {
+    "lum_up": 0.27410417795181274,
+    "lum_down": 0.03502238169312477,
+    "ratio_up_over_down": 7.827,
+    "bc_srgb_p02_p98": [
+     0.0,
+     160.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     120.9,
+     108.6,
+     101.2
+    ],
+    "before_mean_srgb": [
+     36.7,
+     34.7,
+     26.6
+    ],
+    "spread_gain": [
+     1.457,
+     1.392,
+     1.432
+    ],
+    "after": {
+     "lum_up": 0.5991169810295105,
+     "lum_down": 0.2895454168319702,
+     "ratio_up_over_down": 2.069,
+     "bc_srgb_p02_p98": [
+      62.0,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\SM_hellwasp.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\SM_hellwasp.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.17,
+  "orient_scale": 2.69,
+  "remesh_decimate": 3.34,
+  "uv": 0.46,
+  "bake_emit": 16.0,
+  "bake_normal": 4.46,
+  "bake_objnormal": 4.77,
+  "bake_ao": 5.48,
+  "delight_check": 7.75,
+  "export": 1.21,
+  "renders": 0.81
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

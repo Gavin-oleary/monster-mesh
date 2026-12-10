@@ -1,0 +1,401 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 6 provisional overrides (Claude, 2026-12-09); facts from _lore_interim/w06",
+ "notes": {
+  "cloaker": "Hover family (flying manta-cloak), 244 cm long.",
+  "guardian-naga": "Serpentine 610 cm.",
+  "ice-troll": "Hunched biped 244 cm (wiki 8 ft).",
+  "nightmare": "Quadruped horse 244 cm; flames become VFX later.",
+  "shield-guardian": "Upright biped construct 274 cm.",
+  "spectator": "Hover family 122 cm.",
+  "tarrasque": "Hunched biped kaiju, primary measure length 2134 cm.",
+  "vrock": "Hunched winged biped demon 244 cm; wings via UniRig/SkinTokens."
+ },
+ "creatures": {
+  "cloaker": {
+   "family": "hover",
+   "stance": "hover",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 244,
+     "fact_id": "cloaker.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Cloaker",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "underside",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "guardian-naga": {
+   "family": "serpentine",
+   "stance": "serpentine",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 610,
+     "fact_id": "guardian-naga.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Guardian naga",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    },
+    {
+     "part": "face",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "ice-troll": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 244,
+     "fact_id": "ice-troll.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Ice troll",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "hair",
+     "surface": "fur",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "nightmare": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 244,
+     "fact_id": "nightmare.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Nightmare",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    },
+    {
+     "part": "mane_tail_hooves_fire",
+     "surface": "other",
+     "shading": "translucent"
+    },
+    {
+     "part": "hooves",
+     "surface": "horn",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "shield-guardian": {
+   "family": "biped_monster",
+   "stance": "upright_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 274,
+     "fact_id": "shield-guardian.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Shield guardian",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "frame",
+     "surface": "wood",
+     "shading": "default_lit"
+    },
+    {
+     "part": "plates",
+     "surface": "metal",
+     "shading": "default_lit"
+    },
+    {
+     "part": "stones",
+     "surface": "stone",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "spectator": {
+   "family": "hover",
+   "stance": "hover",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 122,
+     "fact_id": "spectator.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Spectator",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyestalks",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "tarrasque": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 2134,
+     "fact_id": "tarrasque.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Tarrasque",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    },
+    {
+     "part": "carapace",
+     "surface": "chitin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "horns_spikes",
+     "surface": "horn",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "vrock": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 244,
+     "fact_id": "vrock.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Vrock",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "feathers",
+     "shading": "default_lit"
+    },
+    {
+     "part": "wings",
+     "surface": "feathers",
+     "shading": "default_lit"
+    },
+    {
+     "part": "beak_talons",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "skin",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  }
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 7 provisional overrides (Claude, 2026-12-09); facts from _lore_interim/w07",
+ "notes": {
+  "barlgura": "Hunched ape demon 183 cm.",
+  "nalfeshnee": "Hunched biped 610 cm, tiny wings.",
+  "pit-fiend": "Winged biped devil 366 cm.",
+  "balor": "Winged biped demon 366 cm; flames as VFX later.",
+  "stirge": "Hover family (flying insect-bat), wingspan 61 cm.",
+  "aboleth": "Serpentine family as a swimmer stand-in, 610 cm.",
+  "yochlol": "Amorphous ooze pillar; many_legged family for the tentacles, 213 cm."
+ },
+ "creatures": {
+  "barlgura": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 183,
+     "fact_id": "barlgura.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Barlgura",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    },
+    {
+     "part": "skin",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "tusks_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "nalfeshnee": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 610,
+     "fact_id": "nalfeshnee.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Nalfeshnee",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "fur",
+     "surface": "fur",
+     "shading": "default_lit"
+    },
+    {
+     "part": "wings",
+     "surface": "feathers",
+     "shading": "default_lit"
+    },
+    {
+     "part": "tusks_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "pit-fiend": {
+   "family": "biped_monster",
+   "stance": "upright_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 366,
+     "fact_id": "pit-fiend.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Pit fiend",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    },
+    {
+     "part": "wings",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "mace",
+     "surface": "metal",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "balor": {
+   "family": "biped_monster",
+   "stance": "upright_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 366,
+     "fact_id": "balor.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Balor",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "wings",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "sword_whip",
+     "surface": "metal",
+     "shading": "default_lit"
+    },
+    {
+     "part": "horns_claws",
+     "surface": "horn",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "stirge": {
+   "family": "hover",
+   "stance": "flyer",
+   "route": "G",
+   "primary_measure": "wingspan",
+   "measures": {
+    "wingspan": {
+     "cm": 61,
+     "fact_id": "stirge.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Stirge",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    },
+    {
+     "part": "wings",
+     "surface": "skin",
+     "shading": "masked"
+    },
+    {
+     "part": "proboscis_legs",
+     "surface": "chitin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "aboleth": {
+   "family": "serpentine",
+   "stance": "serpentine",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 610,
+     "fact_id": "aboleth.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Aboleth",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "tentacles",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "yochlol": {
+   "family": "many_legged",
+   "stance": "amorphous",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 213,
+     "fact_id": "yochlol.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Yochlol",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "ooze",
+     "shading": "translucent"
+    },
+    {
+     "part": "eye",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  }
+ }
+}

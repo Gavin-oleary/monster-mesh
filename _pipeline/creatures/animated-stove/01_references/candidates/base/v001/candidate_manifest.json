@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "animated-stove",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.glb",
+  "sha256": "245528ed2dc91305d502cadc317aa6bbbb2094f7d40f28b5c04d301c88f0acca"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1536,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\front.png",
+   "sha256": "285f25e65e8d1643a78fca1bc1baf80c19fe23d5a95fdc0d7e3deb5b1ebd0e6b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\side_left.png",
+   "sha256": "1d6d9db6dbd2a543dccceba1decbf0ccb2da8adfc4d8f9b2c30ebadfde547c0d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\back.png",
+   "sha256": "cbcc7982ed54b6de07f13f3fb7248cae90e5e97aaa007db7be83d0cc548505a8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\three_quarter_front.png",
+   "sha256": "6d2c22c0ea242731a3493820863009368e1cd7f5c0345a3b7bcf66a56d6f1b96",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\head_front.png",
+   "sha256": "ed335c5759f4d6b072d0ee5c7bcd05b7a1db3b6ccc09119fc575691d787c6e1f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\head_side.png",
+   "sha256": "8cf8a04ac341f3b94bda2c20d218216b777bf3579aa1555024d96d5da0cb1a1b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  190.2,
+  200.0,
+  300.0
+ ]
+}

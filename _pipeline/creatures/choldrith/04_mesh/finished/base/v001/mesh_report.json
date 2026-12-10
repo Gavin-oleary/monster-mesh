@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "choldrith",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "1ec6f5733dbdaca941a3e72d72f23977947a57cb3219e27df03f08997233dcfa",
+  "tris": 399557,
+  "non_manifold_edges": 218497,
+  "boundary_edges": 218497,
+  "shells": 20254,
+  "largest_shell_faces": 8771
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001",
+  "slug": "choldrith",
+  "measure": "length",
+  "target_cm": 213.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006298291460652795
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 227174,
+  "bbox_cm": [
+   253.32,
+   213.0,
+   144.78
+  ],
+  "origin_z_min_cm": -0.011,
+  "measure": "length",
+  "measured_cm": 213.0,
+  "target_cm": 213.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\textures\\T_choldrith_BC_raw.png",
+   "px": 4096,
+   "sha256": "ff2fdd96b2d441cbef57c76597d24d8b25e9dcbdb1e446137ca28a798581638a"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\textures\\T_choldrith_BC.png",
+   "px": 4096,
+   "sha256": "51c40ef551e49e045f8a0dbc1d61bae9857d0d9429bacbc82f226d9a93e585e3"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\textures\\T_choldrith_N.png",
+   "px": 4096,
+   "sha256": "b2c610725ec664322420469054415f13e2f6c31126c20cd0a6a7e36a26cd92c3"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\textures\\T_choldrith_ORM.png",
+   "px": 4096,
+   "sha256": "d4ba4c6d58c53c65e798fcca43836ea1c9b66024282dc24729b787419f111dc2"
+  }
+ },
+ "delight": {
+  "lum_up": 0.23935860395431519,
+  "lum_down": 0.049817487597465515,
+  "ratio_up_over_down": 4.805,
+  "bc_srgb_p02_p98": [
+   0.0,
+   146.2
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2702489197254181,
+    "lum_down": 0.049250517040491104,
+    "ratio_up_over_down": 5.487,
+    "bc_srgb_p02_p98": [
+     0.0,
+     152.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.5653,
+    -0.9194,
+    -0.5231,
+    -0.3651,
+    -0.3195,
+    0.9097,
+    -0.7709,
+    -0.7505,
+    -0.7779,
+    -0.7938,
+    -0.5842,
+    0.2495,
+    -0.3806,
+    -0.4683,
+    -0.5885,
+    -0.5798,
+    -0.5839,
+    0.0163,
+    -0.1086,
+    -0.3288,
+    -0.5325,
+    -0.4494,
+    -0.3799,
+    -0.0478,
+    -0.1632,
+    -0.2936,
+    -0.5725,
+    -0.3106,
+    -0.2856,
+    -0.093,
+    0.032,
+    -0.2169,
+    -0.1707,
+    -0.2008,
+    -0.011,
+    -0.0576,
+    -0.0312,
+    -0.0415,
+    -0.1383,
+    -0.1607,
+    -0.0135,
+    0.0422,
+    0.0386,
+    -0.0351,
+    -0.2301,
+    -0.1146,
+    -0.0714,
+    0.0047,
+    0.1457,
+    0.2644,
+    0.0604,
+    0.1019,
+    0.1205,
+    -0.0254,
+    -0.067,
+    0.0487,
+    0.0124,
+    0.0919,
+    0.0895,
+    0.0356,
+    0.0261,
+    0.0657,
+    -0.1739,
+    0.0284,
+    0.0795,
+    -0.0597,
+    0.52,
+    0.8267,
+    0.8914,
+    0.9187,
+    0.118,
+    -0.1366
+   ],
+   "shade_p05_p95": [
+    0.459,
+    2.484
+   ],
+   "after": {
+    "lum_up": 0.23935860395431519,
+    "lum_down": 0.049817487597465515,
+    "ratio_up_over_down": 4.805,
+    "bc_srgb_p02_p98": [
+     0.0,
+     146.2
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     80.4,
+     80.5,
+     81.4
+    ],
+    "before_mean_srgb": [
+     29.5,
+     29.7,
+     29.9
+    ],
+    "spread_gain": [
+     1.163,
+     1.172,
+     1.184
+    ],
+    "after": {
+     "lum_up": 0.4573487639427185,
+     "lum_down": 0.23681414127349854,
+     "ratio_up_over_down": 1.931,
+     "bc_srgb_p02_p98": [
+      45.8,
+      217.1
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\SM_choldrith.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\SM_choldrith.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\choldrith\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.27,
+  "orient_scale": 4.07,
+  "remesh_decimate": 6.66,
+  "uv": 0.45,
+  "bake_emit": 16.08,
+  "bake_normal": 4.44,
+  "bake_objnormal": 4.94,
+  "bake_ao": 5.3,
+  "delight_check": 8.1,
+  "export": 1.34,
+  "renders": 0.96
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

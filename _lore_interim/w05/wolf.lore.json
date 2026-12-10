@@ -1,0 +1,181 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Wolf",
+ "slug": "wolf",
+ "index_id": "wolf-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Wolf",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/425",
+   "statblock_sha256": "e74bcf777b06cf92e4dc3513c2812daa501fe4a5e84f8e89af2cfe5d57dd9636",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1/4",
+   "hasFluff": false,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Wolf",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/479",
+   "statblock_sha256": "07b80525b1a5a1ae82396cbff42a9395db0ca51926959978e0666782961dcdd6",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1/4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Wolf",
+   "kind": "fr_wiki",
+   "title": "Wolf",
+   "url": "https://forgottenrealms.fandom.com/wiki/Wolf",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Wolf",
+   "present": true,
+   "chars": 0,
+   "images": [
+    "bestiary/MM/Wolf.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Wolf",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "wolf.lore.01",
+   "category": "appearance",
+   "text": "Lean canine predator with a thick grey coat, long muzzle, upright ears and bushy tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Wolf",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "wolf.lore.02",
+   "category": "appearance",
+   "text": "Coat colour varies from grey to brown and white; the chosen art shows a pale grey wolf.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Wolf",
+    "locator": "infobox art",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "wolf.lore.03",
+   "category": "scale",
+   "text": "Medium beast; modelled at 5 ft (152 cm) nose to tail (provisional, no source number).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Wolf",
+    "locator": "infobox (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "wolf.lore.04",
+   "category": "behaviour",
+   "text": "Hunts in packs, using keen hearing and smell; knocks prey prone with its bite.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Wolf",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "wolf.lore.05",
+   "category": "habitat",
+   "text": "Forests, hills, grasslands and mountains across the Realms.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Wolf",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "game/Blood & Magic"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Wolf"
+  ],
+  "scale": [
+   "wiki-Wolf"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "wiki-Wolf"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

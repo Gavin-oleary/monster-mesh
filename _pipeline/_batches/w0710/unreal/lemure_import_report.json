@@ -1,0 +1,67 @@
+{
+ "slug": "lemure",
+ "asset": "Lemure",
+ "dest": "/Game/ASOT/Creatures/Lemure",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Lemure/SKM_Lemure",
+  "SK": "/Game/ASOT/Creatures/Lemure/SK_Lemure",
+  "PHYS": "/Game/ASOT/Creatures/Lemure/PHYS_Lemure",
+  "ABP": "/Game/ASOT/Creatures/Lemure/ABP_Lemure",
+  "BP": "/Game/ASOT/Creatures/Lemure/BP_Lemure",
+  "MI": "/Game/ASOT/Creatures/Lemure/Materials/MI_Lemure",
+  "T_BC": "/Game/ASOT/Creatures/Lemure/Textures/T_Lemure_BC",
+  "T_N": "/Game/ASOT/Creatures/Lemure/Textures/T_Lemure_N",
+  "T_ORM": "/Game/ASOT/Creatures/Lemure/Textures/T_Lemure_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Lemure/Materials/MI_Lemure.MI_Lemure"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Lemure/Animations/AS_Lemure_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Lemure/Animations/AS_Lemure_move_walk",
+   "length_s": 0.667,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_fist",
+   "asset": "/Game/ASOT/Creatures/Lemure/Animations/AS_Lemure_attack_fist",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_vile_slime",
+   "asset": "/Game/ASOT/Creatures/Lemure/Animations/AS_Lemure_attack_vile_slime",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Lemure/Animations/AS_Lemure_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Lemure/Animations/AS_Lemure_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "yeti",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v001\\SM_yeti.glb",
+  "sha256": "33689a3eec00ab4d3139b5b80a7e6a030002b07dd3a1af807d6dc8fd089d320c"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "77fa68c99590bd058f97bb5ac510e3d86972705fe5dfff4ccd9dbd078c28663e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "6fbaa2ddb00c6e6ed9f61795b7a4264c15d13a8ad6d43f5d4ccf4e6f5a96424b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "455126101b54e49e2ce80cc30e8d334a794eccc60532829e31b56d8f3296d0a0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "01913ec14cd6bf71f7a726356109e28b1bd479cff085a6795ae8fb60b9f3e9b4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "54be82b736f23c3fdac6a9dbc15a174bebb7e740e13a3df97eda85efe98b55ac",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "5364bb1d1bd778f246bd19e56ef0913957a9974f4499bf72f60d0c18dc1518c5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  240.2,
+  201.0,
+  244.0
+ ]
+}

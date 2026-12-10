@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "troll",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v001\\SM_Troll.glb",
+  "sha256": "337aac860f2792d6ebbd07115d48905a56408131be784c4afe39fa19812b4cdb"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1536,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\01_references\\candidates\\base\\v001\\front.png",
+   "sha256": "73a6681139549ad33e5a4f3b960dc9601a77904346f3413693f4db841b40147c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\01_references\\candidates\\base\\v001\\side_left.png",
+   "sha256": "861d99dbb557bfcb98f2a31fc341613d499747966b80efb11b274e3dfd0d71ae",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\01_references\\candidates\\base\\v001\\back.png",
+   "sha256": "79ff27ab45d3f14720ba7473e1e0f9c8925b261afd680abb8b77e76fa584017d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\01_references\\candidates\\base\\v001\\three_quarter_front.png",
+   "sha256": "3611b5e1af087e278a3f525d1c09cfc55889e7dbe2d033d39ba98a31fe3e4767",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\01_references\\candidates\\base\\v001\\head_front.png",
+   "sha256": "eae65e5d747606d5546c5a09a5ea21e1d1f0af6effc4caee89c673b1edd44c7f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\01_references\\candidates\\base\\v001\\head_side.png",
+   "sha256": "767d5b8540acf3dea3e4f7a438dd2275726df56ead657b57a853184a7d406453",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\01_references\\candidates\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  204.1,
+  178.2,
+  274.0
+ ]
+}

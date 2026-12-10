@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "amnizu",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "1d93cbf9a3e9827ee79bf80b0a8b87416c72bb1fcd5b80e478424193ad465c44",
+  "tris": 384160,
+  "non_manifold_edges": 125252,
+  "boundary_edges": 125252,
+  "shells": 6545,
+  "largest_shell_faces": 7773
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001",
+  "slug": "amnizu",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004551726266111355
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 255008,
+  "bbox_cm": [
+   162.38,
+   159.54,
+   183.02
+  ],
+  "origin_z_min_cm": -0.012,
+  "measure": "height",
+  "measured_cm": 183.02,
+  "target_cm": 183.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\textures\\T_amnizu_BC_raw.png",
+   "px": 4096,
+   "sha256": "e4243103376b2d43e825c5c78b6965ffa162c4ebf5216ac0fdeb1a7da29ade0b"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\textures\\T_amnizu_BC.png",
+   "px": 4096,
+   "sha256": "88f6910cb047e3ffeb8e5f4b6afdd30c4ae2644447d8fceb9fccaa1448d41480"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\textures\\T_amnizu_N.png",
+   "px": 4096,
+   "sha256": "d3c0d7bb2ff1f60eb4dbfc1b00852bc58e142dae5d37fc18f578516907dde894"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\textures\\T_amnizu_ORM.png",
+   "px": 4096,
+   "sha256": "715f9e9c2570eafbabd7083c0dc51fe8fe35d510567ae82431b330459f84abfd"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2953202426433563,
+  "lum_down": 0.03894098848104477,
+  "ratio_up_over_down": 7.584,
+  "bc_srgb_p02_p98": [
+   0.0,
+   129.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3285658359527588,
+    "lum_down": 0.03678092360496521,
+    "ratio_up_over_down": 8.933,
+    "bc_srgb_p02_p98": [
+     0.0,
+     130.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4744,
+    -0.9785,
+    -0.4035,
+    -0.2291,
+    0.2351,
+    0.0863,
+    -0.2904,
+    -0.9907,
+    -0.3166,
+    0.0294,
+    0.2203,
+    0.2345,
+    -0.0033,
+    -0.282,
+    -0.0187,
+    0.1731,
+    0.302,
+    0.3339,
+    0.0431,
+    -0.0568,
+    -0.2693,
+    -0.0688,
+    0.0986,
+    0.2966,
+    -0.067,
+    -0.2282,
+    -0.231,
+    -0.194,
+    0.0588,
+    0.2822,
+    -0.116,
+    -0.295,
+    -0.3237,
+    -0.2746,
+    -0.0961,
+    0.2303,
+    -0.0326,
+    -0.2551,
+    -0.5296,
+    -0.4288,
+    -0.2876,
+    0.1158,
+    -0.1339,
+    -0.3499,
+    -0.2513,
+    -0.265,
+    -0.1748,
+    0.2373,
+    -0.07,
+    -0.2669,
+    0.208,
+    -0.0203,
+    0.0092,
+    0.3023,
+    -0.0751,
+    0.0459,
+    0.3441,
+    0.3507,
+    0.137,
+    0.3794,
+    -0.3059,
+    0.3627,
+    0.1426,
+    0.3675,
+    0.294,
+    0.4332,
+    -0.6005,
+    0.5278,
+    0.1514,
+    0.4708,
+    0.3861,
+    0.5733
+   ],
+   "shade_p05_p95": [
+    0.651,
+    1.461
+   ],
+   "after": {
+    "lum_up": 0.2953202426433563,
+    "lum_down": 0.03894098848104477,
+    "ratio_up_over_down": 7.584,
+    "bc_srgb_p02_p98": [
+     0.0,
+     129.5
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     104.8,
+     83.4,
+     74.0
+    ],
+    "before_mean_srgb": [
+     36.3,
+     32.1,
+     35.3
+    ],
+    "spread_gain": [
+     0.959,
+     0.976,
+     0.864
+    ],
+    "after": {
+     "lum_up": 0.5013430714607239,
+     "lum_down": 0.25428470969200134,
+     "ratio_up_over_down": 1.972,
+     "bc_srgb_p02_p98": [
+      55.3,
+      180.2
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\SM_amnizu.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\SM_amnizu.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\amnizu\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.07,
+  "orient_scale": 5.87,
+  "remesh_decimate": 12.25,
+  "uv": 0.43,
+  "bake_emit": 16.77,
+  "bake_normal": 4.48,
+  "bake_objnormal": 5.08,
+  "bake_ao": 5.98,
+  "delight_check": 7.66,
+  "export": 1.1,
+  "renders": 0.67
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

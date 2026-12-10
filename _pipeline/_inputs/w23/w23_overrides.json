@@ -1,0 +1,179 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 23 provisional overrides (Claude, 2026-12-10); facts from _lore_interim/w23. Tier B: 5e art and wash bg keyed.",
+ "notes": {
+  "chimera": "Chimera, 300 cm length.",
+  "shadow-dragon": "Shadow dragon (young), 610 cm length.",
+  "psurlon": "Psurlon, 183 cm height.",
+  "ankylosaurus": "Ankylosaurus, 600 cm length.",
+  "boar": "Boar, 150 cm length."
+ },
+ "creatures": {
+  "chimera": {
+   "family": "winged_quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 300,
+     "fact_id": "chimera.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Chimera",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "shadow-dragon": {
+   "family": "winged_quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 610,
+     "fact_id": "shadow-dragon.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Shadow dragon (young)",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "psurlon": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 183,
+     "fact_id": "psurlon.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Psurlon",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "ankylosaurus": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 600,
+     "fact_id": "ankylosaurus.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Ankylosaurus",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "boar": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 150,
+     "fact_id": "boar.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Boar",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  }
+ }
+}

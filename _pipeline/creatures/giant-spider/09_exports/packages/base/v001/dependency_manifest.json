@@ -1,0 +1,127 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "GiantSpider",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\SKM_GiantSpider.fbx",
+   "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096"
+  },
+  {
+   "role": "texture",
+   "name": "T_giant-spider_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\textures\\T_giant-spider_BC.png",
+   "sha256": "65716791e2fc0d03a0868e8a6127576d8dab119d68eb8674779c21575c682129"
+  },
+  {
+   "role": "texture",
+   "name": "T_giant-spider_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\textures\\T_giant-spider_N.png",
+   "sha256": "421d35debf9554e7bedb5f9ed322ca6de17fd4fd68b5fa2947b2d0962126587f"
+  },
+  {
+   "role": "texture",
+   "name": "T_giant-spider_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\textures\\T_giant-spider_ORM.png",
+   "sha256": "97e16a7f85ed29813ccd1f2f99c03d3f71bbabd5a4bf5ea1fa3698d553877193"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_GiantSpider_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_GiantSpider_move_walk",
+   "frames": 22,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_climb",
+   "take": "AS_GiantSpider_move_climb",
+   "frames": 49,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_GiantSpider_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_web",
+   "take": "AS_GiantSpider_attack_web",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_GiantSpider_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_GiantSpider_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "5c1ab574101fbab04119ed4b412b09be992d39087cc2d17661c98cab3616632c"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\SKM_GiantSpider.blend",
+   "sha256": "d4812b800af9d18a8e24d755309df91671f07d9ce0344471f378cf43d63ed686"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\SKM_GiantSpider.glb",
+   "sha256": "2b8ee92f522bfbce5d542d57ccc9ff22cf43edcf6d43dd6a4447a6516777b6b9"
+  }
+ },
+ "all_hashed": true
+}

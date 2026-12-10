@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "otyugh",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "sha256": "ad87760e5f23f65bdaf10ab6655518dd3f282941555642e4c5d81c7a855c9a63",
+  "tris": 374026,
+  "non_manifold_edges": 185244,
+  "boundary_edges": 185243,
+  "shells": 16039,
+  "largest_shell_faces": 6888
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003",
+  "slug": "otyugh",
+  "measure": "length",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+  "voxel_m": 0.00606785149845592
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 2,
+  "largest_shell_faces": 205316,
+  "bbox_cm": [
+   229.94,
+   244.01,
+   153.83
+  ],
+  "origin_z_min_cm": 0.007,
+  "measure": "length",
+  "measured_cm": 244.01,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\textures\\T_otyugh_BC_raw.png",
+   "px": 4096,
+   "sha256": "fbf5e6e471afb206a3e2ff33f3f7af95691f5b2fb94fa4eedeb2a7565dff2488"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\textures\\T_otyugh_BC.png",
+   "px": 4096,
+   "sha256": "c5ffe80c10a4cbc6db029cfa1af02c1550ba16d063f159985cd498713b016dc6"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\textures\\T_otyugh_N.png",
+   "px": 4096,
+   "sha256": "876e84bcef38b7e9066a7f6e9e768acf205fc5e667055bf5a9194e000448ee39"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\textures\\T_otyugh_ORM.png",
+   "px": 4096,
+   "sha256": "da4f5852633afa5350c2095cdcc396c2cd146655069db1d7d6f489102e207328"
+  }
+ },
+ "delight": {
+  "lum_up": 0.5192193388938904,
+  "lum_down": 0.10850068926811218,
+  "ratio_up_over_down": 4.785,
+  "bc_srgb_p02_p98": [
+   0.0,
+   206.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.569528341293335,
+    "lum_down": 0.10373884439468384,
+    "ratio_up_over_down": 5.49,
+    "bc_srgb_p02_p98": [
+     0.0,
+     202.3
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.0779,
+    -0.813,
+    -0.2201,
+    -0.393,
+    -0.2691,
+    0.4418,
+    -1.7957,
+    -0.5428,
+    -0.2206,
+    -0.3007,
+    -0.2258,
+    -0.1961,
+    -0.7394,
+    -0.5731,
+    -0.139,
+    -0.156,
+    -0.1582,
+    -0.0113,
+    -0.1036,
+    -0.4509,
+    -0.2057,
+    -0.0482,
+    -0.1133,
+    0.0679,
+    -0.0922,
+    -0.3192,
+    -0.1969,
+    -0.0819,
+    -0.0224,
+    0.0624,
+    -0.0399,
+    -0.2375,
+    -0.0985,
+    -0.0793,
+    0.0359,
+    -0.0584,
+    -0.0328,
+    -0.0563,
+    -0.0424,
+    -0.0437,
+    0.0586,
+    0.0266,
+    0.2105,
+    0.0375,
+    -0.0487,
+    -0.0023,
+    0.0795,
+    0.1249,
+    0.2484,
+    0.107,
+    -0.0581,
+    0.014,
+    0.079,
+    0.1274,
+    0.2203,
+    0.1867,
+    -0.051,
+    -0.0132,
+    0.0003,
+    0.053,
+    0.1382,
+    0.3697,
+    -0.0005,
+    0.0831,
+    -0.0085,
+    0.0331,
+    0.2273,
+    0.5407,
+    0.6904,
+    0.69,
+    0.358,
+    0.1521
+   ],
+   "shade_p05_p95": [
+    0.675,
+    1.556
+   ],
+   "after": {
+    "lum_up": 0.5192193388938904,
+    "lum_down": 0.10850068926811218,
+    "ratio_up_over_down": 4.785,
+    "bc_srgb_p02_p98": [
+     0.0,
+     206.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+    "ref_mean_srgb": [
+     171.6,
+     133.2,
+     96.1
+    ],
+    "before_mean_srgb": [
+     73.2,
+     60.6,
+     43.6
+    ],
+    "spread_gain": [
+     0.7,
+     0.7,
+     0.894
+    ],
+    "after": {
+     "lum_up": 0.7355270981788635,
+     "lum_down": 0.4460643529891968,
+     "ratio_up_over_down": 1.649,
+     "bc_srgb_p02_p98": [
+      94.6,
+      232.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\SM_otyugh.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\SM_otyugh.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\otyugh\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.38,
+  "orient_scale": 3.55,
+  "remesh_decimate": 5.75,
+  "uv": 0.42,
+  "bake_emit": 16.07,
+  "bake_normal": 4.41,
+  "bake_objnormal": 4.82,
+  "bake_ao": 5.08,
+  "delight_check": 7.87,
+  "export": 1.32,
+  "renders": 0.8
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

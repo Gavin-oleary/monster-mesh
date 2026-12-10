@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "manticore",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "sha256": "a4be851bc99da9dd280c08ffdb700644c4f8b48ffe5c8b158cf069f9edfafb90",
+  "tris": 393033,
+  "non_manifold_edges": 627099,
+  "boundary_edges": 627093,
+  "shells": 137247,
+  "largest_shell_faces": 1181
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001",
+  "slug": "manticore",
+  "measure": "length",
+  "target_cm": 305.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.png",
+  "voxel_m": 0.00862219574378265
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 219442,
+  "bbox_cm": [
+   346.68,
+   305.0,
+   235.54
+  ],
+  "origin_z_min_cm": -0.007,
+  "measure": "length",
+  "measured_cm": 305.0,
+  "target_cm": 305.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\textures\\T_manticore_BC_raw.png",
+   "px": 4096,
+   "sha256": "8135af145b367ab6c0f1055449a1eea6fa50e73d5e2d368fdb4a51d672f12a1d"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\textures\\T_manticore_BC.png",
+   "px": 4096,
+   "sha256": "da9c53f7ec8aad238f22fd15858b9e64834e717a267e9bd9572dbe3ab105f74d"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\textures\\T_manticore_N.png",
+   "px": 4096,
+   "sha256": "192c9530f556c184dcabf61732ca2f51c9579be4d3d57588798ad21194dfcfbd"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\textures\\T_manticore_ORM.png",
+   "px": 4096,
+   "sha256": "2259853bd00446b5ab49e733190093c8d6913449de5d5c32b5846c53fb064a52"
+  }
+ },
+ "delight": {
+  "lum_up": 0.17554709315299988,
+  "lum_down": 0.022737514227628708,
+  "ratio_up_over_down": 7.721,
+  "bc_srgb_p02_p98": [
+   0.0,
+   92.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.19248078763484955,
+    "lum_down": 0.01951296627521515,
+    "ratio_up_over_down": 9.864,
+    "bc_srgb_p02_p98": [
+     0.0,
+     91.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.8394,
+    -0.7448,
+    -0.2441,
+    -0.0691,
+    0.1318,
+    -0.2868,
+    -0.8202,
+    -0.8516,
+    -0.4049,
+    -0.0695,
+    -0.1115,
+    0.1272,
+    -0.634,
+    -0.8372,
+    -0.5273,
+    -0.0899,
+    -0.0465,
+    -0.1153,
+    -0.3846,
+    -0.7223,
+    -0.4657,
+    0.0218,
+    -0.0303,
+    -0.1822,
+    -0.1155,
+    -0.6206,
+    -0.3409,
+    0.111,
+    0.0198,
+    -0.2102,
+    -0.0372,
+    -0.3451,
+    -0.0445,
+    0.2021,
+    0.0776,
+    -0.1454,
+    -0.2133,
+    -0.0978,
+    0.2856,
+    0.1104,
+    0.0608,
+    -0.0993,
+    -0.1235,
+    0.1842,
+    0.3026,
+    0.1301,
+    -0.0035,
+    0.0633,
+    -0.1331,
+    0.1035,
+    0.2226,
+    0.221,
+    0.1825,
+    0.1457,
+    -0.3185,
+    0.156,
+    0.1266,
+    0.1566,
+    0.1498,
+    0.2323,
+    -0.1981,
+    0.0638,
+    0.077,
+    0.0389,
+    0.19,
+    0.4967,
+    0.3133,
+    0.1403,
+    0.0884,
+    0.2918,
+    0.4369,
+    0.3919
+   ],
+   "shade_p05_p95": [
+    0.538,
+    1.548
+   ],
+   "after": {
+    "lum_up": 0.17554709315299988,
+    "lum_down": 0.022737514227628708,
+    "ratio_up_over_down": 7.721,
+    "bc_srgb_p02_p98": [
+     0.0,
+     92.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.png",
+    "ref_mean_srgb": [
+     167.4,
+     116.9,
+     88.9
+    ],
+    "before_mean_srgb": [
+     31.6,
+     11.8,
+     8.0
+    ],
+    "spread_gain": [
+     1.189,
+     1.6,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.6397824883460999,
+     "lum_down": 0.43436399102211,
+     "ratio_up_over_down": 1.473,
+     "bc_srgb_p02_p98": [
+      103.2,
+      228.1
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\SM_manticore.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\SM_manticore.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.13,
+  "orient_scale": 3.54,
+  "remesh_decimate": 3.54,
+  "uv": 0.41,
+  "bake_emit": 17.25,
+  "bake_normal": 4.25,
+  "bake_objnormal": 5.16,
+  "bake_ao": 6.06,
+  "delight_check": 7.62,
+  "export": 1.12,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

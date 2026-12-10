@@ -1,0 +1,159 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Beholder Zombie",
+ "slug": "beholder-zombie",
+ "index_id": "beholder-zombie-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Beholder Zombie",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/52",
+   "statblock_sha256": "69af5a8362abd9b87308f5f6b7311760ddac8c0d74385d8f303d0d87dbc019a6",
+   "size": [
+    "L"
+   ],
+   "type": "undead",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Beholder Zombie",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/61",
+   "statblock_sha256": "bc62d27e3a77d99b04217035cf0d98fe07bd55a7ea8d9ac843db49539447d74b",
+   "size": [
+    "L"
+   ],
+   "type": "undead",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Beholder_zombie",
+   "kind": "fr_wiki",
+   "title": "Beholder zombie",
+   "url": "https://forgottenrealms.fandom.com/wiki/Beholder_zombie",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "beholder-zombie.lore.01",
+   "category": "appearance",
+   "text": "Decayed, rotting beholder corpse that barely resembles its living form.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Beholder_zombie",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "beholder-zombie.lore.02",
+   "category": "behaviour",
+   "text": "Still hovers, but many of its eye rays no longer work.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Beholder_zombie",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "beholder-zombie.lore.03",
+   "category": "scale",
+   "text": "Large undead; modelled about 6 ft (183 cm) tall including eyestalks (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Beholder_zombie",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "beholder-zombie.lore.04",
+   "category": "combat",
+   "text": "Bites and fires its one working eye ray.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Beholder_zombie",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "beholder-zombie.lore.05",
+   "category": "behaviour",
+   "text": "Mindless servant of whoever animated it.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Beholder_zombie",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Beholder_zombie"
+  ],
+  "scale": [
+   "wiki-Beholder_zombie"
+  ],
+  "behaviour": [
+   "wiki-Beholder_zombie"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

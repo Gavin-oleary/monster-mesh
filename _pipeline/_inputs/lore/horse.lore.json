@@ -1,0 +1,163 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Riding Horse",
+ "slug": "horse",
+ "index_id": "horse-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Riding Horse",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/337",
+   "statblock_sha256": "1f489ccfc890179a8726cff6e2a30d5f95da61327fe35ba830124f80b5cb7757",
+   "size": [
+    "L"
+   ],
+   "type": "beast",
+   "cr": "1/4",
+   "hasFluff": false,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Riding Horse",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/374",
+   "statblock_sha256": "c4556a46eb17308a8f58bd15fca50a71521b265246a78ec2173673b00238d3b2",
+   "size": [
+    "L"
+   ],
+   "type": "beast",
+   "cr": "1/4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Horse",
+   "kind": "fr_wiki",
+   "title": "Horse",
+   "url": "https://forgottenrealms.fandom.com/wiki/Horse",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "horse.lore.01",
+   "category": "appearance",
+   "text": "An ordinary riding horse; the reference shows a brown horse in saddle, saddle cloth and bridle.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Horse",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "dragon/74/Warhorses and Barding"
+    ]
+   }
+  },
+  {
+   "id": "horse.lore.02",
+   "category": "appearance",
+   "text": "Horses are bred for different work: light warhorses (coursers), heavy warhorses (destriers), draft and riding horses.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Horse",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "dragon/74/Warhorses and Barding"
+    ]
+   }
+  },
+  {
+   "id": "horse.lore.03",
+   "category": "scale",
+   "text": "Large beast; modelled at about 8 ft (244 cm) nose to tail (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Horse",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "horse.lore.04",
+   "category": "behaviour",
+   "text": "Mount and pack animal; kicks with its hooves when it must fight.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Horse",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Elves of Evermeet"
+    ]
+   }
+  },
+  {
+   "id": "horse.lore.05",
+   "category": "habitat",
+   "text": "Farms, roads and stables throughout Faerun.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Horse",
+    "locator": "Reputation",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "web enhancement/Deity Do's and Don'ts",
+     "Whisper of Venom"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Horse"
+  ],
+  "scale": [
+   "wiki-Horse"
+  ],
+  "behaviour": [
+   "wiki-Horse"
+  ],
+  "habitat": [
+   "wiki-Horse"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

@@ -1,0 +1,182 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Adult Black Dragon",
+ "slug": "black-dragon",
+ "index_id": "black-dragon-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Adult Black Dragon",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/4",
+   "statblock_sha256": "eaaffafd1cb613b5fd2e9cd53309bdaad279c063da02eb985ec6e26c276aca17",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "14",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Adult Black Dragon",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/5",
+   "statblock_sha256": "216ec5c83bcff327e2331036b702c3632165250e268c55ea5cb74dd165145e9f",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "14",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Black_dragon",
+   "kind": "fr_wiki",
+   "title": "Black dragon",
+   "url": "https://forgottenrealms.fandom.com/wiki/Black_dragon",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Adult Black Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Adult Black Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "black-dragon.lore.01",
+   "category": "appearance",
+   "text": "Slender, wiry chromatic dragon; horns grow from the sides of the head, curl round and point forward.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Black_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: Chromatic Dragons"
+    ]
+   }
+  },
+  {
+   "id": "black-dragon.lore.02",
+   "category": "appearance",
+   "text": "A large frill on the upper neck; skull-like face as the scales around the horns thin with age.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Black_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: Chromatic Dragons"
+    ]
+   }
+  },
+  {
+   "id": "black-dragon.lore.03",
+   "category": "scale",
+   "text": "Huge adult; modelled at about 39 ft (1200 cm) nose to tail (provisional; the oldest reach 85 ft).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Black_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: Chromatic Dragons"
+    ]
+   }
+  },
+  {
+   "id": "black-dragon.lore.04",
+   "category": "behaviour",
+   "text": "Cruel ambush hunter; breathes a line of acid, swims well and attacks with bite, claws and tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Adult Black Dragon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "black-dragon.lore.05",
+   "category": "habitat",
+   "text": "Swamps, fens and flooded ruins.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Adult Black Dragon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Black_dragon"
+  ],
+  "scale": [
+   "wiki-Black_dragon"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

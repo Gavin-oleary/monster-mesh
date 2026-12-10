@@ -1,0 +1,17 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 14 provisional overrides (Claude, 2026-12-10); facts from _lore_interim/w14",
+ "notes": {
+  "gnoll": "Hunched hyena-headed biped, 213 cm.",
+  "meenlock": "Small stooped fey with long dragging claws, 91 cm.",
+  "redcap": "Small hunched fey in iron boots, 91 cm.",
+  "azer": "Dwarf-sized fire elemental, 122 cm; hair/beard flames become VFX."
+ },
+ "creatures": {
+  "gnoll": {"family": "biped_monster", "stance": "hunched_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 213, "fact_id": "gnoll.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Gnoll", "default": true}], "materials": [{"part": "body", "surface": "fur", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "meenlock": {"family": "biped_monster", "stance": "hunched_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 91, "fact_id": "meenlock.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Meenlock", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "redcap": {"family": "biped_monster", "stance": "hunched_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 91, "fact_id": "redcap.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Redcap", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "azer": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 122, "fact_id": "azer.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Azer", "default": true}], "materials": [{"part": "body", "surface": "metal", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]}
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "barghest",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "beda44902ae8962fccc1815fe13a1d68204d364daf1e7418f1cee8c9cc3178d4",
+  "tris": 398740,
+  "non_manifold_edges": 259952,
+  "boundary_edges": 259951,
+  "shells": 25314,
+  "largest_shell_faces": 3106
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002",
+  "slug": "barghest",
+  "measure": "length",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": -90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.00606845667346275
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 176549,
+  "bbox_cm": [
+   123.29,
+   244.0,
+   110.92
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 244.0,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\textures\\T_barghest_BC_raw.png",
+   "px": 4096,
+   "sha256": "6bedc587e5097387ed3f2a725d87982fd8a4791df443ee20e14326e6ded54c07"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\textures\\T_barghest_BC.png",
+   "px": 4096,
+   "sha256": "e596c9079d472c93699c8222745544ed55447f38c472dedc666ab345a582bca0"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\textures\\T_barghest_N.png",
+   "px": 4096,
+   "sha256": "44b4f5f8ce0941c1d45caec8969f0a0688127dac51f6dcb0beb44fe9d5e75e68"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\textures\\T_barghest_ORM.png",
+   "px": 4096,
+   "sha256": "b24397b0f09a00e23a13be68fb071e1a1b0562a91c749c1f78473b5fc8b280c6"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2117796242237091,
+  "lum_down": 0.04477258399128914,
+  "ratio_up_over_down": 4.73,
+  "bc_srgb_p02_p98": [
+   0.0,
+   110.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.26500868797302246,
+    "lum_down": 0.03546883910894394,
+    "ratio_up_over_down": 7.472,
+    "bc_srgb_p02_p98": [
+     0.0,
+     110.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.9495,
+    -0.5602,
+    -0.201,
+    -0.1123,
+    -0.8028,
+    -0.3315,
+    -0.1277,
+    -0.2765,
+    -0.218,
+    -0.3893,
+    -0.8461,
+    -0.3933,
+    0.0605,
+    -0.3082,
+    -0.3574,
+    -0.4198,
+    -0.8001,
+    -0.2568,
+    0.283,
+    -0.0541,
+    -0.4397,
+    -0.2478,
+    -0.3403,
+    -0.153,
+    0.404,
+    -0.1034,
+    -0.4502,
+    -0.0776,
+    -0.0213,
+    0.0521,
+    0.3717,
+    0.17,
+    -0.215,
+    -0.0456,
+    0.0505,
+    0.0712,
+    0.3834,
+    0.3102,
+    0.0252,
+    0.0447,
+    0.1091,
+    -0.0011,
+    0.4797,
+    0.2382,
+    0.1699,
+    0.1149,
+    0.1316,
+    -0.0706,
+    0.2977,
+    0.4738,
+    0.2304,
+    0.1798,
+    0.1205,
+    0.0393,
+    0.0909,
+    0.3343,
+    0.2637,
+    0.3206,
+    0.1912,
+    0.2176,
+    -0.0146,
+    0.0821,
+    0.4214,
+    0.4297,
+    0.2562,
+    0.6695,
+    0.4403,
+    0.068,
+    0.2617,
+    0.4686,
+    0.6227,
+    1.1498
+   ],
+   "shade_p05_p95": [
+    0.449,
+    1.953
+   ],
+   "after": {
+    "lum_up": 0.2117796242237091,
+    "lum_down": 0.04477258399128914,
+    "ratio_up_over_down": 4.73,
+    "bc_srgb_p02_p98": [
+     0.0,
+     110.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     101.0,
+     90.1,
+     94.8
+    ],
+    "before_mean_srgb": [
+     28.5,
+     27.0,
+     28.8
+    ],
+    "spread_gain": [
+     1.022,
+     1.059,
+     1.085
+    ],
+    "after": {
+     "lum_up": 0.4734019637107849,
+     "lum_down": 0.29708001017570496,
+     "ratio_up_over_down": 1.594,
+     "bc_srgb_p02_p98": [
+      63.8,
+      180.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\SM_barghest.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\SM_barghest.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.19,
+  "orient_scale": 2.09,
+  "remesh_decimate": 1.53,
+  "uv": 0.41,
+  "bake_emit": 16.39,
+  "bake_normal": 4.58,
+  "bake_objnormal": 4.92,
+  "bake_ao": 5.29,
+  "delight_check": 7.77,
+  "export": 1.05,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

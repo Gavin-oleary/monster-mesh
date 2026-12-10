@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "draegloth",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\SM_draegloth.glb",
+  "sha256": "b39cb4b2d37a285fae4c01a14a1b2853968701a7b9d7eccd11f6e8fc74c8d27a"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "6469b347dc44f880d439ea0e5469a9eadc669f0cad9719518dc65c7fd77e0c60",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "163b3c74906862745cd95b13afa9d9a3ab0e4e4e0e8ca594f5524cdd27069903",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "881b048fb8c6e4ebc4c360c3f5360796fe8cb10e698851ab2efe836b0b9a13e0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "559ba3585da40a294c159fa69b5f65bb90440a4ed2a43b524f9f38a07512533a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "a1cfa369c63b59ba2dfc6deccd86fa9770287204c88e0d546fc36e80a4ebe7f2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "794a341d73399621d148c125bc4b804e658a2d9abaf875b3685839ee5b6c41d6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  212.0,
+  155.9,
+  244.0
+ ]
+}

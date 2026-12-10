@@ -1,0 +1,202 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Beholder",
+ "slug": "beholder",
+ "index_id": "beholder-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Beholder",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/51",
+   "statblock_sha256": "8730d56718f94c93a41d90c5e8d7c1983275f2ab6c69f31a3048fcd1c978d25b",
+   "size": [
+    "L"
+   ],
+   "type": "aberration",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Beholder",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/60",
+   "statblock_sha256": "764ba58e8a9cc19ec25087f4ff0509047a79d4a4120bf65dc5a922e3f70f4679",
+   "size": [
+    "L"
+   ],
+   "type": "aberration",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Beholder",
+   "kind": "fr_wiki",
+   "title": "Beholder",
+   "url": "https://forgottenrealms.fandom.com/wiki/Beholder",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Beholder",
+   "present": true,
+   "chars": 3191,
+   "images": [
+    "bestiary/MM/Beholder.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Beholder",
+   "present": true,
+   "chars": 1862,
+   "images": [
+    "bestiary/XMM/Beholder.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "beholder.lore.01",
+   "category": "appearance",
+   "text": "Floating spherical body with one large central eye and ten smaller eyes on stalks.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Beholder",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual 4th edition",
+     "I, Tyrant"
+    ]
+   }
+  },
+  {
+   "id": "beholder.lore.02",
+   "category": "appearance",
+   "text": "A huge gaping maw full of teeth beneath the central eye.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Beholder",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual 4th edition",
+     "I, Tyrant"
+    ]
+   }
+  },
+  {
+   "id": "beholder.lore.03",
+   "category": "scale",
+   "text": "Body about 8 ft (244 cm) across.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Beholder",
+    "locator": "infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Spelljammer: AD&D Adventures in Space/Lorebook of the Void",
+     "Monster Manual 3rd edition",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "beholder.lore.04",
+   "category": "behaviour",
+   "text": "Xenophobic, greedy and quick to attack; fires magical rays from its eyestalks, central eye projects an anti-magic cone.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Beholder",
+    "locator": "Personality + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Lords of Madness: The Book of Aberrations",
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "beholder.lore.05",
+   "category": "habitat",
+   "text": "Lairs in caverns and the Underdark, often carved by its own disintegration rays.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Beholder",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Beholder"
+  ],
+  "scale": [
+   "wiki-Beholder"
+  ],
+  "behaviour": [
+   "wiki-Beholder"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

@@ -1,0 +1,112 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "OchreJelly",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\09_exports\\packages\\base\\v001\\SKM_OchreJelly.fbx",
+   "sha256": "231947fe5eb3bf655679235d06e521e503e89adabd7cd43fd0b001ceb33f1073"
+  },
+  {
+   "role": "texture",
+   "name": "T_ochre-jelly_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\09_exports\\packages\\base\\v001\\textures\\T_ochre-jelly_BC.png",
+   "sha256": "3a4412ef085af8b8ba78c1f0abbe03ec40142ba87de5664e2f867461c32e9d20"
+  },
+  {
+   "role": "texture",
+   "name": "T_ochre-jelly_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\09_exports\\packages\\base\\v001\\textures\\T_ochre-jelly_N.png",
+   "sha256": "8c74acfdb55ea7580a2698ee598a5fe89f368d020b17dda1029637fa9434f9df"
+  },
+  {
+   "role": "texture",
+   "name": "T_ochre-jelly_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\09_exports\\packages\\base\\v001\\textures\\T_ochre-jelly_ORM.png",
+   "sha256": "753f7f6902a79de303223e0fcf56b61dc40031979dc74041117054733600eced"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_OchreJelly_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "231947fe5eb3bf655679235d06e521e503e89adabd7cd43fd0b001ceb33f1073",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_OchreJelly_move_walk",
+   "frames": 32,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "231947fe5eb3bf655679235d06e521e503e89adabd7cd43fd0b001ceb33f1073",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_climb",
+   "take": "AS_OchreJelly_move_climb",
+   "frames": 49,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "231947fe5eb3bf655679235d06e521e503e89adabd7cd43fd0b001ceb33f1073",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_pseudopod",
+   "take": "AS_OchreJelly_attack_pseudopod",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "231947fe5eb3bf655679235d06e521e503e89adabd7cd43fd0b001ceb33f1073",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_OchreJelly_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "231947fe5eb3bf655679235d06e521e503e89adabd7cd43fd0b001ceb33f1073",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_OchreJelly_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "231947fe5eb3bf655679235d06e521e503e89adabd7cd43fd0b001ceb33f1073",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "43959b0c96056b9fd692c440a0c784ce4d8d17598f2f980201194ab8be81c410"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\SKM_OchreJelly.blend",
+   "sha256": "0c86f8587bb6357e0e3bc62c0ed5aabe32490e9f12c28db0e83f41014b4e6d33"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\07_rig\\base\\motion_proof_v001\\SKM_OchreJelly.glb",
+   "sha256": "19ff70aa1c052e59c3449c1fbd1b2ed63d1c71f56c86f8989f0f011d24eb10a4"
+  }
+ },
+ "all_hashed": true
+}

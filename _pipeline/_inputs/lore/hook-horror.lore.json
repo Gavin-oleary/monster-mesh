@@ -1,0 +1,466 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-06",
+ "creature": "Hook Horror",
+ "slug": "hook-horror",
+ "index_id": "hook-horror-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Hook Horror",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/227",
+   "statblock_sha256": "5f47f91018325620812d1ea8f7d83c37161d12e12d5e208e0aaf044f9fb44409",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Hook Horror",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/250",
+   "statblock_sha256": "9886eeb6f63e1614a559fa2b547ac1cd2cddec8e6d4b386d873dcd71d854b5d9",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "statblock-pins",
+   "kind": "statblock_pin",
+   "file": "/mnt/project-files/phase0/pilot_statblock_pins.json",
+   "note": "Dnd-Engine 5etools bestiary snapshot 2025-11-12, pinned by sha256"
+  },
+  {
+   "id": "wiki-Hook_horror",
+   "kind": "fr_wiki",
+   "title": "Hook horror",
+   "url": "https://forgottenrealms.fandom.com/wiki/Hook_horror",
+   "revid": 1094469,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+   "retrieved": "2026-12-06",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Hook Horror",
+   "present": true,
+   "chars": 1564,
+   "images": [
+    "bestiary/MM/Hook Horror.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Hook Horror",
+   "present": true,
+   "chars": 904,
+   "images": [
+    "bestiary/XMM/Hook Horror.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "hook-horror.lore.01",
+   "category": "appearance",
+   "text": "Vulture-like head with a hooked beak on the torso of an enormous beetle; exoskeleton studded with sharp bony protuberances; long powerful arms and legs ending in curved hooks.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "hook-horror.lore.02",
+   "category": "appearance",
+   "text": "5.5e: beaked predator whose forelimbs end in massive hook-like claws.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Hook Horror",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "hook-horror.lore.03",
+   "category": "appearance",
+   "text": "Mottled grey, very thick chitinous exoskeleton; crest of feathers on the neck; front limbs end in 12 in (30 cm) grey metallic blade-like hooks ringed by red feathers; bird-like legs; multifaceted insect eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/131/The Ecology of the Hook Horror",
+     "Fiend Folio (1981)",
+     "Monster Manual II 3rd edition",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "hook-horror.lore.04",
+   "category": "scale",
+   "text": "About 9 ft (274 cm) tall and 400 lb (181 kg); bipedal.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Infobox + Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual II 3rd edition",
+     "Monstrous Manual",
+     "Fiend Folio 1st edition",
+     "dragon/131/The Ecology of the Hook Horror",
+     "Fiend Folio (1981)"
+    ]
+   }
+  },
+  {
+   "id": "hook-horror.lore.05",
+   "category": "behaviour",
+   "text": "Climbs cliffs and cavern walls with its hooks, ambushes prey from above, hunts in packs against large foes and flees up a wall when a fight goes badly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Pack Predators",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "hook-horror.lore.06",
+   "category": "behaviour",
+   "text": "Barrels through caves and swings across cavern ceilings.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Hook Horror",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "hook-horror.lore.07",
+   "category": "behaviour",
+   "text": "Echolocates by banging on rocks and its own body and by squawks, screams and clicks; communicates by clacking hooks on exoskeleton or stone, carrying for miles.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Hook Horror",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "hook-horror.lore.08",
+   "category": "behaviour",
+   "text": "Uses its hooked arms to trip opponents; sleeps about half the time and moves sluggishly when not threatened.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Combat + Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 3rd edition",
+     "dragon/131/The Ecology of the Hook Horror"
+    ]
+   }
+  },
+  {
+   "id": "hook-horror.lore.09",
+   "category": "ecology",
+   "text": "Omnivore: lichens, fungi, plants and any creature it can catch; prefers meat (rumoured fondness for drow); can eat toxic fungi thanks to an abdominal enzyme gland; swallows silver/electrum items.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Diet",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 3rd edition",
+     "dragon/131/The Ecology of the Hook Horror"
+    ]
+   }
+  },
+  {
+   "id": "hook-horror.lore.10",
+   "category": "ecology",
+   "text": "Poor eyesight, sensitive to bright light, acute hearing and smell; blindsight. Molts its exoskeleton over two days and is vulnerable while the new shell hardens. Lives under 40 years.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Biology + Senses",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/131/The Ecology of the Hook Horror",
+     "Fiend Folio (1981)",
+     "Monster Manual II 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "hook-horror.lore.11",
+   "category": "ecology",
+   "text": "Lays rock-like 3 in eggs hidden among real rocks in a guarded central cavern; hatchlings 1 ft tall, 5 ft after a year, full size at 17 years.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Reproduction",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 3rd edition",
+     "dragon/131/The Ecology of the Hook Horror"
+    ]
+   }
+  },
+  {
+   "id": "hook-horror.lore.12",
+   "category": "habitat",
+   "text": "Underdark only: miles-deep trenches, stalactite forests over open darkness.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Habitat + text",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "hook-horror.lore.13",
+   "category": "society",
+   "text": "Extended family clans; eggs clustered in a defended central area.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Dedicated Clans",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "hook-horror.lore.14",
+   "category": "society",
+   "text": "Speaks its own clicking language and Undercommon; soft clacking for friendship talk, loud and frenzied about food.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Languages",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiend Folio (1981)",
+     "Monster Manual II 3rd edition",
+     "dragon/131/The Ecology of the Hook Horror"
+    ]
+   }
+  },
+  {
+   "id": "hook-horror.lore.15",
+   "category": "uses",
+   "text": "Hooks are an alchemical commodity (sublimate for elixir of vigilance); the exoskeleton can be worked into armour.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Usages + Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "game/Baldur's Gate III",
+     "dragon/131/The Ecology of the Hook Horror",
+     "Fiend Folio (1981)",
+     "Monster Manual II 3rd edition",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "hook-horror.lore.16",
+   "category": "variants",
+   "text": "No sub-species listed. Notable: Clacker, a pech transformed into a hook horror.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Notable Hook Horrors",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "hook-horror.lore.17",
+   "category": "variants",
+   "text": "Look variant 'bare': 5e/5.5e chitinous body with bony studs, no feathers.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "hook-horror.lore.18",
+   "category": "variants",
+   "text": "Look variant 'feathered': same race with a feathered neck crest and red feathers ringing the hooks (older-edition depiction). Both variants are built (Gavin, 2026-12-06).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hook_horror",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094469",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/131/The Ecology of the Hook Horror",
+     "Fiend Folio (1981)",
+     "Monster Manual II 3rd edition",
+     "Monster Manual 5th edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "clan leadership",
+   "claims": [
+    {
+     "text": "Clan ruled by the eldest female, who puts her mate in charge of hunters (5e MM).",
+     "source_id": "5et-fluff-MM"
+    },
+    {
+     "text": "Families led by the eldest male (Dragon #131, 1e era).",
+     "source_id": "wiki-Hook_horror"
+    }
+   ],
+   "resolution": {
+    "status": "unresolved",
+    "decision": "note only"
+   }
+  },
+  {
+   "topic": "plumage",
+   "claims": [
+    {
+     "text": "5e/5.5e text describes chitin and studs, no feathers.",
+     "source_id": "5et-fluff-MM"
+    },
+    {
+     "text": "Older-edition description adds a feathered neck crest and red feathers round the hooks.",
+     "source_id": "wiki-Hook_horror"
+    }
+   ],
+   "resolution": {
+    "status": "decided",
+    "by": "Gavin",
+    "date": "2026-12-06",
+    "rule": "EDITION-LOOK-VARIANTS",
+    "decision": "Build both. Same race, different physical expression: 'bare' (5e chitin) and 'feathered' (crest + red hook feathers) are look variants of one creature, not separate creatures."
+   }
+  },
+  {
+   "topic": "creature type",
+   "claims": [
+    {
+     "text": "Monstrosity in the pinned 5e/5.5e statblocks.",
+     "source_id": "statblock-pins"
+    },
+    {
+     "text": "Aberration in 3e, Beast in 4e (wiki infobox).",
+     "source_id": "wiki-Hook_horror"
+    }
+   ],
+   "resolution": {
+    "status": "unresolved",
+    "decision": "note only"
+   }
+  }
+ ],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM",
+   "wiki-Hook_horror"
+  ],
+  "scale": [
+   "wiki-Hook_horror"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM",
+   "wiki-Hook_horror"
+  ],
+  "habitat": [
+   "5et-fluff-XMM"
+  ],
+  "ecology": [
+   "wiki-Hook_horror"
+  ],
+  "society": [
+   "5et-fluff-MM",
+   "wiki-Hook_horror"
+  ],
+  "variants": [
+   "5et-fluff-MM",
+   "wiki-Hook_horror"
+  ],
+  "uses": [
+   "wiki-Hook_horror"
+  ],
+  "history": []
+ },
+ "gaps": [
+  "history"
+ ],
+ "notes": []
+}

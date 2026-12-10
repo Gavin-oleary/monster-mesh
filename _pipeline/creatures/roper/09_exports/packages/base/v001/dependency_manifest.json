@@ -1,0 +1,142 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Roper",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\09_exports\\packages\\base\\v001\\SKM_Roper.fbx",
+   "sha256": "0c41c42e9ef96a28bad8b6f2818a3a6b0608232d60628644f364a2d489520cbd"
+  },
+  {
+   "role": "texture",
+   "name": "T_roper_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\09_exports\\packages\\base\\v001\\textures\\T_roper_BC.png",
+   "sha256": "6f1f253040a31e4b5d35c4f1f5a3012ad430bab0ad1aa3d92762b183be1ed9c7"
+  },
+  {
+   "role": "texture",
+   "name": "T_roper_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\09_exports\\packages\\base\\v001\\textures\\T_roper_N.png",
+   "sha256": "d45c9bfbb2c330aa51a158893d0eb6928f4318f0519c6de72e17e8c949a94b3d"
+  },
+  {
+   "role": "texture",
+   "name": "T_roper_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\09_exports\\packages\\base\\v001\\textures\\T_roper_ORM.png",
+   "sha256": "8d27b691e7efc2abd9090538d55cc59149872f904b880e2fe8ed1c9eec74996d"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Roper_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "0c41c42e9ef96a28bad8b6f2818a3a6b0608232d60628644f364a2d489520cbd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Roper_move_walk",
+   "frames": 67,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "0c41c42e9ef96a28bad8b6f2818a3a6b0608232d60628644f364a2d489520cbd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_climb",
+   "take": "AS_Roper_move_climb",
+   "frames": 49,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "0c41c42e9ef96a28bad8b6f2818a3a6b0608232d60628644f364a2d489520cbd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_Roper_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "0c41c42e9ef96a28bad8b6f2818a3a6b0608232d60628644f364a2d489520cbd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_tendril",
+   "take": "AS_Roper_attack_tendril",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "0c41c42e9ef96a28bad8b6f2818a3a6b0608232d60628644f364a2d489520cbd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_tentacle",
+   "take": "AS_Roper_attack_tentacle",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "0c41c42e9ef96a28bad8b6f2818a3a6b0608232d60628644f364a2d489520cbd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Roper_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "0c41c42e9ef96a28bad8b6f2818a3a6b0608232d60628644f364a2d489520cbd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Roper_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "0c41c42e9ef96a28bad8b6f2818a3a6b0608232d60628644f364a2d489520cbd",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "6e78f1527f96b0585ebc41fb047deb46a82c93719353e702d10c1b2ac1026ab2"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\07_rig\\base\\motion_proof_v001\\SKM_Roper.blend",
+   "sha256": "f1b05615708ae64160888dd3a03ab896e7702af0274e6155984d4b88aa21fe8d"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\07_rig\\base\\motion_proof_v001\\SKM_Roper.glb",
+   "sha256": "938a120390e2648e2848b4a047572b648b120f49a4649af1bbfaa76be7930428"
+  }
+ },
+ "all_hashed": true
+}

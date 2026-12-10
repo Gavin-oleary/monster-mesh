@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "griffon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v002\\SM_Griffon.glb",
+  "sha256": "9cb6a0999c975242bfe30651e933a333fd98968e47249cac728265cd1e8befd1"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1536,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\front.png",
+   "sha256": "f122aff11c71acd5eb16ffe260be056654df9f96f6d43ba4f004b2b8bd96c11b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\side_left.png",
+   "sha256": "4436a604c8a0967993ba77758954f62d0be4dfa3edaaf7d28e40b79e2fb7988b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\back.png",
+   "sha256": "08e6c25021ff60fde45f87341094f31bbd1e433b02e8e80e2592e1464ffa0a26",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\three_quarter_front.png",
+   "sha256": "fbfa1619d0771f22dea0d22a2781faa680f2f9dc922be7e98ad5b02839dcf29d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\head_front.png",
+   "sha256": "f88135c009d7cfb213d607e3d5ae8bc3a543ee973061e8cf2cad5df3ad88ca6f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\head_side.png",
+   "sha256": "435136f6f0a6187866acef575799e2dc5a6476c23d6dd28454b55001606d505f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\top.png",
+   "sha256": "f5e8850218ba9fdec93bee485b7c436d74f8274699e0bfe5a4a1b664ac42f7e5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  79.3,
+  244.0,
+  161.8
+ ]
+}

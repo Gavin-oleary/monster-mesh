@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "white-dragon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\SM_white-dragon.glb",
+  "sha256": "3ed2bf13362f0a9c07ac82342b03dfb2c0cb4bab0dd9bb6c07cab54e0ab887e6"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "6eab4f149c88377dc0348663adfcbca4f87e300b11fdd9a2cbba5dc1cceee311",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "d6c43d9d13c98f52b5ec5dd9fee28acc85c2f85631058979add7de9600c26a0b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "dd462de0e544e2b3bdac439c8faca84be39fa495bc69e36789bfb22efd3158cb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "d1be987a0e6fdb0cee3bae595724a7612af0ff90e46dd0e697338a6d5a38de9e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "822dc06f16a515f9b6d1c23f3762c68301cb618431b91823abde084b15a693de",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "7cc39bd1924f9d445d57eb4e9eef80c28c412dcf5c640e1442bb1f0070c517c8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "b80bd9ab5b0827abbc5b47ce018f78915ac022da75e54e79d9ff2de14667b994",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  1262.6,
+  1200.0,
+  498.3
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "AnimatedStove",
+ "variant": "base",
+ "family": "rigid_object",
+ "fps": 30,
+ "clips": [
+  {
+   "id": "idle",
+   "action": "AnimatedStove_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway"
+  },
+  {
+   "id": "move_walk",
+   "action": "AnimatedStove_move_walk",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 0.31 m/s"
+  },
+  {
+   "id": "attack_slam",
+   "action": "AnimatedStove_attack_slam",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Slam"
+  },
+  {
+   "id": "attack_belch_fire",
+   "action": "AnimatedStove_attack_belch_fire",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Belch Fire"
+  },
+  {
+   "id": "hit_react",
+   "action": "AnimatedStove_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": ""
+  },
+  {
+   "id": "death",
+   "action": "AnimatedStove_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root"
+  }
+ ],
+ "skipped": [
+  {
+   "id": "cast",
+   "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+  }
+ ],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\SKM_AnimatedStove.glb",
+  "sha256": "256f6f0a320e8a445e314046b21e89b1611721de7bae18a96bf6f6c99d0c5002"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\SKM_AnimatedStove.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\AnimatedStove_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\attack_slam_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\attack_slam_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\attack_slam_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\attack_slam_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\attack_belch_fire_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\attack_belch_fire_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\attack_belch_fire_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\attack_belch_fire_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v001\\review\\death_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.glb",
+  "sha256": "245528ed2dc91305d502cadc317aa6bbbb2094f7d40f28b5c04d301c88f0acca"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

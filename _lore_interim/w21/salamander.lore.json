@@ -1,0 +1,161 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Salamander",
+ "slug": "salamander",
+ "index_id": "salamander-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Salamander",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/346",
+   "statblock_sha256": "f6a0e46c1013f0ae9dfa10fd8db1b062a6ffea3380c3e8dca9c67c028d0044ff",
+   "size": [
+    "L"
+   ],
+   "type": "elemental",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Salamander",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/382",
+   "statblock_sha256": "4df36c4615b864135000f16618d9e23ddb342a8b50dd63cf97a3b4ad48f1e674",
+   "size": [
+    "L"
+   ],
+   "type": "elemental",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Salamander",
+   "kind": "fr_wiki",
+   "title": "Salamander",
+   "url": "https://forgottenrealms.fandom.com/wiki/Salamander",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "salamander.lore.01",
+   "category": "appearance",
+   "text": "Serpentine fire creature with a humanoid torso, head and arms, and spines on head, arms and back.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Salamander",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "salamander.lore.02",
+   "category": "behaviour",
+   "text": "Greedy and cruel; skilled metalsmiths living in feudal societies.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Salamander",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "salamander.lore.03",
+   "category": "scale",
+   "text": "Large elemental; modelled about 13 ft (400 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Salamander",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "salamander.lore.04",
+   "category": "combat",
+   "text": "Wields spears and constricts foes with its tail; its skin burns at a touch.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Salamander",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "salamander.lore.05",
+   "category": "habitat",
+   "text": "The Elemental Plane of Fire.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Salamander",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Salamander"
+  ],
+  "scale": [
+   "wiki-Salamander"
+  ],
+  "behaviour": [
+   "wiki-Salamander"
+  ],
+  "habitat": [
+   "wiki-Salamander"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

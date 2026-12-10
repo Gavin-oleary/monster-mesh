@@ -1,0 +1,244 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "hydra",
+ "index_id": "hydra-creature",
+ "bible_version": 2,
+ "identity": {
+  "name": "Hydra",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/230",
+    "statblock_sha256": "39e63e24ebbd9a72ea3c394286eb20f0a7364426ff835389978a88705a2b8c18",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/253",
+    "statblock_sha256": "37e0b791665bc72003c9b04b0fa7baa5f1f2caf7ca0dcd44de761afc09d1131a",
+    "role": "reprint"
+   },
+   {
+    "source": "PSK",
+    "file": "bestiary_ps_k.json",
+    "file_sha256": "a4022278c9d42ab0f5dc51616bc7f9c962e51eb4202131e7c8505347bcf3545d",
+    "pointer": "/monster/13",
+    "statblock_sha256": "e61a8b35bb82441a36d9a0d7948851ed68e4d2b8529e2ec1d486dcab78801ef5",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "H",
+  "cr": "8"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 610,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hydra.lore.03",
+     "source_id": "wiki-Hydra",
+     "locator": "infobox"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 15,
+  "capsule_cm": {
+   "radius": 102.0,
+   "half_height": 340.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "hydra.lore.01",
+    "text": "Huge reptilian body on four legs with many long necks, each ending in a snapping head.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hydra.lore.01",
+     "source_id": "5et-fluff-MM",
+     "locator": "Hydra"
+    }
+   },
+   {
+    "id": "hydra.lore.02",
+    "text": "Scaly hide in greens and browns; a heavy tail balances the cluster of necks.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hydra.lore.02",
+     "source_id": "wiki-Hydra",
+     "locator": "infobox art"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   },
+   {
+    "part": "teeth",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Hydra",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM",
+    "PSK"
+   ],
+   "asset_key": "creature.hydra.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "swim": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "hydra.lore.04",
+    "text": "Animal-level intelligence; each severed head grows back as two.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hydra.lore.04",
+     "source_id": "wiki-Hydra",
+     "locator": "Behavior + Combat"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "hydra.lore.json",
+  "source_sha256": "0d5db86af70d4d6a1daef7a6fa6a1099c6f9521b5a929bbbf889355b8b262bf9",
+  "fact_ids": [
+   "hydra.lore.01",
+   "hydra.lore.02",
+   "hydra.lore.03",
+   "hydra.lore.04",
+   "hydra.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\01_references\\approved\\base\\v001\\reference_manifest.json",
+  "approved_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "quadruped",
+  "route": "G",
+  "budget_class": "H",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

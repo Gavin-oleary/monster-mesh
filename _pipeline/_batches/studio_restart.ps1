@@ -1,0 +1,1 @@
+Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{CommandLine='powershell -NoProfile -ExecutionPolicy Bypass -File C:\AI\_claude\studio_start.ps1'} | Select-Object ProcessId,ReturnValue

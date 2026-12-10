@@ -1,0 +1,312 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "white-dragon",
+ "index_id": "white-dragon-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Adult White Dragon",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/14",
+    "statblock_sha256": "31ff2cc8a0977d996ac07ab57e9e1b44a309e9328ff5f48f53b04db0b84e3556",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/14",
+    "statblock_sha256": "d9c90630da53cfdee17e3fea4166f6730522e1d7a9aa4c1d1417a6e7bf1b684b",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "dragon",
+  "size_category": "H",
+  "cr": "13"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 1200,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "white-dragon.lore.03",
+     "source_id": "wiki-White_dragon",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 15,
+  "capsule_cm": {
+   "radius": 102.0,
+   "half_height": 340.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "white-dragon.lore.01",
+    "text": "Smallest chromatic dragon, white to ice-blue, with a short neck and a spined dewlap under the chin.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "white-dragon.lore.01",
+     "source_id": "wiki-White_dragon",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "white-dragon.lore.02",
+    "text": "Streamlined head with a high crest; widely spaced barbed toes for ice.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "white-dragon.lore.02",
+     "source_id": "wiki-White_dragon",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   },
+   {
+    "part": "wings",
+    "surface": "skin",
+    "shading": "default_lit"
+   },
+   {
+    "part": "spines",
+    "surface": "horn",
+    "shading": "default_lit"
+   },
+   {
+    "part": "teeth_claws",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Adult white dragon",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.white_dragon.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "burrow": 30,
+   "fly": 80,
+   "swim": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_burrow",
+    "category": "move",
+    "mode": "burrow",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tail",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tail",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_frightful_presence",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Frightful Presence",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_cold_breath",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Cold Breath",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_wing_attack",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Wing Attack (Costs 2 Actions)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_rend",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rend",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_freezing_burst",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Freezing Burst",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "white-dragon.lore.04",
+    "text": "Bestial hunter; breathes freezing cold, climbs ice and swims.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "white-dragon.lore.04",
+     "source_id": "5et-fluff-MM",
+     "locator": "Adult White Dragon"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "white-dragon.lore.json",
+  "source_sha256": "04d2cc6aeefd0679ea9559bd8ac4b7ad1a81d6f93e5f98ad4fd1f1de96f530b6",
+  "fact_ids": [
+   "white-dragon.lore.01",
+   "white-dragon.lore.02",
+   "white-dragon.lore.03",
+   "white-dragon.lore.04",
+   "white-dragon.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "winged_quadruped",
+  "route": "G",
+  "budget_class": "H",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

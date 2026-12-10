@@ -1,0 +1,205 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Yochlol",
+ "slug": "yochlol",
+ "index_id": "yochlol-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Yochlol",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/431",
+   "statblock_sha256": "c10fa3938e86de7b1294370dd1c86162d2ec7f5dc41f545acf2891bfad00be6d",
+   "size": [
+    "M"
+   ],
+   "type": "fiend",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Yochlol",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/485",
+   "statblock_sha256": "d1cd52871f067ebec608494d561029482d4a4948a0c5075caec13a939324afc0",
+   "size": [
+    "M"
+   ],
+   "type": "fiend",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Yochlol",
+   "kind": "fr_wiki",
+   "title": "Yochlol",
+   "url": "https://forgottenrealms.fandom.com/wiki/Yochlol",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Yochlol",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Yochlol",
+   "present": true,
+   "chars": 1203,
+   "images": [
+    "bestiary/XMM/Yochlol.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yochlol.lore.01",
+   "category": "appearance",
+   "text": "Natural form is a pillar of yellow melting ooze like a living candle, with one scarlet eye.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yochlol",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monsters of Faerûn",
+     "Fiendish Codex I: Hordes of the Abyss",
+     "Monstrous Compendium Planescape Appendix II",
+     "Monster Manual II 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "yochlol.lore.02",
+   "category": "appearance",
+   "text": "Eight writhing tentacles around the body; can also take drow, spider or mist forms.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yochlol",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monsters of Faerûn",
+     "Fiendish Codex I: Hordes of the Abyss",
+     "Monstrous Compendium Planescape Appendix II",
+     "Monster Manual II 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "yochlol.lore.03",
+   "category": "scale",
+   "text": "Natural form 6 to 7 ft (213 cm) tall, about 250 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yochlol",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monsters of Faerûn",
+     "Fiendish Codex I: Hordes of the Abyss",
+     "Monstrous Compendium Planescape Appendix II",
+     "Monster Manual II 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "yochlol.lore.04",
+   "category": "behaviour",
+   "text": "Handmaiden of Lolth; poisons with slam attacks, shapechanges and turns to mist.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yochlol",
+    "locator": "Description + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monsters of Faerûn",
+     "Fiendish Codex I: Hordes of the Abyss",
+     "Monstrous Compendium Planescape Appendix II",
+     "Monster Manual II 1st edition",
+     "Hellbound: The Blood War/The Dark of the War",
+     "The Drow of the Underdark"
+    ]
+   }
+  },
+  {
+   "id": "yochlol.lore.05",
+   "category": "habitat",
+   "text": "The Demonweb Pits; sent among the drow.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Yochlol",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Yochlol"
+  ],
+  "scale": [
+   "wiki-Yochlol"
+  ],
+  "behaviour": [
+   "wiki-Yochlol"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

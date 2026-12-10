@@ -1,0 +1,65 @@
+{
+ "slug": "troglodyte",
+ "asset": "Troglodyte",
+ "bounds_cm": [
+  131.73,
+  123.03,
+  168.01
+ ],
+ "render_bounds_after_nanite_cm": [
+  141.09,
+  137.47,
+  170.25
+ ],
+ "expect_cm": {
+  "axis": "height",
+  "value": 168
+ },
+ "measured_cm": 168.01,
+ "height_error_pct": 0.01,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 61.5,
+  "half_height": 84.0,
+  "extra_capsules": [],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  6.9,
+  33.14,
+  142.08
+ ],
+ "forward_ok": true,
+ "forward_note": "measured by ue_lineup.py in lineup_v001: head bone minus actor location",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)",
+ "facing": {
+  "head_bone": "bone_6",
+  "head_minus_actor_cm": [
+   33.4,
+   -8.0,
+   142.1
+  ],
+  "forward_ok": true,
+  "mesh_yaw_deg": -90
+ },
+ "crowd": {
+  "frame_ms_empty": 9.05,
+  "frame_ms_24_copies": 9.01,
+  "delta_ms": -0.04,
+  "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+  "csv_order": [
+   "empty",
+   "24_copies"
+  ]
+ },
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w01\\lineup_v001\\troglodyte.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w01\\lineup_v001\\lineup.png"
+ ]
+}

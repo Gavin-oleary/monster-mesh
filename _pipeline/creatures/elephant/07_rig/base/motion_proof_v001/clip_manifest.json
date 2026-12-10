@@ -1,0 +1,173 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Elephant",
+ "variant": "base",
+ "family": "quadruped",
+ "fps": 30,
+ "missing_required": [],
+ "root_motion_ok": true,
+ "worst_loop_error_cm": 0.0,
+ "worst_loop_error_deg": 0.0,
+ "attacks_have_hit_notify": true,
+ "worst_speed_error_pct": 1.5,
+ "speed_rule": "move clip root speed = statblock feet * 30.48 / 6 cm/s (ASOT FASOTNpcRaceWalkSpeed)",
+ "clips": [
+  {
+   "id": "idle",
+   "action": "Elephant_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "move_walk",
+   "action": "Elephant_move_walk",
+   "frames": 29,
+   "seconds": 0.947,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 2.03 m/s",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 2.0625,
+   "target_speed_m_s": 2.032,
+   "speed_error_pct": 1.5
+  },
+  {
+   "id": "attack_gore",
+   "action": "Elephant_attack_gore",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Gore",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_stomp",
+   "action": "Elephant_attack_stomp",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Stomp",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_trample",
+   "action": "Elephant_attack_trample",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "bonus:Trample",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "hit_react",
+   "action": "Elephant_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "death",
+   "action": "Elephant_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  }
+ ],
+ "skipped": [
+  {
+   "id": "cast",
+   "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+  }
+ ],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\SKM_Elephant.glb",
+  "sha256": "70e3e0415d8a72abc6bbd98a009b64313988cf8da3fcf5aa5a1bffb560ad07e8"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\SKM_Elephant.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\Elephant_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_gore_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_gore_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_gore_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_gore_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_stomp_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_stomp_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_stomp_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_stomp_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_trample_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_trample_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_trample_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\attack_trample_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\review\\death_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\studio_unirig_a1\\elephant_rig_unirig.glb",
+  "sha256": "583b25b01084e937f7644e3820714fd883330279bed4b4da6b598e19f7d0cae5"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

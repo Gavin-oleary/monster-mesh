@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "darkmantle",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\SM_darkmantle.glb",
+  "sha256": "fc47c2bd04dd3d0868490970b2350241873741ee6df45db74d220a5c33db1c99"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "100d83e799cdf5329f9b364cda6124a2d2145a1edbae16e859aaf66eb589b254",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "e259676a69d4c0be8edc1d56498ad6064a2250b7fa785eab49a39d38eb8be258",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "e11598d263a623264bbb735df6823b3728737770613b086f4721e237544dd25a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "7ce1890b45b8d0597d57a88e189b8029956887d0ba6835270e2caf14a3e61cbc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "f571092c8c9215124d20a45b08f2d32b8d0b31bf4fa599316fc4137acb823252",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "e3cdbefbf31884fdaebc2ed6b8236358ecf0f8d8011f0e80fdfbf8968a6e99ef",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "d82179358e34cd63796f6049d66f77d835c933c732b2ed80b57bd1ac2240d7e6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  66.5,
+  75.3,
+  91.0
+ ]
+}

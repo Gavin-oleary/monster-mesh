@@ -1,0 +1,54 @@
+{
+  "name": "troll_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "size_cm": 274,
+    "measure": "height",
+    "pivot": "base",
+    "upright": "none"
+  },
+  "faces": 386847,
+  "vertices": 266572,
+  "extents": [
+    0.7718,
+    1.0,
+    0.6514
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 115.7,
+    "refine_s": 183.5,
+    "retexture_s": 94.5
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 274.0,
+    "measure": "height",
+    "pivot": "base",
+    "domain": null,
+    "class": "large",
+    "scale_from_raw": 2.740027,
+    "raw_extents": [
+      0.7718,
+      1.0,
+      0.6514
+    ],
+    "final_cm": {
+      "width_x": 211.5,
+      "height_y": 274.0,
+      "depth_z": 178.5
+    }
+  }
+}

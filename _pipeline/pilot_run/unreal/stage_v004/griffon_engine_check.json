@@ -1,0 +1,39 @@
+{
+ "slug": "griffon",
+ "asset": "Griffon",
+ "bounds_cm": [
+  79.31,
+  244.0,
+  161.82
+ ],
+ "render_bounds_after_nanite_cm": [
+  79.31,
+  244.0,
+  161.82
+ ],
+ "expect_cm": {
+  "axis": "length",
+  "value": 244
+ },
+ "measured_cm": 244.0,
+ "height_error_pct": 0.0,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 39.7,
+  "half_height": 80.9
+ },
+ "mesh_yaw_deg": 90,
+ "head_offset_in_mesh_cm": [
+  16.69,
+  104.36,
+  95.68
+ ],
+ "forward_ok": null,
+ "forward_note": "set by ue_lineup.py from the spawned actor (head bone ahead of the actor along +X)",
+ "render_path": "classic_lod",
+ "nanite_ok": null,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)"
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "giant-lynx",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "7a391f30b945380bef8595b794de0d453efc8182c30dccd75cb8b580f0e2a6b8",
+  "tris": 374483,
+  "non_manifold_edges": 212023,
+  "boundary_edges": 212023,
+  "shells": 23060,
+  "largest_shell_faces": 5991
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002",
+  "slug": "giant-lynx",
+  "measure": "length",
+  "target_cm": 180.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004473975405545387
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 231934,
+  "bbox_cm": [
+   110.39,
+   180.0,
+   94.11
+  ],
+  "origin_z_min_cm": -0.005,
+  "measure": "length",
+  "measured_cm": 180.0,
+  "target_cm": 180.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\textures\\T_giant-lynx_BC_raw.png",
+   "px": 4096,
+   "sha256": "ab4b30ac46b53599aecb79c025287a770048ca9280a7cb4fc9e11676f2368f84"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\textures\\T_giant-lynx_BC.png",
+   "px": 4096,
+   "sha256": "ed129f29e2484a4f26af87a819d2dc85a3d05d11fbbcabb50d189eccddd0f139"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\textures\\T_giant-lynx_N.png",
+   "px": 4096,
+   "sha256": "2f2243f638f2dc9625350d53ba8a48ea3ce524d919e9557fca204d63418c1d60"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\textures\\T_giant-lynx_ORM.png",
+   "px": 4096,
+   "sha256": "1258e3e515c4206026277e1596fcd919fbd5a1281687dfffa7e55d493cbcfb2e"
+  }
+ },
+ "delight": {
+  "lum_up": 0.33421123027801514,
+  "lum_down": 0.07321487367153168,
+  "ratio_up_over_down": 4.565,
+  "bc_srgb_p02_p98": [
+   0.0,
+   140.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.34284305572509766,
+    "lum_down": 0.07128427922725677,
+    "ratio_up_over_down": 4.81,
+    "bc_srgb_p02_p98": [
+     0.0,
+     145.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.462,
+    -1.2937,
+    -0.1981,
+    0.0303,
+    0.2119,
+    0.3658,
+    -0.3582,
+    -1.0569,
+    -0.1564,
+    0.1594,
+    0.2882,
+    0.3289,
+    -0.2215,
+    -0.8918,
+    -0.1305,
+    0.1897,
+    0.1762,
+    0.2018,
+    -0.0984,
+    -0.673,
+    -0.2267,
+    0.084,
+    -0.0209,
+    0.1704,
+    -0.0693,
+    -0.2617,
+    -0.2049,
+    -0.0577,
+    0.0705,
+    0.1711,
+    -0.0055,
+    0.1107,
+    -0.165,
+    -0.0063,
+    -0.0834,
+    0.0893,
+    0.0923,
+    0.1585,
+    0.0816,
+    0.1285,
+    0.0152,
+    -0.0747,
+    0.232,
+    0.2399,
+    0.1462,
+    0.3287,
+    0.1234,
+    -0.1065,
+    0.1737,
+    0.1734,
+    0.2257,
+    0.2952,
+    0.0604,
+    -0.1793,
+    0.2411,
+    0.1046,
+    0.2435,
+    0.2103,
+    0.0252,
+    -0.2391,
+    0.3299,
+    0.1506,
+    0.3394,
+    0.2185,
+    0.0333,
+    -0.2785,
+    0.3239,
+    0.3454,
+    0.2797,
+    0.0585,
+    -0.0705,
+    -0.4102
+   ],
+   "shade_p05_p95": [
+    0.63,
+    1.391
+   ],
+   "after": {
+    "lum_up": 0.33421123027801514,
+    "lum_down": 0.07321487367153168,
+    "ratio_up_over_down": 4.565,
+    "bc_srgb_p02_p98": [
+     0.0,
+     140.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     77.5,
+     86.3,
+     135.6
+    ],
+    "before_mean_srgb": [
+     35.8,
+     40.9,
+     62.1
+    ],
+    "spread_gain": [
+     0.939,
+     0.875,
+     0.7
+    ],
+    "after": {
+     "lum_up": 0.4940662980079651,
+     "lum_down": 0.26772671937942505,
+     "ratio_up_over_down": 1.845,
+     "bc_srgb_p02_p98": [
+      52.1,
+      174.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\SM_giant-lynx.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\SM_giant-lynx.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.06,
+  "orient_scale": 3.24,
+  "remesh_decimate": 4.75,
+  "uv": 0.4,
+  "bake_emit": 16.18,
+  "bake_normal": 4.47,
+  "bake_objnormal": 4.94,
+  "bake_ao": 5.45,
+  "delight_check": 7.75,
+  "export": 1.0,
+  "renders": 0.63
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

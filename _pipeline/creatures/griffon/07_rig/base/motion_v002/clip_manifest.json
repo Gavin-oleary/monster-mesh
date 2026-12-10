@@ -1,0 +1,133 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Griffon",
+ "variant": "base",
+ "family": "winged_quadruped",
+ "fps": 30,
+ "clips": [
+  {
+   "id": "idle",
+   "action": "Griffon_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway"
+  },
+  {
+   "id": "move_walk",
+   "action": "Griffon_move_walk",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 0.85 m/s"
+  },
+  {
+   "id": "move_fly",
+   "action": "Griffon_move_fly",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": true,
+   "root_motion": true,
+   "note": "two wingbeats per second, legs tucked"
+  },
+  {
+   "id": "attack_beak",
+   "action": "Griffon_attack_beak",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Beak"
+  },
+  {
+   "id": "attack_claws",
+   "action": "Griffon_attack_claws",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Claws"
+  },
+  {
+   "id": "attack_rend",
+   "action": "Griffon_attack_rend",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Rend"
+  },
+  {
+   "id": "hit_react",
+   "action": "Griffon_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": ""
+  },
+  {
+   "id": "death",
+   "action": "Griffon_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root"
+  }
+ ],
+ "skipped": [
+  {
+   "id": "cast",
+   "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+  }
+ ],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\SKM_Griffon.glb",
+  "sha256": "1617316c3d3e558f9b8a30dad2d49726e3e0f7dd3ada2bd2010395a2f75443d1"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\SKM_Griffon.blend",
+ "review_video": null,
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\move_fly_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\move_fly_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\move_fly_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\move_fly_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_beak_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_beak_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_beak_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_beak_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_claws_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_claws_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_claws_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_claws_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_rend_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_rend_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_rend_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\attack_rend_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_v002\\review\\death_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\studio_unirig_a1\\griffon_rig_unirig.glb",
+  "sha256": "79bf73b304133e9e5ba64d1c3513c66ca00903e78fa8119054260aea18870244"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

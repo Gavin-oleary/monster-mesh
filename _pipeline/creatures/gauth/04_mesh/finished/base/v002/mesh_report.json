@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "gauth",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "ab44d6d1d0d0eb741afecf2da515b31efb26b12612b0dca3a807c7da9d77239c",
+  "tris": 373721,
+  "non_manifold_edges": 235511,
+  "boundary_edges": 235510,
+  "shells": 22059,
+  "largest_shell_faces": 4160
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002",
+  "slug": "gauth",
+  "measure": "length",
+  "target_cm": 150.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0037314496753223644
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 246159,
+  "bbox_cm": [
+   125.44,
+   150.01,
+   139.54
+  ],
+  "origin_z_min_cm": 0.001,
+  "measure": "length",
+  "measured_cm": 150.01,
+  "target_cm": 150.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\textures\\T_gauth_BC_raw.png",
+   "px": 4096,
+   "sha256": "ef548f0cd1b23de1ffdd29e7018d8fece250cb2c73992dbe37e94ad92d6a080b"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\textures\\T_gauth_BC.png",
+   "px": 4096,
+   "sha256": "e10a62203848d71107a31839f4534369672a11daef4d77f957ebe2125bc7ce8c"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\textures\\T_gauth_N.png",
+   "px": 4096,
+   "sha256": "96abedf87ca18cef216a9a1fedb072efd1bf080aeec2ee64f1f8a271bfe847d6"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\textures\\T_gauth_ORM.png",
+   "px": 4096,
+   "sha256": "6eaebc7abca4271ecd9b7ed70b6919d07b7aa961276fa14db53d983c7012788f"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4847445487976074,
+  "lum_down": 0.07786402106285095,
+  "ratio_up_over_down": 6.226,
+  "bc_srgb_p02_p98": [
+   0.0,
+   168.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.49197596311569214,
+    "lum_down": 0.07893292605876923,
+    "ratio_up_over_down": 6.233,
+    "bc_srgb_p02_p98": [
+     0.0,
+     170.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -3.0406,
+    -0.9856,
+    -0.1832,
+    0.1082,
+    0.2001,
+    0.3666,
+    -2.9696,
+    -1.1115,
+    -0.3882,
+    -0.011,
+    0.2155,
+    0.4046,
+    -2.1442,
+    -1.1682,
+    -0.255,
+    -0.0317,
+    0.2259,
+    0.3986,
+    -0.8895,
+    -0.9598,
+    -0.3162,
+    0.0381,
+    0.2217,
+    0.3381,
+    -0.6039,
+    -0.7524,
+    -0.5243,
+    0.0209,
+    0.1999,
+    0.2573,
+    -0.3578,
+    -0.5724,
+    -0.4181,
+    -0.003,
+    0.2139,
+    0.2107,
+    -0.3115,
+    -0.3606,
+    -0.1337,
+    0.0538,
+    0.1851,
+    0.1038,
+    -0.3287,
+    -0.1861,
+    0.0201,
+    0.1121,
+    0.1357,
+    0.0634,
+    -0.2742,
+    -0.1276,
+    0.0163,
+    0.0938,
+    0.0957,
+    0.0806,
+    -0.2469,
+    -0.2373,
+    -0.1497,
+    0.1077,
+    0.0522,
+    0.0455,
+    -0.4431,
+    -0.0968,
+    -0.052,
+    0.1091,
+    0.0265,
+    0.0345,
+    -0.7084,
+    -0.1402,
+    -0.0758,
+    0.0566,
+    -0.018,
+    0.1035
+   ],
+   "shade_p05_p95": [
+    0.383,
+    1.49
+   ],
+   "after": {
+    "lum_up": 0.4847445487976074,
+    "lum_down": 0.07786402106285095,
+    "ratio_up_over_down": 6.226,
+    "bc_srgb_p02_p98": [
+     0.0,
+     168.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     142.9,
+     93.9,
+     78.1
+    ],
+    "before_mean_srgb": [
+     53.6,
+     48.3,
+     47.3
+    ],
+    "spread_gain": [
+     0.843,
+     0.807,
+     0.835
+    ],
+    "after": {
+     "lum_up": 0.6423941850662231,
+     "lum_down": 0.309455931186676,
+     "ratio_up_over_down": 2.076,
+     "bc_srgb_p02_p98": [
+      62.8,
+      199.3
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\SM_gauth.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\SM_gauth.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\gauth\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.06,
+  "orient_scale": 3.87,
+  "remesh_decimate": 6.03,
+  "uv": 0.41,
+  "bake_emit": 16.72,
+  "bake_normal": 4.44,
+  "bake_objnormal": 5.12,
+  "bake_ao": 5.42,
+  "delight_check": 7.74,
+  "export": 1.1,
+  "renders": 0.69
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

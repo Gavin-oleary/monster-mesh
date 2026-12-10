@@ -1,0 +1,158 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Ankylosaurus",
+ "slug": "ankylosaurus",
+ "index_id": "ankylosaurus-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Ankylosaurus",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/30",
+   "statblock_sha256": "aae687f77e719813eba80fece0fa49e8b2f2e106ff297e0c42f5e6255e149766",
+   "size": [
+    "H"
+   ],
+   "type": "beast",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Ankylosaurus",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/33",
+   "statblock_sha256": "86f20649e62dddd2ce01ef9c28160796f17af662f4828d35efd6b837026de457",
+   "size": [
+    "H"
+   ],
+   "type": "beast",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Ankylosaurus",
+   "kind": "fr_wiki",
+   "title": "Ankylosaurus",
+   "url": "https://forgottenrealms.fandom.com/wiki/Ankylosaurus",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "ankylosaurus.lore.01",
+   "category": "appearance",
+   "text": "Quadruped herbivore covered in thick plate armour.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ankylosaurus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "ankylosaurus.lore.02",
+   "category": "combat",
+   "text": "Defends itself with its knobbed tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ankylosaurus",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "ankylosaurus.lore.03",
+   "category": "scale",
+   "text": "Huge beast; modelled about 20 ft (600 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ankylosaurus",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "ankylosaurus.lore.04",
+   "category": "behaviour",
+   "text": "Not a predator, but dangerous when threatened.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ankylosaurus",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "ankylosaurus.lore.05",
+   "category": "habitat",
+   "text": "Lost lands where dinosaurs survive, such as Chult.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ankylosaurus",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Ankylosaurus"
+  ],
+  "scale": [
+   "wiki-Ankylosaurus"
+  ],
+  "behaviour": [
+   "wiki-Ankylosaurus"
+  ],
+  "habitat": [
+   "wiki-Ankylosaurus"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

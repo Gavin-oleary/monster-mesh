@@ -1,0 +1,117 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "AnimatedStove",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\SKM_AnimatedStove.fbx",
+   "sha256": "792e09573f9407ab62dbaf2c37daff8f3f79685bd557dd34da8ef626773f2260"
+  },
+  {
+   "role": "texture",
+   "name": "T_AnimatedStove_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\textures\\T_AnimatedStove_BC.png",
+   "sha256": "88f3ca30671e1554586300c9ff2d5b1c6f22bc832bcb6ee6f679ea5d28c9bb40"
+  },
+  {
+   "role": "texture",
+   "name": "T_AnimatedStove_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\textures\\T_AnimatedStove_N.png",
+   "sha256": "c36ae56f6fbe6eb61b24ed1fddc3cdb0b83be3171ab475d411eef3afdd17965e"
+  },
+  {
+   "role": "texture",
+   "name": "T_AnimatedStove_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\textures\\T_AnimatedStove_ORM.png",
+   "sha256": "ff2f955dcce965ddbd1695bde36491fbcd301ef8c4ed3478c88d3c9922f0ae53"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_AnimatedStove_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "792e09573f9407ab62dbaf2c37daff8f3f79685bd557dd34da8ef626773f2260",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_AnimatedStove_move_walk",
+   "frames": 31,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "792e09573f9407ab62dbaf2c37daff8f3f79685bd557dd34da8ef626773f2260",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_slam",
+   "take": "AS_AnimatedStove_attack_slam",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 17
+    }
+   ],
+   "sha256": "792e09573f9407ab62dbaf2c37daff8f3f79685bd557dd34da8ef626773f2260",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_belch_fire",
+   "take": "AS_AnimatedStove_attack_belch_fire",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 10
+    }
+   ],
+   "sha256": "792e09573f9407ab62dbaf2c37daff8f3f79685bd557dd34da8ef626773f2260",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_AnimatedStove_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "792e09573f9407ab62dbaf2c37daff8f3f79685bd557dd34da8ef626773f2260",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_AnimatedStove_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "792e09573f9407ab62dbaf2c37daff8f3f79685bd557dd34da8ef626773f2260",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\clip_manifest.json",
+   "sha256": "d72d10f23868d81a164a211b8642abab5a46d8185a1cc02ae10ca0e169bbf330"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\SKM_AnimatedStove.blend",
+   "sha256": "a3b2b102d2ec08ff47a4ee6a45987224914934dae989cad52e3f2d75781326be"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\SKM_AnimatedStove.glb",
+   "sha256": "256f6f0a320e8a445e314046b21e89b1611721de7bae18a96bf6f6c99d0c5002"
+  }
+ },
+ "all_hashed": true
+}

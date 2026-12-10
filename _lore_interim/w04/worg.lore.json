@@ -1,0 +1,193 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Worg",
+ "slug": "worg",
+ "index_id": "worg-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Worg",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/426",
+   "statblock_sha256": "61df9ea695943b090eb01ac876df3f4713b3beb56ba9b33361c8034975e5ecac",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "1/2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Worg",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/480",
+   "statblock_sha256": "41823f6274a1563ce1258aabb08067aecdfc64e91388d9386c268d60703d3d16",
+   "size": [
+    "L"
+   ],
+   "type": "fey",
+   "cr": "1/2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Worg",
+   "kind": "fr_wiki",
+   "title": "Worg",
+   "url": "https://forgottenrealms.fandom.com/wiki/Worg",
+   "revid": 1111413,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1111413",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Worg",
+   "present": true,
+   "chars": 402,
+   "images": [
+    "bestiary/MM/Worg.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Worg",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "worg.lore.01",
+   "category": "appearance",
+   "text": "Looks like an oversized wolf with a wicked, intelligent gleam in its eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Worg",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1111413",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition (revised)",
+     "game/Baldur's Gate III"
+    ]
+   }
+  },
+  {
+   "id": "worg.lore.02",
+   "category": "appearance",
+   "text": "Grey or black fur.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Worg",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1111413",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition (revised)",
+     "game/Baldur's Gate III"
+    ]
+   }
+  },
+  {
+   "id": "worg.lore.03",
+   "category": "scale",
+   "text": "About 3 ft high at the shoulder and 5 ft long; modelled at 7 ft (213 cm) nose to tail (provisional); around 300 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Worg",
+    "locator": "Description + infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1111413",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition (revised)",
+     "game/Baldur's Gate III",
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "web/theedverse/2022-08-28 - Worg Religion"
+    ]
+   }
+  },
+  {
+   "id": "worg.lore.04",
+   "category": "behaviour",
+   "text": "Hunts like a wolf in packs: stalks for hours, hit-and-run attacks, bites to drag prey down.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Worg",
+    "locator": "Behavior + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1111413",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "worg.lore.05",
+   "category": "society",
+   "text": "Can speak Common and Goblin; often serves goblinoids as mounts.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Worg",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1111413",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "web/theedverse/2022-08-28 - Worg Religion"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Worg"
+  ],
+  "scale": [
+   "wiki-Worg"
+  ],
+  "behaviour": [
+   "wiki-Worg"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [
+   "wiki-Worg"
+  ],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

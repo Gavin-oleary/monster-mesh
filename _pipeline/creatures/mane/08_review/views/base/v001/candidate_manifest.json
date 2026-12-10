@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "mane",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mane\\04_mesh\\finished\\base\\v001\\SM_mane.glb",
+  "sha256": "41878439bc599e1669ec355f2220020e43a6334d2c262a7898ce6086bc17aaf0"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mane\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "0b4f51493c1b9efa1a2a199785eefb4219aa69e54ee235c5cc9953de0528a182",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mane\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "d4772c338950269f4be4e1c21e129a17ada849d651552c0efa663f1750074e66",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mane\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "b099c9c22f5f063008f828e50a5f5eb22c3084a03c28de9d6ab3ab7c02d23674",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mane\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "912343acf078aba3fee277cd17c67d46c92595232b37aa7e93acaebf35a0e6d3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mane\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "449ba747d418d68de9bad41d165ab2619bd3b40494cf0fab3facf0c03363b334",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mane\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "231c8a38989782455c9c0914b2c92ed4f3f84d85044ffb99bfe097424f32cbd1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\mane\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  62.4,
+  61.4,
+  91.0
+ ]
+}

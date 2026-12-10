@@ -1,0 +1,95 @@
+{
+ "slug": "hook-horror",
+ "asset": "HookHorror",
+ "bounds_cm": [
+  204.79,
+  370.38,
+  274.0
+ ],
+ "render_bounds_after_nanite_cm": [
+  208.36,
+  379.97,
+  288.49
+ ],
+ "expect_cm": {
+  "axis": "height",
+  "value": 274
+ },
+ "measured_cm": 274.0,
+ "height_error_pct": -0.0,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 102.4,
+  "half_height": 137.0,
+  "extra_capsules": [
+   {
+    "name": "Body_0",
+    "x_cm": -83.7,
+    "y_cm": -1.3
+   },
+   {
+    "name": "Body_1",
+    "x_cm": 81.9,
+    "y_cm": -1.3
+   }
+  ],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  18.08,
+  62.94,
+  197.04
+ ],
+ "forward_ok": true,
+ "forward_note": "measured by ue_lineup.py in lineup_v005: head bone minus actor location",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": 0.345,
+ "crowd_note": "PD-01 proxy: GPUTime median over 80 frames, 24 idle copies in view minus empty view, editor -RenderOffScreen on SAGE (not a packaged-game number)",
+ "facing": {
+  "head_bone": "bone_7",
+  "head_minus_actor_cm": [
+   62.4,
+   -20.8,
+   197.1
+  ],
+  "forward_ok": true,
+  "mesh_yaw_deg": -90
+ },
+ "crowd": {
+  "frame_ms_empty": 8.99,
+  "frame_ms_24_copies": 8.64,
+  "delta_ms": -0.36,
+  "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+  "csv_order": [
+   "empty",
+   "24_copies"
+  ],
+  "csv": {
+   "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_162847).csv",
+   "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_162850).csv"
+  },
+  "gpu_ms_empty": 2.033,
+  "gpu_ms_24_copies": 2.378,
+  "gpu_delta_ms": 0.345,
+  "render_thread_delta_ms": 4.821,
+  "gpu_col": "GPUTime",
+  "gpu_cols_seen": [
+   "GPUSceneInstanceCount",
+   "GPUTime",
+   "GPU/RayTracingGeometry",
+   "GPU/DistanceFields",
+   "GPU/AllocateRendertargets",
+   "GPU/VisibilityCommands",
+   "GPU/UpdateLumenSceneBuffers",
+   "GPU/NaniteStreaming"
+  ]
+ },
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v005\\hook-horror.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v005\\lineup.png"
+ ]
+}

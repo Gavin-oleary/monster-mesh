@@ -1,0 +1,278 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "xorn",
+ "index_id": "xorn-creature",
+ "bible_version": 2,
+ "identity": {
+  "name": "Xorn",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/429",
+    "statblock_sha256": "fbcd7152d7bdc7779b2aa93334b4c2fcab1961b91ee94788051231c59d0616bd",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/483",
+    "statblock_sha256": "bbd514b81f1f7a77d11df10c1ac7ad8bd73a62447d97e3360c230a1f51e5cd42",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "elemental",
+  "size_category": "M",
+  "cr": "5"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 152,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "xorn.lore.03",
+     "source_id": "wiki-Xorn",
+     "locator": "Description"
+    }
+   },
+   "height": {
+    "cm": 152,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "xorn.lore.03",
+     "source_id": "wiki-Xorn",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 76.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "xorn.lore.01",
+    "text": "Three-way symmetrical body: three arms, three legs and three stone-lidded eyes around a wide pebbly body, with a large toothed mouth on top.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "xorn.lore.01",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Xorn"
+    }
+   },
+   {
+    "id": "xorn.lore.02",
+    "text": "Arms end in sharp talons; the legs are short and stumpy; the body looks unusually heavy.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "xorn.lore.02",
+     "source_id": "wiki-Xorn",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "stone",
+    "shading": "default_lit"
+   },
+   {
+    "part": "talons",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Xorn",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.xorn.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 20,
+   "burrow": 20
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_burrow",
+    "category": "move",
+    "mode": "burrow",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "xorn.lore.04",
+    "text": "Glides through earth and stone mouth first, leaving no tunnel; can erupt from the floor to attack and sink back when hurt.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "xorn.lore.04",
+     "source_id": "wiki-Xorn",
+     "locator": "Abilities + Combat"
+    }
+   },
+   {
+    "id": "xorn.lore.05",
+    "text": "Swings all three arms at foes around it; against one foe it rears on two legs to add its bite.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "xorn.lore.05",
+     "source_id": "wiki-Xorn",
+     "locator": "Combat"
+    }
+   },
+   {
+    "id": "xorn.lore.06",
+    "text": "Not hostile by default; bargains for gems, coins or magic metal, and may take them by force if starving.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "xorn.lore.06",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Xorn"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "xorn.lore.json",
+  "source_sha256": "e05e9712df215ad6ed045070d3b936f4cc086acdb51744c065e7df7ef903863e",
+  "fact_ids": [
+   "xorn.lore.01",
+   "xorn.lore.02",
+   "xorn.lore.03",
+   "xorn.lore.04",
+   "xorn.lore.05",
+   "xorn.lore.06",
+   "xorn.lore.07",
+   "xorn.lore.08",
+   "xorn.lore.09",
+   "xorn.lore.10"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\01_references\\approved\\base\\v001\\reference_manifest.json",
+  "approved_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07",
+  "PD-11"
+ ]
+}

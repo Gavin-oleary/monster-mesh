@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "aboleth",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "e25bfc8efa7d650cfdd7a9c71692fc5ea122354bfc5b88b35f862e79a5c6f3a9",
+  "tris": 397715,
+  "non_manifold_edges": 190669,
+  "boundary_edges": 190664,
+  "shells": 15076,
+  "largest_shell_faces": 9441
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001",
+  "slug": "aboleth",
+  "measure": "length",
+  "target_cm": 610.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.01535429534874496
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 226821,
+  "bbox_cm": [
+   616.27,
+   610.0,
+   212.07
+  ],
+  "origin_z_min_cm": 0.01,
+  "measure": "length",
+  "measured_cm": 610.0,
+  "target_cm": 610.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\textures\\T_aboleth_BC_raw.png",
+   "px": 4096,
+   "sha256": "9d07c09de91aa2ee4beb2ae4c5bb3807a5f9e39710ef47c83c4800fbd4d9dd84"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\textures\\T_aboleth_BC.png",
+   "px": 4096,
+   "sha256": "7366ed41f9d2a9acec773ee4c5a255d248c7bc50b79ca8564951b9aa2e62933d"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\textures\\T_aboleth_N.png",
+   "px": 4096,
+   "sha256": "c7c5a158171a4701a22da72a9f7d2fea9c3bdca1c53dbd031dcabac3341f2736"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\textures\\T_aboleth_ORM.png",
+   "px": 4096,
+   "sha256": "5a8e90917e0adfbd690be9e92e057044a5eff6bcda472f9dfe5ac4b491580f87"
+  }
+ },
+ "delight": {
+  "lum_up": 0.37214136123657227,
+  "lum_down": 0.09684250503778458,
+  "ratio_up_over_down": 3.843,
+  "bc_srgb_p02_p98": [
+   0.0,
+   182.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4086814522743225,
+    "lum_down": 0.10302671045064926,
+    "ratio_up_over_down": 3.967,
+    "bc_srgb_p02_p98": [
+     0.0,
+     199.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.5705,
+    -0.9713,
+    -0.2279,
+    0.083,
+    0.1812,
+    0.5593,
+    -0.8137,
+    -0.9637,
+    -0.245,
+    0.0154,
+    0.268,
+    0.4139,
+    -0.8358,
+    -1.0844,
+    -0.664,
+    -0.1812,
+    0.5961,
+    0.6043,
+    -0.8893,
+    -1.0952,
+    -0.9436,
+    -0.4006,
+    0.628,
+    0.7706,
+    -0.9951,
+    -1.2077,
+    -0.9626,
+    -0.4942,
+    0.3042,
+    0.832,
+    -1.1204,
+    -0.8122,
+    -1.1173,
+    -0.6103,
+    -0.301,
+    0.9551,
+    -1.1368,
+    -0.5763,
+    -1.2843,
+    -0.5694,
+    -0.432,
+    0.9314,
+    -1.0593,
+    -0.193,
+    -0.8485,
+    -0.4986,
+    -0.4289,
+    0.6124,
+    -0.8326,
+    -0.1107,
+    -0.5166,
+    -0.4651,
+    -0.3042,
+    0.2894,
+    -0.156,
+    -0.2656,
+    -0.4497,
+    -0.3772,
+    -0.2423,
+    0.2328,
+    0.1744,
+    -0.1355,
+    -0.1431,
+    -0.2203,
+    -0.231,
+    0.1223,
+    1.1256,
+    0.448,
+    -0.1288,
+    -0.129,
+    -0.1414,
+    0.2519
+   ],
+   "shade_p05_p95": [
+    0.347,
+    3.082
+   ],
+   "after": {
+    "lum_up": 0.37214136123657227,
+    "lum_down": 0.09684250503778458,
+    "ratio_up_over_down": 3.843,
+    "bc_srgb_p02_p98": [
+     0.0,
+     182.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     113.1,
+     116.5,
+     104.4
+    ],
+    "before_mean_srgb": [
+     42.6,
+     48.9,
+     41.7
+    ],
+    "spread_gain": [
+     0.765,
+     0.7,
+     0.843
+    ],
+    "after": {
+     "lum_up": 0.5860694050788879,
+     "lum_down": 0.3875129222869873,
+     "ratio_up_over_down": 1.512,
+     "bc_srgb_p02_p98": [
+      81.0,
+      212.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\SM_aboleth.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\SM_aboleth.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.2,
+  "orient_scale": 3.62,
+  "remesh_decimate": 5.91,
+  "uv": 0.43,
+  "bake_emit": 16.49,
+  "bake_normal": 4.44,
+  "bake_objnormal": 5.22,
+  "bake_ao": 6.11,
+  "delight_check": 8.23,
+  "export": 1.39,
+  "renders": 0.73
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

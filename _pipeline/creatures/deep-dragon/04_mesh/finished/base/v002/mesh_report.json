@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "deep-dragon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "1066cc08d36516959aa065b3543d8a93f9a36d785af191468404a330d6f3564d",
+  "tris": 383173,
+  "non_manifold_edges": 153621,
+  "boundary_edges": 153620,
+  "shells": 10031,
+  "largest_shell_faces": 4489
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002",
+  "slug": "deep-dragon",
+  "measure": "length",
+  "target_cm": 900.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": -90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.02474364679860457
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 366834,
+  "bbox_cm": [
+   994.18,
+   900.0,
+   670.37
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 900.0,
+  "target_cm": 900.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_deep-dragon_BC_raw.png",
+   "px": 4096,
+   "sha256": "286a59f81b68b5fe507cae9e5b86584ba8da320fa57026dc36c8c97533a7dc9e"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_deep-dragon_BC.png",
+   "px": 4096,
+   "sha256": "df90421f456448fad86ca661816da21ddf3432c13c8c843561c431d6accbd682"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_deep-dragon_N.png",
+   "px": 4096,
+   "sha256": "e6f1a49c7516a9b9a768ffe78d663704de310b431c7ded91401219315bc9b398"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_deep-dragon_ORM.png",
+   "px": 4096,
+   "sha256": "354455d1393bad4f730422782c4d751bf66cb2ebbe9a823a8677cab5ac596f48"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2543524205684662,
+  "lum_down": 0.05071689933538437,
+  "ratio_up_over_down": 5.015,
+  "bc_srgb_p02_p98": [
+   0.0,
+   140.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.26255902647972107,
+    "lum_down": 0.050130825489759445,
+    "ratio_up_over_down": 5.237,
+    "bc_srgb_p02_p98": [
+     0.0,
+     142.3
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.2866,
+    -1.4814,
+    -0.7579,
+    -0.391,
+    0.1053,
+    0.414,
+    0.06,
+    -0.7262,
+    -0.67,
+    -0.4448,
+    -0.3131,
+    0.3738,
+    0.1025,
+    -0.7794,
+    -0.6582,
+    -0.5046,
+    -0.18,
+    0.3292,
+    0.0771,
+    -0.9301,
+    -0.6785,
+    -0.2078,
+    -0.017,
+    0.3375,
+    -0.0608,
+    -0.9924,
+    -0.6109,
+    -0.1797,
+    -0.1433,
+    0.231,
+    -0.0047,
+    -0.7634,
+    -0.5815,
+    -0.2546,
+    -0.2537,
+    -0.0141,
+    0.1246,
+    -0.6852,
+    -0.3036,
+    -0.3053,
+    -0.3274,
+    -0.0366,
+    0.3521,
+    -0.3879,
+    -0.0869,
+    -0.3985,
+    -0.3546,
+    -0.1964,
+    0.5176,
+    -0.0973,
+    -0.1175,
+    -0.3158,
+    -0.266,
+    -0.3316,
+    0.4749,
+    -0.2753,
+    -0.1852,
+    -0.2998,
+    -0.2953,
+    -0.1645,
+    0.2572,
+    -0.451,
+    -0.1896,
+    -0.1262,
+    -0.2896,
+    -0.0702,
+    0.316,
+    -0.275,
+    -0.2223,
+    -0.1234,
+    0.1103,
+    0.8189
+   ],
+   "shade_p05_p95": [
+    0.604,
+    1.608
+   ],
+   "after": {
+    "lum_up": 0.2543524205684662,
+    "lum_down": 0.05071689933538437,
+    "ratio_up_over_down": 5.015,
+    "bc_srgb_p02_p98": [
+     0.0,
+     140.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     91.4,
+     88.2,
+     84.7
+    ],
+    "before_mean_srgb": [
+     28.5,
+     28.1,
+     28.3
+    ],
+    "spread_gain": [
+     1.176,
+     1.208,
+     1.179
+    ],
+    "after": {
+     "lum_up": 0.5151562094688416,
+     "lum_down": 0.2750333249568939,
+     "ratio_up_over_down": 1.873,
+     "bc_srgb_p02_p98": [
+      54.8,
+      222.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\SM_deep-dragon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\SM_deep-dragon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\deep-dragon\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.07,
+  "orient_scale": 4.26,
+  "remesh_decimate": 6.83,
+  "uv": 0.72,
+  "bake_emit": 17.28,
+  "bake_normal": 4.68,
+  "bake_objnormal": 5.28,
+  "bake_ao": 6.45,
+  "delight_check": 8.52,
+  "export": 1.52,
+  "renders": 0.86
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

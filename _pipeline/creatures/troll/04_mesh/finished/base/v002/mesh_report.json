@@ -1,0 +1,206 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "Troll",
+ "tool": "mesh_finish.py 0.2.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\02_generation\\jobs\\base\\studio_a1\\troll_studio_dense_master_a1.glb",
+  "sha256": "18db033e870817f09b05b2b8ed3f9ec6f1decb26fa2d8def6f0e30c0e25c9a14",
+  "tris": 1146792,
+  "non_manifold_edges": 492452,
+  "boundary_edges": 492452,
+  "shells": 40683,
+  "largest_shell_faces": 11598
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\02_generation\\jobs\\base\\studio_a1\\troll_studio_dense_master_a1.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002",
+  "slug": "Troll",
+  "measure": "height",
+  "target_cm": 274.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "voxel_m": 0.006809873369728024
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 375833,
+  "bbox_cm": [
+   204.1,
+   178.23,
+   274.0
+  ],
+  "origin_z_min_cm": 0.001,
+  "measure": "height",
+  "measured_cm": 274.0,
+  "target_cm": 274.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\textures\\T_Troll_BC_raw.png",
+   "px": 4096,
+   "sha256": "5c774865a65e890d60b8bafcfc0b8345aabd7bb788f095dca9e3f699aa6b97b7"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\textures\\T_Troll_BC.png",
+   "px": 4096,
+   "sha256": "ce81046a6cbebb052423c0beb0f784eb64f13ffbe13796189621829e70c168e7"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\textures\\T_Troll_N.png",
+   "px": 4096,
+   "sha256": "7fa74b359d556b2c9d2456e4c91a837480d2b5e190014c3cfe4c9d013445fead"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\textures\\T_Troll_ORM.png",
+   "px": 4096,
+   "sha256": "0c90f3a775d378fd46ced75aa1374ab0f72097be3a42f7c89f62011c5423982f"
+  }
+ },
+ "delight": {
+  "lum_up": 0.20857249200344086,
+  "lum_down": 0.12690888345241547,
+  "ratio_up_over_down": 1.643,
+  "bc_srgb_p02_p98": [
+   30.0,
+   105.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.19841399788856506,
+    "lum_down": 0.01976822316646576,
+    "ratio_up_over_down": 10.037,
+    "bc_srgb_p02_p98": [
+     0.0,
+     108.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.0986,
+    -0.8155,
+    -0.2988,
+    0.1977,
+    -0.0536,
+    0.2371,
+    0.0927,
+    -0.8073,
+    -0.3129,
+    -0.15,
+    0.3491,
+    0.1403,
+    0.0493,
+    -0.7285,
+    -0.4894,
+    -0.0999,
+    0.3478,
+    0.1031,
+    -0.1328,
+    -0.8729,
+    -0.2415,
+    0.0438,
+    0.4224,
+    0.1702,
+    -0.0638,
+    -0.6671,
+    -0.3172,
+    0.1295,
+    0.3429,
+    0.112,
+    -0.02,
+    -0.6358,
+    -0.4418,
+    0.0692,
+    -0.0051,
+    -0.194,
+    0.0454,
+    -0.6287,
+    -0.49,
+    0.0628,
+    -0.1443,
+    -0.1601,
+    0.2569,
+    -0.6112,
+    -0.2461,
+    -0.1206,
+    -0.1825,
+    0.0464,
+    0.2664,
+    -0.3624,
+    -0.3378,
+    -0.2757,
+    -0.1949,
+    -0.0113,
+    0.1168,
+    -0.1635,
+    -0.3112,
+    -0.0731,
+    -0.0738,
+    0.2409,
+    0.1664,
+    -0.2383,
+    -0.1772,
+    -0.1135,
+    0.0074,
+    0.3305,
+    0.1379,
+    -0.1406,
+    0.0974,
+    0.3994,
+    0.1882,
+    0.0382
+   ],
+   "shade_p05_p95": [
+    0.613,
+    1.409
+   ],
+   "after": {
+    "lum_up": 0.20857249200344086,
+    "lum_down": 0.12690888345241547,
+    "ratio_up_over_down": 1.643,
+    "bc_srgb_p02_p98": [
+     30.0,
+     105.6
+    ]
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\SM_Troll.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\SM_Troll.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 3.76,
+  "orient_scale": 5.44,
+  "remesh_decimate": 7.76,
+  "uv": 0.69,
+  "bake_emit": 18.25,
+  "bake_normal": 4.41,
+  "bake_objnormal": 5.03,
+  "bake_ao": 5.28,
+  "delight_check": 5.46,
+  "export": 1.24,
+  "renders": 0.69
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,189 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Flesh Golem",
+ "slug": "flesh-golem",
+ "index_id": "flesh-golem-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Flesh Golem",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/143",
+   "statblock_sha256": "cd3cd1271fdd79d33dcf50192a5dfcada7fa9e8b3846a18a9044cfd88f9f798e",
+   "size": [
+    "M"
+   ],
+   "type": "construct",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Flesh Golem",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/156",
+   "statblock_sha256": "5ba7db15b1764fab2315ce5f6635a05e5bc8939429e0b2757b9de95bb6ac0968",
+   "size": [
+    "M"
+   ],
+   "type": "construct",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Flesh_golem",
+   "kind": "fr_wiki",
+   "title": "Flesh golem",
+   "url": "https://forgottenrealms.fandom.com/wiki/Flesh_golem",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Flesh Golem",
+   "present": true,
+   "chars": 0,
+   "images": [
+    "bestiary/MM/Flesh Golem.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Flesh Golem",
+   "present": true,
+   "chars": 1278,
+   "images": [
+    "bestiary/XMM/Flesh Golem.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "flesh-golem.lore.01",
+   "category": "appearance",
+   "text": "Humanoid stitched and bolted together from the body parts of several corpses.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flesh_golem",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "flesh-golem.lore.02",
+   "category": "appearance",
+   "text": "Usually wears only tattered trousers and carries no weapons; moves stiffly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flesh_golem",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "flesh-golem.lore.03",
+   "category": "scale",
+   "text": "About 8 ft (244 cm) tall.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flesh_golem",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "flesh-golem.lore.04",
+   "category": "behaviour",
+   "text": "Slams with its fists; may go berserk; lightning heals it and fire makes it falter.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Flesh Golem",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "flesh-golem.lore.05",
+   "category": "habitat",
+   "text": "Laboratories and lairs of the necromancers and wizards who build them.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flesh_golem",
+    "locator": "Creation",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Flesh_golem"
+  ],
+  "scale": [
+   "wiki-Flesh_golem"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "wiki-Flesh_golem"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

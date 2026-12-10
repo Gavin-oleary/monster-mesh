@@ -1,0 +1,84 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "animated-stove",
+ "tool": "build_animated_stove.py 0.1.0 (route S)",
+ "blender": "5.3.0",
+ "source": {
+  "kind": "procedural",
+  "seed": 7,
+  "lore_facts": [
+   "animated-stove.lore.01",
+   "animated-stove.lore.04"
+  ]
+ },
+ "finished": {
+  "tris": 14296,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "shells_note": "rigid object: parts are separate closed pieces weighted 100% to one bone each; counted as one skinned mesh",
+  "bbox_cm": [
+   110.36,
+   89.43,
+   200.0
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "height",
+  "measured_cm": 200.0,
+  "target_cm": 200.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\textures\\T_AnimatedStove_BC.png",
+   "px": 4096,
+   "sha256": "a03fd83ddca968ba1052fd23108c7d07a002f55c8dca7fc711eae7650a5fb525"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\textures\\T_AnimatedStove_N.png",
+   "px": 4096,
+   "sha256": "f55745ab5989d4d4fbe41f30a956ca11ef5b12b429da6cfe173231d35abef7c5"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\textures\\T_AnimatedStove_ORM.png",
+   "px": 4096,
+   "sha256": "9598fc30018f8b9ce3a81dd8fdbac16138e1a455276374cbf0bb2a968302deb0"
+  }
+ },
+ "delight": {
+  "ratio_up_over_down": 1.0,
+  "bc_srgb_p02_p98": null,
+  "note": "procedural albedo, no baked lighting"
+ },
+ "rig": {
+  "family": "rigid_object",
+  "bones": [
+   "root",
+   "body",
+   "door",
+   "pipe",
+   "leg_fl",
+   "paw_fl",
+   "leg_fr",
+   "paw_fr",
+   "leg_bl",
+   "paw_bl",
+   "leg_br",
+   "paw_br"
+  ]
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\SKM_AnimatedStove.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\SKM_AnimatedStove.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png",
+   "pose_belch_three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v001\\renders\\pose_belch_three_quarter.png"
+  }
+ },
+ "seconds": 25.2
+}

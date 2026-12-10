@@ -1,0 +1,159 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Boar",
+ "slug": "boar",
+ "index_id": "boar-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Boar",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/61",
+   "statblock_sha256": "d730e139691e43a04d69bbc596606a63aaea0be01bdfb988b3b6dc1898623e67",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1/4",
+   "hasFluff": false,
+   "hasFluffImages": false,
+   "copy": false
+  },
+  {
+   "creature": "Boar",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/72",
+   "statblock_sha256": "457ff956da05578bc32a6ca981e40baf50977a23e6bfc636c4d927b18857cc2e",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1/4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Boar",
+   "kind": "fr_wiki",
+   "title": "Boar",
+   "url": "https://forgottenrealms.fandom.com/wiki/Boar",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "boar.lore.01",
+   "category": "appearance",
+   "text": "Thick brown or grey fur with sharp tusks jutting from beneath the snout.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Boar",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "boar.lore.02",
+   "category": "behaviour",
+   "text": "Not predatory, but ill-tempered and territorial.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Boar",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "boar.lore.03",
+   "category": "scale",
+   "text": "Medium beast; modelled about 5 ft (150 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Boar",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "boar.lore.04",
+   "category": "combat",
+   "text": "Charges and gores with its tusks.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Boar",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "boar.lore.05",
+   "category": "behaviour",
+   "text": "Has a highly developed sense of smell.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Boar",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Boar"
+  ],
+  "scale": [
+   "wiki-Boar"
+  ],
+  "behaviour": [
+   "wiki-Boar"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

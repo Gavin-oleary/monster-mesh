@@ -1,0 +1,81 @@
+{
+ "slug": "flameskull",
+ "asset": "Flameskull",
+ "dest": "/Game/ASOT/Creatures/Flameskull",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Flameskull/SKM_Flameskull",
+  "SK": "/Game/ASOT/Creatures/Flameskull/SK_Flameskull",
+  "PHYS": "/Game/ASOT/Creatures/Flameskull/PHYS_Flameskull",
+  "ABP": "/Game/ASOT/Creatures/Flameskull/ABP_Flameskull",
+  "BP": "/Game/ASOT/Creatures/Flameskull/BP_Flameskull",
+  "MI": "/Game/ASOT/Creatures/Flameskull/Materials/MI_Flameskull",
+  "T_BC": "/Game/ASOT/Creatures/Flameskull/Textures/T_Flameskull_BC",
+  "T_N": "/Game/ASOT/Creatures/Flameskull/Textures/T_Flameskull_N",
+  "T_ORM": "/Game/ASOT/Creatures/Flameskull/Textures/T_Flameskull_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Flameskull/Materials/MI_Flameskull.MI_Flameskull"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_move_walk",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_fly",
+   "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_move_fly",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_hover",
+   "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_move_hover",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_fire_ray",
+   "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_attack_fire_ray",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "cast",
+   "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_cast",
+   "length_s": 1.5,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

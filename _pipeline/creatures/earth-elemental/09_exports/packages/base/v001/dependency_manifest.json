@@ -1,0 +1,127 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "EarthElemental",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\SKM_EarthElemental.fbx",
+   "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9"
+  },
+  {
+   "role": "texture",
+   "name": "T_earth-elemental_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\textures\\T_earth-elemental_BC.png",
+   "sha256": "3b3b4a5cd027045c375ecaae733992a0ff28dcd4ba916ccbcb3427152cc7eee1"
+  },
+  {
+   "role": "texture",
+   "name": "T_earth-elemental_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\textures\\T_earth-elemental_N.png",
+   "sha256": "fc6abd1eaa5de6c47daaf06f39a7f7521932d8d806de87c37f99713088ae9180"
+  },
+  {
+   "role": "texture",
+   "name": "T_earth-elemental_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\textures\\T_earth-elemental_ORM.png",
+   "sha256": "aacbdd5e48e3594c744c8036049baff14fb542f0bbe3636ec7b046faa51f8663"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_EarthElemental_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_EarthElemental_move_walk",
+   "frames": 33,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_burrow",
+   "take": "AS_EarthElemental_move_burrow",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_slam",
+   "take": "AS_EarthElemental_attack_slam",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 17
+    }
+   ],
+   "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_rock_launch",
+   "take": "AS_EarthElemental_attack_rock_launch",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_EarthElemental_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_EarthElemental_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "9e754b56b2e58c30e34fa2cf0822fb33a06fabfa5da956cd3ecefa9e2c309823"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\SKM_EarthElemental.blend",
+   "sha256": "ccfbb15130588809e3b4a854e2a8786533a4dada17949f6cd385b1710b8a53b8"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\SKM_EarthElemental.glb",
+   "sha256": "9c9e290720854216c9e66729c8135c7d70b98bdadff55fb0f5e8a509c5c29511"
+  }
+ },
+ "all_hashed": true
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "aurumvorax",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "31138276c1f063739050d6d03a3aca6fee36acda12105751510d7b17bcfe7d6c",
+  "tris": 374090,
+  "non_manifold_edges": 196278,
+  "boundary_edges": 196277,
+  "shells": 14512,
+  "largest_shell_faces": 4363
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001",
+  "slug": "aurumvorax",
+  "measure": "length",
+  "target_cm": 150.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.005065230002151218
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 97254,
+  "bbox_cm": [
+   203.69,
+   150.06,
+   173.0
+  ],
+  "origin_z_min_cm": -0.027,
+  "measure": "length",
+  "measured_cm": 150.06,
+  "target_cm": 150.0,
+  "scale_error_pct": 0.04,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\textures\\T_aurumvorax_BC_raw.png",
+   "px": 4096,
+   "sha256": "1c77f07363e6203ab9e6aa5b6a32eda894907e9057892536ddd6a9d8bc4a8ea3"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\textures\\T_aurumvorax_BC.png",
+   "px": 4096,
+   "sha256": "4be126da1ca45f2e993de9902e8f9bf187aea6b331969d269e0ed2621fbec978"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\textures\\T_aurumvorax_N.png",
+   "px": 4096,
+   "sha256": "eace2f907f51a8aef8b95880d69bc54088390e045d89b9664b16729805bbbdd9"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\textures\\T_aurumvorax_ORM.png",
+   "px": 4096,
+   "sha256": "d9e281994403bfd4287759dfd5c1d335b7a3fed52ce06952bd230fda12df8c31"
+  }
+ },
+ "delight": {
+  "lum_up": 0.517208456993103,
+  "lum_down": 0.08574286103248596,
+  "ratio_up_over_down": 6.032,
+  "bc_srgb_p02_p98": [
+   0.0,
+   205.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5573081374168396,
+    "lum_down": 0.07932783663272858,
+    "ratio_up_over_down": 7.025,
+    "bc_srgb_p02_p98": [
+     0.0,
+     215.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.0249,
+    -1.4818,
+    -0.9297,
+    -0.4521,
+    -0.4438,
+    -0.3976,
+    0.0588,
+    -1.1495,
+    -0.5481,
+    -0.4189,
+    -0.3793,
+    -0.3374,
+    0.3207,
+    -1.0241,
+    -0.4989,
+    -0.3835,
+    -0.3869,
+    -0.3984,
+    0.3693,
+    -0.5647,
+    -0.4411,
+    -0.115,
+    -0.2616,
+    -0.2761,
+    0.2015,
+    -0.3865,
+    -0.51,
+    -0.1851,
+    -0.3032,
+    -0.0735,
+    0.0714,
+    -0.3463,
+    -0.5058,
+    -0.3053,
+    -0.2515,
+    0.1014,
+    -0.0693,
+    -0.2282,
+    -0.3714,
+    -0.3348,
+    0.0603,
+    0.2989,
+    -0.1264,
+    -0.0825,
+    -0.3441,
+    -0.1544,
+    0.1187,
+    0.5221,
+    -0.1056,
+    -0.0728,
+    -0.4313,
+    0.2043,
+    0.4382,
+    0.6033,
+    -0.2463,
+    -0.1622,
+    -0.5666,
+    0.1905,
+    0.4876,
+    0.627,
+    -0.237,
+    0.0395,
+    -0.4999,
+    -0.0734,
+    0.5859,
+    0.7013,
+    -0.3133,
+    0.0274,
+    -0.2099,
+    -0.2632,
+    0.6677,
+    0.8831
+   ],
+   "shade_p05_p95": [
+    0.636,
+    1.872
+   ],
+   "after": {
+    "lum_up": 0.517208456993103,
+    "lum_down": 0.08574286103248596,
+    "ratio_up_over_down": 6.032,
+    "bc_srgb_p02_p98": [
+     0.0,
+     205.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     160.1,
+     117.4,
+     47.3
+    ],
+    "before_mean_srgb": [
+     71.0,
+     55.2,
+     20.6
+    ],
+    "spread_gain": [
+     0.807,
+     1.04,
+     1.359
+    ],
+    "after": {
+     "lum_up": 0.7553195357322693,
+     "lum_down": 0.3410344123840332,
+     "ratio_up_over_down": 2.215,
+     "bc_srgb_p02_p98": [
+      66.9,
+      234.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\SM_aurumvorax.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\SM_aurumvorax.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurumvorax\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.04,
+  "orient_scale": 6.73,
+  "remesh_decimate": 15.56,
+  "uv": 0.18,
+  "bake_emit": 15.91,
+  "bake_normal": 4.22,
+  "bake_objnormal": 4.88,
+  "bake_ao": 5.64,
+  "delight_check": 7.6,
+  "export": 0.83,
+  "renders": 0.68
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

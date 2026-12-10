@@ -1,0 +1,230 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "gelugon",
+ "index_id": "gelugon-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Ice Devil",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/232",
+    "statblock_sha256": "d5c952155b934ddbd5ca758b21d72164f6edea3e2f68ea98b0a16d3a89a22e18",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/255",
+    "statblock_sha256": "dbec68eda542a59f293241694ccf2d00e3ec991e93f74ac671745a015d15dc04",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "fiend",
+  "size_category": "L",
+  "cr": "14"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 366,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "gelugon.lore.03",
+     "source_id": "wiki-Gelugon",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "hunched_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 183.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "gelugon.lore.01",
+    "text": "Tall insect-like devil with a pale blue-white carapace, bulging eyes, mandibles and a long spiked tail.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "gelugon.lore.01",
+     "source_id": "wiki-Gelugon",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "chitin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Gelugon (ice devil)",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.gelugon.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claws",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claws",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tail",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tail",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_wall_of_ice",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Wall of Ice",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_ice_spear",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Ice Spear",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "gelugon.lore.02",
+    "text": "Cold, calculating officer of the infernal armies.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "gelugon.lore.02",
+     "source_id": "wiki-Gelugon",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "gelugon.lore.json",
+  "source_sha256": "7d52c1ddaa693bf181357ea34b8e61520bbf7f4082b2bda0634798d4d3098c99",
+  "fact_ids": [
+   "gelugon.lore.01",
+   "gelugon.lore.02",
+   "gelugon.lore.03",
+   "gelugon.lore.04",
+   "gelugon.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

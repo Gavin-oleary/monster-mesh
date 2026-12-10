@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "howler",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "b34cb8a4591f28a550a112dd40bb4f0e1ed9cb2731860af9b0fd14d24187e760",
+  "tris": 378606,
+  "non_manifold_edges": 163228,
+  "boundary_edges": 163227,
+  "shells": 11171,
+  "largest_shell_faces": 4067
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001",
+  "slug": "howler",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.007458624881477988
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 263670,
+  "bbox_cm": [
+   222.43,
+   300.02,
+   280.92
+  ],
+  "origin_z_min_cm": -0.008,
+  "measure": "length",
+  "measured_cm": 300.02,
+  "target_cm": 300.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\textures\\T_howler_BC_raw.png",
+   "px": 4096,
+   "sha256": "008c1b7ec9972d9d42f7807dbe6f53ccf562b63fea59441a52c17af522743ad8"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\textures\\T_howler_BC.png",
+   "px": 4096,
+   "sha256": "f65171510abeb60ea8982bfc9683976f40eab1855f96b8c6853a62ae20c58ad4"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\textures\\T_howler_N.png",
+   "px": 4096,
+   "sha256": "1811926ef746ec9f0199c4c0e923092232ea83b7946c43c6cb1e0155ff62862e"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\textures\\T_howler_ORM.png",
+   "px": 4096,
+   "sha256": "473d6998eae48f2fc08d92350b739b270eefc60fd29bf459544525a40f50a0b0"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3113879859447479,
+  "lum_down": 0.04631609097123146,
+  "ratio_up_over_down": 6.723,
+  "bc_srgb_p02_p98": [
+   0.0,
+   132.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.29975926876068115,
+    "lum_down": 0.040737081319093704,
+    "ratio_up_over_down": 7.358,
+    "bc_srgb_p02_p98": [
+     0.0,
+     134.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6694,
+    -1.6318,
+    -0.9281,
+    -0.3168,
+    0.0388,
+    -0.0703,
+    -0.3476,
+    -1.4718,
+    -0.8746,
+    -0.294,
+    0.0832,
+    0.2407,
+    -0.0532,
+    -1.4378,
+    -0.9448,
+    -0.2881,
+    0.0634,
+    0.4119,
+    0.1588,
+    -1.2563,
+    -0.8392,
+    -0.3307,
+    0.0151,
+    0.4097,
+    0.299,
+    -1.213,
+    -0.7779,
+    -0.1782,
+    -0.0088,
+    0.5486,
+    0.3648,
+    -1.1116,
+    -0.5633,
+    -0.0306,
+    0.028,
+    0.4823,
+    0.3621,
+    -0.7876,
+    -0.3105,
+    0.018,
+    0.0094,
+    0.4462,
+    0.36,
+    -0.4271,
+    -0.1582,
+    -0.0096,
+    -0.0245,
+    0.3903,
+    0.2437,
+    -0.6726,
+    -0.0223,
+    -0.0589,
+    -0.0926,
+    0.2535,
+    0.155,
+    -0.7709,
+    -0.2044,
+    -0.3737,
+    -0.4601,
+    0.1477,
+    0.0529,
+    -0.537,
+    -0.6971,
+    -0.6937,
+    -0.5406,
+    0.118,
+    -0.1199,
+    -0.4384,
+    -0.6417,
+    -0.6356,
+    -0.4459,
+    0.0398
+   ],
+   "shade_p05_p95": [
+    0.432,
+    1.562
+   ],
+   "after": {
+    "lum_up": 0.3113879859447479,
+    "lum_down": 0.04631609097123146,
+    "ratio_up_over_down": 6.723,
+    "bc_srgb_p02_p98": [
+     0.0,
+     132.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     101.2,
+     69.2,
+     57.7
+    ],
+    "before_mean_srgb": [
+     37.8,
+     30.9,
+     25.8
+    ],
+    "spread_gain": [
+     1.067,
+     1.164,
+     1.22
+    ],
+    "after": {
+     "lum_up": 0.5048819184303284,
+     "lum_down": 0.204825758934021,
+     "ratio_up_over_down": 2.465,
+     "bc_srgb_p02_p98": [
+      38.9,
+      189.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\SM_howler.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\SM_howler.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\howler\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.12,
+  "orient_scale": 6.63,
+  "remesh_decimate": 15.83,
+  "uv": 0.51,
+  "bake_emit": 16.7,
+  "bake_normal": 4.29,
+  "bake_objnormal": 4.88,
+  "bake_ao": 5.93,
+  "delight_check": 7.9,
+  "export": 1.37,
+  "renders": 0.84
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

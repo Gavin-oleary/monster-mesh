@@ -1,0 +1,163 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Chitine",
+ "slug": "chitine",
+ "index_id": "chitine-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Chitine",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/39",
+   "statblock_sha256": "9cec4caecca4fa8e6b200faa763e727f64f6a5ca5e7a93c12633b33164386b06",
+   "size": [
+    "S"
+   ],
+   "type": "monstrosity",
+   "cr": "1/2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Chitine",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/28",
+   "statblock_sha256": "f7634a730ff0a99fd4388c2448ed74d7deabf171086e01acf34c79f9075d744d",
+   "size": [
+    "S"
+   ],
+   "type": "monstrosity",
+   "cr": "1/2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Chitine",
+   "kind": "fr_wiki",
+   "title": "Chitine",
+   "url": "https://forgottenrealms.fandom.com/wiki/Chitine",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "chitine.lore.01",
+   "category": "appearance",
+   "text": "Small spider-like humanoid with four arms, each with an extra joint, and clawed hands and feet for climbing.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chitine",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monsters of Faerûn"
+    ]
+   }
+  },
+  {
+   "id": "chitine.lore.02",
+   "category": "appearance",
+   "text": "Faceted eyes and mandibles on the face; spins webs from an opening in its belly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chitine",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monsters of Faerûn"
+    ]
+   }
+  },
+  {
+   "id": "chitine.lore.03",
+   "category": "scale",
+   "text": "About 4 ft (122 cm) tall.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chitine",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monsters of Faerûn"
+    ]
+   }
+  },
+  {
+   "id": "chitine.lore.04",
+   "category": "behaviour",
+   "text": "Climbs walls and fights with several daggers at once; serves the choldrith and Lolth.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chitine",
+    "locator": "Description + Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monsters of Faerûn",
+     "Menzoberranzan: City of Intrigue",
+     "Underdark",
+     "Forgotten Realms Campaign Setting 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "chitine.lore.05",
+   "category": "habitat",
+   "text": "Web-filled caverns of the Underdark.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chitine",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Chitine"
+  ],
+  "scale": [
+   "wiki-Chitine"
+  ],
+  "behaviour": [
+   "wiki-Chitine"
+  ],
+  "habitat": [
+   "wiki-Chitine"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

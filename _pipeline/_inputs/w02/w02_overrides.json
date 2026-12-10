@@ -1,0 +1,352 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 2 provisional overrides (Claude, 2026-12-08); facts from _lore_interim/w02",
+ "notes": {
+  "bronze-dragon": "Adult (Huge). No source length; 1,500 cm nose-to-tail is a provisional artistic value. Wings make it winged_quadruped like the griffon.",
+  "displacer-beast": "Six legs + two shoulder tentacles: many_legged (6 legs, 2 arms = tentacles). Displacement is a VFX, not geometry.",
+  "earth-elemental": "Large form; height 366 cm is provisional artistic (wiki gives 4-40 ft across sizes).",
+  "flameskull": "Floating skull; flames should become VFX, the mesh is the skull. Hover family with a jaw hinge.",
+  "manticore": "Lion body + dragon wings + tail spikes: winged_quadruped."
+ },
+ "creatures": {
+  "fire-giant": {
+   "family": "biped_monster",
+   "stance": "upright_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 549,
+     "fact_id": "fire-giant.lore.04"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Fire giant",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "hair_beard",
+     "surface": "fur",
+     "shading": "masked"
+    },
+    {
+     "part": "armour",
+     "surface": "metal",
+     "shading": "default_lit"
+    },
+    {
+     "part": "cloth",
+     "surface": "cloth",
+     "shading": "default_lit"
+    },
+    {
+     "part": "sword",
+     "surface": "metal",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "bronze-dragon": {
+   "family": "winged_quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 1500,
+     "fact_id": "bronze-dragon.lore.04"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Adult bronze dragon",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    },
+    {
+     "part": "wing_membrane",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "horns_frill",
+     "surface": "horn",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07",
+    "PD-05"
+   ]
+  },
+  "bulette": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 366,
+     "fact_id": "bulette.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Bulette",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "armour_plates",
+     "surface": "chitin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "underbelly",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "displacer-beast": {
+   "family": "many_legged",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 274,
+     "fact_id": "displacer-beast.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Displacer beast",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "masked"
+    },
+    {
+     "part": "tentacle_pads",
+     "surface": "horn",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "manticore": {
+   "family": "winged_quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 305,
+     "fact_id": "manticore.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Manticore",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "masked"
+    },
+    {
+     "part": "face",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "wing_membrane",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "tail_spikes",
+     "surface": "horn",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "earth-elemental": {
+   "family": "biped_monster",
+   "stance": "upright_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 366,
+     "fact_id": "earth-elemental.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Earth elemental",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "stone",
+     "shading": "default_lit"
+    },
+    {
+     "part": "crystals",
+     "surface": "other",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07",
+    "PD-05"
+   ]
+  },
+  "flameskull": {
+   "family": "hover",
+   "stance": "hover",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 30,
+     "fact_id": "flameskull.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Flameskull",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "skull",
+     "surface": "bone",
+     "shading": "default_lit"
+    },
+    {
+     "part": "flames",
+     "surface": "other",
+     "shading": "translucent"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  }
+ }
+}

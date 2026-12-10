@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "barbazu",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barbazu\\04_mesh\\finished\\base\\v002\\SM_barbazu.glb",
+  "sha256": "00d9c3a76aa19efcafec252a8d8f79ec698490ef08dc60eec80bcf5c0c8b66e7"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barbazu\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "87e8d3dc18b58b0f4b2dbe1dc31daa0f83b7ad4018777255e03734c9dc22cad1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barbazu\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "227d2127b5bdd9e264515f7d40791f45e97a18a0c26f55f4a3c8649675e506f7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barbazu\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "e536fd007f5662a708a43bd200d9d17fef4b506341557ae761ec3da27c795741",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barbazu\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "282dd5faf22f0c211c8d511c232d4e2f754b44386ffeb0adca7768ff3a6847f2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barbazu\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "20017e9fc4f96782ad8a7d926dc133b6b0cbeb6cc93c7622e478ade901df832e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barbazu\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "7b7d82ab1e7c836029b3c60e0b672b83410094c645a238233daec19f153cdc40",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\barbazu\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  186.6,
+  122.7,
+  183.0
+ ]
+}

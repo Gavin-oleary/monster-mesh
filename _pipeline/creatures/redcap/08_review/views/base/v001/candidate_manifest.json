@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "redcap",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\SM_redcap.glb",
+  "sha256": "e77bcc4c425c5abedf0456e217c2d7586dcff8ecf1d73c9d47751d2f03046458"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "9ce76b6b113109d613edbc08740bded420a8230cdbba9c9257db9a0854b4e65b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "f7d032bbadc37cd15ca9c54d82c0d2563217b0249b2cd512c635e5c2b4bdd78a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "515ed22ce1d0c747521d88cafcdd43bcb0d0c3c2660e3dc08b97e29ecc9523a3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "972d9621b36b7ca2bbbd2f737a8b921f5cfdd5938f67b3143f3ba5ea620a4207",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "d127705a0654e1da5a67071ab1f396e6ba25758a587902cec33e257b823c9d1b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "2e9bffe769492678bbb3a0de11ef4782d1798b68158313e4be33a640e42fd2d0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  97.6,
+  73.9,
+  91.0
+ ]
+}

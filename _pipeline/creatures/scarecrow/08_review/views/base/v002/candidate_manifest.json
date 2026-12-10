@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "scarecrow",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\SM_scarecrow.glb",
+  "sha256": "dbef59cf02bbf907f866620796ac2ea3bbf3a18e207d9eac728ececce1fec096"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "f7b9d8d2239d2fe9546c6f0882e06d7d7b0c4f7e49f941becfab08ee56a0708d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "c7f0b9c8c8876123265458b844869a6a48081e4547435adc4ab3f34720aef051",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "67f5438b02200f9dc732c0cd750fc732a231533bcd152135fddc967a21c3d420",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "474840bdd457f521b4e4ad7968faf321634075200c4ac04ba12d63e8559c7809",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "e82dea03975f388ee6c5cce8369a445146be22ca28119636b3149ec09348232b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "c8cca1c748995ba2a1c2264d8f9aebc41988e9efde1135be817fd60023170f52",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  131.9,
+  109.3,
+  183.0
+ ]
+}

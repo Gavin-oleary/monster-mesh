@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "fire-giant",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\SM_fire-giant.glb",
+  "sha256": "c3e9d61b352e865e67b4f03f8f061a1026d689b9220396518c51d64c4e8be44c"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "40e0a92d65f4f9a0c7c6693b661140e8c5f1b9feaaeafc20e5e0ae2f8096d9fc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "66f01480fb1338358aafcc624e03cd56257d463aa1c24909b2733c7cc42a66f2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "e5470ddfb3c410c0c315b3fc491565f39c2485904d0c5ddb9efdfae68ec6e3bb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "542d4ced328acbd6ee8bc44f708766737e4251be2271e6dcaa541e8107cfa057",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "828d2a84617ba1f1ee8dca0a04862f067fcd7aab1e9d9e6848e52bee06a36969",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "763cb88030669dff4d9063262f85d73141e479ef6bc6d9b3f584d5e9acf82576",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  424.8,
+  433.5,
+  549.0
+ ]
+}

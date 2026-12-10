@@ -1,0 +1,194 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Guardian Naga",
+ "slug": "guardian-naga",
+ "index_id": "guardian-naga-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Guardian Naga",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/212",
+   "statblock_sha256": "93ef5d4023026d1529266c3b3217c527794ff74f7f273e9e27756d368bb08579",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Guardian Naga",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/234",
+   "statblock_sha256": "cd86942dea89d87676ced05467c2d83d40e773dabb3e207d0ea848818344fe59",
+   "size": [
+    "L"
+   ],
+   "type": "celestial",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Guardian_naga",
+   "kind": "fr_wiki",
+   "title": "Guardian naga",
+   "url": "https://forgottenrealms.fandom.com/wiki/Guardian_naga",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Guardian Naga",
+   "present": true,
+   "chars": 0,
+   "images": [
+    "bestiary/MM/Guardian Naga.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Guardian Naga",
+   "present": true,
+   "chars": 1133,
+   "images": [
+    "bestiary/XMM/Guardian Naga.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "guardian-naga.lore.01",
+   "category": "appearance",
+   "text": "Huge serpent with a human-like face; greenish-gold scales with a silvery triangle pattern down the back.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Guardian_naga",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "guardian-naga.lore.02",
+   "category": "appearance",
+   "text": "Frilled hood framing the face; no limbs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Guardian Naga",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "guardian-naga.lore.03",
+   "category": "scale",
+   "text": "Grows up to 20 ft (610 cm) long and up to 500 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Guardian_naga",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "guardian-naga.lore.04",
+   "category": "behaviour",
+   "text": "Guards sacred places; spits venom and bites; casts divine spells.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Guardian_naga",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "guardian-naga.lore.05",
+   "category": "habitat",
+   "text": "Temples and holy sites it was set to protect.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Guardian Naga",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Guardian_naga"
+  ],
+  "scale": [
+   "wiki-Guardian_naga"
+  ],
+  "behaviour": [
+   "wiki-Guardian_naga"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

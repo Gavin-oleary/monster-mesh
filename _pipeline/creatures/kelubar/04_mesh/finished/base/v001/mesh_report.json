@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "kelubar",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "f15cc3022a1a02251d8740650a6ccd5bde6a1677df7b5d920484886b19c1ac78",
+  "tris": 393058,
+  "non_manifold_edges": 133646,
+  "boundary_edges": 133646,
+  "shells": 6477,
+  "largest_shell_faces": 2597
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001",
+  "slug": "kelubar",
+  "measure": "height",
+  "target_cm": 213.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0052983176481555165
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 266447,
+  "bbox_cm": [
+   207.6,
+   118.29,
+   213.02
+  ],
+  "origin_z_min_cm": -0.016,
+  "measure": "height",
+  "measured_cm": 213.02,
+  "target_cm": 213.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\textures\\T_kelubar_BC_raw.png",
+   "px": 4096,
+   "sha256": "a5fbfb7ce72bfbd05fde71fd1da53fbf896ef8e90b0870ea3687b9a6d974049d"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\textures\\T_kelubar_BC.png",
+   "px": 4096,
+   "sha256": "834eeaedc17fd221262ae50f29b4b6dd882d60377d24098dcd32e0d70b1bb7dd"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\textures\\T_kelubar_N.png",
+   "px": 4096,
+   "sha256": "4f2106a1558e2d58e78d3bfb01bcb1e9cf4d3c78614ca42d7c919fb2db43d716"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\textures\\T_kelubar_ORM.png",
+   "px": 4096,
+   "sha256": "5ef4a350e74dcba8056705899662f3a68cfaac8fffb2f26999e1b0af484ada08"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2738928496837616,
+  "lum_down": 0.03278222680091858,
+  "ratio_up_over_down": 8.355,
+  "bc_srgb_p02_p98": [
+   0.0,
+   110.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.27885884046554565,
+    "lum_down": 0.029193133115768433,
+    "ratio_up_over_down": 9.552,
+    "bc_srgb_p02_p98": [
+     0.0,
+     111.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.2846,
+    -1.0545,
+    -0.5723,
+    -0.3721,
+    -0.1552,
+    -0.1706,
+    -0.1876,
+    -1.0188,
+    -0.5134,
+    -0.1957,
+    -0.0913,
+    0.0252,
+    -0.0524,
+    -1.0418,
+    -0.4697,
+    -0.1107,
+    0.0141,
+    0.114,
+    0.0062,
+    -0.9029,
+    -0.5645,
+    -0.1877,
+    0.0991,
+    0.2099,
+    0.0608,
+    -0.5015,
+    -0.5183,
+    -0.1911,
+    0.1639,
+    0.2644,
+    0.1125,
+    -0.3559,
+    -0.4066,
+    -0.1124,
+    0.2437,
+    0.3075,
+    0.0598,
+    -0.1561,
+    -0.344,
+    0.0191,
+    0.3516,
+    0.4165,
+    0.0372,
+    -0.1391,
+    -0.2008,
+    0.0753,
+    0.3259,
+    0.4265,
+    -0.0135,
+    -0.2388,
+    -0.1816,
+    0.0637,
+    0.2604,
+    0.3909,
+    -0.0537,
+    0.0078,
+    -0.2008,
+    0.1207,
+    0.2228,
+    0.3812,
+    -0.1299,
+    -0.1275,
+    0.0536,
+    0.1203,
+    0.1568,
+    0.33,
+    -0.2021,
+    -0.0721,
+    0.116,
+    0.2082,
+    0.1885,
+    0.1952
+   ],
+   "shade_p05_p95": [
+    0.625,
+    1.478
+   ],
+   "after": {
+    "lum_up": 0.2738928496837616,
+    "lum_down": 0.03278222680091858,
+    "ratio_up_over_down": 8.355,
+    "bc_srgb_p02_p98": [
+     0.0,
+     110.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     93.3,
+     86.8,
+     69.7
+    ],
+    "before_mean_srgb": [
+     26.1,
+     23.6,
+     17.7
+    ],
+    "spread_gain": [
+     0.902,
+     0.979,
+     1.146
+    ],
+    "after": {
+     "lum_up": 0.5153945088386536,
+     "lum_down": 0.28242403268814087,
+     "ratio_up_over_down": 1.825,
+     "bc_srgb_p02_p98": [
+      63.9,
+      171.2
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\SM_kelubar.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\SM_kelubar.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.27,
+  "orient_scale": 6.4,
+  "remesh_decimate": 13.21,
+  "uv": 0.46,
+  "bake_emit": 17.41,
+  "bake_normal": 4.35,
+  "bake_objnormal": 5.18,
+  "bake_ao": 5.51,
+  "delight_check": 7.65,
+  "export": 1.22,
+  "renders": 1.06
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

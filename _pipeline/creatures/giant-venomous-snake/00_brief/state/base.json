@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "character": "giant-venomous-snake",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T06:23:02.049355+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-venomous-snake\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 4511,
+            "sha256": "cf54326b24630d3ec3884b5c90bfd9b5005725829f1d3398d4d2a4aae7ee89c7"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-venomous-snake\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 292,
+            "sha256": "b607d1b88026e4828b2d2aa744371296bd4dd90d45da5ad078e64c0e99bfd6db"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-10T06:23:02.056883+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "6d55fdd63163c83f679696df83c2bde219e2641eddc0baba915baf9fbef58526",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T06:23:02.062880+00:00",
+          "fingerprint": "6d55fdd63163c83f679696df83c2bde219e2641eddc0baba915baf9fbef58526",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "6d55fdd63163c83f679696df83c2bde219e2641eddc0baba915baf9fbef58526"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T06:23:02.080402+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-venomous-snake\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 4511,
+            "sha256": "cf54326b24630d3ec3884b5c90bfd9b5005725829f1d3398d4d2a4aae7ee89c7"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-venomous-snake\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1693,
+            "sha256": "cd3d91ccda8d8adc7686f2071e805b8d1bb3bf6a070042bbcb2f166ba42528d8"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-venomous-snake\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 4319,
+            "sha256": "2b836f418e7fd9a1ba4860ad369f16152bc1616d96babf51b20a9f0868a445dd"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "6d55fdd63163c83f679696df83c2bde219e2641eddc0baba915baf9fbef58526"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-10T06:23:02.095419+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "b8855c001baa94515065163992390b5429e02fe03824ff1dc862eb7fbbd9a386",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T06:23:02.113445+00:00",
+          "fingerprint": "b8855c001baa94515065163992390b5429e02fe03824ff1dc862eb7fbbd9a386",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b8855c001baa94515065163992390b5429e02fe03824ff1dc862eb7fbbd9a386"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-10T06:23:02.040841+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-10T06:23:02.049355+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T06:23:02.056883+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T06:23:02.062880+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T06:23:02.080402+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T06:23:02.095419+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T06:23:02.113445+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    }
+  ]
+}

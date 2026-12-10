@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "devourer",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "0aa9419d399fa85b1022d8741c944318c3f1e505afb9f7437a97c48d892213d8",
+  "tris": 378575,
+  "non_manifold_edges": 237841,
+  "boundary_edges": 237840,
+  "shells": 22406,
+  "largest_shell_faces": 1438
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002",
+  "slug": "devourer",
+  "measure": "height",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006067573134893528
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 241225,
+  "bbox_cm": [
+   174.73,
+   139.92,
+   244.01
+  ],
+  "origin_z_min_cm": -0.007,
+  "measure": "height",
+  "measured_cm": 244.01,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\textures\\T_devourer_BC_raw.png",
+   "px": 4096,
+   "sha256": "622b79df084e8d81a6a5787bd582bf699f91c1d5355048f7a3f18ed2ed4cc3c1"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\textures\\T_devourer_BC.png",
+   "px": 4096,
+   "sha256": "eac23ada123fec7e8802d9ce97c790d5724666988e911f01fe3d1dd1e4391eca"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\textures\\T_devourer_N.png",
+   "px": 4096,
+   "sha256": "ae5807e4573561cc6e32b2b426184bd27048253df77bca32a830bdcdc1626ab3"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\textures\\T_devourer_ORM.png",
+   "px": 4096,
+   "sha256": "43e3774ac0e8e39aee987edc746f661e56429fa3c229ecb3ac8533ab072c3c06"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3403269052505493,
+  "lum_down": 0.03650619089603424,
+  "ratio_up_over_down": 9.322,
+  "bc_srgb_p02_p98": [
+   0.0,
+   139.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3623519837856293,
+    "lum_down": 0.031586311757564545,
+    "ratio_up_over_down": 11.472,
+    "bc_srgb_p02_p98": [
+     0.0,
+     135.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6034,
+    -0.9984,
+    -0.3098,
+    -0.0679,
+    0.1717,
+    0.2457,
+    -0.5801,
+    -1.1407,
+    -0.4355,
+    -0.1142,
+    0.1593,
+    0.2575,
+    -0.3441,
+    -0.9496,
+    -0.4062,
+    -0.1162,
+    0.1092,
+    0.2987,
+    -0.0972,
+    -0.5512,
+    -0.4135,
+    -0.0914,
+    0.1426,
+    0.2705,
+    -0.0154,
+    -0.4337,
+    -0.3978,
+    -0.0734,
+    0.1759,
+    0.2874,
+    0.0388,
+    -0.224,
+    -0.2634,
+    0.007,
+    0.2275,
+    0.3367,
+    0.0319,
+    -0.0566,
+    -0.04,
+    0.0942,
+    0.2277,
+    0.4054,
+    -0.0101,
+    -0.0318,
+    0.0567,
+    0.1754,
+    0.2713,
+    0.4905,
+    -0.0582,
+    0.0527,
+    0.1456,
+    0.1912,
+    0.34,
+    0.453,
+    -0.1368,
+    0.1481,
+    0.0632,
+    0.2055,
+    0.3709,
+    0.4455,
+    -0.1575,
+    0.2371,
+    0.1452,
+    0.246,
+    0.3588,
+    0.4095,
+    -0.186,
+    0.2409,
+    0.1832,
+    0.2966,
+    0.3177,
+    0.3281
+   ],
+   "shade_p05_p95": [
+    0.547,
+    1.561
+   ],
+   "after": {
+    "lum_up": 0.3403269052505493,
+    "lum_down": 0.03650619089603424,
+    "ratio_up_over_down": 9.322,
+    "bc_srgb_p02_p98": [
+     0.0,
+     139.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     119.0,
+     89.4,
+     73.3
+    ],
+    "before_mean_srgb": [
+     32.2,
+     25.3,
+     21.8
+    ],
+    "spread_gain": [
+     0.861,
+     1.135,
+     1.174
+    ],
+    "after": {
+     "lum_up": 0.6218622326850891,
+     "lum_down": 0.29799094796180725,
+     "ratio_up_over_down": 2.087,
+     "bc_srgb_p02_p98": [
+      66.2,
+      215.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\SM_devourer.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\SM_devourer.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.07,
+  "orient_scale": 3.54,
+  "remesh_decimate": 5.49,
+  "uv": 0.43,
+  "bake_emit": 17.02,
+  "bake_normal": 4.28,
+  "bake_objnormal": 5.25,
+  "bake_ao": 5.49,
+  "delight_check": 7.36,
+  "export": 0.99,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

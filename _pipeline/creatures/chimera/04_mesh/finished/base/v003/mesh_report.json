@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "chimera",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "60d81acb51538b319422ccceaadd56154f8dc70fce507acd1811337fbfd6eb2f",
+  "tris": 390719,
+  "non_manifold_edges": 336075,
+  "boundary_edges": 336074,
+  "shells": 50548,
+  "largest_shell_faces": 1348
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003",
+  "slug": "chimera",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": -90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0074646501878584135
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 259917,
+  "bbox_cm": [
+   246.77,
+   300.01,
+   249.42
+  ],
+  "origin_z_min_cm": 0.007,
+  "measure": "length",
+  "measured_cm": 300.01,
+  "target_cm": 300.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\textures\\T_chimera_BC_raw.png",
+   "px": 4096,
+   "sha256": "4f56bc444615fdc5c605b791a95e04e348546f1bee3bf2f49eaceb11b0e86885"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\textures\\T_chimera_BC.png",
+   "px": 4096,
+   "sha256": "977f28a5d9756d1db93075b15bab50278d71932b7c7966de0dd914f5a1e39082"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\textures\\T_chimera_N.png",
+   "px": 4096,
+   "sha256": "71172a1e5fa368423420f27dd8c122efdb3a1504f9c1809111a4df4493b8cf42"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\textures\\T_chimera_ORM.png",
+   "px": 4096,
+   "sha256": "0876dff516723e49ba7c38cf866630bf3217a7e4562cf2d136bdd3c1eb5a404d"
+  }
+ },
+ "delight": {
+  "lum_up": 0.36734017729759216,
+  "lum_down": 0.055577799677848816,
+  "ratio_up_over_down": 6.609,
+  "bc_srgb_p02_p98": [
+   0.0,
+   169.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3881991505622864,
+    "lum_down": 0.05224354565143585,
+    "ratio_up_over_down": 7.431,
+    "bc_srgb_p02_p98": [
+     0.0,
+     170.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.3019,
+    -1.5709,
+    -0.4069,
+    0.024,
+    -0.0069,
+    0.0291,
+    -0.0892,
+    -1.1343,
+    -0.3984,
+    -0.0284,
+    -0.0854,
+    0.0009,
+    0.0571,
+    -1.1025,
+    -0.2486,
+    -0.0241,
+    -0.1033,
+    -0.0621,
+    0.1821,
+    -0.7333,
+    -0.2785,
+    0.0603,
+    -0.0675,
+    -0.0073,
+    0.1915,
+    -0.4287,
+    -0.4489,
+    -0.1051,
+    -0.1205,
+    0.031,
+    0.2121,
+    -0.0454,
+    -0.4484,
+    -0.1657,
+    -0.1184,
+    -0.0535,
+    0.2488,
+    0.1206,
+    -0.191,
+    -0.231,
+    -0.1214,
+    -0.1217,
+    0.2504,
+    0.1832,
+    0.0838,
+    -0.1753,
+    -0.1096,
+    -0.0766,
+    0.241,
+    0.1996,
+    0.0635,
+    -0.1464,
+    -0.1773,
+    0.0839,
+    0.2187,
+    0.3647,
+    0.0864,
+    -0.0368,
+    -0.0956,
+    0.0934,
+    0.3198,
+    0.5416,
+    0.1047,
+    0.1381,
+    -0.0105,
+    -0.1403,
+    0.3806,
+    0.4948,
+    0.0183,
+    0.0849,
+    -0.0079,
+    -0.1345
+   ],
+   "shade_p05_p95": [
+    0.739,
+    1.377
+   ],
+   "after": {
+    "lum_up": 0.36734017729759216,
+    "lum_down": 0.055577799677848816,
+    "ratio_up_over_down": 6.609,
+    "bc_srgb_p02_p98": [
+     0.0,
+     169.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     155.3,
+     97.2,
+     64.0
+    ],
+    "before_mean_srgb": [
+     50.3,
+     32.1,
+     17.3
+    ],
+    "spread_gain": [
+     0.7,
+     0.709,
+     1.049
+    ],
+    "after": {
+     "lum_up": 0.5831966996192932,
+     "lum_down": 0.3610635995864868,
+     "ratio_up_over_down": 1.615,
+     "bc_srgb_p02_p98": [
+      82.1,
+      198.6
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\SM_chimera.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\SM_chimera.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 5.58,
+  "remesh_decimate": 10.82,
+  "uv": 0.46,
+  "bake_emit": 16.89,
+  "bake_normal": 4.35,
+  "bake_objnormal": 5.12,
+  "bake_ao": 5.58,
+  "delight_check": 7.51,
+  "export": 1.05,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

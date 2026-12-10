@@ -1,0 +1,1264 @@
+{
+  "schema_version": 2,
+  "character": "behir",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T23:43:02.688873+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 6147,
+            "sha256": "59c7d15302e468ab616bc9f18c0a324273605bd0493a2cd35ad4b6fa4b0bc96a"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 577,
+            "sha256": "471870c0faea4312c29235115788ffaaa2faafe022743e337d136772757c93d5"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-07T23:43:02.695866+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "bf74cf1840771bb86ad7b2fff98c127884cfe5522e8f8c4e045e5d6cb2efa5ba",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:43:02.702515+00:00",
+          "fingerprint": "bf74cf1840771bb86ad7b2fff98c127884cfe5522e8f8c4e045e5d6cb2efa5ba",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "bf74cf1840771bb86ad7b2fff98c127884cfe5522e8f8c4e045e5d6cb2efa5ba"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T23:43:02.719085+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 6147,
+            "sha256": "59c7d15302e468ab616bc9f18c0a324273605bd0493a2cd35ad4b6fa4b0bc96a"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2168,
+            "sha256": "240d6d7304011f36e21bd4098404e34bd43738c254850211408c3062c255a742"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 8500,
+            "sha256": "25324753c6fa4e91de3e02c41cc9ba588a6a4d124ea2b54367029bd4dbaba9f3"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "bf74cf1840771bb86ad7b2fff98c127884cfe5522e8f8c4e045e5d6cb2efa5ba"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-07T23:43:02.735121+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "830e196cea99568428c7dee2c551eaf7f255736d4ccccdc85637172dfc16ffc3",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:43:02.754683+00:00",
+          "fingerprint": "830e196cea99568428c7dee2c551eaf7f255736d4ccccdc85637172dfc16ffc3",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "830e196cea99568428c7dee2c551eaf7f255736d4ccccdc85637172dfc16ffc3"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:57.440210+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 525,
+            "sha256": "4631c0f8f7520b2530060799b82ffca6f1ba8f62966ed372decbfbdbc40d2839"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "830e196cea99568428c7dee2c551eaf7f255736d4ccccdc85637172dfc16ffc3"
+          }
+        },
+        "notes": "Wave-1 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-08T04:23:57.462174+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "34137f8a8e9c16be416486670192ff75a68cc68d75905f75ef6d09e5ad45d39a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+          "at": "2026-12-08T04:23:57.523365+00:00",
+          "fingerprint": "34137f8a8e9c16be416486670192ff75a68cc68d75905f75ef6d09e5ad45d39a",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "34137f8a8e9c16be416486670192ff75a68cc68d75905f75ef6d09e5ad45d39a"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:57.605798+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\candidate_manifest.json",
+            "bytes": 3201,
+            "sha256": "c9b5d0a1ec06c8c7b22d6ec8b279afb925da42e9c08e22bb8bad276bcba63390"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\SM_behir.glb",
+            "bytes": 56161024,
+            "sha256": "0617d63927cbc6b97b736913e0e84ab1ab089c5b4edf9f331d3586ffeb31669f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 527715,
+            "sha256": "743656723469561f755f5c8ea3d77e838d03c9b8386c6d06881da29ad498f3c5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 620456,
+            "sha256": "57b2853368f84f58e9f64594d47d98e121472bc530f486ba9d2b7e709f3adc96"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 509683,
+            "sha256": "2a24a4e5ebb88c5410af3a9dbd5ba9aa5697529f881c5778663630bb53f6ac3c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 583777,
+            "sha256": "1b6bb39c4282a1ebf64899e87488fef07067f71b37b38df7de84657e1215b1c3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1132808,
+            "sha256": "f7054f15a3801c9e136ca6d4fd9616ab4a00c0d7e20c4aec717b46cdf65b47a8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 1124481,
+            "sha256": "42d367e794a82e92dd7d756ff1b78e3e39e74afd2b11d8f2e0cffc6e21186529"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 745267,
+            "sha256": "5c1180e368e53a05f41a8ea6cfc235150ed745e027187d62c6467785c39f7b0a"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "34137f8a8e9c16be416486670192ff75a68cc68d75905f75ef6d09e5ad45d39a"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-08T04:23:57.686717+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "4dc0dcae2de0aeb5b07c7d046311ea5737a05fb688234a37fd7d46939d8da53d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T04:23:57.787201+00:00",
+          "fingerprint": "4dc0dcae2de0aeb5b07c7d046311ea5737a05fb688234a37fd7d46939d8da53d",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "4dc0dcae2de0aeb5b07c7d046311ea5737a05fb688234a37fd7d46939d8da53d"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:57.932032+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3518,
+            "sha256": "2202387eb292a48ca22ecd529ef7653278da6666d7b5c64c37a06fea7115efb8"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 6376,
+            "sha256": "b084fd5547b5ce9f4b623d15076f2adcab406b0a1306095aac9715bfddc80c4a"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\SM_behir.glb",
+            "bytes": 56161024,
+            "sha256": "0617d63927cbc6b97b736913e0e84ab1ab089c5b4edf9f331d3586ffeb31669f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 527715,
+            "sha256": "743656723469561f755f5c8ea3d77e838d03c9b8386c6d06881da29ad498f3c5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 620456,
+            "sha256": "57b2853368f84f58e9f64594d47d98e121472bc530f486ba9d2b7e709f3adc96"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 509683,
+            "sha256": "2a24a4e5ebb88c5410af3a9dbd5ba9aa5697529f881c5778663630bb53f6ac3c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 583777,
+            "sha256": "1b6bb39c4282a1ebf64899e87488fef07067f71b37b38df7de84657e1215b1c3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1132808,
+            "sha256": "f7054f15a3801c9e136ca6d4fd9616ab4a00c0d7e20c4aec717b46cdf65b47a8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 1124481,
+            "sha256": "42d367e794a82e92dd7d756ff1b78e3e39e74afd2b11d8f2e0cffc6e21186529"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 745267,
+            "sha256": "5c1180e368e53a05f41a8ea6cfc235150ed745e027187d62c6467785c39f7b0a"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "4dc0dcae2de0aeb5b07c7d046311ea5737a05fb688234a37fd7d46939d8da53d"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-08T04:23:58.098519+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "13607ffb68adc2800b63a9d22c96a5ea62762f801afbad951cc837f319c217ad",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+          "at": "2026-12-08T04:23:58.322960+00:00",
+          "fingerprint": "13607ffb68adc2800b63a9d22c96a5ea62762f801afbad951cc837f319c217ad",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "13607ffb68adc2800b63a9d22c96a5ea62762f801afbad951cc837f319c217ad"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:58.467617+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 107,
+            "sha256": "802170bc3e9a8306d7b7d50315f96efa0726a1834c05ffa7a64b6f7b9e89b47b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "13607ffb68adc2800b63a9d22c96a5ea62762f801afbad951cc837f319c217ad"
+          }
+        },
+        "notes": "MM 5e art, single figure on white; route G",
+        "validation": {
+          "at": "2026-12-08T04:23:58.614590+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "fcae4a60db13621551b0df230e5d8eb9cf7859fcf4a51563c78b1046885a677c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T04:23:58.898078+00:00",
+          "fingerprint": "fcae4a60db13621551b0df230e5d8eb9cf7859fcf4a51563c78b1046885a677c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "fcae4a60db13621551b0df230e5d8eb9cf7859fcf4a51563c78b1046885a677c"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:59.167192+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 473,
+            "sha256": "b41a13e0e3147e844ff5adad7578d67b706c2c0301d7a96c4d3c2beac0ab5376"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 51483340,
+            "sha256": "5f23cde141c0ac2e06265c5709c189c159b209305f6c62542889854db012ec00"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 51483340,
+            "sha256": "5f23cde141c0ac2e06265c5709c189c159b209305f6c62542889854db012ec00"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "fcae4a60db13621551b0df230e5d8eb9cf7859fcf4a51563c78b1046885a677c"
+          }
+        },
+        "notes": "Spark TRELLIS.2 + Hi3D refine + retexture; mesh_finish 0.3.0 colour-matched to the source art",
+        "validation": {
+          "at": "2026-12-08T04:23:59.378094+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "aa3f53b82afebe2542aabcd7354df50f5e5a2795c3e72c73f0d892229ff4e994",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T04:23:59.729335+00:00",
+          "fingerprint": "aa3f53b82afebe2542aabcd7354df50f5e5a2795c3e72c73f0d892229ff4e994",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "aa3f53b82afebe2542aabcd7354df50f5e5a2795c3e72c73f0d892229ff4e994"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:24:00.099561+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\SM_behir.glb",
+            "bytes": 56161024,
+            "sha256": "0617d63927cbc6b97b736913e0e84ab1ab089c5b4edf9f331d3586ffeb31669f"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\SM_behir.blend",
+            "bytes": 56195511,
+            "sha256": "35364638f559d36752d572f638344302bbe96ae8fec0137102648a56c3321e90"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 5869,
+            "sha256": "f8aedf78ed202bb0a7dd3a53561faddcd159d8972e24dd6c6180e0485b2b9f9f"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\textures\\T_behir_BC.png",
+            "bytes": 12017312,
+            "sha256": "6ee7cf0ea7bbd2c4e27f48fca543a19529500424656195dbe0d8161e6d337ed0"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 51483340,
+            "sha256": "5f23cde141c0ac2e06265c5709c189c159b209305f6c62542889854db012ec00"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\textures\\T_behir_BC_raw.png",
+            "bytes": 10132923,
+            "sha256": "dad151d1b642a85e4eecbe35e5651791942f7601edf501271769212d9946f0f8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\textures\\T_behir_BC.png",
+            "bytes": 12017312,
+            "sha256": "6ee7cf0ea7bbd2c4e27f48fca543a19529500424656195dbe0d8161e6d337ed0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\textures\\T_behir_N.png",
+            "bytes": 13087190,
+            "sha256": "f84852031ea62d041718bcc6ec13b658bac36531cb9427370eee66fe1051c9ad"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v002\\textures\\T_behir_ORM.png",
+            "bytes": 14998122,
+            "sha256": "485511592981052f661cde0132a225f53ed3744a9efd4346bd0fcc19df58cedf"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "aa3f53b82afebe2542aabcd7354df50f5e5a2795c3e72c73f0d892229ff4e994"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-08T04:24:00.462681+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=5.365 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 84.1] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "22f7e3cea60600c703aabdb4763d026861044d206793b647a8dc45b0ebe67122",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+          "at": "2026-12-08T04:24:01.647480+00:00",
+          "fingerprint": "22f7e3cea60600c703aabdb4763d026861044d206793b647a8dc45b0ebe67122",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "22f7e3cea60600c703aabdb4763d026861044d206793b647a8dc45b0ebe67122"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T05:02:39.991590+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\SKM_Behir.blend",
+            "bytes": 64811574,
+            "sha256": "db0ec04d12ea65d351ec5a130471180f4dec7d18ab7b058e85879feb2b995a61"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 711,
+            "sha256": "926038af821583fb89e44f991a8a52295cab77133e240baaaa502ac77ed0f1ce"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "9abc163717efccd3804e1995a1cd500f6ca6b07618d3fbe80a3ea6a4a53bc571"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 314623,
+            "sha256": "67b968ebfeb35b5a8b2ba4a719f6234d65986e220ca10c581cc859ed0987abe7"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "22f7e3cea60600c703aabdb4763d026861044d206793b647a8dc45b0ebe67122"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-08T05:02:40.423644+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "dad069a8f5f846db23019df910f307ba1343ad22d6f3d77b6f91440b04dae09b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T05:02:41.200845+00:00",
+          "fingerprint": "dad069a8f5f846db23019df910f307ba1343ad22d6f3d77b6f91440b04dae09b",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "dad069a8f5f846db23019df910f307ba1343ad22d6f3d77b6f91440b04dae09b"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T05:02:41.743404+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 8677,
+            "sha256": "0d1773ce98ace1b56b87ef3392d697548a1526e14fc64a99ab1641bf2e35d8b2"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\SKM_Behir.blend",
+            "bytes": 64811574,
+            "sha256": "db0ec04d12ea65d351ec5a130471180f4dec7d18ab7b058e85879feb2b995a61"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\review\\Behir_motion_proof.mp4",
+            "bytes": 721712,
+            "sha256": "9706b63921f349c523b02b86ae1037763f56f3daa7c9fef79cbf31e3029ff69f"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\SKM_Behir.glb",
+            "bytes": 62721236,
+            "sha256": "4b996574844e04b36737d856448e0a12330e8cd6ae904740685967598a9dbffa"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\studio_unirig_a1\\behir_rig_unirig_s064.glb",
+            "bytes": 62475948,
+            "sha256": "9a1cb3138065369fcaca13b07c5fc199f7e197058822fadea26c37c125c9d721"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "dad069a8f5f846db23019df910f307ba1343ad22d6f3d77b6f91440b04dae09b"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-08T05:02:42.289596+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "1305bead57cbb87eec847f24ab5f8a511059efb11a417a02d218d72bee4669e7",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+          "at": "2026-12-08T15:06:01.602252+00:00",
+          "fingerprint": "1305bead57cbb87eec847f24ab5f8a511059efb11a417a02d218d72bee4669e7",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "1305bead57cbb87eec847f24ab5f8a511059efb11a417a02d218d72bee4669e7"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T15:06:02.309605+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\packages\\base\\v001\\SKM_Behir.fbx",
+            "bytes": 42397228,
+            "sha256": "34a8c1bce4c185643867026153e221ef0125cc911b75d7b14503dea9dba299f5"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 4528,
+            "sha256": "d94b3a3a6cbbb49e420849fd7b4882110ddc7c9863a1e44b4d38a6a18652d911"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 554,
+            "sha256": "ad134065d3c77a8835741e362397883c4bc05d1772aeee3bc1ea3a35b6c0abf3"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\packages\\base\\v001\\SKM_Behir.fbx",
+            "bytes": 42397228,
+            "sha256": "34a8c1bce4c185643867026153e221ef0125cc911b75d7b14503dea9dba299f5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\packages\\base\\v001\\textures\\T_behir_BC.png",
+            "bytes": 12017312,
+            "sha256": "6ee7cf0ea7bbd2c4e27f48fca543a19529500424656195dbe0d8161e6d337ed0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\packages\\base\\v001\\textures\\T_behir_N.png",
+            "bytes": 13087190,
+            "sha256": "f84852031ea62d041718bcc6ec13b658bac36531cb9427370eee66fe1051c9ad"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\packages\\base\\v001\\textures\\T_behir_ORM.png",
+            "bytes": 14998122,
+            "sha256": "485511592981052f661cde0132a225f53ed3744a9efd4346bd0fcc19df58cedf"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 8677,
+            "sha256": "0d1773ce98ace1b56b87ef3392d697548a1526e14fc64a99ab1641bf2e35d8b2"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\SKM_Behir.blend",
+            "bytes": 64811574,
+            "sha256": "db0ec04d12ea65d351ec5a130471180f4dec7d18ab7b058e85879feb2b995a61"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\07_rig\\base\\motion_proof_v001\\SKM_Behir.glb",
+            "bytes": 62721236,
+            "sha256": "4b996574844e04b36737d856448e0a12330e8cd6ae904740685967598a9dbffa"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "1305bead57cbb87eec847f24ab5f8a511059efb11a417a02d218d72bee4669e7"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-08T15:06:03.021815+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "9ed642a2278ac6ffd66c6b60b841dbda3b919ad67a581f18f1205a81e27db056",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T15:06:04.265964+00:00",
+          "fingerprint": "9ed642a2278ac6ffd66c6b60b841dbda3b919ad67a581f18f1205a81e27db056",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "9ed642a2278ac6ffd66c6b60b841dbda3b919ad67a581f18f1205a81e27db056"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T15:06:04.990755+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\unreal\\base\\v001\\behir_import_report.json",
+            "bytes": 2422,
+            "sha256": "544f3ddd6cd7992cad3b089f79f37cb7cca3283106a4b52914b046df1328f192"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\unreal\\base\\v001\\behir_engine_check.json",
+            "bytes": 1605,
+            "sha256": "01eff860fb6e22b32ee027bd506ee363454ce6a054e9c63b56d6f8ede8f1b807"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\unreal\\base\\v001\\behir.png",
+            "bytes": 2202709,
+            "sha256": "0cc7a4d4740168d146dea5ee3d2e08de80212c81c8715b03a735058abe0773ee"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "9ed642a2278ac6ffd66c6b60b841dbda3b919ad67a581f18f1205a81e27db056"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/Behir); lineup lineup_v001",
+        "validation": {
+          "at": "2026-12-08T15:06:05.709355+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "126f314052628b69a31fb884327d4eb02d4d1c197dbb97c33ee19c7c576401ec",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+          "at": "2026-12-08T15:06:07.170961+00:00",
+          "fingerprint": "126f314052628b69a31fb884327d4eb02d4d1c197dbb97c33ee19c7c576401ec",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "126f314052628b69a31fb884327d4eb02d4d1c197dbb97c33ee19c7c576401ec"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-08T15:06:38.448838+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 7036,
+            "sha256": "dbd7d5aa2c63a79b76026e8fec8516204d2fe3719bbc1369dae9a586317a1d49"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "126f314052628b69a31fb884327d4eb02d4d1c197dbb97c33ee19c7c576401ec"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-08T15:06:39.181669+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e43a9a44c44a750a7ca7fe62c610a552341a9a6e93938fe96b7e28e500125b9d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "e43a9a44c44a750a7ca7fe62c610a552341a9a6e93938fe96b7e28e500125b9d"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-07T23:43:02.680857+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-07T23:43:02.688899+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T23:43:02.695874+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:43:02.702524+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:43:02.719124+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T23:43:02.735130+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:43:02.754694+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T04:23:57.440245+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:57.462183+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:57.471067+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:57.480010+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:57.488979+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:57.523376+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T04:23:57.605844+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:57.686727+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:57.787214+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T04:23:57.932075+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:58.098533+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:58.322972+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T04:23:58.467650+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:58.614600+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:58.898090+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T04:23:59.167243+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:59.378104+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:59.729348+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T04:24:00.099616+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:24:00.462690+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=5.365 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 84.1] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-08T04:24:00.612130+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:24:00.761932+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:24:00.910921+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:24:01.076405+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:24:01.647491+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T05:02:39.991629+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T05:02:40.423653+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-08T05:02:41.200856+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T05:02:41.743456+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T05:02:42.289606+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T15:06:00.385965+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:06:00.523039+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:06:00.642916+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:06:01.602262+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T15:06:02.309658+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T15:06:03.021825+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T15:06:04.265974+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T15:06:04.990791+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T15:06:05.709364+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-08T15:06:05.720593+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:06:05.731313+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:06:05.741111+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:06:07.170973+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T15:06:38.448870+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T15:06:39.181678+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "34137f8a8e9c16be416486670192ff75a68cc68d75905f75ef6d09e5ad45d39a",
+      "version": 1,
+      "at": "2026-12-08T04:23:57.471060+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "34137f8a8e9c16be416486670192ff75a68cc68d75905f75ef6d09e5ad45d39a",
+      "version": 1,
+      "at": "2026-12-08T04:23:57.480005+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "34137f8a8e9c16be416486670192ff75a68cc68d75905f75ef6d09e5ad45d39a",
+      "version": 1,
+      "at": "2026-12-08T04:23:57.488972+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "22f7e3cea60600c703aabdb4763d026861044d206793b647a8dc45b0ebe67122",
+      "version": 1,
+      "at": "2026-12-08T04:24:00.612117+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "22f7e3cea60600c703aabdb4763d026861044d206793b647a8dc45b0ebe67122",
+      "version": 1,
+      "at": "2026-12-08T04:24:00.761918+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "22f7e3cea60600c703aabdb4763d026861044d206793b647a8dc45b0ebe67122",
+      "version": 1,
+      "at": "2026-12-08T04:24:00.910909+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "22f7e3cea60600c703aabdb4763d026861044d206793b647a8dc45b0ebe67122",
+      "version": 1,
+      "at": "2026-12-08T04:24:01.076392+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "1305bead57cbb87eec847f24ab5f8a511059efb11a417a02d218d72bee4669e7",
+      "version": 1,
+      "at": "2026-12-08T15:06:00.385944+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "1305bead57cbb87eec847f24ab5f8a511059efb11a417a02d218d72bee4669e7",
+      "version": 1,
+      "at": "2026-12-08T15:06:00.523024+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "1305bead57cbb87eec847f24ab5f8a511059efb11a417a02d218d72bee4669e7",
+      "version": 1,
+      "at": "2026-12-08T15:06:00.642900+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "126f314052628b69a31fb884327d4eb02d4d1c197dbb97c33ee19c7c576401ec",
+      "version": 1,
+      "at": "2026-12-08T15:06:05.720586+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "126f314052628b69a31fb884327d4eb02d4d1c197dbb97c33ee19c7c576401ec",
+      "version": 1,
+      "at": "2026-12-08T15:06:05.731306+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "126f314052628b69a31fb884327d4eb02d4d1c197dbb97c33ee19c7c576401ec",
+      "version": 1,
+      "at": "2026-12-08T15:06:05.741103+00:00"
+    }
+  ]
+}

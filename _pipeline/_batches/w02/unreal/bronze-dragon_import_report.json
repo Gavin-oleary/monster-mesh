@@ -1,0 +1,144 @@
+{
+ "slug": "bronze-dragon",
+ "asset": "AdultBronzeDragon",
+ "dest": "/Game/ASOT/Creatures/AdultBronzeDragon",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/AdultBronzeDragon/SKM_AdultBronzeDragon",
+  "SK": "/Game/ASOT/Creatures/AdultBronzeDragon/SK_AdultBronzeDragon",
+  "PHYS": "/Game/ASOT/Creatures/AdultBronzeDragon/PHYS_AdultBronzeDragon",
+  "ABP": "/Game/ASOT/Creatures/AdultBronzeDragon/ABP_AdultBronzeDragon",
+  "BP": "/Game/ASOT/Creatures/AdultBronzeDragon/BP_AdultBronzeDragon",
+  "MI": "/Game/ASOT/Creatures/AdultBronzeDragon/Materials/MI_AdultBronzeDragon",
+  "T_BC": "/Game/ASOT/Creatures/AdultBronzeDragon/Textures/T_AdultBronzeDragon_BC",
+  "T_N": "/Game/ASOT/Creatures/AdultBronzeDragon/Textures/T_AdultBronzeDragon_N",
+  "T_ORM": "/Game/ASOT/Creatures/AdultBronzeDragon/Textures/T_AdultBronzeDragon_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/AdultBronzeDragon/Materials/MI_AdultBronzeDragon.MI_AdultBronzeDragon"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_move_walk",
+   "length_s": 2.5,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_fly",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_move_fly",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_swim",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_move_swim",
+   "length_s": 1.2,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_claw",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_claw",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_tail",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_tail",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_frightful_presence",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_frightful_presence",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_breath_weapons",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_breath_weapons",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_wing_attack",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_wing_attack",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_rend",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_rend",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_lightning_breath",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_lightning_breath",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.533
+  },
+  {
+   "id": "attack_repulsion_breath",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_repulsion_breath",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_thunderclap",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_attack_thunderclap",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "cast",
+   "asset": "/Game/ASOT/Creatures/AdultBronzeDragon/Animations/AS_AdultBronzeDragon_cast",
+   "length_s": 1.5,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

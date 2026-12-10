@@ -1,0 +1,241 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "atropal",
+ "index_id": "atropal-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Atropal",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "ToA",
+    "file": "bestiary_toa.json",
+    "file_sha256": "7aab8dd734179e4e4fbfb42ec568582be3631d6c86d858ffbf847a35292cf8bd",
+    "pointer": "/monster/9",
+    "statblock_sha256": "1495308a08e022894d25ade034714799befa3323f7dd200dbb0f1156a344cb4f",
+    "role": "primary"
+   }
+  ],
+  "creature_type": "undead",
+  "size_category": "H",
+  "cr": "13"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 366,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "atropal.lore.03",
+     "source_id": "wiki-Atropal",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "flyer",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 15,
+  "capsule_cm": {
+   "radius": 102.0,
+   "half_height": 340.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "atropal.lore.01",
+    "text": "Bloated, grotesque, unfinished undead godling with wet, wrinkled dead skin and an enlarged hairless head.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "atropal.lore.01",
+     "source_id": "wiki-Atropal",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "atropal.lore.02",
+    "text": "Skinny arms with tiny clawed hands and useless atrophied legs; it always flies, often trailing an umbilical cord.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "atropal.lore.02",
+     "source_id": "wiki-Atropal",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "skin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Atropal",
+   "default": true,
+   "statblocks": [
+    "ToA"
+   ],
+   "asset_key": "creature.atropal.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 0,
+   "fly": 50,
+   "hover": 50
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_hover",
+    "category": "move",
+    "mode": "hover",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_touch",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Touch",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_ray_of_cold",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Ray of Cold",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_life_drain",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Life Drain",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_summon_wraith",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Summon Wraith",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_wail",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Wail (Costs 3 Actions)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "atropal.lore.04",
+    "text": "Spiteful stillborn godling of death, filled with hatred for the living.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "atropal.lore.04",
+     "source_id": "wiki-Atropal",
+     "locator": "Atropal Scions"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "atropal.lore.json",
+  "source_sha256": "d075625f5b0d465e990403f4de82f424025ef1daa2bdf5d5bc68a60f4419bc58",
+  "fact_ids": [
+   "atropal.lore.01",
+   "atropal.lore.02",
+   "atropal.lore.03",
+   "atropal.lore.04",
+   "atropal.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "hover",
+  "route": "G",
+  "budget_class": "H",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "aboleth",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\04_mesh\\finished\\base\\v004\\SM_aboleth.glb",
+  "sha256": "0f4635c5d8efdc1e88c4a6b0d457c150b63e61dcef162ee3f0fd3a6eed70f62e"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\08_review\\views\\base\\v004\\front.png",
+   "sha256": "5b6bd03911eb1ae1cd8a55d8decd85bd9e4d84f5dd54db07a13d975af3730118",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\08_review\\views\\base\\v004\\side_left.png",
+   "sha256": "85eb5b038436942ce8e4cede45ffd6141691b08706b346cdaa4ee092fd86c295",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\08_review\\views\\base\\v004\\back.png",
+   "sha256": "e60e991ef87823b0900cb29acaa17c521a131b41263ab972d95691199203bbb5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\08_review\\views\\base\\v004\\three_quarter_front.png",
+   "sha256": "c6ef266b58ac7a744a237427e8fb8706f68ec2e76b0110a0df96afddf01c5f4a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\08_review\\views\\base\\v004\\head_front.png",
+   "sha256": "5c34e8fec927efbb3821180e770bf69e7c4ca9892588d06d0561071a6198c124",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\08_review\\views\\base\\v004\\head_side.png",
+   "sha256": "0ad87461315d87865a6e84da8d442037c1b9de8fde781b019e34d313964bc9e1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\08_review\\views\\base\\v004\\top.png",
+   "sha256": "d1c54e97f2841a873f48554eecfab5a56bb1e69b2324d4ccfd22502e593b34d6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\aboleth\\08_review\\views\\base\\v004\\scale_check.png",
+ "bbox_cm": [
+  222.1,
+  610.0,
+  322.0
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Manes",
+ "slug": "mane",
+ "index_id": "mane-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Manes",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/263",
+   "statblock_sha256": "846994d46405614de17a0b26f8ab485b5bdb40098fbe62a1ac72c6d053b67b11",
+   "size": [
+    "S"
+   ],
+   "type": "fiend",
+   "cr": "1/8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Manes",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/288",
+   "statblock_sha256": "5450ae54ecdfee9210e3d939f98f83b6c9bf84cb377586498f2fac8287388a23",
+   "size": [
+    "S"
+   ],
+   "type": "fiend",
+   "cr": "1/8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-10",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Manes",
+   "kind": "fr_wiki",
+   "title": "Mane",
+   "url": "https://forgottenrealms.fandom.com/wiki/Manes",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Manes",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Manes",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "mane.lore.01",
+   "category": "appearance",
+   "text": "Pale, bloated, almost hairless demon crawling with maggots.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Manes",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex I: Hordes of the Abyss",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "mane.lore.02",
+   "category": "appearance",
+   "text": "Weeping eyes, jagged teeth and cruel claws.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Manes",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex I: Hordes of the Abyss",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "mane.lore.03",
+   "category": "scale",
+   "text": "Small fiend; modelled about 3 ft (91 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Manes",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "mane.lore.04",
+   "category": "behaviour",
+   "text": "Mindless, hateful fodder that attacks any non-demon and forgets any order or weapon.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Manes",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex I: Hordes of the Abyss",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "mane.lore.05",
+   "category": "habitat",
+   "text": "The Abyss, in vast hordes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Manes",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Manes"
+  ],
+  "scale": [
+   "wiki-Manes"
+  ],
+  "behaviour": [
+   "wiki-Manes"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "psurlon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "ab91d8fbd935edd743801c339f5b62433e062a184639b0be04b2d7c089307973",
+  "tris": 369716,
+  "non_manifold_edges": 145122,
+  "boundary_edges": 145122,
+  "shells": 9573,
+  "largest_shell_faces": 7583
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002",
+  "slug": "psurlon",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004553941899693681
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 262630,
+  "bbox_cm": [
+   137.25,
+   168.13,
+   183.0
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "height",
+  "measured_cm": 183.0,
+  "target_cm": 183.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\textures\\T_psurlon_BC_raw.png",
+   "px": 4096,
+   "sha256": "c85502b8362db2c9a53ad3cad753f5408d89766a53e58cc8ff7de7626303996b"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\textures\\T_psurlon_BC.png",
+   "px": 4096,
+   "sha256": "982e8677f6908e79c3680a8882d274f545de9b898b01020eb30b586e7c13e7ad"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\textures\\T_psurlon_N.png",
+   "px": 4096,
+   "sha256": "b66e9c8159944edb70bc0a8c3760f7690c3fc5970cfa1c3002dcd4f3065f88f7"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\textures\\T_psurlon_ORM.png",
+   "px": 4096,
+   "sha256": "5f4a1f6c4d2d6bfe36d9f36f25a3defd2371751625aed97ba4db3a5b3c8309fe"
+  }
+ },
+ "delight": {
+  "lum_up": 0.33110833168029785,
+  "lum_down": 0.0478694848716259,
+  "ratio_up_over_down": 6.917,
+  "bc_srgb_p02_p98": [
+   0.0,
+   160.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.347320020198822,
+    "lum_down": 0.043191276490688324,
+    "ratio_up_over_down": 8.041,
+    "bc_srgb_p02_p98": [
+     0.0,
+     173.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.2133,
+    -2.2775,
+    -1.7001,
+    -1.5716,
+    -1.2953,
+    -0.5548,
+    0.2124,
+    -2.1296,
+    -1.6354,
+    -1.5156,
+    -0.9574,
+    -0.0926,
+    0.3346,
+    -2.0152,
+    -1.6597,
+    -1.3223,
+    -0.6156,
+    -0.0288,
+    0.3088,
+    -1.4721,
+    -1.2687,
+    -0.8519,
+    -0.3373,
+    0.0907,
+    0.1108,
+    -1.3739,
+    -1.0231,
+    -0.5533,
+    -0.1159,
+    0.3557,
+    0.0865,
+    -1.2005,
+    -0.8687,
+    -0.7515,
+    -0.3882,
+    0.5928,
+    0.0586,
+    -0.9281,
+    -0.6824,
+    -0.4947,
+    -0.3647,
+    0.6431,
+    -0.0711,
+    -0.9194,
+    -0.9174,
+    -0.5813,
+    -0.1842,
+    0.6874,
+    -0.5093,
+    -0.8335,
+    -0.6692,
+    -0.2115,
+    0.1673,
+    0.7933,
+    -0.8384,
+    -0.9714,
+    -0.4316,
+    0.3469,
+    0.3879,
+    0.8944,
+    -0.9575,
+    -0.3731,
+    0.1593,
+    0.5748,
+    0.5499,
+    0.9111,
+    -1.2057,
+    -0.612,
+    -0.0124,
+    0.6704,
+    0.9122,
+    1.019
+   ],
+   "shade_p05_p95": [
+    0.281,
+    2.446
+   ],
+   "after": {
+    "lum_up": 0.33110833168029785,
+    "lum_down": 0.0478694848716259,
+    "ratio_up_over_down": 6.917,
+    "bc_srgb_p02_p98": [
+     0.0,
+     160.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     78.9,
+     72.8,
+     86.8
+    ],
+    "before_mean_srgb": [
+     40.8,
+     38.6,
+     46.6
+    ],
+    "spread_gain": [
+     1.197,
+     1.177,
+     0.883
+    ],
+    "after": {
+     "lum_up": 0.49437829852104187,
+     "lum_down": 0.1760333776473999,
+     "ratio_up_over_down": 2.808,
+     "bc_srgb_p02_p98": [
+      31.1,
+      215.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\SM_psurlon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\SM_psurlon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\psurlon\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.02,
+  "orient_scale": 5.87,
+  "remesh_decimate": 12.09,
+  "uv": 0.43,
+  "bake_emit": 16.28,
+  "bake_normal": 4.43,
+  "bake_objnormal": 5.06,
+  "bake_ao": 5.69,
+  "delight_check": 7.66,
+  "export": 1.07,
+  "renders": 0.71
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

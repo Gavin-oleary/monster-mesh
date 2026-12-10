@@ -1,0 +1,225 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Basilisk",
+ "slug": "basilisk",
+ "index_id": "basilisk-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Basilisk",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/47",
+   "statblock_sha256": "ad3ba3a19ce5b15ceebc8a85af21bbee47b2f45db94c59426084978a9937c97f",
+   "size": [
+    "M"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Basilisk",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/56",
+   "statblock_sha256": "a2562a51b9ea3c469b814de3f82c607897d81adf83ad4573593064ef89c7ecb0",
+   "size": [
+    "M"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Basilisk",
+   "kind": "fr_wiki",
+   "title": "Basilisk",
+   "url": "https://forgottenrealms.fandom.com/wiki/Basilisk",
+   "revid": 1110664,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1110664",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Basilisk",
+   "present": true,
+   "chars": 1695,
+   "images": [
+    "bestiary/MM/Basilisk.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Basilisk",
+   "present": true,
+   "chars": 1609,
+   "images": [
+    "bestiary/XMM/Basilisk.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "basilisk.lore.01",
+   "category": "appearance",
+   "text": "Eight-legged reptile that crawls low; dark grey to dark orange, commonly dull brown with a yellowish underbelly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Basilisk",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110664",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Elminster's Ecologies/Anauroch"
+    ]
+   }
+  },
+  {
+   "id": "basilisk.lore.02",
+   "category": "appearance",
+   "text": "A single row of bony spines along the back, sometimes a curved nose horn; eyes glow pale green.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Basilisk",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110664",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Elminster's Ecologies/Anauroch"
+    ]
+   }
+  },
+  {
+   "id": "basilisk.lore.03",
+   "category": "scale",
+   "text": "About 6 ft long plus a 5-7 ft tail (about 366 cm in all); weighs around 300 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Basilisk",
+    "locator": "Description + infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110664",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Elminster's Ecologies/Anauroch",
+     "Monster Manual 5th edition",
+     "Monstrous Manual",
+     "dragon/155/Sage Advice",
+     "Monster Manual 1st edition",
+     "dragon/93/Ay pronunseeAYshun gyd",
+     "Prince of Lies"
+    ]
+   }
+  },
+  {
+   "id": "basilisk.lore.04",
+   "category": "behaviour",
+   "text": "Slow metabolism: sluggish and clumsy, relies on its petrifying gaze and waits in its den for prey.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Basilisk",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110664",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Elminster's Ecologies/Anauroch",
+     "dragon/81/Ecology of the Basilisk",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "basilisk.lore.05",
+   "category": "habitat",
+   "text": "Burrows and caves almost anywhere, including the Underdark; dens marked by 'statues' of petrified victims.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Basilisk",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110664",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "leg count",
+   "claims": [
+    {
+     "text": "Eight legs.",
+     "source_id": "wiki-Basilisk"
+    },
+    {
+     "text": "The chosen 5e art shows six visible legs.",
+     "source_id": "5et-fluff-MM"
+    }
+   ],
+   "resolution": {
+    "status": "decided",
+    "by": "Claude (provisional)",
+    "date": "2026-12-09",
+    "decision": "Model follows the chosen 5e art; family many_legged handles any leg count."
+   }
+  }
+ ],
+ "coverage": {
+  "appearance": [
+   "wiki-Basilisk"
+  ],
+  "scale": [
+   "wiki-Basilisk"
+  ],
+  "behaviour": [
+   "wiki-Basilisk"
+  ],
+  "habitat": [
+   "wiki-Basilisk"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "brown-bear",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brown-bear\\04_mesh\\finished\\base\\v005\\SM_brown-bear.glb",
+  "sha256": "74d44958adfae231dcb492068483a6da26cdc73408abcd9597564c51648d1a9b"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brown-bear\\08_review\\views\\base\\v005\\front.png",
+   "sha256": "6ddaed77c4772c7a56ed1402edb0a9de8f803928fb56df2b79be667d3e08e3b0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brown-bear\\08_review\\views\\base\\v005\\side_left.png",
+   "sha256": "de159aebc20badbb76b5e99d9f5800eb535dec48f7eef694d045264221871e6b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brown-bear\\08_review\\views\\base\\v005\\back.png",
+   "sha256": "be6fdf41514acc1ade04113ac28444c4241160cddde1de1f3380ddf21778e7fb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brown-bear\\08_review\\views\\base\\v005\\three_quarter_front.png",
+   "sha256": "df9e524c20caa95285d489af7d3f06b410b0cb80c2d3270d68fb97864724e80a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brown-bear\\08_review\\views\\base\\v005\\head_front.png",
+   "sha256": "692a06a72461a5ef6d295542503e717e8a369591f8e1fc3808e97fa8330d7e87",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brown-bear\\08_review\\views\\base\\v005\\head_side.png",
+   "sha256": "3dbc7cec0de2614a9f95ae9fc45e6fde3cb46239923f3071bae3b23b7d53dd51",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brown-bear\\08_review\\views\\base\\v005\\top.png",
+   "sha256": "7dc0902cd34ce6f59249540b72e2af710e64e7d3fd69b62f53b7166d22c902dd",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\brown-bear\\08_review\\views\\base\\v005\\scale_check.png",
+ "bbox_cm": [
+  307.5,
+  274.0,
+  232.5
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "giant-fire-beetle",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "d52247ec351b1ed65691c125bbf2b74d06183a37faf44751638202366265bae3",
+  "tris": 380881,
+  "non_manifold_edges": 211747,
+  "boundary_edges": 211746,
+  "shells": 20317,
+  "largest_shell_faces": 11709
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001",
+  "slug": "giant-fire-beetle",
+  "measure": "length",
+  "target_cm": 60.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.001631680889600561
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 90666,
+  "bbox_cm": [
+   58.92,
+   60.01,
+   33.42
+  ],
+  "origin_z_min_cm": 0.001,
+  "measure": "length",
+  "measured_cm": 60.01,
+  "target_cm": 60.0,
+  "scale_error_pct": 0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\textures\\T_giant-fire-beetle_BC_raw.png",
+   "px": 4096,
+   "sha256": "9016270e7b23172ab70caae5688a02fdedd9c5278e905b2f8cefa0ded00ffb3b"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\textures\\T_giant-fire-beetle_BC.png",
+   "px": 4096,
+   "sha256": "3ca3b1936731ae4d635435c0dd7dbb38ce43f41f2cb0ab427a328f9e903d0e26"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\textures\\T_giant-fire-beetle_N.png",
+   "px": 4096,
+   "sha256": "3e671979edf564f0243bd45b49f48b1452f7c22318e4f5f5b119f301f135f21c"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\textures\\T_giant-fire-beetle_ORM.png",
+   "px": 4096,
+   "sha256": "b71992fe7284aede3b147de342b08fd0d1efc5eb5d687e9fec1606d9bc7522b9"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3595355451107025,
+  "lum_down": 0.08882158994674683,
+  "ratio_up_over_down": 4.048,
+  "bc_srgb_p02_p98": [
+   0.0,
+   189.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4809582233428955,
+    "lum_down": 0.1094997227191925,
+    "ratio_up_over_down": 4.392,
+    "bc_srgb_p02_p98": [
+     0.0,
+     186.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.365,
+    -1.1558,
+    -0.7304,
+    -0.1067,
+    0.3825,
+    1.6913,
+    -1.3116,
+    -1.3214,
+    -0.9901,
+    -0.5146,
+    -0.5493,
+    0.6484,
+    -1.1969,
+    -1.3933,
+    -1.1545,
+    -0.8029,
+    -0.5512,
+    0.5297,
+    -1.1638,
+    -1.3304,
+    -1.2716,
+    -0.9779,
+    -0.6544,
+    0.2157,
+    -0.9321,
+    -1.3263,
+    -1.2712,
+    -0.9413,
+    -0.7621,
+    0.1128,
+    -0.6942,
+    -1.2327,
+    -1.2063,
+    -0.9456,
+    -0.2601,
+    -0.0817,
+    -0.5801,
+    -1.1008,
+    -1.1249,
+    -0.9942,
+    -0.5503,
+    -0.0424,
+    -0.743,
+    -1.0767,
+    -0.917,
+    -0.8115,
+    -0.5152,
+    -0.2837,
+    -0.5344,
+    -0.9995,
+    -1.0087,
+    -0.6788,
+    -0.583,
+    -0.4097,
+    -0.5604,
+    -0.8367,
+    -0.8836,
+    -0.7891,
+    -0.665,
+    -0.4526,
+    -0.5315,
+    -0.3807,
+    -0.462,
+    -0.4961,
+    -0.2152,
+    -0.3537,
+    0.2788,
+    1.8119,
+    1.7976,
+    1.7214,
+    1.3578,
+    -0.1768
+   ],
+   "shade_p05_p95": [
+    0.264,
+    4.0
+   ],
+   "after": {
+    "lum_up": 0.3595355451107025,
+    "lum_down": 0.08882158994674683,
+    "ratio_up_over_down": 4.048,
+    "bc_srgb_p02_p98": [
+     0.0,
+     189.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     123.2,
+     103.4,
+     98.3
+    ],
+    "before_mean_srgb": [
+     51.4,
+     43.6,
+     43.2
+    ],
+    "spread_gain": [
+     1.067,
+     1.249,
+     1.245
+    ],
+    "after": {
+     "lum_up": 0.6300444006919861,
+     "lum_down": 0.31216105818748474,
+     "ratio_up_over_down": 2.018,
+     "bc_srgb_p02_p98": [
+      52.8,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\SM_giant-fire-beetle.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\SM_giant-fire-beetle.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-fire-beetle\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.21,
+  "orient_scale": 3.51,
+  "remesh_decimate": 6.77,
+  "uv": 0.19,
+  "bake_emit": 15.4,
+  "bake_normal": 4.18,
+  "bake_objnormal": 4.51,
+  "bake_ao": 5.09,
+  "delight_check": 7.36,
+  "export": 1.1,
+  "renders": 0.71
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,54 @@
+{
+  "name": "w01_mimic_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 152,
+    "measure": "length",
+    "upright": "none"
+  },
+  "faces": 393156,
+  "vertices": 248456,
+  "extents": [
+    0.6972,
+    0.823,
+    1.0
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 216.3,
+    "refine_s": 370.2,
+    "retexture_s": 159.5
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 152.0,
+    "measure": "length",
+    "pivot": "base",
+    "domain": null,
+    "class": "medium",
+    "scale_from_raw": 1.520015,
+    "raw_extents": [
+      0.6972,
+      0.823,
+      1.0
+    ],
+    "final_cm": {
+      "width_x": 106.0,
+      "height_y": 125.1,
+      "depth_z": 152.0
+    }
+  }
+}

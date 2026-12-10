@@ -1,0 +1,196 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Clay Golem",
+ "slug": "clay-golem",
+ "index_id": "clay-golem-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Clay Golem",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/82",
+   "statblock_sha256": "2d726874d0dc5a7e1a5c91dddbcf84d6e221c58c72a8608c7bfbd3074d09f5b1",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Clay Golem",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/95",
+   "statblock_sha256": "feb7a699051b6f7fb4c13260cf4a13c8066d80201d21bb803d1b2efcdccb6d8d",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Clay_golem",
+   "kind": "fr_wiki",
+   "title": "Clay golem",
+   "url": "https://forgottenrealms.fandom.com/wiki/Clay_golem",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Clay Golem",
+   "present": true,
+   "chars": 0,
+   "images": [
+    "bestiary/MM/Clay Golem.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Clay Golem",
+   "present": true,
+   "chars": 1147,
+   "images": [
+    "bestiary/XMM/Clay Golem.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "clay-golem.lore.01",
+   "category": "appearance",
+   "text": "Lumpy humanoid sculpted entirely from clay, usually unclothed apart from a hip garment.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Clay_golem",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "clay-golem.lore.02",
+   "category": "appearance",
+   "text": "Heavy fists, crude face; the chosen 5e art is a hunched figure in ochre clay.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Clay Golem",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "clay-golem.lore.03",
+   "category": "scale",
+   "text": "About 8 ft (244 cm) tall and 600 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Clay_golem",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "clay-golem.lore.04",
+   "category": "behaviour",
+   "text": "Walks slowly and clumsily; emotionless and obedient, strikes with its fists; may go berserk in a long fight.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Clay_golem",
+    "locator": "Behavior + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Monster Manual 5th edition (revised)"
+    ]
+   }
+  },
+  {
+   "id": "clay-golem.lore.05",
+   "category": "habitat",
+   "text": "Guards whatever its maker valued, sometimes for centuries.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Clay_golem",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Monster Manual 5th edition (revised)"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Clay_golem"
+  ],
+  "scale": [
+   "wiki-Clay_golem"
+  ],
+  "behaviour": [
+   "wiki-Clay_golem"
+  ],
+  "habitat": [
+   "wiki-Clay_golem"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

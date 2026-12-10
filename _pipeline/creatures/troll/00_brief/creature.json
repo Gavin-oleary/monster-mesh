@@ -1,0 +1,297 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "troll",
+ "index_id": "troll-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Troll",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/395",
+    "statblock_sha256": "950df15e08299b7ac454f90550fc28b463f6da8732f92214d1813b1dcad01713",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/443",
+    "statblock_sha256": "c6d1a0f7a14c882ecd37aacff00414036e154d71075ee163401e1ad28cba6163",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "giant",
+  "size_category": "L",
+  "cr": "5"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 274,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troll.lore.04",
+     "source_id": "wiki-Troll",
+     "locator": "Infobox + Description"
+    }
+   }
+  },
+  "stance": "hunched_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 137.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "troll.lore.01",
+    "text": "Gangly giant with long ungainly legs, a deceptively thin body and long arms ending in large claws; walks with a severe hunch so the backs of the hands drag on the ground, and the arms hang still when it runs.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troll.lore.01",
+     "source_id": "wiki-Troll",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "troll.lore.02",
+    "text": "Thick rubbery hide in mossy green, putrid grey, or mottled grey-green; messy hair-like growth on the skull, black or iron/steel grey.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troll.lore.02",
+     "source_id": "wiki-Troll",
+     "locator": "Infobox + Description"
+    }
+   },
+   {
+    "id": "troll.lore.03",
+    "text": "Misshapen brute; 5.5e framing is a 'loathsome, regenerating lurker'.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troll.lore.03",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Troll"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "skin",
+    "shading": "subsurface"
+   },
+   {
+    "part": "hair",
+    "surface": "fur",
+    "shading": "masked"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Common troll",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.troll.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_rend",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rend",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "troll.lore.05",
+    "text": "Regenerates from wounds and regrows severed limbs, even the head; severed limbs keep moving and attacking. Only fire or acid stops the regeneration.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troll.lore.05",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Troll"
+    }
+   },
+   {
+    "id": "troll.lore.06",
+    "text": "Can reattach severed parts; enraged trolls single out whoever is using fire or acid on them.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troll.lore.06",
+     "source_id": "5et-fluff-MM",
+     "locator": "Regeneration"
+    }
+   },
+   {
+    "id": "troll.lore.07",
+    "text": "Fights by flailing wildly with clawed hands plus a fierce bite, seldom uses weapons, sometimes throws large stones before closing in; no fear of death.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troll.lore.07",
+     "source_id": "wiki-Troll",
+     "locator": "Combat"
+    }
+   },
+   {
+    "id": "troll.lore.08",
+    "text": "Surprisingly agile and a skilled climber despite the awkward build.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troll.lore.08",
+     "source_id": "wiki-Troll",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "troll.lore.09",
+    "text": "Creeps out to prey on smaller creatures and drags captives back to its lair; seeks revenge on those who felled it if it recovers.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troll.lore.09",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Troll"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "troll.lore.json",
+  "source_sha256": "0d12b3e20f22adc6df9deac8623c7093781cc1232ad886b587120d068a82be76",
+  "fact_ids": [
+   "troll.lore.01",
+   "troll.lore.02",
+   "troll.lore.03",
+   "troll.lore.04",
+   "troll.lore.05",
+   "troll.lore.06",
+   "troll.lore.07",
+   "troll.lore.08",
+   "troll.lore.09",
+   "troll.lore.10",
+   "troll.lore.11",
+   "troll.lore.12",
+   "troll.lore.13",
+   "troll.lore.14",
+   "troll.lore.15",
+   "troll.lore.16",
+   "troll.lore.17",
+   "troll.lore.18",
+   "troll.lore.19",
+   "troll.lore.20"
+  ],
+  "conflicts_open": [
+   "solitary vs clan",
+   "habitat emphasis",
+   "creature type across editions"
+  ]
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "K",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

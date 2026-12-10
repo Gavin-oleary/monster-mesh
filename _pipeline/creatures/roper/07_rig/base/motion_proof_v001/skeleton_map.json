@@ -1,0 +1,37 @@
+{
+ "family": "many_legged",
+ "roles": {
+  "arm_0": [
+   "bone_8",
+   "bone_9",
+   "bone_10"
+  ],
+  "arm_1": [
+   "bone_5",
+   "bone_6",
+   "bone_7"
+  ],
+  "head": [
+   "bone_3",
+   "bone_4"
+  ],
+  "tail": [
+   "bone_15"
+  ],
+  "spine": [
+   "bone_0",
+   "bone_1",
+   "bone_2"
+  ]
+ },
+ "family_bones_missing": [],
+ "root": {
+  "name": "root"
+ },
+ "rig_engine": "UniRig via TRELLIS Studio (creature mode)",
+ "added_wings": [],
+ "convention": "Blender: forward -Y, up +Z, creature left = +X; root bone at ground origin carries root motion",
+ "legs_rigged": 0,
+ "arms_rigged": 2,
+ "qa_note": "family_bones_missing recomputed 2026-12-08 with the many_legged rule (head + spine required; leg/arm counts reported); clips unchanged"
+}

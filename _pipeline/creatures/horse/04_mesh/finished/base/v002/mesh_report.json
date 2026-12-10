@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "horse",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "8af6847317cd889ba31074c09aa1c0f40fbad902e166be16cd682cccc7847dc1",
+  "tris": 395154,
+  "non_manifold_edges": 284868,
+  "boundary_edges": 284867,
+  "shells": 34918,
+  "largest_shell_faces": 2883
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002",
+  "slug": "horse",
+  "measure": "length",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006076289407951324
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 246594,
+  "bbox_cm": [
+   127.69,
+   244.01,
+   205.8
+  ],
+  "origin_z_min_cm": -0.003,
+  "measure": "length",
+  "measured_cm": 244.01,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\textures\\T_horse_BC_raw.png",
+   "px": 4096,
+   "sha256": "3b7760da3eee6f94b690ef75895f1d1b1254d1383a0686d33dda418c2483e4ce"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\textures\\T_horse_BC.png",
+   "px": 4096,
+   "sha256": "c388f326d045c6f10871a6cb4a736f8ce2104cddde8a5c8358bd4a8378ef1499"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\textures\\T_horse_N.png",
+   "px": 4096,
+   "sha256": "1a39dc9a2727aeaacea33754c4db9761fe2bd74cbc638015e4a4e419f26a1e56"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\textures\\T_horse_ORM.png",
+   "px": 4096,
+   "sha256": "983016b413a5f8a3f4f010c84a8e0786fb05717c7f82334a87c5e5aa212b0dd5"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3095744550228119,
+  "lum_down": 0.04362405464053154,
+  "ratio_up_over_down": 7.096,
+  "bc_srgb_p02_p98": [
+   0.0,
+   209.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.35962969064712524,
+    "lum_down": 0.04222272336483002,
+    "ratio_up_over_down": 8.517,
+    "bc_srgb_p02_p98": [
+     0.0,
+     223.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.0985,
+    0.7835,
+    0.5536,
+    0.5803,
+    -0.4944,
+    -0.666,
+    -0.129,
+    0.1197,
+    0.412,
+    0.1092,
+    -0.5464,
+    -0.4771,
+    -0.2149,
+    -0.1097,
+    0.1031,
+    0.0658,
+    -0.3587,
+    -0.4792,
+    -0.2966,
+    0.0377,
+    0.0631,
+    -0.0203,
+    -0.0419,
+    -0.2748,
+    -0.3613,
+    -0.0053,
+    -0.0426,
+    -0.0406,
+    0.2112,
+    -0.0922,
+    -0.4706,
+    0.2881,
+    0.2392,
+    0.0676,
+    0.2316,
+    0.0002,
+    -0.5993,
+    0.2743,
+    0.2327,
+    0.1555,
+    0.2378,
+    0.081,
+    -0.7094,
+    0.5601,
+    0.4261,
+    0.295,
+    0.2545,
+    0.1118,
+    -0.6694,
+    0.5565,
+    0.5591,
+    0.4137,
+    0.2499,
+    0.2558,
+    -0.6715,
+    0.8111,
+    0.8434,
+    0.5588,
+    0.2847,
+    0.4507,
+    -0.4518,
+    1.1717,
+    0.7263,
+    0.7208,
+    0.5871,
+    0.6938,
+    -0.1385,
+    1.383,
+    0.9132,
+    1.0858,
+    0.8169,
+    0.9694
+   ],
+   "shade_p05_p95": [
+    0.511,
+    2.189
+   ],
+   "after": {
+    "lum_up": 0.3095744550228119,
+    "lum_down": 0.04362405464053154,
+    "ratio_up_over_down": 7.096,
+    "bc_srgb_p02_p98": [
+     0.0,
+     209.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     91.6,
+     62.1,
+     40.2
+    ],
+    "before_mean_srgb": [
+     34.8,
+     27.6,
+     24.9
+    ],
+    "spread_gain": [
+     0.93,
+     0.752,
+     0.7
+    ],
+    "after": {
+     "lum_up": 0.4163087010383606,
+     "lum_down": 0.20778106153011322,
+     "ratio_up_over_down": 2.004,
+     "bc_srgb_p02_p98": [
+      44.3,
+      205.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\SM_horse.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\SM_horse.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.32,
+  "orient_scale": 6.24,
+  "remesh_decimate": 12.19,
+  "uv": 0.52,
+  "bake_emit": 20.9,
+  "bake_normal": 5.71,
+  "bake_objnormal": 7.1,
+  "bake_ao": 6.46,
+  "delight_check": 7.34,
+  "export": 1.51,
+  "renders": 3.03
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "meenlock",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v002\\SM_meenlock.glb",
+  "sha256": "e67c8ba49978403f1a3ade4aba99fb817b20112ce549177495d7760f185ede98"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "000b132097f0ba7fbf1be66b68d8c8ea9accc2e964e96bcdee17021fd3334627",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "840149d542f51d4fbeeef14625af40dd8f0ab7333742479f71449162c0902e18",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "ad863b6b6b8c36507060aa009477260b0da089d8570fe6b7dda465ed0b0a44e4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "ea8f80d1e0da87792feea4f7a62459af1db9fc40925d8e1899207793375ae438",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "d0a7518697c48de7a78006a04c5f0d54f7320681ebebcb6e2ab9a61c3bd7a19d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "abee64dbc84b5c89d980e31b95398f930fc5820aa7db1e06d85c4d682d90732a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  114.8,
+  92.2,
+  91.0
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "drider",
+ "index_id": "drider-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Drider",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/113",
+    "statblock_sha256": "7f60fcfc6530d1365925a9caa0b3b4d55609ebdbfc0ee1aaf0c3df4869818f4a",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/133",
+    "statblock_sha256": "086b68a8c90b81bb76817fb5ef621fd7ee3829a4da8384efa5da098af92cf42d",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "L",
+  "cr": "6"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 300,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "drider.lore.03",
+     "source_id": "wiki-Drider",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "drider.lore.01",
+    "text": "Centaur-like: a drow from the waist up joined to the abdomen and eight legs of a giant spider.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "drider.lore.01",
+     "source_id": "wiki-Drider",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "drider.lore.02",
+    "text": "Dark skin and white hair of a drow; often armoured and carrying a sword or bow.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "drider.lore.02",
+     "source_id": "5et-fluff-MM",
+     "locator": "Drider"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "torso",
+    "surface": "skin",
+    "shading": "subsurface"
+   },
+   {
+    "part": "hair",
+    "surface": "fur",
+    "shading": "default_lit"
+   },
+   {
+    "part": "armour",
+    "surface": "metal",
+    "shading": "default_lit"
+   },
+   {
+    "part": "spider_body",
+    "surface": "chitin",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Drider",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.drider.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "climb": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_longsword",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Longsword",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_longbow",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Longbow",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_foreleg",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Foreleg",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_poison_burst",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Poison Burst",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "drider.lore.04",
+    "text": "Fights with weapons and a poisonous bite; climbs and walks on webs; casts innate drow spells.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "drider.lore.04",
+     "source_id": "5et-fluff-MM",
+     "locator": "Drider"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "drider.lore.json",
+  "source_sha256": "695e9915f4d09350ba9c46bff5bdd9cd6cb0600537b1469ebc2fedffa4789649",
+  "fact_ids": [
+   "drider.lore.01",
+   "drider.lore.02",
+   "drider.lore.03",
+   "drider.lore.04",
+   "drider.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

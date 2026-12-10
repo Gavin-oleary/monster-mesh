@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "brass-dragon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "39adc5858cd80cdde21e6826eff78dff357b767c37a3aafa4c29566cb0f08c00",
+  "tris": 385969,
+  "non_manifold_edges": 327649,
+  "boundary_edges": 327647,
+  "shells": 50522,
+  "largest_shell_faces": 5486
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001",
+  "slug": "brass-dragon",
+  "measure": "length",
+  "target_cm": 1200.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.03257805748187262
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 346592,
+  "bbox_cm": [
+   1308.56,
+   1200.0,
+   1169.84
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 1200.0,
+  "target_cm": 1200.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_brass-dragon_BC_raw.png",
+   "px": 4096,
+   "sha256": "b6b05c0b037a610fb4733396345257c24356d9a6eb0cfdb735ece951cbf125d7"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_brass-dragon_BC.png",
+   "px": 4096,
+   "sha256": "f350fd47498b4163b94d2dd079d3507f70a76f71ae6b48cb378a25fd3cc0dd52"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_brass-dragon_N.png",
+   "px": 4096,
+   "sha256": "f1bbbdeed5eff8bd967530088ca0c8dec1b69fddd40e79317ced3f57063442e8"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_brass-dragon_ORM.png",
+   "px": 4096,
+   "sha256": "0d42494fb74bf47d12b83f65eb3291c1ec700490e96016ab808ef13bfbdfdc88"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3184475004673004,
+  "lum_down": 0.06346059590578079,
+  "ratio_up_over_down": 5.018,
+  "bc_srgb_p02_p98": [
+   0.0,
+   113.2
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.34109628200531006,
+    "lum_down": 0.06149164214730263,
+    "ratio_up_over_down": 5.547,
+    "bc_srgb_p02_p98": [
+     0.0,
+     114.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.4949,
+    -1.8174,
+    -0.6285,
+    -0.0752,
+    0.1198,
+    0.1059,
+    -2.5529,
+    -1.8547,
+    -0.8837,
+    -0.2746,
+    -0.0267,
+    0.1045,
+    -1.9071,
+    -1.6073,
+    -0.7375,
+    -0.1344,
+    0.0262,
+    0.0696,
+    -0.2973,
+    -0.8601,
+    -0.435,
+    -0.0895,
+    0.0217,
+    0.0299,
+    0.0717,
+    -0.366,
+    -0.222,
+    0.0461,
+    -0.0448,
+    0.0089,
+    0.1194,
+    -0.1145,
+    -0.1678,
+    0.0924,
+    -0.0504,
+    0.0774,
+    0.0899,
+    -0.0053,
+    -0.0885,
+    0.0692,
+    -0.0061,
+    0.1052,
+    0.0111,
+    0.062,
+    0.0348,
+    0.0858,
+    0.0026,
+    0.0077,
+    0.0214,
+    0.2193,
+    0.1416,
+    0.0799,
+    0.0576,
+    -0.0646,
+    0.0133,
+    0.3516,
+    0.2076,
+    0.1228,
+    0.0766,
+    -0.0314,
+    -0.0932,
+    0.2528,
+    0.3416,
+    0.1842,
+    0.1757,
+    0.1095,
+    0.2094,
+    0.1408,
+    0.2601,
+    0.3886,
+    0.2391,
+    0.1625
+   ],
+   "shade_p05_p95": [
+    0.76,
+    1.27
+   ],
+   "after": {
+    "lum_up": 0.3184475004673004,
+    "lum_down": 0.06346059590578079,
+    "ratio_up_over_down": 5.018,
+    "bc_srgb_p02_p98": [
+     0.0,
+     113.2
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     99.0,
+     82.6,
+     62.0
+    ],
+    "before_mean_srgb": [
+     48.1,
+     38.5,
+     28.8
+    ],
+    "spread_gain": [
+     0.758,
+     0.892,
+     0.889
+    ],
+    "after": {
+     "lum_up": 0.4708566963672638,
+     "lum_down": 0.25240257382392883,
+     "ratio_up_over_down": 1.865,
+     "bc_srgb_p02_p98": [
+      50.5,
+      147.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\SM_brass-dragon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\SM_brass-dragon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\brass-dragon\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.16,
+  "orient_scale": 4.09,
+  "remesh_decimate": 5.51,
+  "uv": 0.73,
+  "bake_emit": 17.27,
+  "bake_normal": 4.71,
+  "bake_objnormal": 5.51,
+  "bake_ao": 5.62,
+  "delight_check": 7.85,
+  "export": 1.73,
+  "renders": 0.79
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

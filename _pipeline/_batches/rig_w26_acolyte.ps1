@@ -1,0 +1,2 @@
+$r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{CommandLine = 'powershell -NoProfile -ExecutionPolicy Bypass -File C:\AI\_claude\rig_w26_body.ps1'}
+"LAUNCHED $($r.ReturnValue)"

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "bodak",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "11598aa14b32741efdc5b4cff31585356a511537b9db2a5f3122d642dc419835",
+  "tris": 397520,
+  "non_manifold_edges": 337582,
+  "boundary_edges": 337580,
+  "shells": 36639,
+  "largest_shell_faces": 1546
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001",
+  "slug": "bodak",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004554617614333628
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 262050,
+  "bbox_cm": [
+   109.44,
+   110.43,
+   183.02
+  ],
+  "origin_z_min_cm": -0.018,
+  "measure": "height",
+  "measured_cm": 183.02,
+  "target_cm": 183.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\textures\\T_bodak_BC_raw.png",
+   "px": 4096,
+   "sha256": "9aacf7d2ccaad9d460b810be74e264fd20391cf723c68081047faf963fbaee6c"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\textures\\T_bodak_BC.png",
+   "px": 4096,
+   "sha256": "4d987fd09d159f94cdd4b225f82787e980b81e546df53fb2a6e1ed16c50d87a5"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\textures\\T_bodak_N.png",
+   "px": 4096,
+   "sha256": "97d1dde5b5fd661967d3199d90fca5ec66b82a3e15c6cb67d79b87b88a4b4568"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\textures\\T_bodak_ORM.png",
+   "px": 4096,
+   "sha256": "7879a80d1c55b70572ef2886cef80061911e8bbd6f3eb2a37476fc7c100bd287"
+  }
+ },
+ "delight": {
+  "lum_up": 0.21137331426143646,
+  "lum_down": 0.02057822234928608,
+  "ratio_up_over_down": 10.272,
+  "bc_srgb_p02_p98": [
+   0.0,
+   80.2
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.21483927965164185,
+    "lum_down": 0.01784602925181389,
+    "ratio_up_over_down": 12.038,
+    "bc_srgb_p02_p98": [
+     0.0,
+     80.7
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.3793,
+    -0.5783,
+    -0.2751,
+    0.1206,
+    0.2108,
+    0.1012,
+    -0.2675,
+    -0.6373,
+    -0.3712,
+    -0.0494,
+    0.1714,
+    0.1912,
+    -0.1922,
+    -0.5592,
+    -0.3881,
+    -0.0048,
+    0.2648,
+    0.2215,
+    -0.1275,
+    -0.3038,
+    -0.3884,
+    -0.0397,
+    0.2186,
+    0.3128,
+    -0.0874,
+    -0.1067,
+    -0.3034,
+    0.0083,
+    0.2421,
+    0.4152,
+    -0.0347,
+    -0.037,
+    -0.1103,
+    0.0826,
+    0.3018,
+    0.2902,
+    -0.0086,
+    0.061,
+    0.2825,
+    0.1463,
+    0.1735,
+    0.1859,
+    0.0123,
+    -0.0088,
+    0.0511,
+    0.1066,
+    0.1386,
+    0.1293,
+    -0.0735,
+    -0.047,
+    -0.0085,
+    0.0433,
+    0.1769,
+    0.1577,
+    -0.109,
+    0.0646,
+    0.1302,
+    0.1094,
+    0.1696,
+    0.1833,
+    -0.1296,
+    0.0903,
+    0.1448,
+    0.0479,
+    0.0592,
+    0.1541,
+    -0.1036,
+    0.2582,
+    0.213,
+    -0.0077,
+    -0.0305,
+    0.0662
+   ],
+   "shade_p05_p95": [
+    0.684,
+    1.337
+   ],
+   "after": {
+    "lum_up": 0.21137331426143646,
+    "lum_down": 0.02057822234928608,
+    "ratio_up_over_down": 10.272,
+    "bc_srgb_p02_p98": [
+     0.0,
+     80.2
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     72.5,
+     69.9,
+     66.6
+    ],
+    "before_mean_srgb": [
+     22.5,
+     19.7,
+     18.3
+    ],
+    "spread_gain": [
+     1.355,
+     1.419,
+     1.472
+    ],
+    "after": {
+     "lum_up": 0.4610256552696228,
+     "lum_down": 0.192816361784935,
+     "ratio_up_over_down": 2.391,
+     "bc_srgb_p02_p98": [
+      41.8,
+      154.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\SM_bodak.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\SM_bodak.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.24,
+  "orient_scale": 5.73,
+  "remesh_decimate": 10.24,
+  "uv": 0.47,
+  "bake_emit": 17.44,
+  "bake_normal": 4.32,
+  "bake_objnormal": 5.37,
+  "bake_ao": 6.41,
+  "delight_check": 8.18,
+  "export": 1.82,
+  "renders": 0.9
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

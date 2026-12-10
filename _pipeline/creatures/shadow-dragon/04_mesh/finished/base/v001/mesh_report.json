@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "shadow-dragon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "7a8ee1cfdd566c8b086b796c87d164d221860756ae6bc8b88a23cc12f9140948",
+  "tris": 397355,
+  "non_manifold_edges": 205129,
+  "boundary_edges": 205129,
+  "shells": 21322,
+  "largest_shell_faces": 4161
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001",
+  "slug": "shadow-dragon",
+  "measure": "length",
+  "target_cm": 610.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.019817624551884214
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 235385,
+  "bbox_cm": [
+   795.3,
+   610.05,
+   559.7
+  ],
+  "origin_z_min_cm": -0.011,
+  "measure": "length",
+  "measured_cm": 610.05,
+  "target_cm": 610.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_shadow-dragon_BC_raw.png",
+   "px": 4096,
+   "sha256": "4e65d5a3d57add710e30c3398bd2c253a83c7c69d8f4f34712c840f38e4139f9"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_shadow-dragon_BC.png",
+   "px": 4096,
+   "sha256": "6a77ce0e93044bd8d881c2c776ab524a1611974e8181ef5350335694751256b6"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_shadow-dragon_N.png",
+   "px": 4096,
+   "sha256": "88f6b3f7a1cf6235fa12ab961e642211dfc6151720b664c35402eb390021b545"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_shadow-dragon_ORM.png",
+   "px": 4096,
+   "sha256": "8aa7224b523e2f4f1ed0c8daecc5c507c16654294dff65fc8737ffdaa720f105"
+  }
+ },
+ "delight": {
+  "lum_up": 0.34796005487442017,
+  "lum_down": 0.05615914240479469,
+  "ratio_up_over_down": 6.196,
+  "bc_srgb_p02_p98": [
+   0.0,
+   194.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3633856177330017,
+    "lum_down": 0.0570058673620224,
+    "ratio_up_over_down": 6.375,
+    "bc_srgb_p02_p98": [
+     0.0,
+     199.7
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.2423,
+    -1.1255,
+    -0.4682,
+    0.3029,
+    0.4841,
+    0.9153,
+    -1.8702,
+    -1.2079,
+    -0.4741,
+    0.3397,
+    0.407,
+    0.7475,
+    -1.0826,
+    -0.7169,
+    -0.0329,
+    0.2286,
+    0.428,
+    0.5414,
+    -0.5478,
+    -0.5464,
+    0.1163,
+    0.1733,
+    0.4812,
+    0.5019,
+    -0.2627,
+    -0.2426,
+    0.185,
+    0.2356,
+    0.4397,
+    0.0051,
+    -0.0914,
+    -0.5591,
+    -0.3792,
+    0.2993,
+    0.4458,
+    -0.2951,
+    0.0501,
+    -0.6519,
+    -0.1906,
+    0.2525,
+    0.3193,
+    -0.0452,
+    0.0216,
+    -0.2095,
+    0.1812,
+    0.2461,
+    0.2443,
+    0.1293,
+    0.0343,
+    0.0834,
+    0.3371,
+    0.3098,
+    0.0608,
+    -0.2845,
+    0.1175,
+    0.2236,
+    0.2944,
+    0.295,
+    0.2246,
+    -0.3165,
+    0.3979,
+    0.3932,
+    0.435,
+    0.2734,
+    0.109,
+    -0.6523,
+    0.357,
+    0.4675,
+    0.6517,
+    0.5962,
+    0.8004,
+    -0.4122
+   ],
+   "shade_p05_p95": [
+    0.488,
+    2.112
+   ],
+   "after": {
+    "lum_up": 0.34796005487442017,
+    "lum_down": 0.05615914240479469,
+    "ratio_up_over_down": 6.196,
+    "bc_srgb_p02_p98": [
+     0.0,
+     194.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     81.9,
+     81.5,
+     95.5
+    ],
+    "before_mean_srgb": [
+     36.8,
+     36.3,
+     39.6
+    ],
+    "spread_gain": [
+     0.977,
+     0.951,
+     0.898
+    ],
+    "after": {
+     "lum_up": 0.5133166313171387,
+     "lum_down": 0.23997418582439423,
+     "ratio_up_over_down": 2.139,
+     "bc_srgb_p02_p98": [
+      47.7,
+      232.1
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\SM_shadow-dragon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\SM_shadow-dragon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.12,
+  "orient_scale": 3.91,
+  "remesh_decimate": 7.47,
+  "uv": 0.51,
+  "bake_emit": 16.46,
+  "bake_normal": 4.4,
+  "bake_objnormal": 4.91,
+  "bake_ao": 5.35,
+  "delight_check": 7.72,
+  "export": 1.13,
+  "renders": 0.7
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

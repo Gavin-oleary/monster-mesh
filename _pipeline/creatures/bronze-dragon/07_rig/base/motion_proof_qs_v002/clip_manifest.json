@@ -1,0 +1,379 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "BronzeDragon",
+ "variant": "base",
+ "family": "winged_quadruped",
+ "fps": 30,
+ "missing_required": [],
+ "root_motion_ok": true,
+ "worst_loop_error_cm": 0.0,
+ "worst_loop_error_deg": 0.0,
+ "attacks_have_hit_notify": true,
+ "worst_speed_error_pct": 0.0,
+ "speed_rule": "move clip root speed = statblock feet * 30.48 / 6 cm/s (ASOT FASOTNpcRaceWalkSpeed)",
+ "clips": [
+  {
+   "id": "idle",
+   "action": "BronzeDragon_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "move_walk",
+   "action": "BronzeDragon_move_walk",
+   "frames": 76,
+   "seconds": 2.5,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 2.03 m/s",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 2.032,
+   "target_speed_m_s": 2.032,
+   "speed_error_pct": -0.0
+  },
+  {
+   "id": "move_fly",
+   "action": "BronzeDragon_move_fly",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": true,
+   "root_motion": true,
+   "note": "two wingbeats per second, legs tucked",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 4.064,
+   "target_speed_m_s": 4.064,
+   "speed_error_pct": 0.0
+  },
+  {
+   "id": "move_swim",
+   "action": "BronzeDragon_move_swim",
+   "frames": 37,
+   "seconds": 1.2,
+   "loop": true,
+   "root_motion": true,
+   "note": "paddling swim at swim speed, body sunk 0.3 H (water line)",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 2.032,
+   "target_speed_m_s": 2.032,
+   "speed_error_pct": 0.0
+  },
+  {
+   "id": "attack_bite",
+   "action": "BronzeDragon_attack_bite",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Bite",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_claw",
+   "action": "BronzeDragon_attack_claw",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Claw",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_tail",
+   "action": "BronzeDragon_attack_tail",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Tail",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_frightful_presence",
+   "action": "BronzeDragon_attack_frightful_presence",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Frightful Presence",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_breath_weapons",
+   "action": "BronzeDragon_attack_breath_weapons",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Breath Weapons",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_wing_attack",
+   "action": "BronzeDragon_attack_wing_attack",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "legendary:Wing Attack (Costs 2 Actions)",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_rend",
+   "action": "BronzeDragon_attack_rend",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Rend",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_lightning_breath",
+   "action": "BronzeDragon_attack_lightning_breath",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Lightning Breath",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 17
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_repulsion_breath",
+   "action": "BronzeDragon_attack_repulsion_breath",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Repulsion Breath",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_thunderclap",
+   "action": "BronzeDragon_attack_thunderclap",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "legendary:Thunderclap",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "hit_react",
+   "action": "BronzeDragon_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "death",
+   "action": "BronzeDragon_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "cast",
+   "action": "BronzeDragon_cast",
+   "frames": 46,
+   "seconds": 1.5,
+   "loop": false,
+   "root_motion": false,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  }
+ ],
+ "skipped": [],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\SKM_BronzeDragon.glb",
+  "sha256": "c9cd79626caef1f9d698ea474fdc84fd9490eb59fb3acbe6fd49626cc8e1d5b0"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\SKM_BronzeDragon.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\BronzeDragon_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_fly_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_fly_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_fly_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_fly_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_swim_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_swim_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_swim_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\move_swim_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_bite_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_bite_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_bite_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_bite_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_claw_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_claw_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_claw_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_claw_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_tail_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_tail_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_tail_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_tail_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_frightful_presence_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_frightful_presence_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_frightful_presence_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_frightful_presence_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_breath_weapons_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_breath_weapons_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_breath_weapons_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_breath_weapons_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_wing_attack_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_wing_attack_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_wing_attack_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_wing_attack_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_rend_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_rend_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_rend_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_rend_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_lightning_breath_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_lightning_breath_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_lightning_breath_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_lightning_breath_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_repulsion_breath_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_repulsion_breath_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_repulsion_breath_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_repulsion_breath_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_thunderclap_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_thunderclap_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_thunderclap_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\attack_thunderclap_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\death_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\cast_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\cast_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\cast_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_qs_v002\\review\\cast_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\skintokens_a1\\bronze-dragon_skintokens.glb",
+  "sha256": "40fd3a56b86021fc1fa260515fc1a7b9372c7bcdb30b05f1bc7c22b6b036e8bd"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

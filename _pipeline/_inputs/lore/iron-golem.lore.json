@@ -1,0 +1,188 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Iron Golem",
+ "slug": "iron-golem",
+ "index_id": "iron-golem-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Iron Golem",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/238",
+   "statblock_sha256": "832a916ea828f0f27bf997017cdaa0f6870431741e66a115739e5af564c03de0",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "16",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Iron Golem",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/261",
+   "statblock_sha256": "e5871029d81cf7eb522415811d1a30d415c695821ee98af32a9df2cad2d8070e",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "16",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Iron_golem",
+   "kind": "fr_wiki",
+   "title": "Iron golem",
+   "url": "https://forgottenrealms.fandom.com/wiki/Iron_golem",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Iron Golem",
+   "present": true,
+   "chars": 0,
+   "images": [
+    "bestiary/MM/Iron Golem.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Iron Golem",
+   "present": true,
+   "chars": 1103,
+   "images": [
+    "bestiary/XMM/Iron Golem.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "iron-golem.lore.01",
+   "category": "appearance",
+   "text": "Bipedal construct of iron shaped like an armoured guardian, smoother than a stone golem.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Iron_golem",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 5th edition (revised)",
+     "Monstrous Compendium Volume One",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "iron-golem.lore.02",
+   "category": "appearance",
+   "text": "Often carries a sword built into its body.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Iron_golem",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One"
+    ]
+   }
+  },
+  {
+   "id": "iron-golem.lore.03",
+   "category": "scale",
+   "text": "About 12 ft (366 cm) tall and 5,000 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Iron_golem",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 5th edition (revised)",
+     "Monstrous Compendium Volume One",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "iron-golem.lore.04",
+   "category": "behaviour",
+   "text": "Obeys its maker absolutely; stands dormant when idle; fights with brute strength and breathes poison gas.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Iron_golem",
+    "locator": "Behavior + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monstrous Compendium Volume One"
+    ]
+   }
+  },
+  {
+   "id": "iron-golem.lore.05",
+   "category": "habitat",
+   "text": "Found wherever its maker set it on guard.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Iron_golem",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Iron_golem"
+  ],
+  "scale": [
+   "wiki-Iron_golem"
+  ],
+  "behaviour": [
+   "wiki-Iron_golem"
+  ],
+  "habitat": [
+   "wiki-Iron_golem"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

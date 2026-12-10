@@ -1,0 +1,31 @@
+{
+ "tool": "rig_rigid_object.py 0.1.0",
+ "mesh": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v002\\SM_mimic.glb",
+ "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\07_rig\\base\\procedural_a1\\mimic_rig.glb",
+ "H_m": 1.2526353619687143,
+ "L_m": 1.5200546979904175,
+ "W_m": 1.0621257424354553,
+ "box_front_y": -0.07968723773956299,
+ "lid_hinge_z": 0.6388783646748197,
+ "tongue_vertices": 15141,
+ "bones": [
+  "root",
+  "body",
+  "lid",
+  "tongue_0",
+  "tongue_1",
+  "tongue_2",
+  "tongue_3",
+  "tongue_4"
+ ],
+ "weighted_vertices": {
+  "body": 74550,
+  "lid": 130428,
+  "tongue_0": 6588,
+  "tongue_1": 8217,
+  "tongue_2": 5673,
+  "tongue_3": 4432,
+  "tongue_4": 3244
+ },
+ "method": "geometric segmentation (box front from low slice, tongue forward of it, lid above split); rigid parts, smooth seams"
+}

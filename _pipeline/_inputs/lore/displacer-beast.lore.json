@@ -1,0 +1,274 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-08",
+ "creature": "Displacer Beast",
+ "slug": "displacer-beast",
+ "index_id": "displacer-beast-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Displacer Beast",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/107",
+   "statblock_sha256": "7a621ebd5cf8209231ca5c8554483e58e56d542534b4e1dbb981a421cdc9dfc6",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Displacer Beast",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/126",
+   "statblock_sha256": "0893630d844f2ea03c54f8c497a025cb4cd3efd05485b1b495ea2d297c2f4023",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Displacer_beast",
+   "kind": "fr_wiki",
+   "title": "Displacer beast",
+   "url": "https://forgottenrealms.fandom.com/wiki/Displacer_beast",
+   "revid": 1111003,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1111003",
+   "retrieved": "2026-12-08",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Displacer Beast",
+   "present": true,
+   "chars": 1965,
+   "images": [
+    "bestiary/MM/Displacer Beast.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Displacer Beast",
+   "present": true,
+   "chars": 1434,
+   "images": [
+    "bestiary/XMM/Displacer Beast.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "displacer-beast.lore.01",
+   "category": "appearance",
+   "text": "Sleek, sometimes gaunt, six-legged panther with blue-black fur and two shoulder tentacles ending in spiky pads.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "displacer-beast.lore.02",
+   "category": "appearance",
+   "text": "Emerald-green eyes that glow with malice, even after death.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Displacer_beast",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1111003",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Rules Cyclopedia",
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "dragon/109/Ecology of the Displacer Beast",
+     "Elminster's Ecologies/Explorer's Manual",
+     "Monster Manual 5th edition",
+     "Mysteries of the Moonsea",
+     "Monster Vault",
+     "web enhancement/City of Wyrmshadows"
+    ]
+   }
+  },
+  {
+   "id": "displacer-beast.lore.03",
+   "category": "scale",
+   "text": "About 9 ft (274 cm) long and 500 lb; females 8-9 ft; tentacles about 5 ft; pack lords up to 20 ft.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Displacer_beast",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1111003",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Rules Cyclopedia",
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "dragon/109/Ecology of the Displacer Beast",
+     "Elminster's Ecologies/Explorer's Manual",
+     "Monster Manual 5th edition",
+     "Mysteries of the Moonsea",
+     "Monster Vault",
+     "web enhancement/City of Wyrmshadows"
+    ]
+   }
+  },
+  {
+   "id": "displacer-beast.lore.04",
+   "category": "behaviour",
+   "text": "Bends light so it appears 1-3 ft from where it really is.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Displacer_beast",
+    "locator": "Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1111003",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "game/Neverwinter Nights (AOL game)",
+     "dragon/109/Ecology of the Displacer Beast",
+     "video/Honor Among Thieves",
+     "Wizard's Spell Compendium Volume Three",
+     "Monstrous Manual",
+     "game/Eye of the Beholder",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "displacer-beast.lore.05",
+   "category": "behaviour",
+   "text": "Kills for sport as well as food; hunts alone or in prides that set ambushes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Love of the Kill",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "displacer-beast.lore.06",
+   "category": "habitat",
+   "text": "Dense forests, hills and mountains; also the Feywild and Shadowfell.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Displacer Beast",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "displacer-beast.lore.07",
+   "category": "history",
+   "text": "Bred by the Unseelie Court to hunt; escaped and were driven to the Material Plane. Blood enemies of blink dogs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Unseelie Origins",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "displacer-beast.lore.08",
+   "category": "variants",
+   "text": "Pack lord (larger, smarter) and umbral displacer beast (Plane of Shadow).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Displacer_beast",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1111003",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Rules Cyclopedia",
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "dragon/109/Ecology of the Displacer Beast",
+     "Elminster's Ecologies/Explorer's Manual",
+     "Monster Manual 5th edition",
+     "Mysteries of the Moonsea",
+     "Monster Vault",
+     "web enhancement/City of Wyrmshadows"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Displacer_beast"
+  ],
+  "scale": [
+   "wiki-Displacer_beast"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "wiki-Displacer_beast"
+  ],
+  "habitat": [
+   "5et-fluff-XMM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [
+   "wiki-Displacer_beast"
+  ],
+  "uses": [],
+  "history": [
+   "5et-fluff-MM"
+  ]
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "uses"
+ ],
+ "notes": []
+}

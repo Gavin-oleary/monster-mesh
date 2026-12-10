@@ -1,0 +1,53 @@
+[
+ {
+  "slug": "troll",
+  "asset": "Troll",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/troll/09_exports/packages/base/v001/SKM_Troll.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/troll/09_exports/packages/base/v001/textures/T_Troll_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/troll/09_exports/packages/base/v001/textures/T_Troll_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/troll/09_exports/packages/base/v001/textures/T_Troll_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "height",
+   "value": 274
+  },
+  "head_bone": "bone_5",
+  "forward_by_stride": true,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "attack_bite",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_claw",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_rend",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Troll/SKM_Troll"
+  ]
+ }
+]

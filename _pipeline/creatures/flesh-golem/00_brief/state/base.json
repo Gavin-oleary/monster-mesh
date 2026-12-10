@@ -1,0 +1,918 @@
+{
+  "schema_version": 2,
+  "character": "flesh-golem",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:31:08.763076+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 4960,
+            "sha256": "1f2c2c2ddc23156875a94f8989dc88f46e96961991bba40dda99c922cfc001e8"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "b9ef5896f92046f407b9ab98c3291938fe055748b11d857e0451832277f00fcf"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T05:31:08.769885+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "fba5c106534d46a00ab0c554f4f268f4aee9e2bc7f0654978b3468ff82fc4fd2",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:31:08.776523+00:00",
+          "fingerprint": "fba5c106534d46a00ab0c554f4f268f4aee9e2bc7f0654978b3468ff82fc4fd2",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "fba5c106534d46a00ab0c554f4f268f4aee9e2bc7f0654978b3468ff82fc4fd2"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:31:08.792895+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 4960,
+            "sha256": "1f2c2c2ddc23156875a94f8989dc88f46e96961991bba40dda99c922cfc001e8"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1721,
+            "sha256": "cf6bc852ba5bcc82f318cac42438ef6796f60ea17dbe0c81a3a695e38c164d2f"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 5233,
+            "sha256": "ce0c671d619d9aec27a7a6196dbc17e5c0b0a86c82fd47a16a56dc992c7b2092"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "fba5c106534d46a00ab0c554f4f268f4aee9e2bc7f0654978b3468ff82fc4fd2"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T05:31:08.807936+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c7ab86d5fb98074a65aaefd89adb49c0800a1d46f476368c4bbfae79a90cca84",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:31:08.827070+00:00",
+          "fingerprint": "c7ab86d5fb98074a65aaefd89adb49c0800a1d46f476368c4bbfae79a90cca84",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c7ab86d5fb98074a65aaefd89adb49c0800a1d46f476368c4bbfae79a90cca84"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:25.182175+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 549,
+            "sha256": "8d8f59c50cf620ca58c8e423cb24b44ae006c28dcbc22d8d2df1523433868357"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "c7ab86d5fb98074a65aaefd89adb49c0800a1d46f476368c4bbfae79a90cca84"
+          }
+        },
+        "notes": "Wave 7-10 look approved by Gavin (thread message)",
+        "validation": {
+          "at": "2026-12-10T03:31:25.216218+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "a3c66cc295cea0a84579d9d9e908f6b1dcb4384350ab9c59dfc702ed285925bf",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+          "at": "2026-12-10T03:31:25.320343+00:00",
+          "fingerprint": "a3c66cc295cea0a84579d9d9e908f6b1dcb4384350ab9c59dfc702ed285925bf",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a3c66cc295cea0a84579d9d9e908f6b1dcb4384350ab9c59dfc702ed285925bf"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:25.436223+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\candidate_manifest.json",
+            "bytes": 2929,
+            "sha256": "84cc9c436406c92a34df3377c6bc2097b62f177df491e686c6bfcb98cf43e5f7"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\SM_flesh-golem.glb",
+            "bytes": 48067832,
+            "sha256": "d9fb644054b8854dd094e27f19da76caaf5304ca9e67e3e8fe55abb3faf013b5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 707367,
+            "sha256": "6f8adc9364a80839a3c2c7988d37d0ab6705efc8475d4ebd58900ebf32ec41cb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 708328,
+            "sha256": "be8ebf2ffa0f155622338ba4823180f0ed3db8376ec1b0f157663bdbcd08acc1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 678810,
+            "sha256": "c5a200a58a078160aa29a644235e738798e6c8b6b2cea31ec337f386dc06d9d7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 673590,
+            "sha256": "836ea16d4bb294ffb94e60d622e82c98127e36945b36f53332415f76dde7af2b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 973963,
+            "sha256": "5d0e4a69eb033cea263d564e525fd4ff19101b9ac4efaad517700a9074559027"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 945691,
+            "sha256": "bce3c162cff2a10c04e4f8a82f68a2377a3272f9b4100897a2d070395b2c9409"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "a3c66cc295cea0a84579d9d9e908f6b1dcb4384350ab9c59dfc702ed285925bf"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-10T03:31:25.548867+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "b32e26dc37f9f50c0d3fbc54093935f2af57425717f2dc2fb34e88b348d2f583",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:31:25.689609+00:00",
+          "fingerprint": "b32e26dc37f9f50c0d3fbc54093935f2af57425717f2dc2fb34e88b348d2f583",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b32e26dc37f9f50c0d3fbc54093935f2af57425717f2dc2fb34e88b348d2f583"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:25.942824+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3236,
+            "sha256": "5f61cbad9ebc30789748514f5993780585d0cad633c64e724b73d16cb11dc074"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5184,
+            "sha256": "d185b7699f2954238c21d0d170cd53512bb440eb38bb62aaeb88880d295f3c4e"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\SM_flesh-golem.glb",
+            "bytes": 48067832,
+            "sha256": "d9fb644054b8854dd094e27f19da76caaf5304ca9e67e3e8fe55abb3faf013b5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 707367,
+            "sha256": "6f8adc9364a80839a3c2c7988d37d0ab6705efc8475d4ebd58900ebf32ec41cb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 708328,
+            "sha256": "be8ebf2ffa0f155622338ba4823180f0ed3db8376ec1b0f157663bdbcd08acc1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 678810,
+            "sha256": "c5a200a58a078160aa29a644235e738798e6c8b6b2cea31ec337f386dc06d9d7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 673590,
+            "sha256": "836ea16d4bb294ffb94e60d622e82c98127e36945b36f53332415f76dde7af2b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 973963,
+            "sha256": "5d0e4a69eb033cea263d564e525fd4ff19101b9ac4efaad517700a9074559027"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 945691,
+            "sha256": "bce3c162cff2a10c04e4f8a82f68a2377a3272f9b4100897a2d070395b2c9409"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "b32e26dc37f9f50c0d3fbc54093935f2af57425717f2dc2fb34e88b348d2f583"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-10T03:31:26.106450+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "0b858d09116f116203155795fc0b3341bf1caaf3aa4de705c991ccd9a3feb777",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+          "at": "2026-12-10T03:31:26.355834+00:00",
+          "fingerprint": "0b858d09116f116203155795fc0b3341bf1caaf3aa4de705c991ccd9a3feb777",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "0b858d09116f116203155795fc0b3341bf1caaf3aa4de705c991ccd9a3feb777"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:26.519161+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 89,
+            "sha256": "98ca080115e040e50558f0b172781f0b06b7fc96942bd073e0ed73fc6bf976ed"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "0b858d09116f116203155795fc0b3341bf1caaf3aa4de705c991ccd9a3feb777"
+          }
+        },
+        "notes": "MM 5e art keyed; route G",
+        "validation": {
+          "at": "2026-12-10T03:31:26.678371+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "492516a1bcfeb7fd953269dbcf32da2bc5a9df345bc245047a2d5bd9b4584ad9",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:31:26.989075+00:00",
+          "fingerprint": "492516a1bcfeb7fd953269dbcf32da2bc5a9df345bc245047a2d5bd9b4584ad9",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "492516a1bcfeb7fd953269dbcf32da2bc5a9df345bc245047a2d5bd9b4584ad9"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:27.238319+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 441,
+            "sha256": "3d337a5088d76eb680b28939f3bb5240b1c539b3a3674064f39f056a33495f53"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 45062940,
+            "sha256": "67e7d31ca30853c54fdd33f649a6dd8fbae57479517e78f9e88d9c540cb0b844"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 45062940,
+            "sha256": "67e7d31ca30853c54fdd33f649a6dd8fbae57479517e78f9e88d9c540cb0b844"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "492516a1bcfeb7fd953269dbcf32da2bc5a9df345bc245047a2d5bd9b4584ad9"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 180, colour-matched)",
+        "validation": {
+          "at": "2026-12-10T03:31:27.461974+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "0011361ce7f1ccb69bc6c44fe4acf13f3e2790ed95858546331770ef6c9debc6",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:31:27.828634+00:00",
+          "fingerprint": "0011361ce7f1ccb69bc6c44fe4acf13f3e2790ed95858546331770ef6c9debc6",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "0011361ce7f1ccb69bc6c44fe4acf13f3e2790ed95858546331770ef6c9debc6"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:28.201542+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\SM_flesh-golem.glb",
+            "bytes": 48067832,
+            "sha256": "d9fb644054b8854dd094e27f19da76caaf5304ca9e67e3e8fe55abb3faf013b5"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\SM_flesh-golem.blend",
+            "bytes": 42935154,
+            "sha256": "a00ce49179a66fe97a7e262d53b72db8159690c97eea388651485d3fcbc280d5"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 6063,
+            "sha256": "4619f8621787c294ee4bfde5558968440660be28809583d2acc2450a1ddf5f2f"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\textures\\T_flesh-golem_BC.png",
+            "bytes": 13711026,
+            "sha256": "e4c6556ae0b998e4d64785bdacd6f067319afbe40c74a147246ef5d5cfa1ede9"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\base\\w09\\w09_looks_for_review.jpg",
+            "bytes": 428121,
+            "sha256": "9cb5251392508566c23587e41e25fd95b7b67148a86a5cb67f435803393289d2"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 45062940,
+            "sha256": "67e7d31ca30853c54fdd33f649a6dd8fbae57479517e78f9e88d9c540cb0b844"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\textures\\T_flesh-golem_BC_raw.png",
+            "bytes": 12895228,
+            "sha256": "27c7a37d9920ccdd6e0c828911ea53c5ef51e8f7847478eb380186a7a2c0853b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\textures\\T_flesh-golem_BC.png",
+            "bytes": 13711026,
+            "sha256": "e4c6556ae0b998e4d64785bdacd6f067319afbe40c74a147246ef5d5cfa1ede9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\textures\\T_flesh-golem_N.png",
+            "bytes": 12595909,
+            "sha256": "512dc11030f41f83adc2fdddafe0d38ecffec30207ea461567248c64e3cda5b7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v002\\textures\\T_flesh-golem_ORM.png",
+            "bytes": 12093473,
+            "sha256": "6afb46e6a8a3f51ff10893131b8445cd8fb0cf75438f7994541e63256b101912"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "0011361ce7f1ccb69bc6c44fe4acf13f3e2790ed95858546331770ef6c9debc6"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-10T03:31:28.548469+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=7.932 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 140.7] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "4b8d895c34a282c06a6846dab2a2c3c02eacf73caf9cbb5a7e22e7da608ee3c5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+          "at": "2026-12-10T03:31:29.623276+00:00",
+          "fingerprint": "4b8d895c34a282c06a6846dab2a2c3c02eacf73caf9cbb5a7e22e7da608ee3c5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "4b8d895c34a282c06a6846dab2a2c3c02eacf73caf9cbb5a7e22e7da608ee3c5"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T04:18:31.094317+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\07_rig\\base\\motion_proof_v001\\SKM_FleshGolem.blend",
+            "bytes": 52818260,
+            "sha256": "02d4aac977a914db96fdfe3ea4a396c0cfa424b8e1c96de8cb8b79d20c740e46"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 873,
+            "sha256": "41915881c948b50e602a71c0657f98356dfcf822aa9c6deb06fb2e11b457ab66"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "380dc5575c11503bcad22546890fdeee5ae382a735ccc8857e5af035035a2075"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 141056,
+            "sha256": "c960195a00c6a8e7aa90a959df686e76315a24974e2e15b6cf3e7ec8856f7344"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "4b8d895c34a282c06a6846dab2a2c3c02eacf73caf9cbb5a7e22e7da608ee3c5"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-10T04:18:31.494184+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "672a217376266d24193345e086c7a9b798bbbb32635ba7c0179de282c92208e3",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T04:18:32.265206+00:00",
+          "fingerprint": "672a217376266d24193345e086c7a9b798bbbb32635ba7c0179de282c92208e3",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "672a217376266d24193345e086c7a9b798bbbb32635ba7c0179de282c92208e3"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T04:18:32.768611+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 5463,
+            "sha256": "9ad37b0a274809836d9d9a8a80aa8e498bc4daad534fe4f13b99309e78d4fac6"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\07_rig\\base\\motion_proof_v001\\SKM_FleshGolem.blend",
+            "bytes": 52818260,
+            "sha256": "02d4aac977a914db96fdfe3ea4a396c0cfa424b8e1c96de8cb8b79d20c740e46"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\07_rig\\base\\motion_proof_v001\\review\\FleshGolem_motion_proof.mp4",
+            "bytes": 328138,
+            "sha256": "71761af8213f2773452ece85e8b3ca6b4ca0037e5d17f93f1eb2f6052e9d3470"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\07_rig\\base\\motion_proof_v001\\SKM_FleshGolem.glb",
+            "bytes": 51974424,
+            "sha256": "05cbf261836988d73914f082ab0777058ee9678ad5525932b3762df65169ce07"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\07_rig\\base\\studio_unirig_a1\\flesh-golem_rig_unirig.glb",
+            "bytes": 51871384,
+            "sha256": "beb629e350908e260ab5aa900d3f2e990be070e268e84c022383bcd662169461"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "672a217376266d24193345e086c7a9b798bbbb32635ba7c0179de282c92208e3"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-10T04:18:33.242374+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "6757fef7088d4fe6b85d1916ad8491f82ea584ea6ea06fec1b0d8be025192bea",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "6757fef7088d4fe6b85d1916ad8491f82ea584ea6ea06fec1b0d8be025192bea"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T05:31:08.755003+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T05:31:08.763104+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:31:08.769893+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T05:31:08.776530+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:31:08.792928+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:31:08.807944+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T05:31:08.827079+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:25.182175+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:25.216218+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:25.233504+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:25.250808+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:25.265909+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:25.320343+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:31:25.436223+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:25.548867+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:25.689609+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:25.942824+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:26.106450+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:26.356338+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:31:26.519161+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:26.678371+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:26.989075+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:27.238319+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:27.461974+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:27.828634+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:28.201542+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:28.548469+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=7.932 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 140.7] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:31:28.686485+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:28.824939+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:28.963736+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:29.103197+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:29.623276+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T04:18:31.094317+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T04:18:31.494184+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-10T04:18:32.265206+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T04:18:32.770619+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T04:18:33.242374+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "a3c66cc295cea0a84579d9d9e908f6b1dcb4384350ab9c59dfc702ed285925bf",
+      "version": 1,
+      "at": "2026-12-10T03:31:25.233504+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "a3c66cc295cea0a84579d9d9e908f6b1dcb4384350ab9c59dfc702ed285925bf",
+      "version": 1,
+      "at": "2026-12-10T03:31:25.250808+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "a3c66cc295cea0a84579d9d9e908f6b1dcb4384350ab9c59dfc702ed285925bf",
+      "version": 1,
+      "at": "2026-12-10T03:31:25.265909+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "4b8d895c34a282c06a6846dab2a2c3c02eacf73caf9cbb5a7e22e7da608ee3c5",
+      "version": 1,
+      "at": "2026-12-10T03:31:28.686485+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "4b8d895c34a282c06a6846dab2a2c3c02eacf73caf9cbb5a7e22e7da608ee3c5",
+      "version": 1,
+      "at": "2026-12-10T03:31:28.824939+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "4b8d895c34a282c06a6846dab2a2c3c02eacf73caf9cbb5a7e22e7da608ee3c5",
+      "version": 1,
+      "at": "2026-12-10T03:31:28.963736+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "4b8d895c34a282c06a6846dab2a2c3c02eacf73caf9cbb5a7e22e7da608ee3c5",
+      "version": 1,
+      "at": "2026-12-10T03:31:29.103197+00:00"
+    }
+  ]
+}

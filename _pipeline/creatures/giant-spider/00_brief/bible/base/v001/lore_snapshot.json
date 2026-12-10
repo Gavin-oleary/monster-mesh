@@ -1,0 +1,200 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Giant Spider",
+ "slug": "giant-spider",
+ "index_id": "giant-spider-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Giant Spider",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/179",
+   "statblock_sha256": "15d2cdb4f05de675e781cabeb44186224f5dcb7dab9a838b9b9cf30363b52198",
+   "size": [
+    "L"
+   ],
+   "type": "beast",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Giant Spider",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/192",
+   "statblock_sha256": "a832b21cb5a025f50c50fa5964f7a464c19d77a6362a769cf5b443df23f5134d",
+   "size": [
+    "L"
+   ],
+   "type": "beast",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Giant Spider",
+   "source": "WttHC",
+   "file": "bestiary_wtthc.json",
+   "file_sha256": "282a39fd5cb7f23a11af615525de6a963da75743df1f2f3e055419c49147a24f",
+   "pointer": "/monster/14",
+   "statblock_sha256": "2bd3a89023b67e99798d12fa1fe6858ee62312bddf8c56f0a1e4e37bd46989d0",
+   "size": [],
+   "type": null,
+   "cr": null,
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Giant_spider",
+   "kind": "fr_wiki",
+   "title": "Giant spider",
+   "url": "https://forgottenrealms.fandom.com/wiki/Giant_spider",
+   "revid": 1094323,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1094323",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Giant Spider",
+   "present": true,
+   "chars": 297,
+   "images": [
+    "bestiary/MM/Giant Spider.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Giant Spider",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "giant-spider.lore.01",
+   "category": "appearance",
+   "text": "A spider grown to Large size; colours and markings vary widely between kinds.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_spider",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094323",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "giant-spider.lore.02",
+   "category": "appearance",
+   "text": "Eight long jointed legs, a bulbous abdomen and venomous fangs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Giant Spider",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "giant-spider.lore.03",
+   "category": "scale",
+   "text": "Large; modelled at about 300 cm across the leg span (provisional, no source number).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_spider",
+    "locator": "infobox (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094323",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "giant-spider.lore.04",
+   "category": "behaviour",
+   "text": "Spins webs that trap prey, bites with poison; many kinds walk on walls and ceilings.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_spider",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094323",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "giant-spider.lore.05",
+   "category": "society",
+   "text": "Often found serving drow and the spider goddess Lolth.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_spider",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094323",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Giant_spider"
+  ],
+  "scale": [
+   "wiki-Giant_spider"
+  ],
+  "behaviour": [
+   "wiki-Giant_spider"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [
+   "wiki-Giant_spider"
+  ],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

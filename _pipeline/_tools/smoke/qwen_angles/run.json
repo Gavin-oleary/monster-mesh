@@ -1,0 +1,36 @@
+{
+  "input": "/home/goleary/trellis2_pipeline_tools/smoke/qwen_angles/input_griffon_5e.png",
+  "base": "Qwen/Qwen-Image-Edit-2511",
+  "lora": "fal/Qwen-Image-Edit-2511-Multiple-Angles-LoRA",
+  "lora_scale": 0.9,
+  "steps": 40,
+  "true_cfg_scale": 4.0,
+  "seed": 0,
+  "load_seconds": 299.1,
+  "views": [
+    {
+      "prompt": "<sks> front view eye-level shot medium shot",
+      "file": "00_front_view_eye-level_shot_medium_shot.png",
+      "seconds": 359.7,
+      "peak_cuda_gb": 58.2
+    },
+    {
+      "prompt": "<sks> right side view eye-level shot medium shot",
+      "file": "01_right_side_view_eye-level_shot_medium_shot.png",
+      "seconds": 370.5,
+      "peak_cuda_gb": 58.2
+    },
+    {
+      "prompt": "<sks> back view eye-level shot medium shot",
+      "file": "02_back_view_eye-level_shot_medium_shot.png",
+      "seconds": 387.2,
+      "peak_cuda_gb": 58.2
+    },
+    {
+      "prompt": "<sks> front-left quarter view eye-level shot medium shot",
+      "file": "03_front-left_quarter_view_eye-level_shot_medium_shot.png",
+      "seconds": 356.2,
+      "peak_cuda_gb": 58.2
+    }
+  ]
+}

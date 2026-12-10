@@ -1,0 +1,74 @@
+{
+ "slug": "troll",
+ "asset": "Troll",
+ "dest": "/Game/ASOT/Creatures/Troll",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Troll/SKM_Troll",
+  "SK": "/Game/ASOT/Creatures/Troll/SK_Troll",
+  "PHYS": "/Game/ASOT/Creatures/Troll/PHYS_Troll",
+  "ABP": "/Game/ASOT/Creatures/Troll/ABP_Troll",
+  "BP": "/Game/ASOT/Creatures/Troll/BP_Troll",
+  "MI": "/Game/ASOT/Creatures/Troll/Materials/MI_Troll",
+  "T_BC": "/Game/ASOT/Creatures/Troll/Textures/T_Troll_BC",
+  "T_N": "/Game/ASOT/Creatures/Troll/Textures/T_Troll_N",
+  "T_ORM": "/Game/ASOT/Creatures/Troll/Textures/T_Troll_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Troll/Materials/MI_Troll.MI_Troll"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_move_walk",
+   "length_s": 0.8,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_claw",
+   "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_attack_claw",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_rend",
+   "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_attack_rend",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

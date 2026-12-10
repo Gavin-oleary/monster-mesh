@@ -1,0 +1,184 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Drider",
+ "slug": "drider",
+ "index_id": "drider-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Drider",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/113",
+   "statblock_sha256": "7f60fcfc6530d1365925a9caa0b3b4d55609ebdbfc0ee1aaf0c3df4869818f4a",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "6",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Drider",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/133",
+   "statblock_sha256": "086b68a8c90b81bb76817fb5ef621fd7ee3829a4da8384efa5da098af92cf42d",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "6",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Drider",
+   "kind": "fr_wiki",
+   "title": "Drider",
+   "url": "https://forgottenrealms.fandom.com/wiki/Drider",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Drider",
+   "present": true,
+   "chars": 1178,
+   "images": [
+    "bestiary/MM/Drider.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Drider",
+   "present": true,
+   "chars": 1485,
+   "images": [
+    "bestiary/XMM/Drider.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "drider.lore.01",
+   "category": "appearance",
+   "text": "Centaur-like: a drow from the waist up joined to the abdomen and eight legs of a giant spider.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Drider",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "The Drow of the Underdark",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "drider.lore.02",
+   "category": "appearance",
+   "text": "Dark skin and white hair of a drow; often armoured and carrying a sword or bow.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Drider",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "drider.lore.03",
+   "category": "scale",
+   "text": "Large creature; modelled at 9 ft (274 cm) tall (provisional, no source number).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Drider",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "drider.lore.04",
+   "category": "behaviour",
+   "text": "Fights with weapons and a poisonous bite; climbs and walks on webs; casts innate drow spells.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Drider",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "drider.lore.05",
+   "category": "habitat",
+   "text": "The Underdark, exiled from drow cities.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Drider",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Drider"
+  ],
+  "scale": [
+   "wiki-Drider"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "wiki-Drider"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

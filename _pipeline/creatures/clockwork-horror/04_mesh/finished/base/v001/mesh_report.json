@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "clockwork-horror",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "5b015ad8f989f5a5c6dc1710f5fabf7063a6f93207431b8735a8c5ad6b6bd7cb",
+  "tris": 391083,
+  "non_manifold_edges": 256311,
+  "boundary_edges": 256311,
+  "shells": 24817,
+  "largest_shell_faces": 1219
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001",
+  "slug": "clockwork-horror",
+  "measure": "length",
+  "target_cm": 120.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0035066914511585998
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 2,
+  "largest_shell_faces": 83343,
+  "bbox_cm": [
+   137.03,
+   120.02,
+   140.94
+  ],
+  "origin_z_min_cm": -0.014,
+  "measure": "length",
+  "measured_cm": 120.02,
+  "target_cm": 120.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\textures\\T_clockwork-horror_BC_raw.png",
+   "px": 4096,
+   "sha256": "b9c6c34418257b8c8874ac323967c4525c1094b9fa64c379fb2d93cb368cefc1"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\textures\\T_clockwork-horror_BC.png",
+   "px": 4096,
+   "sha256": "92faea9b281900b26728ffe0b7b65dec1d0251707c034852a5a80972dfb6bfe9"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\textures\\T_clockwork-horror_N.png",
+   "px": 4096,
+   "sha256": "7e49801119f5a5457284911cdee67f9782af477a4733b3f4b5d889b992a6f360"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\textures\\T_clockwork-horror_ORM.png",
+   "px": 4096,
+   "sha256": "9af25cb1c5baeb23f92d5c6ac102e1df440854b41bf30b6c5a61cdfe79999c90"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2815530598163605,
+  "lum_down": 0.03221423178911209,
+  "ratio_up_over_down": 8.74,
+  "bc_srgb_p02_p98": [
+   0.0,
+   137.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2847997546195984,
+    "lum_down": 0.028655199334025383,
+    "ratio_up_over_down": 9.939,
+    "bc_srgb_p02_p98": [
+     0.0,
+     142.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4065,
+    -0.3873,
+    -0.2166,
+    0.1062,
+    0.1281,
+    -0.3272,
+    -0.2718,
+    -0.79,
+    -0.6046,
+    -0.1,
+    -0.0313,
+    0.1526,
+    -0.2109,
+    -0.7128,
+    -0.4686,
+    -0.0496,
+    -0.0143,
+    0.0932,
+    -0.177,
+    -0.4141,
+    -0.341,
+    0.018,
+    0.0841,
+    -0.0362,
+    -0.0888,
+    -0.2707,
+    -0.1925,
+    0.0481,
+    0.1389,
+    0.0386,
+    -0.0946,
+    -0.04,
+    -0.0124,
+    0.0396,
+    0.2876,
+    0.2799,
+    -0.1265,
+    0.0839,
+    -0.0575,
+    0.1296,
+    0.3336,
+    0.4484,
+    -0.174,
+    -0.1811,
+    -0.1785,
+    0.1102,
+    0.4273,
+    0.2721,
+    -0.2096,
+    -0.1493,
+    0.0407,
+    0.1887,
+    0.354,
+    0.3684,
+    -0.41,
+    -0.1759,
+    0.0715,
+    0.1134,
+    0.241,
+    0.5349,
+    -0.3458,
+    0.045,
+    0.0957,
+    0.1039,
+    0.1165,
+    0.4711,
+    -0.2897,
+    0.0624,
+    0.092,
+    0.041,
+    0.0392,
+    0.3685
+   ],
+   "shade_p05_p95": [
+    0.664,
+    1.566
+   ],
+   "after": {
+    "lum_up": 0.2815530598163605,
+    "lum_down": 0.03221423178911209,
+    "ratio_up_over_down": 8.74,
+    "bc_srgb_p02_p98": [
+     0.0,
+     137.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     85.9,
+     73.9,
+     66.3
+    ],
+    "before_mean_srgb": [
+     30.4,
+     26.6,
+     23.7
+    ],
+    "spread_gain": [
+     1.28,
+     1.476,
+     1.493
+    ],
+    "after": {
+     "lum_up": 0.5427166819572449,
+     "lum_down": 0.18993864953517914,
+     "ratio_up_over_down": 2.857,
+     "bc_srgb_p02_p98": [
+      37.0,
+      232.2
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\SM_clockwork-horror.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\SM_clockwork-horror.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\clockwork-horror\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.35,
+  "orient_scale": 4.89,
+  "remesh_decimate": 11.01,
+  "uv": 0.21,
+  "bake_emit": 16.71,
+  "bake_normal": 4.26,
+  "bake_objnormal": 5.16,
+  "bake_ao": 5.89,
+  "delight_check": 7.61,
+  "export": 1.11,
+  "renders": 0.82
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

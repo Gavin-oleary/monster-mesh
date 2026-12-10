@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "hydroloth",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "20137632aa15ead34b4847a91594ffc1222a237853331ac5613da3112bec9a96",
+  "tris": 393037,
+  "non_manifold_edges": 143663,
+  "boundary_edges": 143662,
+  "shells": 7171,
+  "largest_shell_faces": 4266
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001",
+  "slug": "hydroloth",
+  "measure": "height",
+  "target_cm": 152.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004230914954251119
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 281738,
+  "bbox_cm": [
+   158.11,
+   170.15,
+   152.06
+  ],
+  "origin_z_min_cm": -0.014,
+  "measure": "height",
+  "measured_cm": 152.06,
+  "target_cm": 152.0,
+  "scale_error_pct": 0.04,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\textures\\T_hydroloth_BC_raw.png",
+   "px": 4096,
+   "sha256": "3b0b4528fc1e323af5e37ca987cabc6a310432fb0dc0a3afd51d572c0fed8641"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\textures\\T_hydroloth_BC.png",
+   "px": 4096,
+   "sha256": "b02ea948c4705c1d9802bcf56efe897a2e328a945fc6c7b3e2c80f20294749f9"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\textures\\T_hydroloth_N.png",
+   "px": 4096,
+   "sha256": "8acf925b9a6d0158229a083b4976ec1fa4124bbafab96f6678028c8cc80c55d5"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\textures\\T_hydroloth_ORM.png",
+   "px": 4096,
+   "sha256": "e5e4ce49989fe8b6ded987802009dcab94340579c215b34ec4b52d5d8ac5a683"
+  }
+ },
+ "delight": {
+  "lum_up": 0.25562790036201477,
+  "lum_down": 0.028169170022010803,
+  "ratio_up_over_down": 9.075,
+  "bc_srgb_p02_p98": [
+   0.0,
+   119.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2611579895019531,
+    "lum_down": 0.02521551586687565,
+    "ratio_up_over_down": 10.357,
+    "bc_srgb_p02_p98": [
+     0.0,
+     121.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6112,
+    -1.1833,
+    -0.3632,
+    0.1121,
+    0.176,
+    0.3149,
+    -0.4367,
+    -0.9101,
+    -0.187,
+    0.3515,
+    0.5477,
+    0.299,
+    -0.2137,
+    -0.9294,
+    -0.2541,
+    0.3476,
+    0.4616,
+    0.4904,
+    -0.0828,
+    -0.7696,
+    -0.377,
+    0.2503,
+    0.5089,
+    0.4868,
+    -0.0908,
+    -0.7562,
+    -0.6453,
+    0.1949,
+    0.5138,
+    0.444,
+    -0.1179,
+    -0.695,
+    -0.4775,
+    0.2239,
+    0.5258,
+    0.4128,
+    -0.1004,
+    -0.6388,
+    -0.1148,
+    0.2338,
+    0.438,
+    0.3777,
+    -0.0835,
+    -0.5506,
+    0.1336,
+    0.2845,
+    0.3667,
+    0.4161,
+    -0.0283,
+    -0.3969,
+    0.1246,
+    0.29,
+    0.3121,
+    0.527,
+    -0.0188,
+    -0.3191,
+    -0.0145,
+    0.1623,
+    0.1708,
+    0.4958,
+    -0.0389,
+    -0.1299,
+    0.1691,
+    -0.0036,
+    0.0844,
+    0.3242,
+    -0.2135,
+    0.1884,
+    -0.0061,
+    -0.0717,
+    -0.0954,
+    0.1478
+   ],
+   "shade_p05_p95": [
+    0.543,
+    1.664
+   ],
+   "after": {
+    "lum_up": 0.25562790036201477,
+    "lum_down": 0.028169170022010803,
+    "ratio_up_over_down": 9.075,
+    "bc_srgb_p02_p98": [
+     0.0,
+     119.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     122.5,
+     94.4,
+     80.5
+    ],
+    "before_mean_srgb": [
+     22.7,
+     19.7,
+     17.2
+    ],
+    "spread_gain": [
+     1.6,
+     1.6,
+     1.584
+    ],
+    "after": {
+     "lum_up": 0.6501066088676453,
+     "lum_down": 0.30553919076919556,
+     "ratio_up_over_down": 2.128,
+     "bc_srgb_p02_p98": [
+      67.1,
+      234.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\SM_hydroloth.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\SM_hydroloth.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.1,
+  "orient_scale": 9.72,
+  "remesh_decimate": 23.29,
+  "uv": 0.5,
+  "bake_emit": 17.08,
+  "bake_normal": 4.24,
+  "bake_objnormal": 5.16,
+  "bake_ao": 5.61,
+  "delight_check": 7.6,
+  "export": 1.1,
+  "renders": 0.68
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

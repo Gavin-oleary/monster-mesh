@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "rust-monster",
+ "index_id": "rust-monster-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Rust Monster",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/341",
+    "statblock_sha256": "f03449aba84756f40b5cdfa33655ac8470901b8f3ef8a9f978f9d3252b7e32b9",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/377",
+    "statblock_sha256": "58c5888f0126491ae485ef7e8bc07df514ed4a17cffcb3a3089a3497f15bfdac",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "M",
+  "cr": "1/2"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 152,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "rust-monster.lore.03",
+     "source_id": "wiki-Rust_monster",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 90.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "rust-monster.lore.01",
+    "text": "Squat, humped body on four insect-like legs; thick lumpy hide, yellowish tan below and rust-red above.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "rust-monster.lore.01",
+     "source_id": "wiki-Rust_monster",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "rust-monster.lore.02",
+    "text": "Tail ends in a double paddle; two long antennae sprout from the head, one under each eye.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "rust-monster.lore.02",
+     "source_id": "wiki-Rust_monster",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "hide",
+    "surface": "chitin",
+    "shading": "default_lit"
+   },
+   {
+    "part": "antennae",
+    "surface": "chitin",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Rust monster",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.rust_monster.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_antennae",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Antennae",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "rust-monster.lore.04",
+    "text": "Touches metal with its antennae and turns it to rust, which it eats; bite is weak and rarely used.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "rust-monster.lore.04",
+     "source_id": "wiki-Rust_monster",
+     "locator": "Combat + Ecology"
+    }
+   },
+   {
+    "id": "rust-monster.lore.05",
+    "text": "Docile unless it smells metal (from about 90 ft); goes for the biggest piece first.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "rust-monster.lore.05",
+     "source_id": "wiki-Rust_monster",
+     "locator": "Behavior"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "rust-monster.lore.json",
+  "source_sha256": "c1970b9d156576f58881022e2e4a1af7b94bc5f1cf363b779dbd141ecff509a6",
+  "fact_ids": [
+   "rust-monster.lore.01",
+   "rust-monster.lore.02",
+   "rust-monster.lore.03",
+   "rust-monster.lore.04",
+   "rust-monster.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "quadruped",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

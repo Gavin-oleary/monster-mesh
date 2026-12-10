@@ -1,0 +1,217 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "FrostGiant",
+ "variant": "base",
+ "family": "biped_monster",
+ "fps": 30,
+ "missing_required": [],
+ "root_motion_ok": true,
+ "worst_loop_error_cm": 0.0,
+ "worst_loop_error_deg": 0.0,
+ "attacks_have_hit_notify": true,
+ "worst_speed_error_pct": 1.12,
+ "speed_rule": "move clip root speed = statblock feet * 30.48 / 6 cm/s (ASOT FASOTNpcRaceWalkSpeed)",
+ "clips": [
+  {
+   "id": "idle",
+   "action": "FrostGiant_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "move_walk",
+   "action": "FrostGiant_move_walk",
+   "frames": 44,
+   "seconds": 1.417,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 2.03 m/s",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 2.0093,
+   "target_speed_m_s": 2.032,
+   "speed_error_pct": -1.12
+  },
+  {
+   "id": "attack_greataxe",
+   "action": "FrostGiant_attack_greataxe",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Greataxe",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_rock",
+   "action": "FrostGiant_attack_rock",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Rock",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_frost_axe",
+   "action": "FrostGiant_attack_frost_axe",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Frost Axe",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_great_bow",
+   "action": "FrostGiant_attack_great_bow",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Great Bow",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_war_cry",
+   "action": "FrostGiant_attack_war_cry",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "bonus:War Cry",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "hit_react",
+   "action": "FrostGiant_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "death",
+   "action": "FrostGiant_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  }
+ ],
+ "skipped": [
+  {
+   "id": "cast",
+   "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+  }
+ ],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\SKM_FrostGiant.glb",
+  "sha256": "cde527c0e56a4eee857c5acb1d6d3bd45f162f2cedfe5bea8c288fe1b5f1bc21"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\SKM_FrostGiant.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\FrostGiant_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_greataxe_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_greataxe_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_greataxe_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_greataxe_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_rock_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_rock_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_rock_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_rock_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_frost_axe_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_frost_axe_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_frost_axe_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_frost_axe_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_great_bow_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_great_bow_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_great_bow_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_great_bow_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_war_cry_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_war_cry_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_war_cry_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\attack_war_cry_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\motion_proof_v001\\review\\death_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\07_rig\\base\\studio_unirig_a1\\frost-giant_rig_unirig.glb",
+  "sha256": "08793e14c7e0c5482216f51f2da4ba23c48dac9a0b0e154aa7d0ff57851c7b58"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "purple-worm",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "5159c2d559ffc8c276d127178ccf04827fde70135ca9221005561d0a7005997d",
+  "tris": 373880,
+  "non_manifold_edges": 187108,
+  "boundary_edges": 187108,
+  "shells": 14402,
+  "largest_shell_faces": 5723
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001",
+  "slug": "purple-worm",
+  "measure": "length",
+  "target_cm": 610.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.021901190844545806
+ },
+ "finished": {
+  "tris": 499998,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 410608,
+  "bbox_cm": [
+   879.88,
+   610.03,
+   713.09
+  ],
+  "origin_z_min_cm": 0.001,
+  "measure": "length",
+  "measured_cm": 610.03,
+  "target_cm": 610.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\textures\\T_purple-worm_BC_raw.png",
+   "px": 4096,
+   "sha256": "aa27728e338cb5a42dc79337942479dbc60dd5f287c58bbfb1c2b2d2f6ea8e85"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\textures\\T_purple-worm_BC.png",
+   "px": 4096,
+   "sha256": "44689baabdd3a5d69051c5dbeef49b96b284e0c5c41e79810d3cb7bc081ccc44"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\textures\\T_purple-worm_N.png",
+   "px": 4096,
+   "sha256": "453d8a5642c99c5170ff9c87331ee834c4554d6b9c3ca51aeb3eecafe5adfaa0"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\textures\\T_purple-worm_ORM.png",
+   "px": 4096,
+   "sha256": "1eb8dc6e46b24df80443a3fe5be1fc41fdf2fbdafbd964b950b6a418b5b31e0f"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2781035900115967,
+  "lum_down": 0.032602936029434204,
+  "ratio_up_over_down": 8.53,
+  "bc_srgb_p02_p98": [
+   0.0,
+   138.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3072281777858734,
+    "lum_down": 0.03154381364583969,
+    "ratio_up_over_down": 9.74,
+    "bc_srgb_p02_p98": [
+     0.0,
+     155.7
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.5964,
+    -0.6657,
+    -0.2323,
+    0.094,
+    0.085,
+    2.0464,
+    -0.3654,
+    -0.9459,
+    -0.4739,
+    -0.1599,
+    0.008,
+    -0.0811,
+    -0.292,
+    -1.0209,
+    -0.6015,
+    -0.1253,
+    0.0148,
+    0.1719,
+    -0.3251,
+    -0.9138,
+    -0.7316,
+    -0.1824,
+    0.0505,
+    0.4679,
+    -0.3026,
+    -0.8171,
+    -1.0106,
+    -0.3693,
+    0.0282,
+    0.4866,
+    -0.0534,
+    -0.3911,
+    -0.7856,
+    -0.5372,
+    -0.0634,
+    0.41,
+    0.0587,
+    -0.0429,
+    -0.4085,
+    -0.482,
+    -0.0541,
+    0.2657,
+    0.2025,
+    0.2116,
+    0.0193,
+    -0.4236,
+    -0.2749,
+    0.0055,
+    0.2568,
+    0.8236,
+    0.3857,
+    -0.2307,
+    -0.4374,
+    -0.0877,
+    0.0318,
+    0.9303,
+    0.3645,
+    -0.0611,
+    -0.204,
+    -0.0622,
+    -0.1713,
+    0.9491,
+    0.3884,
+    0.0005,
+    -0.2396,
+    -0.1029,
+    0.63,
+    2.2895,
+    1.6536,
+    0.6107,
+    0.0478,
+    -0.1104
+   ],
+   "shade_p05_p95": [
+    0.551,
+    1.878
+   ],
+   "after": {
+    "lum_up": 0.2781035900115967,
+    "lum_down": 0.032602936029434204,
+    "ratio_up_over_down": 8.53,
+    "bc_srgb_p02_p98": [
+     0.0,
+     138.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     113.4,
+     84.1,
+     91.2
+    ],
+    "before_mean_srgb": [
+     25.2,
+     19.2,
+     23.5
+    ],
+    "spread_gain": [
+     1.022,
+     1.377,
+     1.062
+    ],
+    "after": {
+     "lum_up": 0.587497353553772,
+     "lum_down": 0.29356589913368225,
+     "ratio_up_over_down": 2.001,
+     "bc_srgb_p02_p98": [
+      64.7,
+      236.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\SM_purple-worm.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\SM_purple-worm.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.27,
+  "orient_scale": 8.15,
+  "remesh_decimate": 15.29,
+  "uv": 0.9,
+  "bake_emit": 21.13,
+  "bake_normal": 5.58,
+  "bake_objnormal": 7.29,
+  "bake_ao": 8.29,
+  "delight_check": 8.26,
+  "export": 1.73,
+  "renders": 0.93
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

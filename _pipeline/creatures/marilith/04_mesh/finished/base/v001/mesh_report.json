@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "marilith",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "28c1d0c2f4ce88956c99e0654069b3954292eb02e5df1477ab4f39f0b2f94807",
+  "tris": 388827,
+  "non_manifold_edges": 186303,
+  "boundary_edges": 186303,
+  "shells": 15320,
+  "largest_shell_faces": 7267
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001",
+  "slug": "marilith",
+  "measure": "length",
+  "target_cm": 500.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.01639351209305041
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 248383,
+  "bbox_cm": [
+   485.9,
+   500.01,
+   658.85
+  ],
+  "origin_z_min_cm": -0.001,
+  "measure": "length",
+  "measured_cm": 500.01,
+  "target_cm": 500.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\textures\\T_marilith_BC_raw.png",
+   "px": 4096,
+   "sha256": "fb4f9919943512e1f9ca408ba4555aa0344186b23c39249806836ab7454c50f3"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\textures\\T_marilith_BC.png",
+   "px": 4096,
+   "sha256": "4a7ef21ef1d5eb17a772b8bea9504aa1f872ea04f8d867443e532b40cdf41c7e"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\textures\\T_marilith_N.png",
+   "px": 4096,
+   "sha256": "56a095ea1a847ff032d9538c002f6cf0ac38edcbce287c11b1611044e066b4fb"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\textures\\T_marilith_ORM.png",
+   "px": 4096,
+   "sha256": "e775fb87f771d0d3e02a47ef9077bc6ec381676f4f504ddc4e351b063a5751db"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3612980544567108,
+  "lum_down": 0.05476346239447594,
+  "ratio_up_over_down": 6.597,
+  "bc_srgb_p02_p98": [
+   0.0,
+   183.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4415118396282196,
+    "lum_down": 0.05680270865559578,
+    "ratio_up_over_down": 7.773,
+    "bc_srgb_p02_p98": [
+     0.0,
+     204.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.9846,
+    -0.4231,
+    -0.1228,
+    0.1941,
+    0.3554,
+    1.9165,
+    -0.5818,
+    -0.6067,
+    -0.2067,
+    0.06,
+    0.4544,
+    1.1569,
+    -0.3626,
+    -0.5797,
+    -0.289,
+    -0.028,
+    0.6146,
+    0.4965,
+    -0.3338,
+    -0.6277,
+    -0.2867,
+    -0.1277,
+    0.4271,
+    0.184,
+    -0.4575,
+    -0.6671,
+    -0.3641,
+    0.2851,
+    0.078,
+    -0.0936,
+    -0.5929,
+    -0.8266,
+    -0.2369,
+    0.3725,
+    0.066,
+    -0.1694,
+    -0.6462,
+    -0.7552,
+    0.0804,
+    0.043,
+    0.0274,
+    -0.0612,
+    -0.5049,
+    -0.2417,
+    0.2855,
+    -0.0644,
+    0.1557,
+    0.1052,
+    -0.4381,
+    0.1458,
+    0.3099,
+    0.1279,
+    0.2232,
+    0.2817,
+    -0.2892,
+    0.6186,
+    0.1209,
+    0.1941,
+    0.3657,
+    0.2809,
+    -0.0098,
+    0.5727,
+    0.0544,
+    0.4164,
+    0.2649,
+    0.0801,
+    1.2585,
+    1.6293,
+    1.2369,
+    0.8184,
+    0.6582,
+    0.5422
+   ],
+   "shade_p05_p95": [
+    0.513,
+    3.52
+   ],
+   "after": {
+    "lum_up": 0.3612980544567108,
+    "lum_down": 0.05476346239447594,
+    "ratio_up_over_down": 6.597,
+    "bc_srgb_p02_p98": [
+     0.0,
+     183.5
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     93.1,
+     84.2,
+     69.6
+    ],
+    "before_mean_srgb": [
+     37.5,
+     35.7,
+     31.3
+    ],
+    "spread_gain": [
+     0.834,
+     0.81,
+     0.921
+    ],
+    "after": {
+     "lum_up": 0.5152146816253662,
+     "lum_down": 0.2630786895751953,
+     "ratio_up_over_down": 1.958,
+     "bc_srgb_p02_p98": [
+      55.6,
+      206.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\SM_marilith.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\SM_marilith.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\marilith\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.17,
+  "orient_scale": 5.41,
+  "remesh_decimate": 13.56,
+  "uv": 0.6,
+  "bake_emit": 19.76,
+  "bake_normal": 4.75,
+  "bake_objnormal": 5.99,
+  "bake_ao": 6.71,
+  "delight_check": 7.74,
+  "export": 1.47,
+  "renders": 0.89
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

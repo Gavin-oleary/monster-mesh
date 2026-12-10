@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "boar",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\boar\\04_mesh\\finished\\base\\v001\\SM_boar.glb",
+  "sha256": "b48607b0753075540400edbee8a07756cf2d4bffcf90fb092fd550adebf5fbd1"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\boar\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "436198f52a56a96f88d90e56b28a9937c3e0116468a5fa18af46c0ecb4a2a5a5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\boar\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "247a059c545d44280067ba4cbe1d701f45b3b7823ee82b6459ca72ef4472a5f0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\boar\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "dfc541bf9d96538b776e1f99c50d489640bba8fc14b5e9cfa9d673c20fef1364",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\boar\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "93de44e7e328aaac0f7eb4289c16a21496f57199e497c3b017b61310060effd3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\boar\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "1ba614e4838847ea26fd8b76d35e235c17b32d7d87e4eb30c26f0fe86eb86f5c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\boar\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "34738e0cd3a9ccdbe17317e42163d5070e40790e96a3ac6e0f3e857fe4c640f4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\boar\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "a924e5cf558d6879b622a442336f282cb9d56d6a671604fa0e22cc8e3be0588f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\boar\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  173.8,
+  150.0,
+  145.5
+ ]
+}

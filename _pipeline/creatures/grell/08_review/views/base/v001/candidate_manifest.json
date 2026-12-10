@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "grell",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grell\\04_mesh\\finished\\base\\v001\\SM_grell.glb",
+  "sha256": "044a58af7ba0f75c5d1c74a9383db899f148845dd6574e6f143dcf16210e71af"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grell\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "0b2b58ec1c520ccbf486eebaa4ac82c5a9fa6ad03fe6339dd18d6f9b56589b8e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grell\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "86eeb2321161ce17513ed167d405a3d9e24737851481f6ccff74443073e93121",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grell\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "308f0b94f851ac66d72705de718708764319fffb9a77f42b797bfcb5cae32ed5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grell\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "893c948cbc428c1558b7ea49a916fba82c277ff53b9c11eff544a6aa20ed0dc8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grell\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "63c4a4bff9f45668c8c7ac4fb0b3889889924dbf92a3f901bd9c35cca19b2e79",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grell\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "4c09c1ec60d1aa4d42bfc7276f2a23c8665241e3831fbf572f127b1c1c801339",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grell\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "899387cc1dad9cd85aad8850a57e91a023ce327ca671fb7fbc67c731accc0322",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\grell\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  123.7,
+  150.0,
+  223.5
+ ]
+}

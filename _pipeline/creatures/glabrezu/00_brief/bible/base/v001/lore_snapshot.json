@@ -1,0 +1,184 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Glabrezu",
+ "slug": "glabrezu",
+ "index_id": "glabrezu-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Glabrezu",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/190",
+   "statblock_sha256": "dd7257c4c89bf75ae2e3b1daef87619efeb9e5c8ada584f150e0f38d03181626",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Glabrezu",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/207",
+   "statblock_sha256": "4a35300bd2db2a7ba5bbd9e9cc0f9c9885f18101b7910eba0741b8861f5aac2d",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-10",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Glabrezu",
+   "kind": "fr_wiki",
+   "title": "Glabrezu",
+   "url": "https://forgottenrealms.fandom.com/wiki/Glabrezu",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Glabrezu",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Glabrezu",
+   "present": true,
+   "chars": 1047,
+   "images": [
+    "bestiary/XMM/Glabrezu.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "glabrezu.lore.01",
+   "category": "appearance",
+   "text": "Broad, muscular demon with two pairs of arms: big pincer arms and small clawed hands from the stomach.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Glabrezu",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "glabrezu.lore.02",
+   "category": "appearance",
+   "text": "Canine head with goat horns and a fanged muzzle; wrinkled russet-to-black skin; purple eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Glabrezu",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "glabrezu.lore.03",
+   "category": "scale",
+   "text": "Large fiend; modelled about 15 ft (457 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Glabrezu",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "glabrezu.lore.04",
+   "category": "behaviour",
+   "text": "Cunning tempter that grants wishes to corrupt mortals.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Glabrezu",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "glabrezu.lore.05",
+   "category": "habitat",
+   "text": "The Abyss.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Glabrezu",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Glabrezu"
+  ],
+  "scale": [
+   "wiki-Glabrezu"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

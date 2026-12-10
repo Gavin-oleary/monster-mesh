@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "stone-giant",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\SM_stone-giant.glb",
+  "sha256": "733382153e6d68f85311bc2c8fdabbb8c0c87a2832e2847ca44960c9eed2633a"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "70cf24c3cf47717a3b0388f3e3ba7a9bcd06c76e65263d05eb5c06696f9c9048",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "da72651645cbbaeef2afae9a8595bd7a9ace11a6a69df8fb17ee208c307d0671",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "0d2cb7b679a0f2a0456191498fadea77292d4bf1ab8d75bac718d96e0b39a7d2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "4a57c94a565969d9f95b35e4c2d834e4a82d9d624d62c24bf7cb8cf583f5551c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "695e7a8422d7915c11031507a0cff9e1d64f4f0258cbd07889b7ca98c494ff68",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "4930698d01b9f57eff42eda218da76cff8d6babac06fa609f1ab7fbbbd1bae74",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  246.8,
+  372.5,
+  549.0
+ ]
+}

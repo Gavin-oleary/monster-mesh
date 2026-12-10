@@ -1,0 +1,161 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Ice Troll",
+ "slug": "ice-troll",
+ "index_id": "ice-troll-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Ice Troll",
+   "source": "IDRotF",
+   "file": "bestiary_idrotf.json",
+   "file_sha256": "5ff738ef9db2e81c62a34e712c0183f3cc2baf88df07f62eaa698c6d9a05542b",
+   "pointer": "/monster/40",
+   "statblock_sha256": "064d9f907d83682a80025c5cde3de93e58e3a49c523158708037b77c9ddff7d8",
+   "size": [
+    "L"
+   ],
+   "type": "giant",
+   "cr": "8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Ice Troll",
+   "source": "RoT",
+   "file": "bestiary_rot.json",
+   "file_sha256": "ac85872c88c5c0a3b37d1020ecd363fd4ec56c22173ec84dd051c2a43436ee5b",
+   "pointer": "/monster/11",
+   "statblock_sha256": "2253a02fe490d93f109d134d3919fb29de1d468f3029dee1dd7088a1e82f6f3d",
+   "size": [],
+   "type": null,
+   "cr": null,
+   "hasFluff": false,
+   "hasFluffImages": false,
+   "copy": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Ice_troll",
+   "kind": "fr_wiki",
+   "title": "Ice troll",
+   "url": "https://forgottenrealms.fandom.com/wiki/Ice_troll",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "ice-troll.lore.01",
+   "category": "appearance",
+   "text": "Troll with translucent white, frost-rimed skin and long clawed limbs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ice_troll",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Unapproachable East"
+    ]
+   }
+  },
+  {
+   "id": "ice-troll.lore.02",
+   "category": "appearance",
+   "text": "Lanky, hunched build like other trolls, with icy blue tints.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ice_troll",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Unapproachable East"
+    ]
+   }
+  },
+  {
+   "id": "ice-troll.lore.03",
+   "category": "scale",
+   "text": "About 8 ft (244 cm) tall and around 400 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ice_troll",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Unapproachable East"
+    ]
+   }
+  },
+  {
+   "id": "ice-troll.lore.04",
+   "category": "behaviour",
+   "text": "More cooperative than common trolls; mauls with claws and regenerates unless burned.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ice_troll",
+    "locator": "Behavior + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 2 4th edition",
+     "dungeon/162/Winter of the Witch",
+     "Unapproachable East"
+    ]
+   }
+  },
+  {
+   "id": "ice-troll.lore.05",
+   "category": "habitat",
+   "text": "Frozen northern lands and glaciers.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ice_troll",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Ice_troll"
+  ],
+  "scale": [
+   "wiki-Ice_troll"
+  ],
+  "behaviour": [
+   "wiki-Ice_troll"
+  ],
+  "habitat": [
+   "wiki-Ice_troll"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

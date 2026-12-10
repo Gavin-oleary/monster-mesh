@@ -1,0 +1,91 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "earth-elemental",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\SM_earth-elemental.glb",
+  "sha256": "8e785256741056cb35bf4bd7bfc56aa524b7ae5f054681980fb706209a5d83eb"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\front.png",
+   "sha256": "e23079a96e09d74b842cb6855f7a295770ca1d495d73e9f1d2bbe394f5caca27",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\side_left.png",
+   "sha256": "0aa146e1ef7e1a34837f2b0fbecd2ab839ac65454b07141ecbf2d3767e9b5d41",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\back.png",
+   "sha256": "a2468f21ed5f3d20dc7534f499d13669a1acdab011fb30ecaae12baa9c00c2ba",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\three_quarter_front.png",
+   "sha256": "007be1ec480dd38cb5ca284e4d2d645cd70b5cd3a08b3688d44d120dee6c9c8c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\head_front.png",
+   "sha256": "2a26234a28f13f3f4629a0acf99b253a55ed3d09de8c8008c23900e96e734429",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\head_side.png",
+   "sha256": "02d1fd2be188a486763d2862d963ffad52d81f70a2a6be161ed2d41f363ef3a9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\scale_check.png",
+ "bbox_cm": [
+  375.5,
+  298.9,
+  366.0
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

@@ -1,0 +1,442 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-06",
+ "creature": "Griffon",
+ "slug": "griffon",
+ "index_id": "griffon-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Griffon",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/209",
+   "statblock_sha256": "6423896d01e2fdec18047c72f708eef2feb7c4861496b2a87036fbf8be43e0c1",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Griffon",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/230",
+   "statblock_sha256": "341e75071d31b1d3798d80a05915cff9d41c3ff90bff648cea9f1da5a5d6ce14",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "statblock-pins",
+   "kind": "statblock_pin",
+   "file": "/mnt/project-files/phase0/pilot_statblock_pins.json",
+   "note": "Dnd-Engine 5etools bestiary snapshot 2025-11-12, pinned by sha256"
+  },
+  {
+   "id": "wiki-Griffon",
+   "kind": "fr_wiki",
+   "title": "Griffon",
+   "url": "https://forgottenrealms.fandom.com/wiki/Griffon",
+   "revid": 1094550,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+   "retrieved": "2026-12-06",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Griffon",
+   "present": true,
+   "chars": 2244,
+   "images": [
+    "bestiary/MM/Griffon.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Griffon",
+   "present": true,
+   "chars": 1379,
+   "images": [
+    "bestiary/XMM/Griffon.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "griffon.lore.01",
+   "category": "appearance",
+   "text": "Muscular lion body and tail with an eagle's head, forelegs and wings.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "griffon.lore.02",
+   "category": "appearance",
+   "text": "Large tufted ears unlike a true bird; forelegs are eagle-taloned (talons ~6 in) but as thick and strong as a lion's, not thin bird legs; very rugged chest to power the wings.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Griffon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "dragon/161/The Ecology of the Griffon",
+     "dragon/273/Shamur's Wager"
+    ]
+   }
+  },
+  {
+   "id": "griffon.lore.03",
+   "category": "appearance",
+   "text": "Fur yellow/bronze to dark brown; feathers golden, often with black patterns; males have red undersides, females duller; colours darken with age.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Griffon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "dragon/161/The Ecology of the Griffon",
+     "dragon/273/Shamur's Wager"
+    ]
+   }
+  },
+  {
+   "id": "griffon.lore.04",
+   "category": "scale",
+   "text": "Adult about 8 ft (244 cm) long, 5 ft (152 cm) tall, wingspan 25 ft (762 cm), ~500 lb (227 kg); big males up to 1,100 lb; females about two thirds the mass of males.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Griffon",
+    "locator": "Infobox + Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "game/Neverwinter",
+     "dragon/161/The Ecology of the Griffon",
+     "dragon/273/Shamur's Wager"
+    ]
+   }
+  },
+  {
+   "id": "griffon.lore.05",
+   "category": "behaviour",
+   "text": "Hunts in small prides from clifftop aeries; screeches on spotting horses and the pride dives together. Ignores a rider who abandons the horse but attacks riders who defend it.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Horse Eaters",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "griffon.lore.06",
+   "category": "behaviour",
+   "text": "Aggressive and territorial; brutal aerial combat against flying intruders, tearing wings; plucks climbers off cliffs or knocks them down.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Sky Dwellers",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "griffon.lore.07",
+   "category": "behaviour",
+   "text": "Diurnal; can fly ~72 miles a day in three 3-hour legs with hour rests. Young are not combative.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Griffon",
+    "locator": "Infobox + Ecology + Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "game/Neverwinter",
+     "dragon/161/The Ecology of the Griffon",
+     "Icewind Dale: Rime of the Frostmaiden",
+     "Storm King's Thunder"
+    ]
+   }
+  },
+  {
+   "id": "griffon.lore.08",
+   "category": "ecology",
+   "text": "Carnivore; craves horses and herd animals above all, also hunts hippogriffs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Horse Eaters",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "griffon.lore.09",
+   "category": "ecology",
+   "text": "Suckles its young with milk, despite the avian half.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Griffon",
+    "locator": "Diet",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "web/theedverse/2024-11-27 - Griffon Milk"
+    ]
+   }
+  },
+  {
+   "id": "griffon.lore.10",
+   "category": "ecology",
+   "text": "Smells of great cat musk mixed with falconer's mews.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Griffon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "dragon/161/The Ecology of the Griffon",
+     "dragon/273/Shamur's Wager"
+    ]
+   }
+  },
+  {
+   "id": "griffon.lore.11",
+   "category": "habitat",
+   "text": "Arctic, coastal, grassland, hill, mountain.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Habitat",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "griffon.lore.12",
+   "category": "habitat",
+   "text": "Nests of sticks, leaves and prey bones in high rocky clifftop aeries; stays until food runs out. Realms sites: Storm Horns (Cormyr), Tannath Mountains, Umbergoth, Aglarond.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Griffon",
+    "locator": "Homelands",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Unclean",
+     "game/Forgotten Realms: Unlimited Adventures",
+     "Spellbound/Campaign Guide",
+     "Spellbound/Aglarond Encounters Table"
+    ]
+   }
+  },
+  {
+   "id": "griffon.lore.13",
+   "category": "society",
+   "text": "Trainable from the egg as a mount; bonds with one rider for life and fights to the death for them, but keeps its appetite for horseflesh.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Trained Mounts",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "griffon.lore.14",
+   "category": "society",
+   "text": "Eggs sell for ~2,000 gp, fledglings ~5,000 gp; kept in airy doorless stone halls. Realms riders: Waterdeep Griffon Cavalry, Griffon Legion of Thay, Brotherhood of the Griffon.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Griffon",
+    "locator": "Relationships + Mounts",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 5th edition (revised)",
+     "Realms of the Arcane/When Even Sky Cities Fall",
+     "City of Splendors: Waterdeep",
+     "Unapproachable East",
+     "The Captive Flame"
+    ]
+   }
+  },
+  {
+   "id": "griffon.lore.15",
+   "category": "variants",
+   "text": "Rarer breeds combine condor and panther, or hawk and tiger. Called the Masters of Animals and linked to royalty.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Griffon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "griffon.lore.16",
+   "category": "history",
+   "text": "Waterdeep Griffon Cavalry flies high over the city because the griffons would smell the horses below (retired rider Sildar Hallwinter).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "inset quote (paraphrased)",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "griffon.lore.17",
+   "category": "uses",
+   "text": "Feathers make preferred quills for scribing fly spells.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Griffon",
+    "locator": "Use",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094550",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Forgotten Realms Campaign Set/DM's Sourcebook of the Realms"
+    ]
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "climate",
+   "claims": [
+    {
+     "text": "XMM habitat includes arctic and coastal.",
+     "source_id": "5et-fluff-XMM"
+    },
+    {
+     "text": "Wiki infobox: temperate and subtropical hills and mountains (1e).",
+     "source_id": "wiki-Griffon"
+    }
+   ],
+   "resolution": {
+    "status": "unresolved",
+    "decision": "note only"
+   }
+  },
+  {
+   "topic": "creature type",
+   "claims": [
+    {
+     "text": "Monstrosity in the pinned 5e/5.5e statblocks.",
+     "source_id": "statblock-pins"
+    },
+    {
+     "text": "Beast in 4e, magical beast in 3e (wiki infobox).",
+     "source_id": "wiki-Griffon"
+    }
+   ],
+   "resolution": {
+    "status": "unresolved",
+    "decision": "note only"
+   }
+  }
+ ],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Griffon"
+  ],
+  "scale": [
+   "wiki-Griffon"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "wiki-Griffon"
+  ],
+  "habitat": [
+   "5et-fluff-XMM",
+   "wiki-Griffon"
+  ],
+  "ecology": [
+   "5et-fluff-MM",
+   "wiki-Griffon"
+  ],
+  "society": [
+   "5et-fluff-MM",
+   "wiki-Griffon"
+  ],
+  "variants": [
+   "5et-fluff-XMM"
+  ],
+  "uses": [
+   "wiki-Griffon"
+  ],
+  "history": [
+   "5et-fluff-XMM"
+  ]
+ },
+ "gaps": [],
+ "notes": [
+  "Master index lists creature_type 'unknown' for Griffon; both pinned 5e statblocks say monstrosity. Fix in the index."
+ ]
+}

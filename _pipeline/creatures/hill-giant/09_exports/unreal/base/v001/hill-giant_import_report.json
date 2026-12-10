@@ -1,0 +1,81 @@
+{
+ "slug": "hill-giant",
+ "asset": "HillGiant",
+ "dest": "/Game/ASOT/Creatures/HillGiant",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/HillGiant/SKM_HillGiant",
+  "SK": "/Game/ASOT/Creatures/HillGiant/SK_HillGiant",
+  "PHYS": "/Game/ASOT/Creatures/HillGiant/PHYS_HillGiant",
+  "ABP": "/Game/ASOT/Creatures/HillGiant/ABP_HillGiant",
+  "BP": "/Game/ASOT/Creatures/HillGiant/BP_HillGiant",
+  "MI": "/Game/ASOT/Creatures/HillGiant/Materials/MI_HillGiant",
+  "T_BC": "/Game/ASOT/Creatures/HillGiant/Textures/T_HillGiant_BC",
+  "T_N": "/Game/ASOT/Creatures/HillGiant/Textures/T_HillGiant_N",
+  "T_ORM": "/Game/ASOT/Creatures/HillGiant/Textures/T_HillGiant_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/HillGiant/Materials/MI_HillGiant.MI_HillGiant"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_move_walk",
+   "length_s": 1.067,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_greatclub",
+   "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_attack_greatclub",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_rock",
+   "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_attack_rock",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_tree_club",
+   "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_attack_tree_club",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_trash_lob",
+   "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_attack_trash_lob",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

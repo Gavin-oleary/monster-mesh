@@ -1,0 +1,271 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "PitFiend",
+ "variant": "base",
+ "family": "biped_monster",
+ "fps": 30,
+ "missing_required": [],
+ "root_motion_ok": true,
+ "worst_loop_error_cm": 0.0,
+ "worst_loop_error_deg": 0.0,
+ "attacks_have_hit_notify": true,
+ "worst_speed_error_pct": 1.33,
+ "speed_rule": "move clip root speed = statblock feet * 30.48 / 6 cm/s (ASOT FASOTNpcRaceWalkSpeed)",
+ "clips": [
+  {
+   "id": "idle",
+   "action": "PitFiend_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "move_walk",
+   "action": "PitFiend_move_walk",
+   "frames": 33,
+   "seconds": 1.081,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 1.52 m/s",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 1.5443,
+   "target_speed_m_s": 1.524,
+   "speed_error_pct": 1.33
+  },
+  {
+   "id": "move_fly",
+   "action": "PitFiend_move_fly",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": true,
+   "root_motion": true,
+   "note": "two wingbeats per second, legs tucked",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 3.048,
+   "target_speed_m_s": 3.048,
+   "speed_error_pct": 0.0
+  },
+  {
+   "id": "attack_bite",
+   "action": "PitFiend_attack_bite",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Bite",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_claw",
+   "action": "PitFiend_attack_claw",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Claw",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_mace",
+   "action": "PitFiend_attack_mace",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Mace",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_tail",
+   "action": "PitFiend_attack_tail",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Tail",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_devilish_claw",
+   "action": "PitFiend_attack_devilish_claw",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Devilish Claw",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_fiery_mace",
+   "action": "PitFiend_attack_fiery_mace",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Fiery Mace",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "hit_react",
+   "action": "PitFiend_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "death",
+   "action": "PitFiend_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "cast",
+   "action": "PitFiend_cast",
+   "frames": 46,
+   "seconds": 1.5,
+   "loop": false,
+   "root_motion": false,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  }
+ ],
+ "skipped": [],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\SKM_PitFiend.glb",
+  "sha256": "948a33bb70a47b91dc9a39f31e742d242dcb3697da640144b7ef8d5489497b2e"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\SKM_PitFiend.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\PitFiend_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\move_fly_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\move_fly_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\move_fly_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\move_fly_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_mace_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_mace_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_mace_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_mace_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_tail_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_tail_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_tail_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_tail_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_devilish_claw_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_devilish_claw_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_devilish_claw_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_devilish_claw_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_fiery_mace_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_fiery_mace_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_fiery_mace_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\attack_fiery_mace_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\death_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\cast_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\cast_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\cast_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\motion_proof_v001\\review\\cast_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\07_rig\\base\\studio_unirig_a1\\pit-fiend_rig_unirig.glb",
+  "sha256": "7da7bb28a92a9e59c5b89125d10e51a47e99bbcc963eb63727eb53909a4f715a"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "mindwitness",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v001\\SM_mindwitness.glb",
+  "sha256": "b552c7cc6228ae97844099ad159b0da430b5550a67cbfd439d08716315531e09"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "245431816ed3aaf8a3fdf3526d07f2b49b041a665995fe33386db91f319dc5cf",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "f9443cb36010c6d8f52d23e6e9c670c78b431e3a2627261234a9fa12f8520c59",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "9cd0836d4bc3918af0c5b9bdb6a2bb52b73229a05e608e0e513f5e9f9c444a06",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "dcf09dc977bb95f222d9712c4df7dd63a02c0a4d64b8355483e7198498ebbbb1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "000cf98e7c45f6fdfb118b83d2def1106b9cefd850075b2e3e23cbb1d0aa9b1d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "fe482cbb5c98472985d18706495262c0aff870f6df267d104621d6862853190a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "6126c8d03bebd471637e524eb8cee5f1ec2f33917db0c67858b787c44fe49757",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  271.6,
+  183.0,
+  141.6
+ ]
+}

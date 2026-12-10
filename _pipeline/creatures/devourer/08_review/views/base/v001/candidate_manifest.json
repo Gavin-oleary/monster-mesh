@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "devourer",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\04_mesh\\finished\\base\\v001\\SM_devourer.glb",
+  "sha256": "dfdee5d9b96eeeda207faa61129bd7f5a35a2f231d303dc16c0d3b1454e1ee73"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "5a041544ed75802f17fad8b423ec53311925c67c210dde7b68fb4851c163f310",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "e91ba6899afeb95630a474e4cc15c3d8d2ec1c4b51b7458f05974ceb0eb5bba0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "5d18f8bd3fce767f8ff8c350bd8954e148baae9f38bd464a66539f7fcf7b4187",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "0f2a57fb55c2bb253c87eb9245221fd8054e10cca1484b210a0aaa5a9bc6cde6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "e02b528acfa9550dea613367fe9c1993285ead4c00470cf08fefc3ec389ca5a2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "44704703420567f71383c9be78a72c0165c6ccfed46a60b49452bbc1afb575b3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\devourer\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  174.7,
+  139.9,
+  244.0
+ ]
+}

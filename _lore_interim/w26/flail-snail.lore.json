@@ -1,0 +1,167 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Flail Snail",
+ "slug": "flail-snail",
+ "index_id": "flail-snail-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Flail Snail",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/98",
+   "statblock_sha256": "abfefbc840a9553cfdff2deebb87d64b8c926450377941640e35ed5129abcf2a",
+   "size": [
+    "L"
+   ],
+   "type": "elemental",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Flail Snail",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/51",
+   "statblock_sha256": "7d362014f1e4b8a4b64465821682768ac6ec2932d63689732df917f495d0007f",
+   "size": [
+    "L"
+   ],
+   "type": "elemental",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Flail_snail",
+   "kind": "fr_wiki",
+   "title": "Flail snail",
+   "url": "https://forgottenrealms.fandom.com/wiki/Flail_snail",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "flail-snail.lore.01",
+   "category": "appearance",
+   "text": "Giant snail with four to six (usually five) tentacles that sway constantly, faster when it is agitated.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flail_snail",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiend Folio 1st edition",
+     "dragon/258/The Ecology of the Flail Snail",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "flail-snail.lore.02",
+   "category": "appearance",
+   "text": "Shell shimmers with a magical, multicoloured sheen.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flail_snail",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiend Folio 1st edition",
+     "dragon/258/The Ecology of the Flail Snail",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "flail-snail.lore.03",
+   "category": "scale",
+   "text": "Large elemental; modelled about 10 ft (300 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flail_snail",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "flail-snail.lore.04",
+   "category": "combat",
+   "text": "Lashes foes with its mace-tipped tentacles; its shell can flash and deflect spells.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flail_snail",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiend Folio 1st edition",
+     "dragon/258/The Ecology of the Flail Snail",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "flail-snail.lore.05",
+   "category": "behaviour",
+   "text": "Slow and docile unless threatened.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flail_snail",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiend Folio 1st edition",
+     "dragon/258/The Ecology of the Flail Snail",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Flail_snail"
+  ],
+  "scale": [
+   "wiki-Flail_snail"
+  ],
+  "behaviour": [
+   "wiki-Flail_snail"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

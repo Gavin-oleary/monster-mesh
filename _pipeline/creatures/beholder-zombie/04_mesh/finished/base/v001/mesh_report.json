@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "beholder-zombie",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "d38a7643a883ef400038ba3da319c55a78fcf42acca64dedec9869f3eaa7a28f",
+  "tris": 379635,
+  "non_manifold_edges": 177532,
+  "boundary_edges": 177530,
+  "shells": 12727,
+  "largest_shell_faces": 2770
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001",
+  "slug": "beholder-zombie",
+  "measure": "length",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0061744583751372805
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 271792,
+  "bbox_cm": [
+   194.53,
+   183.02,
+   248.32
+  ],
+  "origin_z_min_cm": -0.034,
+  "measure": "length",
+  "measured_cm": 183.02,
+  "target_cm": 183.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\textures\\T_beholder-zombie_BC_raw.png",
+   "px": 4096,
+   "sha256": "a83fff983d8d024ac63bb337872c7856c210f35487ec1c28e99acc81c542daa5"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\textures\\T_beholder-zombie_BC.png",
+   "px": 4096,
+   "sha256": "923bad2ede9bfa6b654958bb57fb90d4f43bea4a6be2c00a2112afa2ce2bcbfd"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\textures\\T_beholder-zombie_N.png",
+   "px": 4096,
+   "sha256": "eb9930e26949661d7b40f8c315054664ad5bf9b44f22f7af60f8d60342fd7ff7"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\textures\\T_beholder-zombie_ORM.png",
+   "px": 4096,
+   "sha256": "778af00e2786abad2c4995be0277c30031ea7f1b9f65db1bd2d081a9e9915521"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4170835316181183,
+  "lum_down": 0.05267391353845596,
+  "ratio_up_over_down": 7.918,
+  "bc_srgb_p02_p98": [
+   0.0,
+   172.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4395163357257843,
+    "lum_down": 0.04701993986964226,
+    "ratio_up_over_down": 9.347,
+    "bc_srgb_p02_p98": [
+     0.0,
+     173.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.8451,
+    -1.1067,
+    -0.1018,
+    0.359,
+    0.5132,
+    0.5473,
+    -0.7028,
+    -1.0919,
+    -0.0929,
+    0.3389,
+    0.4765,
+    0.3396,
+    -0.4076,
+    -0.9128,
+    -0.131,
+    0.299,
+    0.3927,
+    0.3383,
+    -0.1596,
+    -0.463,
+    -0.0193,
+    0.2853,
+    0.3289,
+    0.2096,
+    -0.0419,
+    -0.2657,
+    -0.0968,
+    0.2493,
+    0.325,
+    0.1141,
+    -0.0034,
+    -0.2172,
+    0.0074,
+    0.2318,
+    0.3103,
+    0.114,
+    0.0996,
+    -0.064,
+    0.1187,
+    0.2471,
+    0.2537,
+    0.0279,
+    0.1312,
+    0.0586,
+    0.1838,
+    0.2823,
+    0.2753,
+    0.064,
+    0.1911,
+    0.0305,
+    0.0863,
+    0.2117,
+    0.2747,
+    -0.042,
+    0.2527,
+    0.09,
+    0.0123,
+    0.1555,
+    0.1988,
+    -0.2152,
+    0.2108,
+    0.1427,
+    -0.0068,
+    0.1223,
+    0.0831,
+    -0.2442,
+    0.1668,
+    0.0666,
+    0.0236,
+    0.1111,
+    0.1438,
+    -0.3685
+   ],
+   "shade_p05_p95": [
+    0.43,
+    1.404
+   ],
+   "after": {
+    "lum_up": 0.4170835316181183,
+    "lum_down": 0.05267391353845596,
+    "ratio_up_over_down": 7.918,
+    "bc_srgb_p02_p98": [
+     0.0,
+     172.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     89.4,
+     66.8,
+     62.1
+    ],
+    "before_mean_srgb": [
+     40.1,
+     36.1,
+     34.0
+    ],
+    "spread_gain": [
+     0.785,
+     0.866,
+     0.847
+    ],
+    "after": {
+     "lum_up": 0.5099726319313049,
+     "lum_down": 0.20182271301746368,
+     "ratio_up_over_down": 2.527,
+     "bc_srgb_p02_p98": [
+      40.1,
+      186.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\SM_beholder-zombie.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\SM_beholder-zombie.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder-zombie\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.07,
+  "orient_scale": 6.95,
+  "remesh_decimate": 15.03,
+  "uv": 0.56,
+  "bake_emit": 19.67,
+  "bake_normal": 4.79,
+  "bake_objnormal": 5.86,
+  "bake_ao": 6.23,
+  "delight_check": 7.95,
+  "export": 1.34,
+  "renders": 0.89
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

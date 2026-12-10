@@ -1,0 +1,169 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Marilith",
+ "slug": "marilith",
+ "index_id": "marilith-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Marilith",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/266",
+   "statblock_sha256": "94ce68ce5dc5d970d25a632d66d07c5b69a574913c5c40d273e53d54b665f7a6",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "16",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Marilith",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/292",
+   "statblock_sha256": "819a5e22c012fb9e97b950baec173f924b684c799eaa1d910db706dd32c2ea28",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "16",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Marilith",
+   "kind": "fr_wiki",
+   "title": "Marilith",
+   "url": "https://forgottenrealms.fandom.com/wiki/Marilith",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "marilith.lore.01",
+   "category": "appearance",
+   "text": "Upper body of a six-armed humanoid woman, lower body a giant green snake; a decorated weapon in each hand, bangles and jewellery.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marilith",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "marilith.lore.02",
+   "category": "behaviour",
+   "text": "Domineering, cunning demon general who can coordinate other demons.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marilith",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Faces of Evil: The Fiends",
+     "Monster Manual 1st edition",
+     "Hellbound: The Blood War/The Dark of the War",
+     "Monster Manual 3.5",
+     "Monstrous Compendium Planescape Appendix",
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "marilith.lore.03",
+   "category": "scale",
+   "text": "Large fiend; modelled about 16 ft (500 cm) from head to tail tip (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marilith",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "marilith.lore.04",
+   "category": "combat",
+   "text": "Many weapon strikes per turn and a constricting tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marilith",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Hellbound: The Blood War/The Dark of the War"
+    ]
+   }
+  },
+  {
+   "id": "marilith.lore.05",
+   "category": "habitat",
+   "text": "The Abyss.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marilith",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Marilith"
+  ],
+  "scale": [
+   "wiki-Marilith"
+  ],
+  "behaviour": [
+   "wiki-Marilith"
+  ],
+  "habitat": [
+   "wiki-Marilith"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

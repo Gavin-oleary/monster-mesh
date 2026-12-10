@@ -1,0 +1,151 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Lemure",
+ "variant": "base",
+ "family": "biped_monster",
+ "fps": 30,
+ "missing_required": [],
+ "root_motion_ok": true,
+ "worst_loop_error_cm": 0.0,
+ "worst_loop_error_deg": 0.0,
+ "attacks_have_hit_notify": true,
+ "worst_speed_error_pct": 0.99,
+ "speed_rule": "move clip root speed = statblock feet * 30.48 / 6 cm/s (ASOT FASOTNpcRaceWalkSpeed)",
+ "clips": [
+  {
+   "id": "idle",
+   "action": "Lemure_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "move_walk",
+   "action": "Lemure_move_walk",
+   "frames": 21,
+   "seconds": 0.673,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 1.02 m/s",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 1.0261,
+   "target_speed_m_s": 1.016,
+   "speed_error_pct": 0.99
+  },
+  {
+   "id": "attack_fist",
+   "action": "Lemure_attack_fist",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Fist",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_vile_slime",
+   "action": "Lemure_attack_vile_slime",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Vile Slime",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "hit_react",
+   "action": "Lemure_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "death",
+   "action": "Lemure_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  }
+ ],
+ "skipped": [
+  {
+   "id": "cast",
+   "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+  }
+ ],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\SKM_Lemure.glb",
+  "sha256": "da5b74bd8884914992ccc422020fad5d7553827672a2e96b08f7b843ac764748"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\SKM_Lemure.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\Lemure_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\attack_fist_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\attack_fist_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\attack_fist_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\attack_fist_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\attack_vile_slime_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\attack_vile_slime_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\attack_vile_slime_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\attack_vile_slime_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\review\\death_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\studio_unirig_a1\\lemure_rig_unirig.glb",
+  "sha256": "8e17b2c8f9cb30de714dad3408161213bfd2af98bf44635bd7cabcc71b83646f"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

@@ -1,0 +1,267 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "AdultBronzeDragon",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\09_exports\\packages\\base\\v001\\SKM_AdultBronzeDragon.fbx",
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e"
+  },
+  {
+   "role": "texture",
+   "name": "T_bronze-dragon_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\09_exports\\packages\\base\\v001\\textures\\T_bronze-dragon_BC.png",
+   "sha256": "c7f3365df4fed473a66e8c16fece40eca0455a0c90243ab3a3aff1e3858e62c5"
+  },
+  {
+   "role": "texture",
+   "name": "T_bronze-dragon_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\09_exports\\packages\\base\\v001\\textures\\T_bronze-dragon_N.png",
+   "sha256": "1499c384c37fe7f03dd056370a5f89c3276fd657c9f1407ae9347b03db2fbbb8"
+  },
+  {
+   "role": "texture",
+   "name": "T_bronze-dragon_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\09_exports\\packages\\base\\v001\\textures\\T_bronze-dragon_ORM.png",
+   "sha256": "53f54c6ba7ef4cb4bd77afa387fd26053bd665b05708871cbbe88148a8b0b4a0"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_AdultBronzeDragon_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_AdultBronzeDragon_move_walk",
+   "frames": 76,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_fly",
+   "take": "AS_AdultBronzeDragon_move_fly",
+   "frames": 31,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_swim",
+   "take": "AS_AdultBronzeDragon_move_swim",
+   "frames": 37,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_AdultBronzeDragon_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_claw",
+   "take": "AS_AdultBronzeDragon_attack_claw",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_tail",
+   "take": "AS_AdultBronzeDragon_attack_tail",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_frightful_presence",
+   "take": "AS_AdultBronzeDragon_attack_frightful_presence",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_breath_weapons",
+   "take": "AS_AdultBronzeDragon_attack_breath_weapons",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_wing_attack",
+   "take": "AS_AdultBronzeDragon_attack_wing_attack",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_rend",
+   "take": "AS_AdultBronzeDragon_attack_rend",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_lightning_breath",
+   "take": "AS_AdultBronzeDragon_attack_lightning_breath",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 17
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_repulsion_breath",
+   "take": "AS_AdultBronzeDragon_attack_repulsion_breath",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_thunderclap",
+   "take": "AS_AdultBronzeDragon_attack_thunderclap",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_AdultBronzeDragon_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_AdultBronzeDragon_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "cast",
+   "take": "AS_AdultBronzeDragon_cast",
+   "frames": 46,
+   "loop": false,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "b7d8d44df8466809b7fa292e76a1938a52c29a897c870b0fd22184f244fdbe4e",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_st_v002\\clip_manifest.json",
+   "sha256": "7b44badb0fc217f7c5c80c3eeaabee508a74291a83689d9f6d9e4054e67dabbf"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_st_v002\\SKM_AdultBronzeDragon.blend",
+   "sha256": "e5ce5adc9e4912d3b921e6f0d4367792f5e94007d091783a74c9697d61da8098"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\07_rig\\base\\motion_proof_st_v002\\SKM_AdultBronzeDragon.glb",
+   "sha256": "d927efb8fda8db619fc68380e0523bcf9029a04bee925ce8ef74cdbfcd24081b"
+  }
+ },
+ "all_hashed": true
+}

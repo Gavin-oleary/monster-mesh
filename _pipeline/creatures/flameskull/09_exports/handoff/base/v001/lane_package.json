@@ -1,0 +1,231 @@
+{
+ "format": "asot.creature_lane_package",
+ "schema_version": "0.1.0",
+ "created": "2026-12-09T04:57:41+00:00",
+ "slug": "flameskull",
+ "variant": "base",
+ "name": "Flameskull",
+ "bible": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\00_brief\\bible\\base\\v002\\creature.json",
+ "asset_keys": [
+  {
+   "asset_key": "creature.flameskull.base",
+   "actor_class": "/Game/ASOT/Creatures/Flameskull/BP_Flameskull.BP_Flameskull_C",
+   "content_root": "/Game/ASOT/Creatures/Flameskull",
+   "shared_dependencies": [
+    "/Game/ASOT/Creatures/_Shared/M_CreatureMaster",
+    "/Game/ASOT/Creatures/_Shared/AN_Hit"
+   ],
+   "assets": {
+    "SKM": "/Game/ASOT/Creatures/Flameskull/SKM_Flameskull",
+    "SK": "/Game/ASOT/Creatures/Flameskull/SK_Flameskull",
+    "PHYS": "/Game/ASOT/Creatures/Flameskull/PHYS_Flameskull",
+    "ABP": "/Game/ASOT/Creatures/Flameskull/ABP_Flameskull",
+    "BP": "/Game/ASOT/Creatures/Flameskull/BP_Flameskull",
+    "MI": "/Game/ASOT/Creatures/Flameskull/Materials/MI_Flameskull",
+    "T_BC": "/Game/ASOT/Creatures/Flameskull/Textures/T_Flameskull_BC",
+    "T_N": "/Game/ASOT/Creatures/Flameskull/Textures/T_Flameskull_N",
+    "T_ORM": "/Game/ASOT/Creatures/Flameskull/Textures/T_Flameskull_ORM"
+   },
+   "source_project": "X:\\UE_Projects\\ASOT_YP_Rebuild"
+  }
+ ],
+ "statblock_binding": {
+  "primary": {
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/142",
+   "statblock_sha256": "53afdd0665a11941eadb4cf2be2dd9684ea378eb3b533c6832b2fbe3c4b860e7",
+   "role": "primary",
+   "file_sha_ok": true,
+   "statblock_sha_recomputed": "53afdd0665a11941eadb4cf2be2dd9684ea378eb3b533c6832b2fbe3c4b860e7",
+   "statblock_sha_ok": true,
+   "name_in_file": "Flameskull",
+   "speed": {
+    "walk": 0,
+    "fly": {
+     "number": 40,
+     "condition": "(hover)"
+    },
+    "canHover": true
+   }
+  },
+  "all_pins": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/142",
+    "statblock_sha256": "53afdd0665a11941eadb4cf2be2dd9684ea378eb3b533c6832b2fbe3c4b860e7",
+    "role": "primary",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "53afdd0665a11941eadb4cf2be2dd9684ea378eb3b533c6832b2fbe3c4b860e7",
+    "statblock_sha_ok": true,
+    "name_in_file": "Flameskull",
+    "speed": {
+     "walk": 0,
+     "fly": {
+      "number": 40,
+      "condition": "(hover)"
+     },
+     "canHover": true
+    }
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/154",
+    "statblock_sha256": "c24b1e49c2fdbde46a680d9bdfbbec8a74631afa7c99ef4b6c3b80e9ab8c2e69",
+    "role": "reprint",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "c24b1e49c2fdbde46a680d9bdfbbec8a74631afa7c99ef4b6c3b80e9ab8c2e69",
+    "statblock_sha_ok": true,
+    "name_in_file": "Flameskull",
+    "speed": {
+     "walk": 5,
+     "fly": {
+      "number": 40,
+      "condition": "(hover)"
+     },
+     "canHover": true
+    }
+   }
+  ],
+  "note": "pin = file sha256 + JSON pointer + canonical entry sha256 (draft_bible.canon_sha)"
+ },
+ "statblock_pins_ok": true,
+ "catalog_entry": {
+  "asset_key": "creature.flameskull.base",
+  "actor_class": "/Game/ASOT/Creatures/Flameskull/BP_Flameskull.BP_Flameskull_C",
+  "note": "for the scene UASOTAssemblyCatalog; the Yawning Portal catalog list is hard-coded in ASOTDmGameMode.cpp, so the integration owner adds it"
+ },
+ "layout_example": {
+  "id": "flameskull_01",
+  "asset_key": "creature.flameskull.base",
+  "translation_cm": [
+   0,
+   0,
+   0
+  ],
+  "quaternion": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ],
+  "entity": {
+   "id": "cc:instance:waterdeep-1482:flameskull_01",
+   "campaign_id": "waterdeep-1482"
+  }
+ },
+ "body_contract": {
+  "units": "cm",
+  "up": "Z",
+  "forward": "+X",
+  "forward_ok": true,
+  "root_bone": "root",
+  "origin": "ground",
+  "query_collision": true,
+  "simulate_physics": false,
+  "capsule_cm": {
+   "radius": 20.0,
+   "half_height": 20.0,
+   "extra_capsules": [],
+   "collision": "QueryOnly, Pawn profile"
+  },
+  "size_error_pct": 0.01,
+  "render_path": "nanite_skinned",
+  "nanite_ok": true,
+  "crowd_gpu_ms_24_copies": null,
+  "root_motion": "from montages; idle has none",
+  "hit_notify": "_Shared/AN_Hit on attack clips",
+  "clips": [
+   {
+    "id": "idle",
+    "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_idle",
+    "length_s": 2.0,
+    "root_motion": false,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_walk",
+    "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_move_walk",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_fly",
+    "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_move_fly",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_hover",
+    "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_move_hover",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "attack_fire_ray",
+    "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_attack_fire_ray",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_hit_react",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "death",
+    "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_death",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "cast",
+    "asset": "/Game/ASOT/Creatures/Flameskull/Animations/AS_Flameskull_cast",
+    "length_s": 1.5,
+    "root_motion": true,
+    "hit_notify_s": null
+   }
+  ]
+ },
+ "movement": {
+  "statblock_walk_ft": 0,
+  "statblock_walk_cm_per_round": 0.0,
+  "note": "ASOT reads walk speed from the statblock; the move clip is not yet matched to it (MP-4 warning)"
+ },
+ "approvals": {
+  "look_canon": "approved",
+  "mesh_finish": "approved",
+  "rig": "approved",
+  "motion_proof": "approved",
+  "export": "approved",
+  "unreal_stage": "approved"
+ },
+ "provenance": {
+  "pipeline": "CREATURE_BIBLE_FIRST_V1",
+  "mesh_route": "G",
+  "licence_basis": "ASOT is private and non-commercial (Gavin, D1 2026-12-05)",
+  "lore": "provisional_lore (D6 stopgap)"
+ },
+ "migration": {
+  "how": "Migrate /Game/ASOT/Creatures/Flameskull (and _Shared) from the staging project into ASOT_Unreal via the Dnd-Engine lane; this package does not write the live project.",
+  "owner": "integration owner (D19, not named yet)"
+ },
+ "known_issues": []
+}

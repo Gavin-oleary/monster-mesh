@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "stirge",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "c7c8d8bad7750217fe5d3f19aee436a8365f7a7f8eda628dc8668430ca33e5dc",
+  "tris": 395564,
+  "non_manifold_edges": 247298,
+  "boundary_edges": 247296,
+  "shells": 28603,
+  "largest_shell_faces": 3001
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001",
+  "slug": "stirge",
+  "measure": "wingspan",
+  "target_cm": 61.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.001665846088356684
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 92446,
+  "bbox_cm": [
+   61.02,
+   45.2,
+   66.99
+  ],
+  "origin_z_min_cm": -0.007,
+  "measure": "wingspan",
+  "measured_cm": 61.02,
+  "target_cm": 61.0,
+  "scale_error_pct": 0.03,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\textures\\T_stirge_BC_raw.png",
+   "px": 4096,
+   "sha256": "1edbd64d26392aafddae90fee370ddee535587f4cd1f98d0863103e815ffcd72"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\textures\\T_stirge_BC.png",
+   "px": 4096,
+   "sha256": "df0a03a3d3600426c770672c5c68f2f490a116af61ff7cad606a8524adb16f76"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\textures\\T_stirge_N.png",
+   "px": 4096,
+   "sha256": "0dc46a78a357d4dbaf39cb11009c18ab73b93adc6631c89d9cf96d9dcd12603b"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\textures\\T_stirge_ORM.png",
+   "px": 4096,
+   "sha256": "fa0bbb8b39d90e7704960d4363c0a0b5b995728046404127d5d680feb63c65ae"
+  }
+ },
+ "delight": {
+  "lum_up": 0.449943870306015,
+  "lum_down": 0.07881106436252594,
+  "ratio_up_over_down": 5.709,
+  "bc_srgb_p02_p98": [
+   0.0,
+   207.7
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.40207165479660034,
+    "lum_down": 0.08737241476774216,
+    "ratio_up_over_down": 4.602,
+    "bc_srgb_p02_p98": [
+     0.0,
+     227.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.8975,
+    -0.9149,
+    -0.1391,
+    0.6097,
+    0.3305,
+    -0.441,
+    -2.3984,
+    -1.0014,
+    -0.1154,
+    0.6536,
+    0.5206,
+    -0.2436,
+    -1.9977,
+    -0.7274,
+    0.0934,
+    0.5748,
+    0.305,
+    -0.1257,
+    -0.7674,
+    -0.3645,
+    0.0727,
+    0.5776,
+    0.3112,
+    -0.0431,
+    -0.364,
+    -0.3164,
+    -0.0429,
+    0.4703,
+    0.42,
+    0.0591,
+    -0.0795,
+    -0.1308,
+    0.1595,
+    0.3896,
+    0.2493,
+    -0.0983,
+    0.1622,
+    -0.0455,
+    0.1314,
+    0.2998,
+    0.0679,
+    -0.2545,
+    -0.316,
+    -0.1398,
+    0.1688,
+    0.2164,
+    -0.0714,
+    -0.2429,
+    -0.2531,
+    -0.0639,
+    0.0373,
+    0.0294,
+    -0.3021,
+    -0.2482,
+    -0.146,
+    -0.2532,
+    0.0311,
+    -0.1607,
+    -0.3445,
+    -0.1522,
+    -0.2408,
+    -0.1028,
+    -0.1388,
+    -0.2912,
+    -0.4261,
+    -0.1461,
+    -0.7892,
+    -0.5642,
+    -0.3598,
+    -0.4558,
+    -0.3733,
+    -0.2647
+   ],
+   "shade_p05_p95": [
+    0.643,
+    1.84
+   ],
+   "after": {
+    "lum_up": 0.449943870306015,
+    "lum_down": 0.07881106436252594,
+    "ratio_up_over_down": 5.709,
+    "bc_srgb_p02_p98": [
+     0.0,
+     207.7
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     145.5,
+     114.9,
+     90.9
+    ],
+    "before_mean_srgb": [
+     59.7,
+     50.7,
+     44.9
+    ],
+    "spread_gain": [
+     0.7,
+     0.777,
+     0.846
+    ],
+    "after": {
+     "lum_up": 0.6545169949531555,
+     "lum_down": 0.3728731572628021,
+     "ratio_up_over_down": 1.755,
+     "bc_srgb_p02_p98": [
+      79.9,
+      235.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\SM_stirge.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\SM_stirge.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\stirge\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.3,
+  "orient_scale": 3.81,
+  "remesh_decimate": 7.16,
+  "uv": 0.19,
+  "bake_emit": 16.28,
+  "bake_normal": 4.43,
+  "bake_objnormal": 5.31,
+  "bake_ao": 5.04,
+  "delight_check": 8.26,
+  "export": 1.22,
+  "renders": 0.85
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "pit-fiend",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "f90a31372ae58b55efc1846afa3864418993a928dc7b1c4b425fdf59921ed018",
+  "tris": 388913,
+  "non_manifold_edges": 251057,
+  "boundary_edges": 251056,
+  "shells": 24556,
+  "largest_shell_faces": 2862
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002",
+  "slug": "pit-fiend",
+  "measure": "height",
+  "target_cm": 366.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.009459471651490489
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 274179,
+  "bbox_cm": [
+   373.57,
+   319.94,
+   366.09
+  ],
+  "origin_z_min_cm": -0.069,
+  "measure": "height",
+  "measured_cm": 366.09,
+  "target_cm": 366.0,
+  "scale_error_pct": 0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\textures\\T_pit-fiend_BC_raw.png",
+   "px": 4096,
+   "sha256": "c61f9f2ad589eee51ce542c724682e9eedac2b05676a2aa6bc72861661ece59f"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\textures\\T_pit-fiend_BC.png",
+   "px": 4096,
+   "sha256": "ea597792de9e56002afd58586f3f1bedae35b5296ab345fcd98f807a60dad9cd"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\textures\\T_pit-fiend_N.png",
+   "px": 4096,
+   "sha256": "a9c718bf9620dfd09bc38ad13384a26f9d98a0083a067795627e804a3e52c1a3"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\textures\\T_pit-fiend_ORM.png",
+   "px": 4096,
+   "sha256": "559b0f1646ab2dd31d4348804fd1bf0d07d9c61a0cc7db63a6e856f743d5bceb"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2833057940006256,
+  "lum_down": 0.027230041101574898,
+  "ratio_up_over_down": 10.404,
+  "bc_srgb_p02_p98": [
+   0.0,
+   184.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2398848831653595,
+    "lum_down": 0.02063465677201748,
+    "ratio_up_over_down": 11.625,
+    "bc_srgb_p02_p98": [
+     0.0,
+     205.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6803,
+    -0.9457,
+    -0.832,
+    -0.4127,
+    -0.7096,
+    -1.2448,
+    -0.6056,
+    -0.8742,
+    -0.3228,
+    -0.4535,
+    -0.7969,
+    -1.169,
+    -0.2362,
+    -0.8031,
+    -0.4398,
+    -0.3819,
+    -0.6976,
+    -0.4008,
+    -0.0343,
+    -0.49,
+    -0.0362,
+    0.2524,
+    -0.2208,
+    0.4519,
+    0.0598,
+    -0.0215,
+    0.4475,
+    0.351,
+    0.1157,
+    0.8708,
+    0.3227,
+    0.6277,
+    0.5566,
+    0.1335,
+    0.2651,
+    1.197,
+    0.3696,
+    0.3642,
+    0.3156,
+    0.1518,
+    0.0889,
+    1.0637,
+    0.1834,
+    -0.1109,
+    0.1822,
+    0.0769,
+    0.2522,
+    0.6954,
+    -0.0925,
+    -0.5173,
+    -0.0464,
+    -0.2271,
+    0.1851,
+    0.6973,
+    -0.6913,
+    -0.4269,
+    -0.1723,
+    -0.513,
+    0.2167,
+    0.5178,
+    -0.8435,
+    -0.6324,
+    -0.3056,
+    -0.4582,
+    -0.0454,
+    0.3962,
+    -1.2895,
+    -0.4615,
+    -0.1283,
+    -0.4305,
+    -0.1031,
+    0.0911
+   ],
+   "shade_p05_p95": [
+    0.43,
+    2.389
+   ],
+   "after": {
+    "lum_up": 0.2833057940006256,
+    "lum_down": 0.027230041101574898,
+    "ratio_up_over_down": 10.404,
+    "bc_srgb_p02_p98": [
+     0.0,
+     184.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     113.7,
+     60.0,
+     81.1
+    ],
+    "before_mean_srgb": [
+     33.7,
+     22.2,
+     26.2
+    ],
+    "spread_gain": [
+     1.041,
+     1.105,
+     0.852
+    ],
+    "after": {
+     "lum_up": 0.4656759798526764,
+     "lum_down": 0.20882660150527954,
+     "ratio_up_over_down": 2.23,
+     "bc_srgb_p02_p98": [
+      46.4,
+      236.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\SM_pit-fiend.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\SM_pit-fiend.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.3,
+  "orient_scale": 10.92,
+  "remesh_decimate": 26.08,
+  "uv": 0.57,
+  "bake_emit": 20.11,
+  "bake_normal": 4.39,
+  "bake_objnormal": 5.24,
+  "bake_ao": 5.54,
+  "delight_check": 7.39,
+  "export": 1.02,
+  "renders": 0.76
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,91 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "roper",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\04_mesh\\finished\\base\\v002\\SM_roper.glb",
+  "sha256": "231d315b50d6a9deb0b3b30182c14fcc8a1c467b043a0cc6d13332afc59b3bdf"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "718569da05de85879d875f8679d8e1e711f531c4ffc4bfb53c93fbf27c12b891",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "3e41ab8cbf71d7791c5a35f82fd7bca6cd5488d1b41442e2cc5b29a1f1a9b72c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "6f8fa826c13017c6869467759cfe28dc639cb8b66ca07d88c44fc005af49e02b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "6cc7ca5f51d95280c6d1a0a5f564e407e6d6ba6cc01a73884e30ce2ce4b3c77f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "3053b6ac4512464b129f0f1f3b74def80ab6918eefff2ee9c996a2cae8f8e7aa",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "c21f5a67c94dcc9eb271779b7da28bc504440e17d3d539747de7b1a3943c2e1a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  275.0,
+  318.6,
+  274.0
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

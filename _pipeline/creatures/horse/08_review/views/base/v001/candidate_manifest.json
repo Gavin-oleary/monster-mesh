@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "horse",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v001\\SM_horse.glb",
+  "sha256": "79c84ddbf36d1d18009f775d1a3cfcc3832b45f5aa0eaecfa585ec862cf9d667"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "54ccccbcb2bf3da662cb7f5ef399f8009802644601fde7ce3f9b6b5636d98f2a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "e93a9e88da14c3fd43f65d8d87ea862d0c663df83df11945b33cda8d6aa2b27d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "4207172dd719ab0836c5c5ad48e84a0894fc0883c505997220e73de1a0d5be08",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "f47ac332a471c2b7ce10ac6faa523853fa71c3db10ac7e51a687e1902065d2f3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "5b9f6f42dc6fafd860d288b6cde54090c1bdbb3c913bf036fef635ed379d5b00",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "aef68f9c4ca72ea8ba2242181dee3788b0ac30872926b8e70a4d2f7aa70cf375",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "03807dda2385a47116db9c8faff1265822281e70ad1a0353692946075999d24d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  466.2,
+  244.0,
+  393.2
+ ]
+}

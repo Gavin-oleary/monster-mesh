@@ -1,0 +1,101 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "drider",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\SM_drider.glb",
+  "sha256": "c36675c66cbaa42b18348da754c9acb4b984c5230f30f672aeb50eff6ed3483b"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\08_review\\views\\base\\v003\\front.png",
+   "sha256": "be4030e4962b3c4a44bab4b560e60fc055a65211d6a6e872f1ba2febecfd6d40",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\08_review\\views\\base\\v003\\side_left.png",
+   "sha256": "a1c369ef9c4a3a953d99ab78798f0749d72680ef11fd7b14ebd155d82ebd15e7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\08_review\\views\\base\\v003\\back.png",
+   "sha256": "ffe803183707bd6c7551e4d513107fe86eb860cfe8f44db86532d71878d40513",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\08_review\\views\\base\\v003\\three_quarter_front.png",
+   "sha256": "a4a3355a5706e9af830417756b2fac37a07c08da0b08004be8869aa2e1aeddfa",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\08_review\\views\\base\\v003\\head_front.png",
+   "sha256": "b44f396c2734e18ceeabee8bd0eb31a3a30359bd7b2a0d25b693f6f2a0aee5fa",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\08_review\\views\\base\\v003\\head_side.png",
+   "sha256": "a9763da9aa91ebb49876123773e4f9f61751f7ec8c08476a609221f6eefa9149",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\08_review\\views\\base\\v003\\top.png",
+   "sha256": "dbe0e5cb9cd9989601280f68ac2aff2c678bf989d30e6276ca1bfcf98e1b7c9d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\08_review\\views\\base\\v003\\scale_check.png",
+ "bbox_cm": [
+  317.1,
+  300.0,
+  275.8
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

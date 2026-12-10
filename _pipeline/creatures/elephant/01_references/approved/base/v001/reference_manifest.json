@@ -1,0 +1,101 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "elephant",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\SM_elephant.glb",
+  "sha256": "8a9003066ec248ee1f59405a02d913149301a63f8abb72a2e517598bfbf7373e"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "5b7e7f0f0740866deede736aba1d1a3c53948f557d002e98084af74068fac9a9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "5d1b080b089897f4d4dff9748cd6d3a2d6bf237f0f6529ae0843a37c12a9d2f6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "513c971d3ff3cf07d0cf7bb8481892763b9913610f66a1aeec954cb19e14f8b8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "270be106c16471f92f87c5ceca24551bb2264f58229b5088b485b3c0d5429024",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "c740c589748e9777607708f6ae0179300ed316952c1c85191b3c1d4510fe463e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "e4143c33896918fee9e54640bf5d0652146b4669ae602e792a40fe0a739b6111",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "d6494ffdb39b8c05047b73632c50401d688a27d84652ab6dd9b8d7a1648dd2b4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  476.5,
+  550.0,
+  461.6
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

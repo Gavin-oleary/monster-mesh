@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "displacer-beast",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v004\\SM_displacer-beast.glb",
+  "sha256": "b08b00b248ae89d8e602f0a70287a1dfb9061beeb98358d4ea0586cfe47d1e25"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v004\\front.png",
+   "sha256": "bc6a453abf07cf7eece5b835ac4d7a71a516d2bafcd5c469dbea283d5a864bf8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v004\\side_left.png",
+   "sha256": "7153ca40f8fec43ff0798b760b068d65b5c45661c65640ca82346baff0ed20f3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v004\\back.png",
+   "sha256": "293a7de44c0ec9c7e5dcaa16cfaa8c2fb609d62f7a7c9124401b4ddda1249760",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v004\\three_quarter_front.png",
+   "sha256": "4e19c693f8a004ae6e4af5aee11f2070e10a18d5e0f84501befdcb2cf50b3448",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v004\\head_front.png",
+   "sha256": "90e9ad6d66eb7d1e3be49e4c949aba047021c736a30c6f08d2ba466075e68daf",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v004\\head_side.png",
+   "sha256": "d0f07e21bbc07587d05b200c04bf84b9b6037c9da80ce2493ffe5f10641cc0e2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v004\\top.png",
+   "sha256": "7d1440d3408d7250a453696492a0fcc575019496ac5110ec0c34a17a1cd2febe",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v004\\scale_check.png",
+ "bbox_cm": [
+  532.0,
+  274.0,
+  295.5
+ ]
+}

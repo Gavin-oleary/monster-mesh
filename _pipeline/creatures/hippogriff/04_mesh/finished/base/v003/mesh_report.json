@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "hippogriff",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "a38b678f7cb27167230d1296cc95e1c9b46bcae352ba37de34c2672c6d4e8d0d",
+  "tris": 394616,
+  "non_manifold_edges": 305956,
+  "boundary_edges": 305956,
+  "shells": 40202,
+  "largest_shell_faces": 3749
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003",
+  "slug": "hippogriff",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.00746799949037852
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 205095,
+  "bbox_cm": [
+   263.03,
+   300.0,
+   269.33
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 300.0,
+  "target_cm": 300.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\textures\\T_hippogriff_BC_raw.png",
+   "px": 4096,
+   "sha256": "cb2adb4430b5b9a1e16ad753ffdf8f851602df68c13110c1064aa8ae65ed987e"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\textures\\T_hippogriff_BC.png",
+   "px": 4096,
+   "sha256": "6a1868cb16cce99c26d29c1c8721f639f39538ea77166443f4aced32c179b79b"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\textures\\T_hippogriff_N.png",
+   "px": 4096,
+   "sha256": "c0b639771405069dd0a48f5f237fcd53e0e3b0229414a154b381cb142d0f53a7"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\textures\\T_hippogriff_ORM.png",
+   "px": 4096,
+   "sha256": "974165c1e508aea95c9b91cc679128f55e7bc83497bec70922a77f86c45650c7"
+  }
+ },
+ "delight": {
+  "lum_up": 0.44620248675346375,
+  "lum_down": 0.09258165210485458,
+  "ratio_up_over_down": 4.82,
+  "bc_srgb_p02_p98": [
+   0.0,
+   220.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.44425711035728455,
+    "lum_down": 0.09096135944128036,
+    "ratio_up_over_down": 4.884,
+    "bc_srgb_p02_p98": [
+     0.0,
+     223.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.9678,
+    -1.294,
+    -0.2624,
+    -0.0464,
+    -0.2794,
+    -0.0979,
+    -1.703,
+    -1.4266,
+    -0.3382,
+    -0.1014,
+    -0.0068,
+    0.0508,
+    -0.89,
+    -1.3115,
+    -0.4386,
+    -0.2545,
+    -0.069,
+    0.258,
+    -0.226,
+    -0.8731,
+    -0.5975,
+    -0.1447,
+    0.1128,
+    0.2791,
+    -0.0777,
+    -0.5369,
+    -0.4014,
+    -0.0077,
+    0.2671,
+    0.2552,
+    0.0559,
+    -0.1061,
+    -0.1997,
+    0.0592,
+    0.1341,
+    0.0891,
+    -0.0364,
+    -0.0921,
+    0.2089,
+    0.329,
+    -0.0884,
+    -0.157,
+    0.0645,
+    -0.1203,
+    0.1801,
+    0.2958,
+    -0.0344,
+    -0.2005,
+    0.3159,
+    0.0063,
+    0.3485,
+    0.2156,
+    -0.0583,
+    -0.0287,
+    0.3467,
+    0.0646,
+    0.3248,
+    0.0574,
+    -0.1742,
+    -0.0404,
+    0.2361,
+    0.5135,
+    0.7063,
+    0.3552,
+    -0.073,
+    0.0096,
+    0.5275,
+    1.1893,
+    0.8196,
+    0.3777,
+    -0.1514,
+    -0.2244
+   ],
+   "shade_p05_p95": [
+    0.756,
+    1.322
+   ],
+   "after": {
+    "lum_up": 0.44620248675346375,
+    "lum_down": 0.09258165210485458,
+    "ratio_up_over_down": 4.82,
+    "bc_srgb_p02_p98": [
+     0.0,
+     220.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     129.2,
+     131.4,
+     129.8
+    ],
+    "before_mean_srgb": [
+     58.1,
+     57.9,
+     57.9
+    ],
+    "spread_gain": [
+     0.813,
+     0.749,
+     0.735
+    ],
+    "after": {
+     "lum_up": 0.6769626140594482,
+     "lum_down": 0.4089447259902954,
+     "ratio_up_over_down": 1.655,
+     "bc_srgb_p02_p98": [
+      86.7,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\SM_hippogriff.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\SM_hippogriff.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\hippogriff\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.2,
+  "orient_scale": 2.87,
+  "remesh_decimate": 3.18,
+  "uv": 0.38,
+  "bake_emit": 16.12,
+  "bake_normal": 4.75,
+  "bake_objnormal": 4.94,
+  "bake_ao": 5.36,
+  "delight_check": 7.76,
+  "export": 1.07,
+  "renders": 0.68
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

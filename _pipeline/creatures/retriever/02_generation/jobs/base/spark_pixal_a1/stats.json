@@ -1,0 +1,62 @@
+{
+  "name": "w30_retriever_pixal_a1",
+  "spec": {
+    "engine": "pixal3d",
+    "refine": null,
+    "refine_res": 1536,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 500,
+    "measure": "length",
+    "upright": "auto"
+  },
+  "faces": 396768,
+  "vertices": 298193,
+  "extents": [
+    0.7823,
+    0.9519,
+    0.6636
+  ],
+  "watertight": false,
+  "engine": "pixal3d",
+  "model": "TencentARC/Pixal3D",
+  "pixal_res": 1536,
+  "camera": {
+    "camera_angle_x": 0.6286992480589769,
+    "distance": 1.5378456115722656,
+    "mesh_scale": 1.0
+  },
+  "upright": {
+    "mode": "auto",
+    "applied": false,
+    "nearest_pose_deg": 60.9,
+    "probability": 0.126
+  },
+  "timings": {
+    "generate_s": 103.2,
+    "total_s": 147.5
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 500.0,
+    "measure": "length",
+    "pivot": "base",
+    "domain": null,
+    "class": "huge",
+    "scale_from_raw": 6.391259,
+    "raw_extents": [
+      0.7823,
+      0.9519,
+      0.6636
+    ],
+    "final_cm": {
+      "width_x": 500.0,
+      "height_y": 608.4,
+      "depth_z": 424.2
+    }
+  }
+}

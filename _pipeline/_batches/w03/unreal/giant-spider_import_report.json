@@ -1,0 +1,74 @@
+{
+ "slug": "giant-spider",
+ "asset": "GiantSpider",
+ "dest": "/Game/ASOT/Creatures/GiantSpider",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/GiantSpider/SKM_GiantSpider",
+  "SK": "/Game/ASOT/Creatures/GiantSpider/SK_GiantSpider",
+  "PHYS": "/Game/ASOT/Creatures/GiantSpider/PHYS_GiantSpider",
+  "ABP": "/Game/ASOT/Creatures/GiantSpider/ABP_GiantSpider",
+  "BP": "/Game/ASOT/Creatures/GiantSpider/BP_GiantSpider",
+  "MI": "/Game/ASOT/Creatures/GiantSpider/Materials/MI_GiantSpider",
+  "T_BC": "/Game/ASOT/Creatures/GiantSpider/Textures/T_GiantSpider_BC",
+  "T_N": "/Game/ASOT/Creatures/GiantSpider/Textures/T_GiantSpider_N",
+  "T_ORM": "/Game/ASOT/Creatures/GiantSpider/Textures/T_GiantSpider_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/GiantSpider/Materials/MI_GiantSpider.MI_GiantSpider"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/GiantSpider/Animations/AS_GiantSpider_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/GiantSpider/Animations/AS_GiantSpider_move_walk",
+   "length_s": 0.7,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_climb",
+   "asset": "/Game/ASOT/Creatures/GiantSpider/Animations/AS_GiantSpider_move_climb",
+   "length_s": 1.6,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/GiantSpider/Animations/AS_GiantSpider_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_web",
+   "asset": "/Game/ASOT/Creatures/GiantSpider/Animations/AS_GiantSpider_attack_web",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/GiantSpider/Animations/AS_GiantSpider_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/GiantSpider/Animations/AS_GiantSpider_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

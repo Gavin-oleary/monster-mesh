@@ -1,0 +1,210 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Hydra",
+ "slug": "hydra",
+ "index_id": "hydra-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Hydra",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/230",
+   "statblock_sha256": "39e63e24ebbd9a72ea3c394286eb20f0a7364426ff835389978a88705a2b8c18",
+   "size": [
+    "H"
+   ],
+   "type": "monstrosity",
+   "cr": "8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Hydra",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/253",
+   "statblock_sha256": "37e0b791665bc72003c9b04b0fa7baa5f1f2caf7ca0dcd44de761afc09d1131a",
+   "size": [
+    "H"
+   ],
+   "type": "monstrosity",
+   "cr": "8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Hydra",
+   "source": "PSK",
+   "file": "bestiary_ps_k.json",
+   "file_sha256": "a4022278c9d42ab0f5dc51616bc7f9c962e51eb4202131e7c8505347bcf3545d",
+   "pointer": "/monster/13",
+   "statblock_sha256": "e61a8b35bb82441a36d9a0d7948851ed68e4d2b8529e2ec1d486dcab78801ef5",
+   "size": [],
+   "type": null,
+   "cr": null,
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": true
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Hydra",
+   "kind": "fr_wiki",
+   "title": "Hydra",
+   "url": "https://forgottenrealms.fandom.com/wiki/Hydra",
+   "revid": 1110787,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1110787",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Hydra",
+   "present": true,
+   "chars": 1425,
+   "images": [
+    "bestiary/MM/Hydra.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Hydra",
+   "present": true,
+   "chars": 1057,
+   "images": [
+    "bestiary/XMM/Hydra.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "hydra.lore.01",
+   "category": "appearance",
+   "text": "Huge reptilian body on four legs with many long necks, each ending in a snapping head.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Hydra",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "hydra.lore.02",
+   "category": "appearance",
+   "text": "Scaly hide in greens and browns; a heavy tail balances the cluster of necks.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hydra",
+    "locator": "infobox art",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110787",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "hydra.lore.03",
+   "category": "scale",
+   "text": "About 20 ft (610 cm) long and around 4,000 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hydra",
+    "locator": "infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110787",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Elminster's Ecologies/Explorer's Manual"
+    ]
+   }
+  },
+  {
+   "id": "hydra.lore.04",
+   "category": "behaviour",
+   "text": "Animal-level intelligence; each severed head grows back as two.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hydra",
+    "locator": "Behavior + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110787",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "hydra.lore.05",
+   "category": "habitat",
+   "text": "Temperate marshes, also jungles of Chult; nests in a pit beside water lined with sticks and weeds.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hydra",
+    "locator": "Ecology + Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110787",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Elminster's Ecologies/The Settled Lands",
+     "Monster Manual 3.5",
+     "Elminster's Ecologies Appendix II/Encounter Tables",
+     "The Jungles of Chult"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Hydra"
+  ],
+  "scale": [
+   "wiki-Hydra"
+  ],
+  "behaviour": [
+   "wiki-Hydra"
+  ],
+  "habitat": [
+   "wiki-Hydra"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

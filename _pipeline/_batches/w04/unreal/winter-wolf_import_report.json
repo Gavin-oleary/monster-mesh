@@ -1,0 +1,67 @@
+{
+ "slug": "winter-wolf",
+ "asset": "WinterWolf",
+ "dest": "/Game/ASOT/Creatures/WinterWolf",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/WinterWolf/SKM_WinterWolf",
+  "SK": "/Game/ASOT/Creatures/WinterWolf/SK_WinterWolf",
+  "PHYS": "/Game/ASOT/Creatures/WinterWolf/PHYS_WinterWolf",
+  "ABP": "/Game/ASOT/Creatures/WinterWolf/ABP_WinterWolf",
+  "BP": "/Game/ASOT/Creatures/WinterWolf/BP_WinterWolf",
+  "MI": "/Game/ASOT/Creatures/WinterWolf/Materials/MI_WinterWolf",
+  "T_BC": "/Game/ASOT/Creatures/WinterWolf/Textures/T_WinterWolf_BC",
+  "T_N": "/Game/ASOT/Creatures/WinterWolf/Textures/T_WinterWolf_N",
+  "T_ORM": "/Game/ASOT/Creatures/WinterWolf/Textures/T_WinterWolf_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/WinterWolf/Materials/MI_WinterWolf.MI_WinterWolf"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/WinterWolf/Animations/AS_WinterWolf_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/WinterWolf/Animations/AS_WinterWolf_move_walk",
+   "length_s": 0.5,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/WinterWolf/Animations/AS_WinterWolf_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_cold_breath",
+   "asset": "/Game/ASOT/Creatures/WinterWolf/Animations/AS_WinterWolf_attack_cold_breath",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/WinterWolf/Animations/AS_WinterWolf_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/WinterWolf/Animations/AS_WinterWolf_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

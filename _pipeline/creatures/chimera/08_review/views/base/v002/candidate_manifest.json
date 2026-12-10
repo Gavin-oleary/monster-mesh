@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "chimera",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\04_mesh\\finished\\base\\v002\\SM_chimera.glb",
+  "sha256": "fd21dcbc446ea321370c51d3f63f27b0b2237d053b1f2807f700e08883efaf4b"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "90678241a62ce01bec84e23afde2e82d62667e221be815377720bc95811ff7ca",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "9799fae6e42758ef857439ed9c4e5fd51b6fe6b0e8073d11fe76c9d12c1dc2b0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "19fb26244e887b5a7f8d2a0f2930bc40c1c3ef3e2c786e266496ab1647435b80",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "66249b616f5f9c90d23711203bf92fac599db6de3e5690178664fceef9678f61",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "7808b6158f11807f10b5fc8518a5cb4f8aa82c0ad6cbbd5c0f1834187d3b764a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "f0d1152ed0297b196e0cfee7a0e8788dc5220cd9820e9301324c5ef48c606aed",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "fdba92ec9aecd97d7d7b5a48fcec77d280fe6dd6414aaf0dcbca65a8d95f4071",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\chimera\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  246.8,
+  300.0,
+  249.4
+ ]
+}

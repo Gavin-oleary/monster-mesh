@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-08",
+ "creature": "Flameskull",
+ "slug": "flameskull",
+ "index_id": "flameskull-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Flameskull",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/142",
+   "statblock_sha256": "53afdd0665a11941eadb4cf2be2dd9684ea378eb3b533c6832b2fbe3c4b860e7",
+   "size": [
+    "T"
+   ],
+   "type": "undead",
+   "cr": "4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Flameskull",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/154",
+   "statblock_sha256": "c24b1e49c2fdbde46a680d9bdfbbec8a74631afa7c99ef4b6c3b80e9ab8c2e69",
+   "size": [
+    "T"
+   ],
+   "type": "undead",
+   "cr": "4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Flameskull",
+   "kind": "fr_wiki",
+   "title": "Flameskull",
+   "url": "https://forgottenrealms.fandom.com/wiki/Flameskull",
+   "revid": 1110729,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1110729",
+   "retrieved": "2026-12-08",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Flameskull",
+   "present": true,
+   "chars": 1859,
+   "images": [
+    "bestiary/MM/Flameskull.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Flameskull",
+   "present": true,
+   "chars": 1414,
+   "images": [
+    "bestiary/XMM/Flameskull.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "flameskull.lore.01",
+   "category": "appearance",
+   "text": "A floating human skull, jaw included, wreathed in blazing green flame; emerald lights in the eye sockets.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flameskull",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110729",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Lost Empires of Faerûn",
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monstrous Compendium Annual Volume One",
+     "City of Splendors: Waterdeep"
+    ]
+   }
+  },
+  {
+   "id": "flameskull.lore.02",
+   "category": "appearance",
+   "text": "Some are inscribed with runes; flame colour varies and flares when angry.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Flameskull",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "flameskull.lore.03",
+   "category": "scale",
+   "text": "Tiny; about 1 ft (30 cm) long.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flameskull",
+    "locator": "infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110729",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Lost Empires of Faerûn",
+     "Monstrous Compendium Annual Volume One"
+    ]
+   }
+  },
+  {
+   "id": "flameskull.lore.04",
+   "category": "behaviour",
+   "text": "Fires rays from its eye sockets and casts the spells it knew in life; laughs madly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro + Wreathed in Flame",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "flameskull.lore.05",
+   "category": "behaviour",
+   "text": "Flies swiftly and silently; reforms after being shattered unless treated with holy water or dispel magic.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Eldritch Rejuvenation",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "flameskull.lore.06",
+   "category": "uses",
+   "text": "Guards a hoard, chamber or person for its creator, following orders to the letter.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Eternally Bound",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "flameskull.lore.07",
+   "category": "history",
+   "text": "Nine early priests of Mystra became flameskulls: the Circle of Skulls of Waterdeep.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Flameskull",
+    "locator": "Creation",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110729",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Annual Volume One",
+     "Lost Empires of Faerûn",
+     "Monster Manual 4th edition",
+     "Monster Manual 5th edition",
+     "City of Splendors: Waterdeep"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-XMM",
+   "wiki-Flameskull"
+  ],
+  "scale": [
+   "wiki-Flameskull"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [
+   "5et-fluff-MM"
+  ],
+  "history": [
+   "wiki-Flameskull"
+  ]
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "society",
+  "variants"
+ ],
+ "notes": []
+}

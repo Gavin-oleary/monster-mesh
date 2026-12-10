@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "monodrone",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\SM_monodrone.glb",
+  "sha256": "e641aab39a2fcfae07c5560b9a3be0bf9153b3102f1b4af955b55374a648fd28"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "f408b92b03cd1dec10ba2b378eca7b953f0ed0da676bcea24ef8d7d8e88a1856",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "b44541da85b9f60fe026b1205fce8f11fd84ee27902b92ca2f6cd2ba79f41985",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "72041aa450de61523f1585861b850dac4d79d2327a17efb3792ae60932976ae4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "57eaf6e39575f9971d51870d3ed191c9e743514d0252de9a2ee9399fbc6fe3f9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "c6487ababdb95acb3be7489980c01aad8a10fb8eca9b84a25dee660c7405e985",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "94769bd422857e0f45015dadd74caf9baedcec42e402a4b835731a9e3c30dc3e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  49.3,
+  45.7,
+  91.0
+ ]
+}

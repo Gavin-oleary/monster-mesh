@@ -1,0 +1,191 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Winter Wolf",
+ "slug": "winter-wolf",
+ "index_id": "winter-wolf-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Winter Wolf",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/424",
+   "statblock_sha256": "392b4fb4237132621bb8b7c2eb0a3e21b109725293e084c57500a1a412d1dcd0",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Winter Wolf",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/478",
+   "statblock_sha256": "30e1626d27fbea1c0a3a44786b1a9ed37b0278f504e6fa8e12b001bd8af4ceea",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Winter_wolf",
+   "kind": "fr_wiki",
+   "title": "Winter wolf",
+   "url": "https://forgottenrealms.fandom.com/wiki/Winter_wolf",
+   "revid": 1094338,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1094338",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Winter Wolf",
+   "present": true,
+   "chars": 388,
+   "images": [
+    "bestiary/MM/Winter Wolf.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Winter Wolf",
+   "present": true,
+   "chars": 1062,
+   "images": [
+    "bestiary/XMM/Winter Wolf.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "winter-wolf.lore.01",
+   "category": "appearance",
+   "text": "Large wolf with a glistening white or silvery coat.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Winter_wolf",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094338",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "winter-wolf.lore.02",
+   "category": "appearance",
+   "text": "Eyes silvery or, more often, very pale blue.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Winter_wolf",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094338",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "winter-wolf.lore.03",
+   "category": "scale",
+   "text": "About 8 ft (244 cm) long, 4.5 ft at the shoulder, around 450 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Winter_wolf",
+    "locator": "Description + infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094338",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Monster Manual 5th edition",
+     "Monster Manual 2 4th edition",
+     "Monstrous Manual",
+     "Monster Manual 5th edition (revised)"
+    ]
+   }
+  },
+  {
+   "id": "winter-wolf.lore.04",
+   "category": "behaviour",
+   "text": "Hides in snow using its fur as camouflage, circles prey and takes turns attacking; breathes gusts of cold and trips foes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Winter_wolf",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094338",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "winter-wolf.lore.05",
+   "category": "society",
+   "text": "Packs of three to five led by the strongest and smartest; cold forests and plains.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Winter_wolf",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094338",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Elminster's Ecologies/Anauroch"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Winter_wolf"
+  ],
+  "scale": [
+   "wiki-Winter_wolf"
+  ],
+  "behaviour": [
+   "wiki-Winter_wolf"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [
+   "wiki-Winter_wolf"
+  ],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

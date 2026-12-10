@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "glabrezu",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\SM_glabrezu.glb",
+  "sha256": "b7323ba0e9edb275b314b8b8659c7e11631d47c122ead4806626cc250fe82217"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "eaa2d3672fc50bae66b4b6754504d549733cf3a9bcdf7bd49781750a0d6a557d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "dd966065f5af30bbf4c6a81ba88bbf5d45eeb635f0a9d43be9d8ad8224794fcc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "4d73acfbb3c7e269b94d7bfa36e44153d6a92eb48afe14ddf4474219ec8116be",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "e5b37a8788ea086703372dab30a02db0ee490e339649e328db99966368c37cb7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "a5a2db48c5f86273acaf64888a4039a7b2cf4a0d2a7be8ca9570c6ae10e1aaa0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "06ef6a01aa6faf55cb139f229314b01df29028af162a1621724e44fc3153e299",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  651.7,
+  492.6,
+  457.0
+ ]
+}

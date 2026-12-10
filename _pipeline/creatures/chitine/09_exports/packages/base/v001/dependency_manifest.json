@@ -1,0 +1,112 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Chitine",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\09_exports\\packages\\base\\v001\\SKM_Chitine.fbx",
+   "sha256": "e1ed1342923587986cee20e5c5f9f9bbdd27ad7246fe6009ff1c942b6fa068ce"
+  },
+  {
+   "role": "texture",
+   "name": "T_chitine_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\09_exports\\packages\\base\\v001\\textures\\T_chitine_BC.png",
+   "sha256": "4f8afe03c4f58d0854af629eb26eb9cc65aab9559d705f2baadd8b298614b395"
+  },
+  {
+   "role": "texture",
+   "name": "T_chitine_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\09_exports\\packages\\base\\v001\\textures\\T_chitine_N.png",
+   "sha256": "8d1a3238b7c9cf165d8ae6cc32e44b4be907b799776e77ba1b6e6391874dde78"
+  },
+  {
+   "role": "texture",
+   "name": "T_chitine_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\09_exports\\packages\\base\\v001\\textures\\T_chitine_ORM.png",
+   "sha256": "19708a628f93c791e9b376eb64498ab9540de73af66faec5e77a47c16389b1bf"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Chitine_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "e1ed1342923587986cee20e5c5f9f9bbdd27ad7246fe6009ff1c942b6fa068ce",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Chitine_move_walk",
+   "frames": 16,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "e1ed1342923587986cee20e5c5f9f9bbdd27ad7246fe6009ff1c942b6fa068ce",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_climb",
+   "take": "AS_Chitine_move_climb",
+   "frames": 49,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "e1ed1342923587986cee20e5c5f9f9bbdd27ad7246fe6009ff1c942b6fa068ce",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_dagger",
+   "take": "AS_Chitine_attack_dagger",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "e1ed1342923587986cee20e5c5f9f9bbdd27ad7246fe6009ff1c942b6fa068ce",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Chitine_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "e1ed1342923587986cee20e5c5f9f9bbdd27ad7246fe6009ff1c942b6fa068ce",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Chitine_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "e1ed1342923587986cee20e5c5f9f9bbdd27ad7246fe6009ff1c942b6fa068ce",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "177b193eda621773ff8ec3da8fc937836a373cdd48bae4a41c691e95374e66bb"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\SKM_Chitine.blend",
+   "sha256": "730e7f319cb1510f8b3ef1fb4020542f21bbb25f64ffcc2a76bc45ca733be9e1"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\SKM_Chitine.glb",
+   "sha256": "c884da015cd01c5d9ee62b7dffb536ff6c13719f7d15f7de0dd2452e5a89efd6"
+  }
+ },
+ "all_hashed": true
+}

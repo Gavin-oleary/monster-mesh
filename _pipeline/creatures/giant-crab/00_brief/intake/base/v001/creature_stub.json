@@ -1,0 +1,207 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "giant-crab",
+ "index_id": "giant-crab-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Giant Crab",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/163",
+    "statblock_sha256": "c531ee7c02da08d39dcd171ec09c5abdf63071b0fe89fbaaa869acecbf996710",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/177",
+    "statblock_sha256": "20beedf2828e41f852bea9f408c791c8aa8e29242676649021bced21811c8b40",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "beast",
+  "size_category": "M",
+  "cr": "1/8"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 120,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-crab.lore.03",
+     "source_id": "wiki-Giant_crab",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 90.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "giant-crab.lore.01",
+    "text": "Large chitinous shell in reds, browns or greys; some have eyes on stalks.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-crab.lore.01",
+     "source_id": "wiki-Giant_crab",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "chitin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Giant crab",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.giant_crab.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "swim": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "giant-crab.lore.02",
+    "text": "Amphibious; lives equally well on land and in water.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-crab.lore.02",
+     "source_id": "wiki-Giant_crab",
+     "locator": "Biology"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "giant-crab.lore.json",
+  "source_sha256": "ec2e2ff4c4ffd48a77a58505d7eae180f1ba64bc3d3b1651165089ae62f6a82d",
+  "fact_ids": [
+   "giant-crab.lore.01",
+   "giant-crab.lore.02",
+   "giant-crab.lore.03",
+   "giant-crab.lore.04",
+   "giant-crab.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

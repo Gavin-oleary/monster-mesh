@@ -1,0 +1,1803 @@
+{
+  "schema_version": 2,
+  "character": "guard-drake",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-06T04:48:16.248794+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5963,
+            "sha256": "7a31f9ca66849e74187ca18746258a314f884885893ac0ce211e6511c204baa3"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 586,
+            "sha256": "7cb9910bc17a5d36a9963cf4913d9dd4d90bfcb19d6cd19972aa434534564659"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-06T04:48:16.255268+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2259e0661ae0f62d7b912548c35081e89a08961a646a76d71f4b661a0188edb5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-06T04:48:16.261488+00:00",
+          "fingerprint": "2259e0661ae0f62d7b912548c35081e89a08961a646a76d71f4b661a0188edb5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2259e0661ae0f62d7b912548c35081e89a08961a646a76d71f4b661a0188edb5"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-06T04:48:16.277532+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5963,
+            "sha256": "7a31f9ca66849e74187ca18746258a314f884885893ac0ce211e6511c204baa3"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2081,
+            "sha256": "eb615daa0c6673f607259b8e38b15d338523ce428a59b1829170dbc8eba92086"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 9528,
+            "sha256": "0d32203aac09d8bba0f454fc4dad955e2f8292a418ab7e8beaed7f4771e7f787"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "2259e0661ae0f62d7b912548c35081e89a08961a646a76d71f4b661a0188edb5"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-06T04:48:16.292705+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "f6fc6a5582095f7a7162ca67a36acf13999a90640fb879a54852aed9178f4943",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-06T04:48:16.312020+00:00",
+          "fingerprint": "f6fc6a5582095f7a7162ca67a36acf13999a90640fb879a54852aed9178f4943",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f6fc6a5582095f7a7162ca67a36acf13999a90640fb879a54852aed9178f4943"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:22.579012+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 654,
+            "sha256": "602e7622c2d0243eb0212342671e49277a0cac636f1ac583def33a753baa08f7"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\08_review\\base\\pilot\\guard-drake_base_v003.jpg",
+            "bytes": 132668,
+            "sha256": "e4df52d7ff8617d75ae7ce134072432cf2f1e0d96a883ecb55f5c6813ffa736e"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "f6fc6a5582095f7a7162ca67a36acf13999a90640fb879a54852aed9178f4943"
+          }
+        },
+        "notes": "Pilot look approved by Gavin from contact sheets",
+        "validation": {
+          "at": "2026-12-07T20:37:22.603825+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d9646770f9b56d78bb89249c233ad3adcd5eb27cd1d57d7623a5c0e6a4ab4489",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:22.667094+00:00",
+          "fingerprint": "d9646770f9b56d78bb89249c233ad3adcd5eb27cd1d57d7623a5c0e6a4ab4489",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d9646770f9b56d78bb89249c233ad3adcd5eb27cd1d57d7623a5c0e6a4ab4489"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:22.745166+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\candidate_manifest.json",
+            "bytes": 3335,
+            "sha256": "8fbb36bf058315678465cde6fd387078cc8a2188a33b592f89df8a204a7038f9"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\08_review\\base\\pilot\\guard-drake_base_v003.jpg",
+            "bytes": 132668,
+            "sha256": "e4df52d7ff8617d75ae7ce134072432cf2f1e0d96a883ecb55f5c6813ffa736e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\SM_GuardDrake.glb",
+            "bytes": 44526624,
+            "sha256": "5cd9d55058c6a4e9bfd66d8d2b579619625ad34afe41d9cf4720bc8dc880f1a4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\front.png",
+            "bytes": 749962,
+            "sha256": "f9706e2727e37f814897b5d982418a0d2f02061c2785baa4fa1397ca3bbda47d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\side_left.png",
+            "bytes": 998240,
+            "sha256": "5b0a90df0bea8930ec36eb923a377133e62717c1e3a6afd275f6c82d687fd843"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\back.png",
+            "bytes": 743208,
+            "sha256": "f11931dad8369a6c3d86c8c8b4b58f37a9e74e7ca6eb5b3e182ae7a7f27bf853"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\three_quarter_front.png",
+            "bytes": 951364,
+            "sha256": "12a8406c06cd319211840696972dc0d5175286f83f88d8f14372f8ad679998e9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\head_front.png",
+            "bytes": 1967903,
+            "sha256": "aca9ec3b76495c851da6becca751c16f83bd482ef2f2ffc15f081308bbb03e2a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\head_side.png",
+            "bytes": 1710785,
+            "sha256": "51b790bfc21cafc5e782fb4ba6970eb241de0936eb7dcb9ef40f98d4467b7ddc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\top.png",
+            "bytes": 1129460,
+            "sha256": "bdb7df185a1e763cf210e2a5a401fa88f38ef28e38fca8db991e471f1634abf2"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "d9646770f9b56d78bb89249c233ad3adcd5eb27cd1d57d7623a5c0e6a4ab4489"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-07T20:37:22.818229+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "59248c6de81bf698db89dabe1afe34da4ce830697fa4c71cd92da992dfca0f86",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:22.910840+00:00",
+          "fingerprint": "59248c6de81bf698db89dabe1afe34da4ce830697fa4c71cd92da992dfca0f86",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "59248c6de81bf698db89dabe1afe34da4ce830697fa4c71cd92da992dfca0f86"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:23.038632+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3652,
+            "sha256": "2c1db0f2ff3337b5b0fc6f857dfe1db56762212d9410ffba23b958b9126c1540"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 6198,
+            "sha256": "b4ce1c53a9e793199c280577a8d9c03cb91d9b75a6356266ecdc5eda109512ef"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\08_review\\base\\pilot\\guard-drake_base_v003.jpg",
+            "bytes": 132668,
+            "sha256": "e4df52d7ff8617d75ae7ce134072432cf2f1e0d96a883ecb55f5c6813ffa736e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\SM_GuardDrake.glb",
+            "bytes": 44526624,
+            "sha256": "5cd9d55058c6a4e9bfd66d8d2b579619625ad34afe41d9cf4720bc8dc880f1a4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\front.png",
+            "bytes": 749962,
+            "sha256": "f9706e2727e37f814897b5d982418a0d2f02061c2785baa4fa1397ca3bbda47d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\side_left.png",
+            "bytes": 998240,
+            "sha256": "5b0a90df0bea8930ec36eb923a377133e62717c1e3a6afd275f6c82d687fd843"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\back.png",
+            "bytes": 743208,
+            "sha256": "f11931dad8369a6c3d86c8c8b4b58f37a9e74e7ca6eb5b3e182ae7a7f27bf853"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\three_quarter_front.png",
+            "bytes": 951364,
+            "sha256": "12a8406c06cd319211840696972dc0d5175286f83f88d8f14372f8ad679998e9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\head_front.png",
+            "bytes": 1967903,
+            "sha256": "aca9ec3b76495c851da6becca751c16f83bd482ef2f2ffc15f081308bbb03e2a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\head_side.png",
+            "bytes": 1710785,
+            "sha256": "51b790bfc21cafc5e782fb4ba6970eb241de0936eb7dcb9ef40f98d4467b7ddc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v002\\top.png",
+            "bytes": 1129460,
+            "sha256": "bdb7df185a1e763cf210e2a5a401fa88f38ef28e38fca8db991e471f1634abf2"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "59248c6de81bf698db89dabe1afe34da4ce830697fa4c71cd92da992dfca0f86"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-07T20:37:23.165015+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "48f931ee2402d586148dee0cc4afa24460dfae947401f452294272258c548698",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:23.358981+00:00",
+          "fingerprint": "48f931ee2402d586148dee0cc4afa24460dfae947401f452294272258c548698",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "48f931ee2402d586148dee0cc4afa24460dfae947401f452294272258c548698"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:23.491983+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 121,
+            "sha256": "5ad6a21042895c3e46d826c861d8a0e3d1a63196e87fb398c7a06936af3a7f0f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "48f931ee2402d586148dee0cc4afa24460dfae947401f452294272258c548698"
+          }
+        },
+        "notes": "Tier C, gap-filled by 3D-first views; generation route G",
+        "validation": {
+          "at": "2026-12-07T20:37:23.651160+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "461853391a4e462b0b5dca1419821b7ffc37966410ce633f8203d6291754ebad",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:23.907446+00:00",
+          "fingerprint": "461853391a4e462b0b5dca1419821b7ffc37966410ce633f8203d6291754ebad",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "461853391a4e462b0b5dca1419821b7ffc37966410ce633f8203d6291754ebad"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:24.107899+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 461,
+            "sha256": "82cdce9c35e5a71d3fbd5e1af933a8644c11f0b74a5cad9673be6942d662656e"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 35995560,
+            "sha256": "b681b44b8c247993b45ae11c30d7bd24933c4c84803ba8e0c86cbddb5d35e7be"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\08_review\\base\\pilot\\guard-drake_base_v003.jpg",
+            "bytes": 132668,
+            "sha256": "e4df52d7ff8617d75ae7ce134072432cf2f1e0d96a883ecb55f5c6813ffa736e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 35995560,
+            "sha256": "b681b44b8c247993b45ae11c30d7bd24933c4c84803ba8e0c86cbddb5d35e7be"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "461853391a4e462b0b5dca1419821b7ffc37966410ce633f8203d6291754ebad"
+          }
+        },
+        "notes": "Spark TRELLIS.2 + Hi3D refine + retexture",
+        "validation": {
+          "at": "2026-12-07T20:37:24.284195+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "0c5309cd840cadf42f33966baabab35a5244abdd7aa9337dc114cb28b834f8cc",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:24.603442+00:00",
+          "fingerprint": "0c5309cd840cadf42f33966baabab35a5244abdd7aa9337dc114cb28b834f8cc",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "0c5309cd840cadf42f33966baabab35a5244abdd7aa9337dc114cb28b834f8cc"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:24.925190+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\SM_GuardDrake.glb",
+            "bytes": 44526624,
+            "sha256": "5cd9d55058c6a4e9bfd66d8d2b579619625ad34afe41d9cf4720bc8dc880f1a4"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\SM_GuardDrake.blend",
+            "bytes": 35517127,
+            "sha256": "76506b6b25c4f6aa07a7752973f3e8fd751030197d13cd01a17c088b92f3e465"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\mesh_report.json",
+            "bytes": 5325,
+            "sha256": "1519ace31220cc5b9e6a09960854243e1e3ad03be2c27e087d08cd8217467ba8"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\textures\\T_GuardDrake_BC.png",
+            "bytes": 10909162,
+            "sha256": "a6686f07fc4067a46abf4978d6d1ee59a65384667d08306f640331c443a02d6d"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\08_review\\base\\pilot\\guard-drake_base_v003.jpg",
+            "bytes": 132668,
+            "sha256": "e4df52d7ff8617d75ae7ce134072432cf2f1e0d96a883ecb55f5c6813ffa736e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 35995560,
+            "sha256": "b681b44b8c247993b45ae11c30d7bd24933c4c84803ba8e0c86cbddb5d35e7be"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\textures\\T_GuardDrake_BC_raw.png",
+            "bytes": 10326952,
+            "sha256": "0adde9c69966bcfc442c44d7fd4c2c947fba62a7b414f070741f374c773b259f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\textures\\T_GuardDrake_BC.png",
+            "bytes": 10909162,
+            "sha256": "a6686f07fc4067a46abf4978d6d1ee59a65384667d08306f640331c443a02d6d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\textures\\T_GuardDrake_N.png",
+            "bytes": 12433855,
+            "sha256": "ccb5c11892bfe7c2ef8f484f61bd2c9471850397e646e4f5ac2271cf0755f3e0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v003\\textures\\T_GuardDrake_ORM.png",
+            "bytes": 11867039,
+            "sha256": "e9b290bf801e2ce90d284ae2b5437663b6a63910a7edc2b21ecb8fc17d643afd"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "0c5309cd840cadf42f33966baabab35a5244abdd7aa9337dc114cb28b834f8cc"
+          }
+        },
+        "notes": "finished v003",
+        "validation": {
+          "at": "2026-12-07T20:37:25.235599+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=1.544 between [0.67, 1.5]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "2ad9b1ee04575d410a214ee11779387892a94ce85461413ba37e5b655147a899",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:26.231261+00:00",
+          "fingerprint": "2ad9b1ee04575d410a214ee11779387892a94ce85461413ba37e5b655147a899",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2ad9b1ee04575d410a214ee11779387892a94ce85461413ba37e5b655147a899"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:10:23.997977+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v001\\SKM_GuardDrake.blend",
+            "bytes": 48605689,
+            "sha256": "9b9bcaa1ade2e10751b9f37a09d212e645429788e88f760c4727ebe161f5ac89"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 899,
+            "sha256": "f04d687b45edde70cbe0bc0629b92abe8bc5e0d8dfea9bda9c1b2c7e2c43f83f"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "80f4dac2670e3345161739a4cdae002b2602f679bff976617131f6fcba4591fc"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 136138,
+            "sha256": "d4799bc973a4b06ba016b2d592b31626ba902e0242a690501ed0c4221b0bf8a2"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "2ad9b1ee04575d410a214ee11779387892a94ce85461413ba37e5b655147a899"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-07T21:10:24.352643+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "86f1cf56c43b728b1bb2db2a332d0743e9725d4d1365a679b21019e839e8290d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:10:25.032221+00:00",
+          "fingerprint": "86f1cf56c43b728b1bb2db2a332d0743e9725d4d1365a679b21019e839e8290d",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "86f1cf56c43b728b1bb2db2a332d0743e9725d4d1365a679b21019e839e8290d"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:36.125107+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\SKM_GuardDrake.blend",
+            "bytes": 48593294,
+            "sha256": "c8c571a2504a57c1fcb30b3eb4f55d7f8ddc724d0be07c5ac36d45cd2d3e73f3"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\skeleton_map.json",
+            "bytes": 899,
+            "sha256": "f04d687b45edde70cbe0bc0629b92abe8bc5e0d8dfea9bda9c1b2c7e2c43f83f"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "80f4dac2670e3345161739a4cdae002b2602f679bff976617131f6fcba4591fc"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\deformation_sheet.jpg",
+            "bytes": 136193,
+            "sha256": "e6cff7caba21da74f4d8aa83e8fdb192741083df2c4ece6d56818e97ee35e4a9"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "2ad9b1ee04575d410a214ee11779387892a94ce85461413ba37e5b655147a899"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-07T23:49:36.518034+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "c64a53a3ca81e0f9f3b9963d281bbaad15327804e21389263fef189ebfd137a8",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:49:37.286306+00:00",
+          "fingerprint": "c64a53a3ca81e0f9f3b9963d281bbaad15327804e21389263fef189ebfd137a8",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c64a53a3ca81e0f9f3b9963d281bbaad15327804e21389263fef189ebfd137a8"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-07T21:10:25.475074+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 5154,
+            "sha256": "0721bffccfca7e553342a55b26f5583570645b6345f361d1f24d45ed27a12f7d"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v001\\SKM_GuardDrake.blend",
+            "bytes": 48605689,
+            "sha256": "9b9bcaa1ade2e10751b9f37a09d212e645429788e88f760c4727ebe161f5ac89"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v001\\review\\GuardDrake_motion_proof.mp4",
+            "bytes": 278281,
+            "sha256": "fe475bb26adcc53e2ba02b110f1c065256fd21bba11611f1aff291a5824b890a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v001\\SKM_GuardDrake.glb",
+            "bytes": 48240308,
+            "sha256": "57253647ad1cf43f431070b0fcab465def29b1273522aecd3ebbbe6b306504bf"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\studio_unirig_a1\\gdrake_rig_unirig.glb",
+            "bytes": 48111464,
+            "sha256": "da583798c5c681f0a30b179e8425c185e4933f75a4b2f727e12f20a03c15f340"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "86f1cf56c43b728b1bb2db2a332d0743e9725d4d1365a679b21019e839e8290d"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T21:10:25.938152+00:00",
+          "errors": [
+            "MP-1 every required clip in the bible exists: missing_required='MISSING' len_le0 None",
+            "MP-2 root motion is on the root bone for every non-idle clip: root_motion_ok='MISSING' eq True",
+            "MP-3 looping clips close within 1 cm / 2 degrees: worst_loop_error_cm='MISSING' le 1.0",
+            "MP-5 each attack has a Hit notify frame: attacks_have_hit_notify='MISSING' eq True"
+          ],
+          "warnings": [
+            "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+          ],
+          "fingerprint": "0200fc9a5303974a9e217d755e9cf5b38ffc1fa9b56532e70d06a029b520f1bc",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "0200fc9a5303974a9e217d755e9cf5b38ffc1fa9b56532e70d06a029b520f1bc"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T21:14:07.372109+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v002\\clip_manifest.json",
+            "bytes": 6074,
+            "sha256": "d4e4878b47746220765288d769eccb69631426bca687160bfc6f76ffc1db0ea3"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v002\\SKM_GuardDrake.blend",
+            "bytes": 48605689,
+            "sha256": "785cfe146c5ceb1bc3daa5ad34cb1a15453196b0b1165b74da7f7df5899d6ae8"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v002\\review\\GuardDrake_motion_proof.mp4",
+            "bytes": 278281,
+            "sha256": "8a39ff73bc6736c168c9b5241f54da2f0ca9e318ff04d5be0eb201dbd3e0172b"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v002\\SKM_GuardDrake.glb",
+            "bytes": 48240308,
+            "sha256": "57253647ad1cf43f431070b0fcab465def29b1273522aecd3ebbbe6b306504bf"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\studio_unirig_a1\\gdrake_rig_unirig.glb",
+            "bytes": 48111464,
+            "sha256": "da583798c5c681f0a30b179e8425c185e4933f75a4b2f727e12f20a03c15f340"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "86f1cf56c43b728b1bb2db2a332d0743e9725d4d1365a679b21019e839e8290d"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T21:14:07.806870+00:00",
+          "errors": [],
+          "warnings": [
+            "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+          ],
+          "fingerprint": "fdbfac741347eab7763f3b785cd6a34eb66ff17f3cbb2419a13e0cedb018293a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+          "at": "2026-12-07T21:41:37.868536+00:00",
+          "fingerprint": "fdbfac741347eab7763f3b785cd6a34eb66ff17f3cbb2419a13e0cedb018293a",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "fdbfac741347eab7763f3b785cd6a34eb66ff17f3cbb2419a13e0cedb018293a"
+      },
+      {
+        "version": 3,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:37.779278+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\clip_manifest.json",
+            "bytes": 6297,
+            "sha256": "38adf3edd7069626d7bfdd0ec186604bb7dfb55f1aaf907e49c7a6c7e0139700"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\SKM_GuardDrake.blend",
+            "bytes": 48593294,
+            "sha256": "c8c571a2504a57c1fcb30b3eb4f55d7f8ddc724d0be07c5ac36d45cd2d3e73f3"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\review\\GuardDrake_motion_proof.mp4",
+            "bytes": 260304,
+            "sha256": "374e215d61f22df06d4d539b7390204bb3db6611b18150a19f225e1b0fbb883e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\SKM_GuardDrake.glb",
+            "bytes": 48236548,
+            "sha256": "57e4b3650aa352105b88764038eacde2ba584eaa4c2d8c2698457ed34c460228"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\studio_unirig_a1\\gdrake_rig_unirig.glb",
+            "bytes": 48111464,
+            "sha256": "da583798c5c681f0a30b179e8425c185e4933f75a4b2f727e12f20a03c15f340"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 2,
+            "fingerprint": "c64a53a3ca81e0f9f3b9963d281bbaad15327804e21389263fef189ebfd137a8"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T23:49:38.288750+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "050d0167b6d53ac5cb6d6df8d500a5feaad59c5082f21dac33bd5fbc6941cdda",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+          "at": "2026-12-07T23:49:45.740322+00:00",
+          "fingerprint": "050d0167b6d53ac5cb6d6df8d500a5feaad59c5082f21dac33bd5fbc6941cdda",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "050d0167b6d53ac5cb6d6df8d500a5feaad59c5082f21dac33bd5fbc6941cdda"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:43:12.079921+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v001\\SKM_GuardDrake.fbx",
+            "bytes": 21525484,
+            "sha256": "8a20768e3ae1ea4ed1ed05b5bd20eef960d7c052ddf4fbaa054f2ba2bc1be7ab"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 3693,
+            "sha256": "7c8e39151038c19a006584840c23d5074d32a9568ff9f47b9c85ae0ca9025fc6"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 562,
+            "sha256": "ebfbb8cc978a6beb1e8fbe35ae75238c02a9a6a54b7df7a2cfa20b9ab1fa936d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v001\\SKM_GuardDrake.fbx",
+            "bytes": 21525484,
+            "sha256": "8a20768e3ae1ea4ed1ed05b5bd20eef960d7c052ddf4fbaa054f2ba2bc1be7ab"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v001\\textures\\T_GuardDrake_BC.png",
+            "bytes": 10909162,
+            "sha256": "a6686f07fc4067a46abf4978d6d1ee59a65384667d08306f640331c443a02d6d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v001\\textures\\T_GuardDrake_N.png",
+            "bytes": 12433855,
+            "sha256": "ccb5c11892bfe7c2ef8f484f61bd2c9471850397e646e4f5ac2271cf0755f3e0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v001\\textures\\T_GuardDrake_ORM.png",
+            "bytes": 11867039,
+            "sha256": "e9b290bf801e2ce90d284ae2b5437663b6a63910a7edc2b21ecb8fc17d643afd"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v002\\clip_manifest.json",
+            "bytes": 6074,
+            "sha256": "d4e4878b47746220765288d769eccb69631426bca687160bfc6f76ffc1db0ea3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v002\\SKM_GuardDrake.blend",
+            "bytes": 48605689,
+            "sha256": "785cfe146c5ceb1bc3daa5ad34cb1a15453196b0b1165b74da7f7df5899d6ae8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v002\\SKM_GuardDrake.glb",
+            "bytes": 48240308,
+            "sha256": "57253647ad1cf43f431070b0fcab465def29b1273522aecd3ebbbe6b306504bf"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 2,
+            "fingerprint": "fdbfac741347eab7763f3b785cd6a34eb66ff17f3cbb2419a13e0cedb018293a"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-07T21:43:12.629431+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ea2009bb873c6606f6968e6b7e69a04bfdbe22e68b6ee51ed78b3db57a1891fc",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:43:13.637201+00:00",
+          "fingerprint": "ea2009bb873c6606f6968e6b7e69a04bfdbe22e68b6ee51ed78b3db57a1891fc",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ea2009bb873c6606f6968e6b7e69a04bfdbe22e68b6ee51ed78b3db57a1891fc"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:55.306136+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\SKM_GuardDrake.fbx",
+            "bytes": 21488524,
+            "sha256": "bb7766e6e4d4a7b2db6a9675fb1a59eae6c6a69bc43758028b3b526055a64768"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\dependency_manifest.json",
+            "bytes": 3693,
+            "sha256": "5aa9e881b68d0fd9e2e7fb325daa3e79708db115055491ef06e150a5dcdad4f6"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\roundtrip_report.json",
+            "bytes": 562,
+            "sha256": "93d9077f556792b6f842e2be12e0d6556758ace4b1574110ed565bf7eb3f615f"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\SKM_GuardDrake.fbx",
+            "bytes": 21488524,
+            "sha256": "bb7766e6e4d4a7b2db6a9675fb1a59eae6c6a69bc43758028b3b526055a64768"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\textures\\T_GuardDrake_BC.png",
+            "bytes": 10909162,
+            "sha256": "a6686f07fc4067a46abf4978d6d1ee59a65384667d08306f640331c443a02d6d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\textures\\T_GuardDrake_N.png",
+            "bytes": 12433855,
+            "sha256": "ccb5c11892bfe7c2ef8f484f61bd2c9471850397e646e4f5ac2271cf0755f3e0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\textures\\T_GuardDrake_ORM.png",
+            "bytes": 11867039,
+            "sha256": "e9b290bf801e2ce90d284ae2b5437663b6a63910a7edc2b21ecb8fc17d643afd"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\clip_manifest.json",
+            "bytes": 6297,
+            "sha256": "38adf3edd7069626d7bfdd0ec186604bb7dfb55f1aaf907e49c7a6c7e0139700"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\SKM_GuardDrake.blend",
+            "bytes": 48593294,
+            "sha256": "c8c571a2504a57c1fcb30b3eb4f55d7f8ddc724d0be07c5ac36d45cd2d3e73f3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\SKM_GuardDrake.glb",
+            "bytes": 48236548,
+            "sha256": "57e4b3650aa352105b88764038eacde2ba584eaa4c2d8c2698457ed34c460228"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 3,
+            "fingerprint": "050d0167b6d53ac5cb6d6df8d500a5feaad59c5082f21dac33bd5fbc6941cdda"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-07T23:49:55.935383+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "0f25768e8d7a3b6c906906889df7d04658d09113405d5d3b4a6e6a75ec10adfd",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:49:57.134208+00:00",
+          "fingerprint": "0f25768e8d7a3b6c906906889df7d04658d09113405d5d3b4a6e6a75ec10adfd",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "0f25768e8d7a3b6c906906889df7d04658d09113405d5d3b4a6e6a75ec10adfd"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T22:14:10.262514+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\unreal\\base\\v001\\guard-drake_import_report.json",
+            "bytes": 2013,
+            "sha256": "4099f11a21a726ea1c0d2785ad4342df1fdc8e724a1447e3f93b651436e0c8a5"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\unreal\\base\\v001\\guard-drake_engine_check.json",
+            "bytes": 2019,
+            "sha256": "33d06567f6793e2eac3082b1615a8f58fe151b4e8281e014837248de331a7d01"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\unreal\\base\\v001\\guard-drake.png",
+            "bytes": 1324666,
+            "sha256": "0e084b6993c726448bd3f40d3256f1ae664b23ffa7dba3074bdd8a9492a12ec1"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "ea2009bb873c6606f6968e6b7e69a04bfdbe22e68b6ee51ed78b3db57a1891fc"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/). Lineup level /Game/ASOT/Creatures/_Shared/L_CreatureLineup_lineup_v004",
+        "validation": {
+          "at": "2026-12-07T22:14:10.832243+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "66e458442863eb40fc5f1abbb4f4faefedb5876a4feacc1b524ba587566cefa3",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+          "at": "2026-12-07T22:15:28.686153+00:00",
+          "fingerprint": "66e458442863eb40fc5f1abbb4f4faefedb5876a4feacc1b524ba587566cefa3",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "66e458442863eb40fc5f1abbb4f4faefedb5876a4feacc1b524ba587566cefa3"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:50:04.012869+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\unreal\\base\\v002\\guard-drake_import_report.json",
+            "bytes": 2013,
+            "sha256": "54972e556ce21d03ef4f452a66cec688ad8361ca64c3ff36720123d85cdf9ef0"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\unreal\\base\\v002\\guard-drake_engine_check.json",
+            "bytes": 2452,
+            "sha256": "336f8443ed4b01e30a196e9a251cef4cb26e2385ff8fffb74b33f849ea2ad640"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\unreal\\base\\v002\\guard-drake.png",
+            "bytes": 1326167,
+            "sha256": "0ee7054b4c52d9b2d8abf287532bb4bf1e6d927c5fac398b984257248e9c987c"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 2,
+            "fingerprint": "0f25768e8d7a3b6c906906889df7d04658d09113405d5d3b4a6e6a75ec10adfd"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/). Lineup level /Game/ASOT/Creatures/_Shared/L_CreatureLineup_lineup_v005",
+        "validation": {
+          "at": "2026-12-07T23:50:04.650960+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "664b2178587a2482d6ee2ac2598705cc08aa124b27f6a1ece3cc83c119d0b97e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+          "at": "2026-12-07T23:50:11.429759+00:00",
+          "fingerprint": "664b2178587a2482d6ee2ac2598705cc08aa124b27f6a1ece3cc83c119d0b97e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "664b2178587a2482d6ee2ac2598705cc08aa124b27f6a1ece3cc83c119d0b97e"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-07T22:16:23.951687+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6387,
+            "sha256": "15f626fca10ce33c46406a210148a49815d35723925fd9dace5130bf0c37b4ef"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "66e458442863eb40fc5f1abbb4f4faefedb5876a4feacc1b524ba587566cefa3"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-07T22:16:24.524528+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2eb4e366a32df988792e013e852d22f78e4e3047c3d7b33d3ab76d4b4f1f568b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "2eb4e366a32df988792e013e852d22f78e4e3047c3d7b33d3ab76d4b4f1f568b"
+      },
+      {
+        "version": 2,
+        "status": "validated",
+        "created_at": "2026-12-07T23:50:17.527307+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\handoff\\base\\v002\\lane_package.json",
+            "bytes": 6729,
+            "sha256": "5f9eba3fec163381f7b4f64e32b7f9d9f973b2de58bfa2ceaabf0ceb929bd5e1"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 2,
+            "fingerprint": "664b2178587a2482d6ee2ac2598705cc08aa124b27f6a1ece3cc83c119d0b97e"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-07T23:50:18.178000+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "97f4b8e0b4f8c21767e6c91c6607f8d3bb65244ae3bd71fa929061d0642c3715",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "97f4b8e0b4f8c21767e6c91c6607f8d3bb65244ae3bd71fa929061d0642c3715"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-06T04:48:16.240970+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-06T04:48:16.248816+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-06T04:48:16.255274+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-06T04:48:16.261494+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-06T04:48:16.277568+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-06T04:48:16.292714+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-06T04:48:16.312031+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:22.579045+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:22.603844+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:22.614376+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:22.624104+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:22.633262+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:22.667106+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T20:37:22.745213+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:22.818243+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:22.910851+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:23.038691+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:23.165028+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:23.358991+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T20:37:23.492021+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:23.651177+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:23.907456+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:24.107967+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:24.284209+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:24.603463+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:24.925260+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:25.235613+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=1.544 between [0.67, 1.5]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-07T20:37:25.358776+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:25.480673+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:25.630689+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:25.754894+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:26.231274+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T21:10:23.998022+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:10:24.352654+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:10:25.032236+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T21:10:25.475129+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:10:25.938163+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [
+        "MP-1 every required clip in the bible exists: missing_required='MISSING' len_le0 None",
+        "MP-2 root motion is on the root bone for every non-idle clip: root_motion_ok='MISSING' eq True",
+        "MP-3 looping clips close within 1 cm / 2 degrees: worst_loop_error_cm='MISSING' le 1.0",
+        "MP-5 each attack has a Hit notify frame: attacks_have_hit_notify='MISSING' eq True"
+      ],
+      "warnings": [
+        "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:14:07.372161+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T21:14:07.806881+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": [
+        "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:41:36.871516+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:36.965544+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:37.066783+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:37.868548+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T21:43:12.079972+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:43:12.629440+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T21:43:13.637212+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T22:14:10.262562+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T22:14:10.832256+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T22:15:27.492969+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:27.503830+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:27.515456+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:28.686164+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T22:16:23.951720+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T22:16:24.524537+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:36.125161+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:49:36.518044+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-07T23:49:37.286320+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:49:37.779348+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 3
+    },
+    {
+      "time": "2026-12-07T23:49:38.288762+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:44.626952+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:44.733271+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:44.852221+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:45.740334+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 3,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T23:49:55.306188+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:49:55.935394+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:57.134227+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:50:04.012907+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:50:04.650972+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:50:10.138774+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:10.149129+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:10.160046+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:11.429771+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T23:50:17.527344+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:50:18.178022+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "d9646770f9b56d78bb89249c233ad3adcd5eb27cd1d57d7623a5c0e6a4ab4489",
+      "version": 1,
+      "at": "2026-12-07T20:37:22.614363+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "d9646770f9b56d78bb89249c233ad3adcd5eb27cd1d57d7623a5c0e6a4ab4489",
+      "version": 1,
+      "at": "2026-12-07T20:37:22.624096+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "d9646770f9b56d78bb89249c233ad3adcd5eb27cd1d57d7623a5c0e6a4ab4489",
+      "version": 1,
+      "at": "2026-12-07T20:37:22.633250+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "2ad9b1ee04575d410a214ee11779387892a94ce85461413ba37e5b655147a899",
+      "version": 1,
+      "at": "2026-12-07T20:37:25.358756+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "2ad9b1ee04575d410a214ee11779387892a94ce85461413ba37e5b655147a899",
+      "version": 1,
+      "at": "2026-12-07T20:37:25.480654+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "2ad9b1ee04575d410a214ee11779387892a94ce85461413ba37e5b655147a899",
+      "version": 1,
+      "at": "2026-12-07T20:37:25.630672+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "2ad9b1ee04575d410a214ee11779387892a94ce85461413ba37e5b655147a899",
+      "version": 1,
+      "at": "2026-12-07T20:37:25.754873+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "fdbfac741347eab7763f3b785cd6a34eb66ff17f3cbb2419a13e0cedb018293a",
+      "version": 2,
+      "at": "2026-12-07T21:41:36.871500+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "fdbfac741347eab7763f3b785cd6a34eb66ff17f3cbb2419a13e0cedb018293a",
+      "version": 2,
+      "at": "2026-12-07T21:41:36.965528+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "fdbfac741347eab7763f3b785cd6a34eb66ff17f3cbb2419a13e0cedb018293a",
+      "version": 2,
+      "at": "2026-12-07T21:41:37.066768+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "66e458442863eb40fc5f1abbb4f4faefedb5876a4feacc1b524ba587566cefa3",
+      "version": 1,
+      "at": "2026-12-07T22:15:27.492955+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "66e458442863eb40fc5f1abbb4f4faefedb5876a4feacc1b524ba587566cefa3",
+      "version": 1,
+      "at": "2026-12-07T22:15:27.503815+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "66e458442863eb40fc5f1abbb4f4faefedb5876a4feacc1b524ba587566cefa3",
+      "version": 1,
+      "at": "2026-12-07T22:15:27.515444+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "050d0167b6d53ac5cb6d6df8d500a5feaad59c5082f21dac33bd5fbc6941cdda",
+      "version": 3,
+      "at": "2026-12-07T23:49:44.626936+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "050d0167b6d53ac5cb6d6df8d500a5feaad59c5082f21dac33bd5fbc6941cdda",
+      "version": 3,
+      "at": "2026-12-07T23:49:44.733253+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "050d0167b6d53ac5cb6d6df8d500a5feaad59c5082f21dac33bd5fbc6941cdda",
+      "version": 3,
+      "at": "2026-12-07T23:49:44.852202+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "664b2178587a2482d6ee2ac2598705cc08aa124b27f6a1ece3cc83c119d0b97e",
+      "version": 2,
+      "at": "2026-12-07T23:50:10.138762+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "664b2178587a2482d6ee2ac2598705cc08aa124b27f6a1ece3cc83c119d0b97e",
+      "version": 2,
+      "at": "2026-12-07T23:50:10.149116+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "664b2178587a2482d6ee2ac2598705cc08aa124b27f6a1ece3cc83c119d0b97e",
+      "version": 2,
+      "at": "2026-12-07T23:50:10.160032+00:00"
+    }
+  ]
+}

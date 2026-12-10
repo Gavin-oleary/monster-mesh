@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "tarrasque",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "d2266e0de3e2ca507c129af078309fcda68a42ca8f37d74fb053fb2ee10da56c",
+  "tris": 397812,
+  "non_manifold_edges": 183152,
+  "boundary_edges": 183152,
+  "shells": 15495,
+  "largest_shell_faces": 2179
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001",
+  "slug": "tarrasque",
+  "measure": "length",
+  "target_cm": 2134.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.053058310572957026
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 368581,
+  "bbox_cm": [
+   1869.97,
+   2134.08,
+   1940.19
+  ],
+  "origin_z_min_cm": 0.005,
+  "measure": "length",
+  "measured_cm": 2134.08,
+  "target_cm": 2134.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\textures\\T_tarrasque_BC_raw.png",
+   "px": 4096,
+   "sha256": "207a3d4ad79d0a7a638a95a1b4c6cac10e323f36c6b66f25745167114e521acd"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\textures\\T_tarrasque_BC.png",
+   "px": 4096,
+   "sha256": "b0a649f33eff8d544c6817170dd19d44cfca4f6b94bd0c88442690a1ab19394d"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\textures\\T_tarrasque_N.png",
+   "px": 4096,
+   "sha256": "a6686d0fc166bbbeae5d1cf9630966973fed065a7dd464ab0cd076bbd1a19457"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\textures\\T_tarrasque_ORM.png",
+   "px": 4096,
+   "sha256": "456d8af71bca93fd3d5e26696e3af4f3ecca157e59b72cdf3f8a1ff427418bb7"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3059999942779541,
+  "lum_down": 0.044302571564912796,
+  "ratio_up_over_down": 6.907,
+  "bc_srgb_p02_p98": [
+   0.0,
+   127.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4115757644176483,
+    "lum_down": 0.033467426896095276,
+    "ratio_up_over_down": 12.298,
+    "bc_srgb_p02_p98": [
+     0.0,
+     132.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.5715,
+    -1.7873,
+    -0.9919,
+    -0.9225,
+    -0.7503,
+    -0.5827,
+    -2.6142,
+    -1.4616,
+    -1.0522,
+    -0.7492,
+    -0.4732,
+    -0.2918,
+    -2.2521,
+    -1.4038,
+    -0.8649,
+    -0.6208,
+    -0.2928,
+    -0.0561,
+    -1.3003,
+    -1.0863,
+    -0.684,
+    -0.3792,
+    -0.1974,
+    0.0119,
+    -1.0258,
+    -0.8302,
+    -0.51,
+    -0.2574,
+    -0.0822,
+    0.0892,
+    -0.651,
+    -0.4965,
+    -0.3677,
+    -0.2115,
+    0.0502,
+    0.1377,
+    -0.4791,
+    -0.4159,
+    -0.1615,
+    -0.0267,
+    0.1509,
+    0.2267,
+    -0.7388,
+    -0.2236,
+    0.0151,
+    0.1484,
+    0.3312,
+    0.3634,
+    -0.5741,
+    -0.0042,
+    0.2195,
+    0.2954,
+    0.518,
+    0.5192,
+    -0.2684,
+    0.0985,
+    0.2046,
+    0.4397,
+    0.663,
+    0.6947,
+    -0.4929,
+    0.0547,
+    0.1913,
+    0.5078,
+    0.6909,
+    0.8381,
+    0.0359,
+    0.0419,
+    0.2798,
+    0.5684,
+    0.6836,
+    0.9415
+   ],
+   "shade_p05_p95": [
+    0.349,
+    2.312
+   ],
+   "after": {
+    "lum_up": 0.3059999942779541,
+    "lum_down": 0.044302571564912796,
+    "ratio_up_over_down": 6.907,
+    "bc_srgb_p02_p98": [
+     0.0,
+     127.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     116.9,
+     77.5,
+     55.7
+    ],
+    "before_mean_srgb": [
+     38.1,
+     28.6,
+     17.7
+    ],
+    "spread_gain": [
+     1.141,
+     1.024,
+     1.185
+    ],
+    "after": {
+     "lum_up": 0.5315899848937988,
+     "lum_down": 0.25276103615760803,
+     "ratio_up_over_down": 2.103,
+     "bc_srgb_p02_p98": [
+      52.7,
+      184.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\SM_tarrasque.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\SM_tarrasque.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\tarrasque\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.1,
+  "orient_scale": 4.31,
+  "remesh_decimate": 6.46,
+  "uv": 0.68,
+  "bake_emit": 17.16,
+  "bake_normal": 4.49,
+  "bake_objnormal": 5.21,
+  "bake_ao": 5.66,
+  "delight_check": 7.62,
+  "export": 1.24,
+  "renders": 0.72
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

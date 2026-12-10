@@ -1,0 +1,206 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "ogre",
+ "tool": "mesh_finish.py 0.2.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "sha256": "e53b4b6647469891dd9db5ebfed08d403f7afa70c3f7b3328382a83eed43a88c",
+  "tris": 380062,
+  "non_manifold_edges": 395340,
+  "boundary_edges": 395339,
+  "shells": 66090,
+  "largest_shell_faces": 1082
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001",
+  "slug": "ogre",
+  "measure": "height",
+  "target_cm": 305.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "voxel_m": 0.008359327974557447
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 395159,
+  "bbox_cm": [
+   191.29,
+   336.21,
+   304.99
+  ],
+  "origin_z_min_cm": 0.009,
+  "measure": "height",
+  "measured_cm": 304.99,
+  "target_cm": 305.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\textures\\T_ogre_BC_raw.png",
+   "px": 4096,
+   "sha256": "ae33d406ac5d5904067dc5aca8e12be327fa47baae6edb2c4e5a51a389e30a7d"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\textures\\T_ogre_BC.png",
+   "px": 4096,
+   "sha256": "125b5a53073bb44e0c4cc16121f7f2f9b26ecec81bc9c6fc12ecfe26fe7b1496"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\textures\\T_ogre_N.png",
+   "px": 4096,
+   "sha256": "d7cc34e64a6ef916dcafd993522f5a5b551f39faf215ebb366fb583d29bc8808"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\textures\\T_ogre_ORM.png",
+   "px": 4096,
+   "sha256": "b4e5ee78c9d3627a10bd9eca2ef24161fc2efeda2fdbd6b549552ec1fb82a83f"
+  }
+ },
+ "delight": {
+  "lum_up": 0.202223539352417,
+  "lum_down": 0.12429294735193253,
+  "ratio_up_over_down": 1.627,
+  "bc_srgb_p02_p98": [
+   30.0,
+   88.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.21532496809959412,
+    "lum_down": 0.01328765694051981,
+    "ratio_up_over_down": 16.205,
+    "bc_srgb_p02_p98": [
+     0.0,
+     96.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.5521,
+    -0.2893,
+    0.1109,
+    0.0052,
+    -0.2144,
+    -0.568,
+    -0.5126,
+    -0.3262,
+    0.1278,
+    0.1894,
+    -0.1538,
+    -0.4654,
+    -0.5296,
+    -0.28,
+    0.0566,
+    0.0914,
+    -0.0694,
+    -0.295,
+    -0.4276,
+    -0.1552,
+    0.0887,
+    0.1176,
+    0.1254,
+    -0.0488,
+    -0.3692,
+    -0.0799,
+    0.1597,
+    0.3335,
+    0.1288,
+    0.0971,
+    -0.3594,
+    0.0018,
+    0.255,
+    0.4594,
+    0.1147,
+    0.2025,
+    -0.2984,
+    0.1095,
+    0.3926,
+    0.3984,
+    0.2121,
+    0.1903,
+    -0.2335,
+    0.1714,
+    0.3672,
+    0.433,
+    0.3055,
+    0.2949,
+    -0.2215,
+    0.1109,
+    0.2964,
+    0.515,
+    0.3231,
+    0.4171,
+    -0.2968,
+    0.0495,
+    0.3275,
+    0.3837,
+    0.4126,
+    0.6406,
+    -0.2399,
+    0.1065,
+    0.2771,
+    0.2474,
+    0.5021,
+    0.8646,
+    -0.3335,
+    0.1896,
+    0.3805,
+    0.3609,
+    0.4361,
+    1.166
+   ],
+   "shade_p05_p95": [
+    0.589,
+    1.583
+   ],
+   "after": {
+    "lum_up": 0.202223539352417,
+    "lum_down": 0.12429294735193253,
+    "ratio_up_over_down": 1.627,
+    "bc_srgb_p02_p98": [
+     30.0,
+     88.5
+    ]
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\SM_ogre.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\SM_ogre.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.19,
+  "orient_scale": 6.99,
+  "remesh_decimate": 14.2,
+  "uv": 0.85,
+  "bake_emit": 22.53,
+  "bake_normal": 4.89,
+  "bake_objnormal": 6.33,
+  "bake_ao": 7.33,
+  "delight_check": 5.81,
+  "export": 1.32,
+  "renders": 0.85
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

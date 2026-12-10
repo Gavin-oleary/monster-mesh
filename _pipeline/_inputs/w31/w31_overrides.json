@@ -1,0 +1,179 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 31 provisional overrides (Claude, 2026-12-10); facts from _lore_interim/w31. Tier B: 5e art and wash bg keyed.",
+ "notes": {
+  "wastrilith": "Wastrilith, 600 cm length.",
+  "wereboar": "Wereboar (hybrid), 213 cm height.",
+  "yagnoloth": "Yagnoloth, 305 cm height.",
+  "yuan-ti-abomination": "Yuan-ti abomination, 450 cm length.",
+  "yuan-ti-broodguard": "Yuan-ti broodguard, 183 cm height."
+ },
+ "creatures": {
+  "wastrilith": {
+   "family": "serpentine",
+   "stance": "serpentine",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 600,
+     "fact_id": "wastrilith.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Wastrilith",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "wereboar": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 213,
+     "fact_id": "wereboar.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Wereboar (hybrid)",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "yagnoloth": {
+   "family": "biped_monster",
+   "stance": "upright_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 305,
+     "fact_id": "yagnoloth.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Yagnoloth",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "yuan-ti-abomination": {
+   "family": "serpentine",
+   "stance": "serpentine",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 450,
+     "fact_id": "yuan-ti-abomination.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Yuan-ti abomination",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "yuan-ti-broodguard": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 183,
+     "fact_id": "yuan-ti-broodguard.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Yuan-ti broodguard",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  }
+ }
+}

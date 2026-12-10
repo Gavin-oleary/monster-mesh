@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "barlgura",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "1ee1076be80f41262255cfe4ae67ae790202ed4493524136ce90d5cae0299b11",
+  "tris": 398127,
+  "non_manifold_edges": 190283,
+  "boundary_edges": 190283,
+  "shells": 16786,
+  "largest_shell_faces": 10676
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001",
+  "slug": "barlgura",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.005173794459841447
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 275509,
+  "bbox_cm": [
+   207.94,
+   188.06,
+   182.97
+  ],
+  "origin_z_min_cm": -0.002,
+  "measure": "height",
+  "measured_cm": 182.97,
+  "target_cm": 183.0,
+  "scale_error_pct": -0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\textures\\T_barlgura_BC_raw.png",
+   "px": 4096,
+   "sha256": "f1b2ace49749800ce9b2b92ab26ba65bf21794f3b93fe32999cd995fe5550ca4"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\textures\\T_barlgura_BC.png",
+   "px": 4096,
+   "sha256": "80b04286e7b48d0e080f955b2502aef61bd2e6a1aa9b8d16cae74cd7f08c58bf"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\textures\\T_barlgura_N.png",
+   "px": 4096,
+   "sha256": "16ae562b3cf5ed79ac5253830b72023eb3e9918fb79fd51480190f199e5dcc3d"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\textures\\T_barlgura_ORM.png",
+   "px": 4096,
+   "sha256": "ebd96e265e0352ed70f5741c04f2252b3e95fc1b04320784d81e8b077df939fb"
+  }
+ },
+ "delight": {
+  "lum_up": 0.28606829047203064,
+  "lum_down": 0.04267193749547005,
+  "ratio_up_over_down": 6.704,
+  "bc_srgb_p02_p98": [
+   0.0,
+   125.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3418039083480835,
+    "lum_down": 0.04524645954370499,
+    "ratio_up_over_down": 7.554,
+    "bc_srgb_p02_p98": [
+     0.0,
+     191.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.3144,
+    -0.877,
+    -0.4111,
+    -0.1945,
+    0.1031,
+    2.3126,
+    -0.2497,
+    -0.8389,
+    -0.6049,
+    -0.1908,
+    -0.0793,
+    0.8031,
+    -0.2215,
+    -0.9305,
+    -0.7396,
+    -0.4972,
+    -0.1167,
+    0.4346,
+    -0.3358,
+    -0.7845,
+    -0.7794,
+    -0.6212,
+    -0.2871,
+    0.2739,
+    -0.3116,
+    -0.5559,
+    -0.6695,
+    -0.6374,
+    -0.2687,
+    0.1755,
+    -0.3165,
+    -0.4981,
+    -0.5463,
+    -0.6891,
+    -0.1318,
+    0.2311,
+    -0.4229,
+    -0.3748,
+    -0.3401,
+    -0.3393,
+    0.062,
+    0.2427,
+    -0.5477,
+    -0.2364,
+    -0.2527,
+    -0.1308,
+    0.0801,
+    0.2602,
+    -0.6275,
+    -0.18,
+    -0.2635,
+    -0.1398,
+    0.1328,
+    0.2795,
+    -0.5497,
+    -0.1904,
+    -0.1232,
+    -0.1656,
+    0.2223,
+    0.4233,
+    -0.4172,
+    -0.1948,
+    -0.0967,
+    -0.1225,
+    0.4423,
+    0.5386,
+    -0.0711,
+    1.5229,
+    1.9017,
+    2.2629,
+    2.0218,
+    0.5224
+   ],
+   "shade_p05_p95": [
+    0.477,
+    4.0
+   ],
+   "after": {
+    "lum_up": 0.28606829047203064,
+    "lum_down": 0.04267193749547005,
+    "ratio_up_over_down": 6.704,
+    "bc_srgb_p02_p98": [
+     0.0,
+     125.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     96.1,
+     69.8,
+     60.0
+    ],
+    "before_mean_srgb": [
+     29.9,
+     25.7,
+     23.6
+    ],
+    "spread_gain": [
+     1.378,
+     1.007,
+     1.024
+    ],
+    "after": {
+     "lum_up": 0.4889695346355438,
+     "lum_down": 0.2250596135854721,
+     "ratio_up_over_down": 2.173,
+     "bc_srgb_p02_p98": [
+      45.6,
+      180.3
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\SM_barlgura.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\SM_barlgura.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\barlgura\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.45,
+  "orient_scale": 11.73,
+  "remesh_decimate": 29.74,
+  "uv": 0.48,
+  "bake_emit": 18.43,
+  "bake_normal": 4.56,
+  "bake_objnormal": 5.47,
+  "bake_ao": 5.97,
+  "delight_check": 7.7,
+  "export": 1.31,
+  "renders": 0.8
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

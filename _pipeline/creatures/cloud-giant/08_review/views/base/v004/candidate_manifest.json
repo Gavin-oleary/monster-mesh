@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "cloud-giant",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\04_mesh\\finished\\base\\v004\\SM_cloud-giant.glb",
+  "sha256": "ff93db368922dc637b3c1ace81e41480d5ef8c3cf68e4a1e64f86f4eea948057"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\08_review\\views\\base\\v004\\front.png",
+   "sha256": "fc977f01126b6a8aa95e42cded9576d9178072a1e85d24d659352aaa74127d8f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\08_review\\views\\base\\v004\\side_left.png",
+   "sha256": "463824b4aba0d089534de1ab87f5131ce8ddde50c2ace9f7ecefc39394112936",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\08_review\\views\\base\\v004\\back.png",
+   "sha256": "2ea5bec775fc9dedbcf156f8d671c72b5b802d9c153c6a180ad0c17407b9caf0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\08_review\\views\\base\\v004\\three_quarter_front.png",
+   "sha256": "33b99a46c72f1e3e62afc1c61ee8579e090cc3c7520e6fbb5abb2ee2f08ce1da",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\08_review\\views\\base\\v004\\head_front.png",
+   "sha256": "577fd0536981ca02069651ef71acbd79c28eefaaccf78f45fc0441ebb4142714",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\08_review\\views\\base\\v004\\head_side.png",
+   "sha256": "676558bdeb8f9d78107b96784174d99d619353334cf9d277bde2dd14b0fae24c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloud-giant\\08_review\\views\\base\\v004\\scale_check.png",
+ "bbox_cm": [
+  476.5,
+  552.2,
+  732.0
+ ]
+}

@@ -1,0 +1,1254 @@
+{
+  "schema_version": 2,
+  "character": "troglodyte",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T23:43:01.831933+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 6416,
+            "sha256": "2aed8534e0a0e5d085faede4b335f2678d0f41ab50986104366a612a88c5f471"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "763a488d97cd1728162476abaaf03d4ffc26c7833cddf540a9d199f3d956b311"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-07T23:43:01.838883+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "4eaf11857bc9b3a2c964bf842c95b6da120a3d8545b0d3a7b8ab95163681befa",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:43:01.845267+00:00",
+          "fingerprint": "4eaf11857bc9b3a2c964bf842c95b6da120a3d8545b0d3a7b8ab95163681befa",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "4eaf11857bc9b3a2c964bf842c95b6da120a3d8545b0d3a7b8ab95163681befa"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T23:43:01.862143+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 6416,
+            "sha256": "2aed8534e0a0e5d085faede4b335f2678d0f41ab50986104366a612a88c5f471"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2255,
+            "sha256": "ac8bc681e30c46b4f532b935bd4b5e27b98040b090a6e0be2112526282d1de5a"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 8948,
+            "sha256": "eb23f95e3c830df987065ba07b174ad980d5211318158d39c77bfb6769432bd7"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "4eaf11857bc9b3a2c964bf842c95b6da120a3d8545b0d3a7b8ab95163681befa"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-07T23:43:01.878153+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "db1f0857ead34a8e8b7e43d4eee8005a22d0c4ea80e29dfa2d750c6f6d70f710",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:43:01.897605+00:00",
+          "fingerprint": "db1f0857ead34a8e8b7e43d4eee8005a22d0c4ea80e29dfa2d750c6f6d70f710",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "db1f0857ead34a8e8b7e43d4eee8005a22d0c4ea80e29dfa2d750c6f6d70f710"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:41.669596+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 545,
+            "sha256": "f0addbb53c56b0bc0d1e063520d7f1f9b0a8b6ac756d6ea4b16cf46d4e81478a"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "db1f0857ead34a8e8b7e43d4eee8005a22d0c4ea80e29dfa2d750c6f6d70f710"
+          }
+        },
+        "notes": "Wave-1 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-08T04:23:41.691525+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2a03463c2829f86761dfb3ed0aceaf0ef9bdcc1cac765ec49510a479e99a093b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+          "at": "2026-12-08T04:23:41.753197+00:00",
+          "fingerprint": "2a03463c2829f86761dfb3ed0aceaf0ef9bdcc1cac765ec49510a479e99a093b",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2a03463c2829f86761dfb3ed0aceaf0ef9bdcc1cac765ec49510a479e99a093b"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:41.826490+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\candidate_manifest.json",
+            "bytes": 2919,
+            "sha256": "993167f9bf94ae0deb9063f6c510afd0d3261b76f972598d0e4bb9d1b575edf3"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\SM_troglodyte.glb",
+            "bytes": 44486304,
+            "sha256": "faa277247da1939105ecf8c57b9806a649aea96d4f4efbbef7bc26eba66022f6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 865750,
+            "sha256": "7b70691d6faedd5a00dc4830f50aea44dc739f55f2c3d80da051bce4ee357896"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 834980,
+            "sha256": "f1601a0683ef8f9c600b8d18492a1f9e0e22b40860f86cc250af2bfc916023c3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 827759,
+            "sha256": "145b22728c1c9476bedd5e75fac2e1a84cba67ed9af0b9a75b1095b87cf61322"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 810547,
+            "sha256": "ba0e4d81c6d5d1a398c58bef73b53b9e25088ad40e6a56f356d81604db844d1c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 817662,
+            "sha256": "b637b2f336483a7a1be1ebc06bf4c59b5137f7cfad0034232ae5c9c67f54889f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 883152,
+            "sha256": "01c8e0f7fff47c5908e59d75fef4faaa6fcf5b5d4aa33db66b61a1934ca171d3"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "2a03463c2829f86761dfb3ed0aceaf0ef9bdcc1cac765ec49510a479e99a093b"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-08T04:23:41.899094+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "15544b698eb12600022e14ca17bd3d1211853db813735fe0ca80457ec31acea0",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T04:23:41.991025+00:00",
+          "fingerprint": "15544b698eb12600022e14ca17bd3d1211853db813735fe0ca80457ec31acea0",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "15544b698eb12600022e14ca17bd3d1211853db813735fe0ca80457ec31acea0"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:42.145503+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3226,
+            "sha256": "223b9613a91da31ac3f979b87fcbbd119a574ff2e11513ba09bbc0a01df5b85a"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 6639,
+            "sha256": "01f8a187277dc543714388f692b2a5fd9a5d9db4214b0a8c083d6d7de0547838"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\SM_troglodyte.glb",
+            "bytes": 44486304,
+            "sha256": "faa277247da1939105ecf8c57b9806a649aea96d4f4efbbef7bc26eba66022f6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 865750,
+            "sha256": "7b70691d6faedd5a00dc4830f50aea44dc739f55f2c3d80da051bce4ee357896"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 834980,
+            "sha256": "f1601a0683ef8f9c600b8d18492a1f9e0e22b40860f86cc250af2bfc916023c3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 827759,
+            "sha256": "145b22728c1c9476bedd5e75fac2e1a84cba67ed9af0b9a75b1095b87cf61322"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 810547,
+            "sha256": "ba0e4d81c6d5d1a398c58bef73b53b9e25088ad40e6a56f356d81604db844d1c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 817662,
+            "sha256": "b637b2f336483a7a1be1ebc06bf4c59b5137f7cfad0034232ae5c9c67f54889f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 883152,
+            "sha256": "01c8e0f7fff47c5908e59d75fef4faaa6fcf5b5d4aa33db66b61a1934ca171d3"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "15544b698eb12600022e14ca17bd3d1211853db813735fe0ca80457ec31acea0"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-08T04:23:42.269999+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "b2aa2204b4d2a79a0b581c913d48c72903d4800ca609fadba6324d3391d27a30",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+          "at": "2026-12-08T04:23:42.466244+00:00",
+          "fingerprint": "b2aa2204b4d2a79a0b581c913d48c72903d4800ca609fadba6324d3391d27a30",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b2aa2204b4d2a79a0b581c913d48c72903d4800ca609fadba6324d3391d27a30"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:42.595451+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 107,
+            "sha256": "802170bc3e9a8306d7b7d50315f96efa0726a1834c05ffa7a64b6f7b9e89b47b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "b2aa2204b4d2a79a0b581c913d48c72903d4800ca609fadba6324d3391d27a30"
+          }
+        },
+        "notes": "MM 5e art, single figure on white; route G",
+        "validation": {
+          "at": "2026-12-08T04:23:42.721435+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "a2f6710a8b146809716aa8f56741c4601006a2ee160e837189af761791cfcbea",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T04:23:42.968407+00:00",
+          "fingerprint": "a2f6710a8b146809716aa8f56741c4601006a2ee160e837189af761791cfcbea",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a2f6710a8b146809716aa8f56741c4601006a2ee160e837189af761791cfcbea"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:43.211577+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 478,
+            "sha256": "159da785371cea8f843d0f33ab11204826684fdb47d020be4e30322af46445bb"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 45702360,
+            "sha256": "7e2ab8edd495cd334d3ca4ae8b2c5ddb826237dc0c5de40fea905de2de36791a"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 45702360,
+            "sha256": "7e2ab8edd495cd334d3ca4ae8b2c5ddb826237dc0c5de40fea905de2de36791a"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "a2f6710a8b146809716aa8f56741c4601006a2ee160e837189af761791cfcbea"
+          }
+        },
+        "notes": "Spark TRELLIS.2 + Hi3D refine + retexture; mesh_finish 0.3.0 colour-matched to the source art",
+        "validation": {
+          "at": "2026-12-08T04:23:43.398941+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "180cc192813e59e26b9e95b96147d6c3255070d44e35231dcd731d15f408f068",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T04:23:43.712705+00:00",
+          "fingerprint": "180cc192813e59e26b9e95b96147d6c3255070d44e35231dcd731d15f408f068",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "180cc192813e59e26b9e95b96147d6c3255070d44e35231dcd731d15f408f068"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T04:23:44.034647+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\SM_troglodyte.glb",
+            "bytes": 44486304,
+            "sha256": "faa277247da1939105ecf8c57b9806a649aea96d4f4efbbef7bc26eba66022f6"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\SM_troglodyte.blend",
+            "bytes": 45993353,
+            "sha256": "de56ed76eef117350ee57f9d980a14e1c0ec1f8a74f93fd79b6ca2d59b40a3f9"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 6000,
+            "sha256": "a4d654be01cc0fdc830c20f551757b9abf76445865d98730e16ca92d7c4c57e9"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\textures\\T_troglodyte_BC.png",
+            "bytes": 10268280,
+            "sha256": "29459871502ad77e601d0f060f6fb0386b9a7b1fc1328791569b7e7897ea5998"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\base\\w01\\w01_looks_for_review.jpg",
+            "bytes": 530501,
+            "sha256": "d9096145f757c336cadd8d683e60cc7261818fb908e60e3bfd6b278d0e99698e"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 45702360,
+            "sha256": "7e2ab8edd495cd334d3ca4ae8b2c5ddb826237dc0c5de40fea905de2de36791a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\textures\\T_troglodyte_BC_raw.png",
+            "bytes": 9421281,
+            "sha256": "affaa68e219ec656574b7a121452ff056bdd138d613793f78faeecc48b2bf9ae"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\textures\\T_troglodyte_BC.png",
+            "bytes": 10268280,
+            "sha256": "29459871502ad77e601d0f060f6fb0386b9a7b1fc1328791569b7e7897ea5998"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\textures\\T_troglodyte_N.png",
+            "bytes": 12129165,
+            "sha256": "c24a64226099483740d5dd862a7b04cd6e273e699db9551dcb03f3fc981922bc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v002\\textures\\T_troglodyte_ORM.png",
+            "bytes": 11964330,
+            "sha256": "7fab6248c1c8eb60ca8249a99910fba3498b867eb9ff0f0b87bb7a9766a4ef03"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "180cc192813e59e26b9e95b96147d6c3255070d44e35231dcd731d15f408f068"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-08T04:23:44.361751+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=9.144 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 76.7] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "2269f60ac5d7d27e9b90f2ee3ddc75844ac45de28bff21cdb800c1ae93568fea",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+          "at": "2026-12-08T04:23:45.423697+00:00",
+          "fingerprint": "2269f60ac5d7d27e9b90f2ee3ddc75844ac45de28bff21cdb800c1ae93568fea",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2269f60ac5d7d27e9b90f2ee3ddc75844ac45de28bff21cdb800c1ae93568fea"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T05:01:39.558271+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\SKM_Troglodyte.blend",
+            "bytes": 49899480,
+            "sha256": "f94852abb0a3908d2be613e5a0ce2de9259505037bcae6dfd2bb65443b9285f3"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 848,
+            "sha256": "b846d248369096722997b1e460ffc7921d279d295d3036496e25481cba5237db"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "19dd8cb95844379073b13164e32b478591e66bd5bd10f11d847c6a88f473e89a"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 344492,
+            "sha256": "3355dc2a61ed705ccc0581cdc59fe9945c5ae1f947693adba4fc27b992ef2ffc"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "2269f60ac5d7d27e9b90f2ee3ddc75844ac45de28bff21cdb800c1ae93568fea"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-08T05:01:39.917563+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "64c0bcc0cffd346e607a32dbabbf703134060031da783dfa4d32a61168e8eb4e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T05:01:40.614667+00:00",
+          "fingerprint": "64c0bcc0cffd346e607a32dbabbf703134060031da783dfa4d32a61168e8eb4e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "64c0bcc0cffd346e607a32dbabbf703134060031da783dfa4d32a61168e8eb4e"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T05:01:41.070046+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7957,
+            "sha256": "e8e85987d3113041e6208cc398d8fa03d2ff3392fd3ba2a36b093c8d33ec148a"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\SKM_Troglodyte.blend",
+            "bytes": 49899480,
+            "sha256": "f94852abb0a3908d2be613e5a0ce2de9259505037bcae6dfd2bb65443b9285f3"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\review\\Troglodyte_motion_proof.mp4",
+            "bytes": 998678,
+            "sha256": "29de586010d1e36f62b84dd8ffb2343e9fdfcb035a2d3970d7b3c70e67e1c627"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\SKM_Troglodyte.glb",
+            "bytes": 48850140,
+            "sha256": "827c636e05b0f880c9cbef4cae1f0086a4cee384daa3961c6f41c26e469d9de6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\studio_unirig_a1\\troglodyte_rig_unirig.glb",
+            "bytes": 48595012,
+            "sha256": "fa1775fe17ea81ac17bf27bcdbffb1cfab97b189a47282b5c8f54491d6a0c783"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "64c0bcc0cffd346e607a32dbabbf703134060031da783dfa4d32a61168e8eb4e"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-08T05:01:41.532876+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c83b7792d5eabcb8e1c104c80b38010ba7761de8a3d4e0096d5b93e7782bb277",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+          "at": "2026-12-08T15:05:42.849519+00:00",
+          "fingerprint": "c83b7792d5eabcb8e1c104c80b38010ba7761de8a3d4e0096d5b93e7782bb277",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c83b7792d5eabcb8e1c104c80b38010ba7761de8a3d4e0096d5b93e7782bb277"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T15:05:43.442001+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\SKM_Troglodyte.fbx",
+            "bytes": 30299772,
+            "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 4287,
+            "sha256": "9f9f9d8aa97cc508b01d990491f2a4c00a30acd0ecbe2afb8ce28f834938a67b"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 564,
+            "sha256": "2d7de29b52399712f099bd4587994cce3a0aa9f0325663809e70b8e5b7498838"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\SKM_Troglodyte.fbx",
+            "bytes": 30299772,
+            "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\textures\\T_troglodyte_BC.png",
+            "bytes": 10268280,
+            "sha256": "29459871502ad77e601d0f060f6fb0386b9a7b1fc1328791569b7e7897ea5998"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\textures\\T_troglodyte_N.png",
+            "bytes": 12129165,
+            "sha256": "c24a64226099483740d5dd862a7b04cd6e273e699db9551dcb03f3fc981922bc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\textures\\T_troglodyte_ORM.png",
+            "bytes": 11964330,
+            "sha256": "7fab6248c1c8eb60ca8249a99910fba3498b867eb9ff0f0b87bb7a9766a4ef03"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7957,
+            "sha256": "e8e85987d3113041e6208cc398d8fa03d2ff3392fd3ba2a36b093c8d33ec148a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\SKM_Troglodyte.blend",
+            "bytes": 49899480,
+            "sha256": "f94852abb0a3908d2be613e5a0ce2de9259505037bcae6dfd2bb65443b9285f3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\SKM_Troglodyte.glb",
+            "bytes": 48850140,
+            "sha256": "827c636e05b0f880c9cbef4cae1f0086a4cee384daa3961c6f41c26e469d9de6"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "c83b7792d5eabcb8e1c104c80b38010ba7761de8a3d4e0096d5b93e7782bb277"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-08T15:05:44.041215+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "11c055880fe40a57a4c496d30c4d99b8c294f9e894c4894cf88b7af775db392b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T15:05:45.098744+00:00",
+          "fingerprint": "11c055880fe40a57a4c496d30c4d99b8c294f9e894c4894cf88b7af775db392b",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "11c055880fe40a57a4c496d30c4d99b8c294f9e894c4894cf88b7af775db392b"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T15:05:45.704591+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\unreal\\base\\v001\\troglodyte_import_report.json",
+            "bytes": 2393,
+            "sha256": "986c134344154d3ffb86e4c46fa9a4a314ce6c7e912e304934d4829c967ef01e"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\unreal\\base\\v001\\troglodyte_engine_check.json",
+            "bytes": 1462,
+            "sha256": "a94602b1533a762d00edd81a3b0594682a628c563ba1f211e631bbb4fe06ffce"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\unreal\\base\\v001\\troglodyte.png",
+            "bytes": 1670294,
+            "sha256": "31d2426311a7b6d6abaf451d7ffb4e993d16b537381a08221d3baee3ac5bcfec"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "11c055880fe40a57a4c496d30c4d99b8c294f9e894c4894cf88b7af775db392b"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/Troglodyte); lineup lineup_v001",
+        "validation": {
+          "at": "2026-12-08T15:05:46.313659+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "f0b96471a110a8b4d7f970649a41e3fcb61d9670c47a335e56f490b99883138d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+          "at": "2026-12-08T15:05:47.546368+00:00",
+          "fingerprint": "f0b96471a110a8b4d7f970649a41e3fcb61d9670c47a335e56f490b99883138d",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f0b96471a110a8b4d7f970649a41e3fcb61d9670c47a335e56f490b99883138d"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-08T15:06:33.152843+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6832,
+            "sha256": "0f423966417dd4cfb62a7df219e09744118b142bfe10bbe271368a2fb4a2430e"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "f0b96471a110a8b4d7f970649a41e3fcb61d9670c47a335e56f490b99883138d"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-08T15:06:33.761329+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c14dd5266a7a1dc67296f4df171f09bf4668a875bcee7f5a483e2b6062cefc62",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "c14dd5266a7a1dc67296f4df171f09bf4668a875bcee7f5a483e2b6062cefc62"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-07T23:43:01.823421+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-07T23:43:01.831966+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T23:43:01.838890+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:43:01.845276+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:43:01.862186+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T23:43:01.878162+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:43:01.897617+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T04:23:41.669629+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:41.691533+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:41.700682+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:41.709647+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:41.718861+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:41.753207+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T04:23:41.826535+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:41.899104+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:41.991035+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T04:23:42.145546+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:42.270009+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:42.466255+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T04:23:42.595483+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:42.721444+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:42.968418+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T04:23:43.211627+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:43.398952+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T04:23:43.712716+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T04:23:44.034698+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T04:23:44.361761+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=9.144 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 76.7] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-08T04:23:44.496079+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:44.627916+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:44.760129+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:44.893848+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T04:23:45.423707+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T05:01:39.558310+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T05:01:39.917574+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-08T05:01:40.614679+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T05:01:41.070115+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T05:01:41.532887+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T15:05:41.820793+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:05:41.919919+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:05:42.018724+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:05:42.849529+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T15:05:43.442053+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T15:05:44.041226+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T15:05:45.098753+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T15:05:45.704628+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T15:05:46.313669+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-08T15:05:46.323845+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:05:46.333896+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:05:46.344220+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-08T15:05:47.546379+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-08T15:06:33.152877+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T15:06:33.761340+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "2a03463c2829f86761dfb3ed0aceaf0ef9bdcc1cac765ec49510a479e99a093b",
+      "version": 1,
+      "at": "2026-12-08T04:23:41.700674+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "2a03463c2829f86761dfb3ed0aceaf0ef9bdcc1cac765ec49510a479e99a093b",
+      "version": 1,
+      "at": "2026-12-08T04:23:41.709642+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "2a03463c2829f86761dfb3ed0aceaf0ef9bdcc1cac765ec49510a479e99a093b",
+      "version": 1,
+      "at": "2026-12-08T04:23:41.718856+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "2269f60ac5d7d27e9b90f2ee3ddc75844ac45de28bff21cdb800c1ae93568fea",
+      "version": 1,
+      "at": "2026-12-08T04:23:44.496065+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "2269f60ac5d7d27e9b90f2ee3ddc75844ac45de28bff21cdb800c1ae93568fea",
+      "version": 1,
+      "at": "2026-12-08T04:23:44.627902+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "2269f60ac5d7d27e9b90f2ee3ddc75844ac45de28bff21cdb800c1ae93568fea",
+      "version": 1,
+      "at": "2026-12-08T04:23:44.760115+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T04:23:06Z: chose 'Approve all six' on 'Approve the six wave-1 creature looks so rigging and motion can start?' (review sheet _batches/w01/w01_looks_for_review.jpg)",
+      "fingerprint": "2269f60ac5d7d27e9b90f2ee3ddc75844ac45de28bff21cdb800c1ae93568fea",
+      "version": 1,
+      "at": "2026-12-08T04:23:44.893835+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "c83b7792d5eabcb8e1c104c80b38010ba7761de8a3d4e0096d5b93e7782bb277",
+      "version": 1,
+      "at": "2026-12-08T15:05:41.820776+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "c83b7792d5eabcb8e1c104c80b38010ba7761de8a3d4e0096d5b93e7782bb277",
+      "version": 1,
+      "at": "2026-12-08T15:05:41.919903+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "c83b7792d5eabcb8e1c104c80b38010ba7761de8a3d4e0096d5b93e7782bb277",
+      "version": 1,
+      "at": "2026-12-08T15:05:42.018708+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "f0b96471a110a8b4d7f970649a41e3fcb61d9670c47a335e56f490b99883138d",
+      "version": 1,
+      "at": "2026-12-08T15:05:46.323837+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "f0b96471a110a8b4d7f970649a41e3fcb61d9670c47a335e56f490b99883138d",
+      "version": 1,
+      "at": "2026-12-08T15:05:46.333889+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-08T15:05:28Z: chose Approve all six on Approve wave-1 motion and Unreal staging for the six creatures?",
+      "fingerprint": "f0b96471a110a8b4d7f970649a41e3fcb61d9670c47a335e56f490b99883138d",
+      "version": 1,
+      "at": "2026-12-08T15:05:46.344211+00:00"
+    }
+  ]
+}

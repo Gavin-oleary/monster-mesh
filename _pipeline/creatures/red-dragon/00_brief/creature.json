@@ -1,0 +1,295 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "red-dragon",
+ "index_id": "red-dragon-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Adult Red Dragon",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/12",
+    "statblock_sha256": "be998631023ccba7013b2b8fe866e04b1ba27d91450354bb33a775240ada4eff",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/12",
+    "statblock_sha256": "f5278603e2097e0a4b70e71fb0ac151ee578bf6ddd18b83d18aa1376e040fe17",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "dragon",
+  "size_category": "H",
+  "cr": "17"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 1500,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "red-dragon.lore.03",
+     "source_id": "wiki-Red_dragon",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 15,
+  "capsule_cm": {
+   "radius": 102.0,
+   "half_height": 340.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "red-dragon.lore.01",
+    "text": "Scarlet-scaled chromatic dragon with the widest wingspan of all dragons; scales thicken and darken with age.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "red-dragon.lore.01",
+     "source_id": "wiki-Red_dragon",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "red-dragon.lore.02",
+    "text": "Swept-back horns and a frilled head; wing trailing edge joins the body behind the hind legs.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "red-dragon.lore.02",
+     "source_id": "wiki-Red_dragon",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   },
+   {
+    "part": "wings",
+    "surface": "skin",
+    "shading": "default_lit"
+   },
+   {
+    "part": "horns",
+    "surface": "horn",
+    "shading": "default_lit"
+   },
+   {
+    "part": "teeth_claws",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Adult red dragon",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.red_dragon.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "climb": 40,
+   "fly": 80
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tail",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tail",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_frightful_presence",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Frightful Presence",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_fire_breath",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Fire Breath",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_wing_attack",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Wing Attack (Costs 2 Actions)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_rend",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rend",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "red-dragon.lore.04",
+    "text": "Arrogant and greedy; breathes fire, attacks with bite, claws and tail.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "red-dragon.lore.04",
+     "source_id": "5et-fluff-MM",
+     "locator": "Adult Red Dragon"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "red-dragon.lore.json",
+  "source_sha256": "7a582f96f42f3eda28083f80061e5897b3c97a921578f919c31a972fec3d2894",
+  "fact_ids": [
+   "red-dragon.lore.01",
+   "red-dragon.lore.02",
+   "red-dragon.lore.03",
+   "red-dragon.lore.04",
+   "red-dragon.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "winged_quadruped",
+  "route": "G",
+  "budget_class": "H",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

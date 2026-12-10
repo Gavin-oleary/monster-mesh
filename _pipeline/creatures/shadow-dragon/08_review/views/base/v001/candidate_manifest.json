@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "shadow-dragon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\04_mesh\\finished\\base\\v001\\SM_shadow-dragon.glb",
+  "sha256": "f26e3209195cc4ba5587223e9e931f9d353fd8dc83f943122d467806d86a7019"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "f33bb7e3d8d6c3f128635709e030001c09a599d8b3c0b73624d32de72d5a1e28",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "de646c713ae6887a80b84ce0c7463ece48795a945b178f5acf6d142e3291eee1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "2945f0f59c51ef207b17d8bc3425940f7bb6524973934311db0610328e3351d0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "56f576277d6505883d54bdf22ade2c28a4d4d791e6364c585390a81049469dcf",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "e69c84d0ecfc55b5da0ff1bc99592e5d2d88ac9d0105ede4185843960dc86db6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "99fa22dfe4819c44905193d3486710901a59c51b049cede02f786377a6119b01",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "e0e56aa93563cedeb8b7b81b67e230e1700aa185b415347f1798daf9e0390f4f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\shadow-dragon\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  795.3,
+  610.0,
+  559.7
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Merrow",
+ "slug": "merrow",
+ "index_id": "merrow-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Merrow",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/270",
+   "statblock_sha256": "ed49729c1b61de82f51987a6fb2aa5cd46ecfb39367c669a59dcb2d8056d0bc5",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Merrow",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/297",
+   "statblock_sha256": "f67b3b67bdd88d158f90b98d95f380963d89c83efc6abf0ad776cbb4c82876f3",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Merrow",
+   "kind": "fr_wiki",
+   "title": "Merrow",
+   "url": "https://forgottenrealms.fandom.com/wiki/Merrow",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Merrow",
+   "present": true,
+   "chars": 1446,
+   "images": [
+    "bestiary/MM/Merrow.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Merrow",
+   "present": true,
+   "chars": 958,
+   "images": [
+    "bestiary/XMM/Merrow.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "merrow.lore.01",
+   "category": "appearance",
+   "text": "A monstrous, merfolk-like creature from the Abyss: humanoid upper body with claws and a fanged maw over a long fish tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Merrow",
+    "locator": "Intro",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "merrow.lore.02",
+   "category": "appearance",
+   "text": "Usually carries a barbed harpoon on a line.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Merrow",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "merrow.lore.03",
+   "category": "scale",
+   "text": "Large monstrosity; modelled about 10 ft (300 cm) long including the tail (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Merrow",
+    "locator": "Intro (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "merrow.lore.04",
+   "category": "behaviour",
+   "text": "Fights with harpoon, claws and bite; sent by Demogorgon to terrorise coastal waters.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Merrow",
+    "locator": "Society/Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "merrow.lore.05",
+   "category": "habitat",
+   "text": "Undersea caves marked with corpses tied to kelp.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Merrow",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Merrow"
+  ],
+  "scale": [
+   "wiki-Merrow"
+  ],
+  "behaviour": [
+   "wiki-Merrow"
+  ],
+  "habitat": [
+   "wiki-Merrow"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

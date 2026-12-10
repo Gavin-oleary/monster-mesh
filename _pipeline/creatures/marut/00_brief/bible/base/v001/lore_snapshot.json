@@ -1,0 +1,172 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Marut",
+ "slug": "marut",
+ "index_id": "marut-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Marut",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/148",
+   "statblock_sha256": "592e5281cfd1d129abda115b39e948379c0f908a4f5f9f3c74d7b357515db1ed",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "25",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Marut",
+   "source": "MTF",
+   "file": "bestiary_mtf.json",
+   "file_sha256": "b1d44119cfc35c0a488a7e76c68aca86c3361745a30345ebc096e7dce5df411f",
+   "pointer": "/monster/75",
+   "statblock_sha256": "2ca4929b4d7d1bcc2f9afdd652403823bb24f16be607ee11cf73cea2ef5a58aa",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "25",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Marut",
+   "kind": "fr_wiki",
+   "title": "Marut",
+   "url": "https://forgottenrealms.fandom.com/wiki/Marut",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "marut.lore.01",
+   "category": "appearance",
+   "text": "Massive humanoid statue of onyx and mechanical parts, clad in golden armour and carrying nothing.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marut",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Manual of the Planes 3rd edition",
+     "Monster Manual v.3.5",
+     "Spell Compendium",
+     "Mordenkainen's Tome of Foes"
+    ]
+   }
+  },
+  {
+   "id": "marut.lore.02",
+   "category": "behaviour",
+   "text": "Taciturn, with a voice like an avalanche; enforces contracts.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marut",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Manual of the Planes 3rd edition",
+     "Monster Manual v.3.5",
+     "Spell Compendium",
+     "Mordenkainen's Tome of Foes"
+    ]
+   }
+  },
+  {
+   "id": "marut.lore.03",
+   "category": "scale",
+   "text": "Large construct; modelled about 10 ft (300 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marut",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "marut.lore.04",
+   "category": "combat",
+   "text": "Strikes with its fists.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marut",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Manual of the Planes 3rd edition",
+     "Monster Manual v.3.5",
+     "Spell Compendium",
+     "Mordenkainen's Tome of Foes"
+    ]
+   }
+  },
+  {
+   "id": "marut.lore.05",
+   "category": "habitat",
+   "text": "Mechanus and the Hall of Concordance.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Marut",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Manual of the Planes 3rd edition",
+     "Monster Manual v.3.5",
+     "Spell Compendium",
+     "Mordenkainen's Tome of Foes"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Marut"
+  ],
+  "scale": [
+   "wiki-Marut"
+  ],
+  "behaviour": [
+   "wiki-Marut"
+  ],
+  "habitat": [
+   "wiki-Marut"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

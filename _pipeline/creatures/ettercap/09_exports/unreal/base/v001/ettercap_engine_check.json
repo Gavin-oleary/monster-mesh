@@ -1,0 +1,65 @@
+{
+ "slug": "ettercap",
+ "asset": "Ettercap",
+ "bounds_cm": [
+  122.47,
+  121.67,
+  183.0
+ ],
+ "render_bounds_after_nanite_cm": [
+  126.71,
+  124.65,
+  187.05
+ ],
+ "expect_cm": {
+  "axis": "height",
+  "value": 183
+ },
+ "measured_cm": 183.0,
+ "height_error_pct": -0.0,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 60.8,
+  "half_height": 91.5,
+  "extra_capsules": [],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": 180,
+ "head_offset_in_mesh_cm": [
+  -10.37,
+  -4.65,
+  178.35
+ ],
+ "forward_ok": true,
+ "forward_note": "measured by ue_lineup.py in lineup_v003: head bone minus actor location",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)",
+ "facing": {
+  "head_bone": "bone_5",
+  "head_minus_actor_cm": [
+   10.7,
+   4.9,
+   178.4
+  ],
+  "forward_ok": true,
+  "mesh_yaw_deg": 180
+ },
+ "crowd": {
+  "frame_ms_empty": 8.84,
+  "frame_ms_24_copies": 8.83,
+  "delta_ms": -0.02,
+  "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+  "csv_order": [
+   "empty",
+   "24_copies"
+  ]
+ },
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v003\\ettercap.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v003\\lineup.png"
+ ]
+}

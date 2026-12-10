@@ -1,0 +1,1314 @@
+{
+  "schema_version": 2,
+  "character": "fire-giant",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T20:46:06.239642+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 6549,
+            "sha256": "6a21c7e9bb06ff8360706dafa24daf91458262326a837a692a8f2b7fbfba69ae"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "5ac76e14c529b0391521d9765ce97df819809a418b50d351d9dac75d64f9028d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-08T20:46:06.247225+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "16fe63179d9988214e67406e47ab8d5871b18d306fd2193a6aa4738cccff872b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T20:46:06.254153+00:00",
+          "fingerprint": "16fe63179d9988214e67406e47ab8d5871b18d306fd2193a6aa4738cccff872b",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "16fe63179d9988214e67406e47ab8d5871b18d306fd2193a6aa4738cccff872b"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T20:46:06.272447+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 6549,
+            "sha256": "6a21c7e9bb06ff8360706dafa24daf91458262326a837a692a8f2b7fbfba69ae"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2194,
+            "sha256": "64838659520679dbebbf4f194b70f772b6f74fe3b0d5f619d6a1c5850b710324"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 9471,
+            "sha256": "4166d0a489af37be509a51138b3ceba80c5057895efd1edefe7c533700b4e2d1"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "16fe63179d9988214e67406e47ab8d5871b18d306fd2193a6aa4738cccff872b"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-08T20:46:06.289020+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "fcff81e7f76bacae801fb8a7b85503cfd8b543016ebcb5d25b32d8b3ecf0281e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T20:46:06.309068+00:00",
+          "fingerprint": "fcff81e7f76bacae801fb8a7b85503cfd8b543016ebcb5d25b32d8b3ecf0281e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "fcff81e7f76bacae801fb8a7b85503cfd8b543016ebcb5d25b32d8b3ecf0281e"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:42:49.498505+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 545,
+            "sha256": "b9eb62e449f4340de8e450fe71c42c3bcdb58b26cd97853d7ef2e6f6800c61bf"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "fcff81e7f76bacae801fb8a7b85503cfd8b543016ebcb5d25b32d8b3ecf0281e"
+          }
+        },
+        "notes": "Wave-2 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T00:42:49.520955+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c74aad91a266a001f13d0ddb36a9f1e3d8f655e9281ca745b7429b22ed9cc8b8",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+          "at": "2026-12-09T00:42:49.583026+00:00",
+          "fingerprint": "c74aad91a266a001f13d0ddb36a9f1e3d8f655e9281ca745b7429b22ed9cc8b8",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c74aad91a266a001f13d0ddb36a9f1e3d8f655e9281ca745b7429b22ed9cc8b8"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:42:49.666882+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\candidate_manifest.json",
+            "bytes": 2919,
+            "sha256": "3f48860432d5157859e4dd93592e71602e4bbc8c84873595afb102f464f07dc6"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\SM_fire-giant.glb",
+            "bytes": 50320428,
+            "sha256": "c3e9d61b352e865e67b4f03f8f061a1026d689b9220396518c51d64c4e8be44c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\front.png",
+            "bytes": 819434,
+            "sha256": "40e0a92d65f4f9a0c7c6693b661140e8c5f1b9feaaeafc20e5e0ae2f8096d9fc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\side_left.png",
+            "bytes": 818435,
+            "sha256": "66f01480fb1338358aafcc624e03cd56257d463aa1c24909b2733c7cc42a66f2"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\back.png",
+            "bytes": 813702,
+            "sha256": "e5470ddfb3c410c0c315b3fc491565f39c2485904d0c5ddb9efdfae68ec6e3bb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\three_quarter_front.png",
+            "bytes": 855293,
+            "sha256": "542d4ced328acbd6ee8bc44f708766737e4251be2271e6dcaa541e8107cfa057"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\head_front.png",
+            "bytes": 806317,
+            "sha256": "828d2a84617ba1f1ee8dca0a04862f067fcd7aab1e9d9e6848e52bee06a36969"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\head_side.png",
+            "bytes": 690752,
+            "sha256": "763cb88030669dff4d9063262f85d73141e479ef6bc6d9b3f584d5e9acf82576"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "c74aad91a266a001f13d0ddb36a9f1e3d8f655e9281ca745b7429b22ed9cc8b8"
+          }
+        },
+        "notes": "3D-first gap-fill views v001",
+        "validation": {
+          "at": "2026-12-09T00:42:49.741072+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "3f999444c353b8774ee7df6fe6e100a020d31abd7109eac8be049467f8b67596",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T00:42:49.835637+00:00",
+          "fingerprint": "3f999444c353b8774ee7df6fe6e100a020d31abd7109eac8be049467f8b67596",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "3f999444c353b8774ee7df6fe6e100a020d31abd7109eac8be049467f8b67596"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:42:49.967858+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3226,
+            "sha256": "54da7fa6009a9b149fb20e2369fb2c33d856864243fba7222cf3be5a02bd3b11"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 6772,
+            "sha256": "f98fff7e4d8060c2c2ef947ef4432b34605ab1c3813c420379c44ac7c55f8ef5"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\SM_fire-giant.glb",
+            "bytes": 50320428,
+            "sha256": "c3e9d61b352e865e67b4f03f8f061a1026d689b9220396518c51d64c4e8be44c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\front.png",
+            "bytes": 819434,
+            "sha256": "40e0a92d65f4f9a0c7c6693b661140e8c5f1b9feaaeafc20e5e0ae2f8096d9fc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\side_left.png",
+            "bytes": 818435,
+            "sha256": "66f01480fb1338358aafcc624e03cd56257d463aa1c24909b2733c7cc42a66f2"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\back.png",
+            "bytes": 813702,
+            "sha256": "e5470ddfb3c410c0c315b3fc491565f39c2485904d0c5ddb9efdfae68ec6e3bb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\three_quarter_front.png",
+            "bytes": 855293,
+            "sha256": "542d4ced328acbd6ee8bc44f708766737e4251be2271e6dcaa541e8107cfa057"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\head_front.png",
+            "bytes": 806317,
+            "sha256": "828d2a84617ba1f1ee8dca0a04862f067fcd7aab1e9d9e6848e52bee06a36969"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\views\\base\\v001\\head_side.png",
+            "bytes": 690752,
+            "sha256": "763cb88030669dff4d9063262f85d73141e479ef6bc6d9b3f584d5e9acf82576"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "3f999444c353b8774ee7df6fe6e100a020d31abd7109eac8be049467f8b67596"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T00:42:50.098721+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "924183e2d6cdca5e4b5d73c5bdc7375d5a73da06df2f3ded043baeb552c840e5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+          "at": "2026-12-09T00:42:50.304737+00:00",
+          "fingerprint": "924183e2d6cdca5e4b5d73c5bdc7375d5a73da06df2f3ded043baeb552c840e5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "924183e2d6cdca5e4b5d73c5bdc7375d5a73da06df2f3ded043baeb552c840e5"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:42:50.439502+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 98,
+            "sha256": "9ea17d43bebf5b09feb993cac5fd67e2604bcef31cfdbc85014712b3383cd25a"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "924183e2d6cdca5e4b5d73c5bdc7375d5a73da06df2f3ded043baeb552c840e5"
+          }
+        },
+        "notes": "MM 5e art, single figure; route G",
+        "validation": {
+          "at": "2026-12-09T00:42:50.581956+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "881dcb0cb3254935e9390dbfb565c444ea4aed163bf412a3295ba492fec38ba9",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T00:42:50.846803+00:00",
+          "fingerprint": "881dcb0cb3254935e9390dbfb565c444ea4aed163bf412a3295ba492fec38ba9",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "881dcb0cb3254935e9390dbfb565c444ea4aed163bf412a3295ba492fec38ba9"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:42:51.076979+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 452,
+            "sha256": "270def6a26bf99c369b7373dc2d602959147169c8fab8bb3e09cb8d157424798"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 51328664,
+            "sha256": "50899bb26df572fcb402ff127cc99926483b6ebcd1eaa6cdb95fb1c3a0f6cde3"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 51328664,
+            "sha256": "50899bb26df572fcb402ff127cc99926483b6ebcd1eaa6cdb95fb1c3a0f6cde3"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "881dcb0cb3254935e9390dbfb565c444ea4aed163bf412a3295ba492fec38ba9"
+          }
+        },
+        "notes": "Spark TRELLIS.2 + Hi3D refine + retexture; mesh_finish 0.3.0 colour-matched to the source art",
+        "validation": {
+          "at": "2026-12-09T00:42:51.279109+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "340b68ff1f2ab87569fe2864b929126801654b7b4f99e689f5b342ac2ceaa662",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T00:42:51.637586+00:00",
+          "fingerprint": "340b68ff1f2ab87569fe2864b929126801654b7b4f99e689f5b342ac2ceaa662",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "340b68ff1f2ab87569fe2864b929126801654b7b4f99e689f5b342ac2ceaa662"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:42:51.978313+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\SM_fire-giant.glb",
+            "bytes": 50320428,
+            "sha256": "c3e9d61b352e865e67b4f03f8f061a1026d689b9220396518c51d64c4e8be44c"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\SM_fire-giant.blend",
+            "bytes": 55524274,
+            "sha256": "aba66b1be9a51feb60ffbf9b204b1d4243bc046cbf9e4f4f1acd9e28a4ec8449"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\mesh_report.json",
+            "bytes": 6003,
+            "sha256": "1f96a8374074f213bd8323e1f9053b9cc25334b474a902003c5f563f53676a94"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\textures\\T_fire-giant_BC.png",
+            "bytes": 9275237,
+            "sha256": "f42180a02e76af37b267f4006cca261d833ca0584a58e08cc1d65d4b621fe61a"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 51328664,
+            "sha256": "50899bb26df572fcb402ff127cc99926483b6ebcd1eaa6cdb95fb1c3a0f6cde3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\textures\\T_fire-giant_BC_raw.png",
+            "bytes": 8507708,
+            "sha256": "d40be03ee0dcc61b28734f80c68b2db2d6238ee3a57b8753c3ac3fe2e0fbac0c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\textures\\T_fire-giant_BC.png",
+            "bytes": 9275237,
+            "sha256": "f42180a02e76af37b267f4006cca261d833ca0584a58e08cc1d65d4b621fe61a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\textures\\T_fire-giant_N.png",
+            "bytes": 11532784,
+            "sha256": "830c1ca98263bd89b3ce2fa727b88c7971d5156fb81cb552b9d698e73cca725b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\textures\\T_fire-giant_ORM.png",
+            "bytes": 11809066,
+            "sha256": "f145fe5b2ddc040a2d7eb42efa005da8b636f2244e497c07822e06dce11d75a4"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "340b68ff1f2ab87569fe2864b929126801654b7b4f99e689f5b342ac2ceaa662"
+          }
+        },
+        "notes": "finished v001",
+        "validation": {
+          "at": "2026-12-09T00:42:52.322191+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=10.016 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 61.9] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "82168dd90e687fdb0b5223d38bd7357c3625cf1e91ab0988089111a4b53367c8",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+          "at": "2026-12-09T00:42:53.449595+00:00",
+          "fingerprint": "82168dd90e687fdb0b5223d38bd7357c3625cf1e91ab0988089111a4b53367c8",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "82168dd90e687fdb0b5223d38bd7357c3625cf1e91ab0988089111a4b53367c8"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:39.962181+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\SKM_FireGiant.blend",
+            "bytes": 58070889,
+            "sha256": "91ee3adc2a804dea8d75fb71d7cb015138715803e873744083fa5f35f51a19cd"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 873,
+            "sha256": "41915881c948b50e602a71c0657f98356dfcf822aa9c6deb06fb2e11b457ab66"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "5cf003b8f8ede6e9d781e1837a3b19623c7a9ef39420053ab7e10453c61adb7e"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 307639,
+            "sha256": "267b1088fcb7b616783e5c68249068ce004c6bd407c3d25cc059494821ee691d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "82168dd90e687fdb0b5223d38bd7357c3625cf1e91ab0988089111a4b53367c8"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T04:17:40.354549+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "8b4fe3dddd5c3676bdfa628d004220df6a6f02cfaca585f42f3dcb718433d761",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:17:41.106455+00:00",
+          "fingerprint": "8b4fe3dddd5c3676bdfa628d004220df6a6f02cfaca585f42f3dcb718433d761",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "8b4fe3dddd5c3676bdfa628d004220df6a6f02cfaca585f42f3dcb718433d761"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:41.626162+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 8106,
+            "sha256": "7a113543bcfb1c136c079439cc0bda8c623253e4dc6d662cb91a9e111c1d5733"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\SKM_FireGiant.blend",
+            "bytes": 58070889,
+            "sha256": "91ee3adc2a804dea8d75fb71d7cb015138715803e873744083fa5f35f51a19cd"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\review\\FireGiant_motion_proof.mp4",
+            "bytes": 755558,
+            "sha256": "6cc19a38e1e6e621d5855833a0eb822b3a16a75cc964f763c06d78a6156bf9e6"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\SKM_FireGiant.glb",
+            "bytes": 57825472,
+            "sha256": "ebf884e762beb909be394b39ca225ba7d8c9582338bc81d4829eea55754cbc7a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\studio_unirig_a1\\fire-giant_rig_unirig.glb",
+            "bytes": 57685796,
+            "sha256": "0a62e00f5f8450cfd71be7bec6056ea990e04b286ad46a79edb4738cd2e1caee"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "8b4fe3dddd5c3676bdfa628d004220df6a6f02cfaca585f42f3dcb718433d761"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T04:17:42.121139+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c658bc555ef7745d50980a0a7edd3fe601d94ff32bc4f3c141a700b8bad8b87f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+          "at": "2026-12-09T04:18:06.270216+00:00",
+          "fingerprint": "c658bc555ef7745d50980a0a7edd3fe601d94ff32bc4f3c141a700b8bad8b87f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c658bc555ef7745d50980a0a7edd3fe601d94ff32bc4f3c141a700b8bad8b87f"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:18:06.932635+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\SKM_FireGiant.fbx",
+            "bytes": 44489612,
+            "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 4378,
+            "sha256": "1c16188c98fa157385016348c61aee2ac60b1baa2d958a4e9c82068d9bdca4c1"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 563,
+            "sha256": "7779b8e66879cb17544353bb227ebca65c239e83e1a7a255503f2b61a12c137d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\SKM_FireGiant.fbx",
+            "bytes": 44489612,
+            "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\textures\\T_fire-giant_BC.png",
+            "bytes": 9275237,
+            "sha256": "f42180a02e76af37b267f4006cca261d833ca0584a58e08cc1d65d4b621fe61a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\textures\\T_fire-giant_N.png",
+            "bytes": 11532784,
+            "sha256": "830c1ca98263bd89b3ce2fa727b88c7971d5156fb81cb552b9d698e73cca725b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\textures\\T_fire-giant_ORM.png",
+            "bytes": 11809066,
+            "sha256": "f145fe5b2ddc040a2d7eb42efa005da8b636f2244e497c07822e06dce11d75a4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 8106,
+            "sha256": "7a113543bcfb1c136c079439cc0bda8c623253e4dc6d662cb91a9e111c1d5733"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\SKM_FireGiant.blend",
+            "bytes": 58070889,
+            "sha256": "91ee3adc2a804dea8d75fb71d7cb015138715803e873744083fa5f35f51a19cd"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\SKM_FireGiant.glb",
+            "bytes": 57825472,
+            "sha256": "ebf884e762beb909be394b39ca225ba7d8c9582338bc81d4829eea55754cbc7a"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "c658bc555ef7745d50980a0a7edd3fe601d94ff32bc4f3c141a700b8bad8b87f"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-09T04:18:07.613381+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ec6f169d6765f94c4d31ae37a01d8e79e48a30b971e418166b1c97a53cc0cbc5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:18:08.827421+00:00",
+          "fingerprint": "ec6f169d6765f94c4d31ae37a01d8e79e48a30b971e418166b1c97a53cc0cbc5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ec6f169d6765f94c4d31ae37a01d8e79e48a30b971e418166b1c97a53cc0cbc5"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-09T04:18:09.528731+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\unreal\\base\\v001\\fire-giant_import_report.json",
+            "bytes": 2399,
+            "sha256": "297a75baafa0d66d3757d8862a2b304fc1766f03f2670bdd6d1ffa18e1d8ae82"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\unreal\\base\\v001\\fire-giant_engine_check.json",
+            "bytes": 1468,
+            "sha256": "a2fa57a7fec3496af51ca38123d0b72af77f36d62952150a89051e6d7df1deaa"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\unreal\\base\\v001\\fire-giant.png",
+            "bytes": 2212992,
+            "sha256": "b85a4f9b5376078f9b79f43b2d5dc0606d7f31996bc1142d472475428caf7884"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "ec6f169d6765f94c4d31ae37a01d8e79e48a30b971e418166b1c97a53cc0cbc5"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/FireGiant); lineup lineup_v001",
+        "validation": {
+          "at": "2026-12-09T04:18:10.200884+00:00",
+          "errors": [
+            "UE-5 actor forward is +X: forward_ok=False eq True"
+          ],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "542ec83efb48fb4cbb94243fbc433adbaa5285a67cc3e887e0c27ab55005b3e9",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "542ec83efb48fb4cbb94243fbc433adbaa5285a67cc3e887e0c27ab55005b3e9"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-09T04:48:22.730784+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\fire-giant_import_report.json",
+            "bytes": 2399,
+            "sha256": "297a75baafa0d66d3757d8862a2b304fc1766f03f2670bdd6d1ffa18e1d8ae82"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\fire-giant_engine_check.json",
+            "bytes": 1462,
+            "sha256": "f284ab9ad6ad9011b1c993958fae72e13f179377289af7191f8d9ae4531d568c"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\fire-giant.png",
+            "bytes": 2205285,
+            "sha256": "5ae9ac9880e6739c61f7cf7822ef784c65b5ad4362889f1ec80ad8c3cb6ba5ce"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "ec6f169d6765f94c4d31ae37a01d8e79e48a30b971e418166b1c97a53cc0cbc5"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/FireGiant); lineup lineup_v003 (re-recorded from unreal_stage_rec2 after a failed validation)",
+        "validation": {
+          "at": "2026-12-09T04:48:23.400142+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "a2afe4834996adac6dd7b7dd292d06a4e4542745e31eece43d6c7e651318d9b0",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin approved wave-2 motion + Unreal staging card 2026-12-09T04:14:57Z; facing fixed via per-creature mesh_yaw, lineup_v003 forward_ok true",
+          "at": "2026-12-09T04:48:24.799139+00:00",
+          "fingerprint": "a2afe4834996adac6dd7b7dd292d06a4e4542745e31eece43d6c7e651318d9b0",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a2afe4834996adac6dd7b7dd292d06a4e4542745e31eece43d6c7e651318d9b0"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-09T04:57:36.549180+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6781,
+            "sha256": "fdd1501a7733a10ebec6a204f0204240d912c1f34a65134cf3f663145ffa7fab"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 2,
+            "fingerprint": "a2afe4834996adac6dd7b7dd292d06a4e4542745e31eece43d6c7e651318d9b0"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-09T04:57:37.262005+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "771198dd7f08257ef83f5a61a2f350f6a02fffc89f9899783f1a039e0808cd4e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "771198dd7f08257ef83f5a61a2f350f6a02fffc89f9899783f1a039e0808cd4e"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-08T20:46:06.230029+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-08T20:46:06.239686+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T20:46:06.247237+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T20:46:06.254166+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T20:46:06.272489+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T20:46:06.289032+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T20:46:06.309082+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:42:49.498536+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:42:49.520964+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:42:49.530274+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:42:49.539479+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:42:49.548608+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:42:49.583037+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T00:42:49.666930+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:42:49.741083+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:42:49.835649+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:42:49.967902+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:42:50.098733+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:42:50.304748+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T00:42:50.439536+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:42:50.581966+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:42:50.846814+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:42:51.077032+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:42:51.279120+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:42:51.637598+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:42:51.978363+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:42:52.322202+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=10.016 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 61.9] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T00:42:52.465065+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:42:52.607332+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:42:52.773351+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:42:52.914213+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:42:53.449605+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:17:39.962225+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:40.354564+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:17:41.106466+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:41.626215+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:42.121149+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:18:05.130702+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:05.242307+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:05.355140+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:06.270230+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:18:06.932688+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:07.613392+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:18:08.827432+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:18:09.528768+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:10.200900+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [
+        "UE-5 actor forward is +X: forward_ok=False eq True"
+      ],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:48:22.730837+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-09T04:48:23.400156+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:48:23.409922+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:48:23.419855+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:48:23.430195+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:48:24.799150+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:57:36.549237+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:57:37.262020+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "c74aad91a266a001f13d0ddb36a9f1e3d8f655e9281ca745b7429b22ed9cc8b8",
+      "version": 1,
+      "at": "2026-12-09T00:42:49.530267+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "c74aad91a266a001f13d0ddb36a9f1e3d8f655e9281ca745b7429b22ed9cc8b8",
+      "version": 1,
+      "at": "2026-12-09T00:42:49.539472+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "c74aad91a266a001f13d0ddb36a9f1e3d8f655e9281ca745b7429b22ed9cc8b8",
+      "version": 1,
+      "at": "2026-12-09T00:42:49.548603+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "82168dd90e687fdb0b5223d38bd7357c3625cf1e91ab0988089111a4b53367c8",
+      "version": 1,
+      "at": "2026-12-09T00:42:52.465053+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "82168dd90e687fdb0b5223d38bd7357c3625cf1e91ab0988089111a4b53367c8",
+      "version": 1,
+      "at": "2026-12-09T00:42:52.607319+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "82168dd90e687fdb0b5223d38bd7357c3625cf1e91ab0988089111a4b53367c8",
+      "version": 1,
+      "at": "2026-12-09T00:42:52.773338+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "82168dd90e687fdb0b5223d38bd7357c3625cf1e91ab0988089111a4b53367c8",
+      "version": 1,
+      "at": "2026-12-09T00:42:52.914200+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "c658bc555ef7745d50980a0a7edd3fe601d94ff32bc4f3c141a700b8bad8b87f",
+      "version": 1,
+      "at": "2026-12-09T04:18:05.130685+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "c658bc555ef7745d50980a0a7edd3fe601d94ff32bc4f3c141a700b8bad8b87f",
+      "version": 1,
+      "at": "2026-12-09T04:18:05.242290+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "c658bc555ef7745d50980a0a7edd3fe601d94ff32bc4f3c141a700b8bad8b87f",
+      "version": 1,
+      "at": "2026-12-09T04:18:05.355124+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin approved wave-2 motion + Unreal staging card 2026-12-09T04:14:57Z; facing fixed via per-creature mesh_yaw, lineup_v003 forward_ok true",
+      "fingerprint": "a2afe4834996adac6dd7b7dd292d06a4e4542745e31eece43d6c7e651318d9b0",
+      "version": 2,
+      "at": "2026-12-09T04:48:23.409913+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin approved wave-2 motion + Unreal staging card 2026-12-09T04:14:57Z; facing fixed via per-creature mesh_yaw, lineup_v003 forward_ok true",
+      "fingerprint": "a2afe4834996adac6dd7b7dd292d06a4e4542745e31eece43d6c7e651318d9b0",
+      "version": 2,
+      "at": "2026-12-09T04:48:23.419846+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin approved wave-2 motion + Unreal staging card 2026-12-09T04:14:57Z; facing fixed via per-creature mesh_yaw, lineup_v003 forward_ok true",
+      "fingerprint": "a2afe4834996adac6dd7b7dd292d06a4e4542745e31eece43d6c7e651318d9b0",
+      "version": 2,
+      "at": "2026-12-09T04:48:23.430184+00:00"
+    }
+  ]
+}

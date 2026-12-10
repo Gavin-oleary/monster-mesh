@@ -1,0 +1,185 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Elephant",
+ "slug": "elephant",
+ "index_id": "elephant-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Elephant",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/126",
+   "statblock_sha256": "57678745cf3f5dabfb8f2fcf8c71ef24c55a289a64f43035b8f7bf5b77ff43fe",
+   "size": [
+    "H"
+   ],
+   "type": "beast",
+   "cr": "4",
+   "hasFluff": false,
+   "hasFluffImages": false,
+   "copy": false
+  },
+  {
+   "creature": "Elephant",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/142",
+   "statblock_sha256": "ce910db089fa8bb3bb87a325e2c0b176358b1063c0dbe9163e6f3a024d6b44f5",
+   "size": [
+    "H"
+   ],
+   "type": "beast",
+   "cr": "4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Elephant",
+   "kind": "fr_wiki",
+   "title": "Elephant",
+   "url": "https://forgottenrealms.fandom.com/wiki/Elephant",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Elephant",
+   "present": false,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Elephant",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "elephant.lore.01",
+   "category": "appearance",
+   "text": "Large grey-brown beast with ivory tusks and a trunk.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Elephant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Forgotten Realms Campaign Setting 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "elephant.lore.02",
+   "category": "appearance",
+   "text": "Varieties range from larger wild elephants to smaller trainable ones; mammoths are cousins.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Elephant",
+    "locator": "Varieties",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Errand of Mercy",
+     "organized play/LJ/The Golden Child",
+     "organized play/LJ/Shadows of Earth",
+     "polyhedron/102/Tribes of the Nubari"
+    ]
+   }
+  },
+  {
+   "id": "elephant.lore.03",
+   "category": "scale",
+   "text": "Huge beast; modelled about 18 ft (550 cm) long trunk to tail (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Elephant",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "elephant.lore.04",
+   "category": "behaviour",
+   "text": "Charges and tramples when it attacks; lives alone or in herds of six to thirty.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Elephant",
+    "locator": "Behavior/Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "elephant.lore.05",
+   "category": "habitat",
+   "text": "Warm grasslands and jungles; used as mounts and beasts of burden.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Elephant",
+    "locator": "Varieties",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Errand of Mercy",
+     "organized play/LJ/The Golden Child",
+     "organized play/LJ/Shadows of Earth",
+     "polyhedron/102/Tribes of the Nubari"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Elephant"
+  ],
+  "scale": [
+   "wiki-Elephant"
+  ],
+  "behaviour": [
+   "wiki-Elephant"
+  ],
+  "habitat": [
+   "wiki-Elephant"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

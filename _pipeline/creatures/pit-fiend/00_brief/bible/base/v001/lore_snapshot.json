@@ -1,0 +1,194 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Pit Fiend",
+ "slug": "pit-fiend",
+ "index_id": "pit-fiend-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Pit Fiend",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/310",
+   "statblock_sha256": "f516935d17199d1ec974a1e5950d16a0707dea92c5c149114500c72a88b15e97",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "20",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Pit Fiend",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/346",
+   "statblock_sha256": "f0f98f329b5f1a7ec01bec05f58d096967dda59e7603c05c2c272e11daa47292",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "20",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Pit_fiend",
+   "kind": "fr_wiki",
+   "title": "Pit fiend",
+   "url": "https://forgottenrealms.fandom.com/wiki/Pit_fiend",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Pit Fiend",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Pit Fiend",
+   "present": true,
+   "chars": 1106,
+   "images": [
+    "bestiary/XMM/Pit Fiend.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "pit-fiend.lore.01",
+   "category": "appearance",
+   "text": "Hulking scaled red humanoid devil with huge bat-like wings it often wraps around itself.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Pit_fiend",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "pit-fiend.lore.02",
+   "category": "appearance",
+   "text": "Huge venom-dripping fangs and a prehensile whip-like tail; often carries a mace.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Pit_fiend",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "pit-fiend.lore.03",
+   "category": "scale",
+   "text": "About 12 ft (366 cm) tall and 800 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Pit_fiend",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "pit-fiend.lore.04",
+   "category": "behaviour",
+   "text": "Commands lesser devils; fights with bite, claws, mace and tail; casts fireballs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Pit_fiend",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Guide to Hell",
+     "Monster Manual 3.5",
+     "Monster Manual 4th edition",
+     "Monster Manual 1st edition",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "pit-fiend.lore.05",
+   "category": "habitat",
+   "text": "The Nine Hells.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Pit Fiend",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Pit_fiend"
+  ],
+  "scale": [
+   "wiki-Pit_fiend"
+  ],
+  "behaviour": [
+   "wiki-Pit_fiend"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

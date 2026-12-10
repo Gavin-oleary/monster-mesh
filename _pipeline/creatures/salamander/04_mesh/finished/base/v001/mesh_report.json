@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "salamander",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "60b11062b9fbc2845e57a18be9cdb9a09fa22432e1d6127c02b3be106f4a0d95",
+  "tris": 377613,
+  "non_manifold_edges": 167475,
+  "boundary_edges": 167475,
+  "shells": 9374,
+  "largest_shell_faces": 3520
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001",
+  "slug": "salamander",
+  "measure": "length",
+  "target_cm": 400.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.013787911337072412
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 260356,
+  "bbox_cm": [
+   553.43,
+   400.09,
+   390.32
+  ],
+  "origin_z_min_cm": 0.023,
+  "measure": "length",
+  "measured_cm": 400.09,
+  "target_cm": 400.0,
+  "scale_error_pct": 0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\textures\\T_salamander_BC_raw.png",
+   "px": 4096,
+   "sha256": "04575a708402e3ca39b74d16a46446afd7ccdb909150067530516661f96c4141"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\textures\\T_salamander_BC.png",
+   "px": 4096,
+   "sha256": "b359c65a7a92af80719833687caf750becef8b257390dca2b4b452a94fae0845"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\textures\\T_salamander_N.png",
+   "px": 4096,
+   "sha256": "028ec25d1d9f4c8e58a2bfb75fe14654714b19612b3d61e5126f939f5657af55"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\textures\\T_salamander_ORM.png",
+   "px": 4096,
+   "sha256": "a440ff65ead836220e31c378e6d87f4802b58f0fc91d0f0bf21fbeffabca85a4"
+  }
+ },
+ "delight": {
+  "lum_up": 0.38669928908348083,
+  "lum_down": 0.04970156401395798,
+  "ratio_up_over_down": 7.78,
+  "bc_srgb_p02_p98": [
+   0.0,
+   183.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3841215670108795,
+    "lum_down": 0.047898005694150925,
+    "ratio_up_over_down": 8.02,
+    "bc_srgb_p02_p98": [
+     0.0,
+     187.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.8052,
+    -0.3579,
+    0.4519,
+    0.6027,
+    0.6927,
+    0.4403,
+    -0.7477,
+    -0.3407,
+    0.3614,
+    0.3819,
+    0.1778,
+    0.0494,
+    -0.1681,
+    -0.3369,
+    0.228,
+    0.3699,
+    0.3306,
+    0.0672,
+    -0.1128,
+    -0.064,
+    0.1292,
+    0.3231,
+    0.3405,
+    -0.0394,
+    -0.2188,
+    0.1231,
+    0.1199,
+    0.2947,
+    0.2594,
+    0.0095,
+    -0.1198,
+    0.1358,
+    0.1229,
+    0.2632,
+    0.1986,
+    0.2045,
+    -0.1578,
+    0.2865,
+    0.2034,
+    0.2122,
+    0.0304,
+    0.2487,
+    -0.1824,
+    0.427,
+    0.3624,
+    0.1405,
+    -0.1451,
+    0.2263,
+    -0.198,
+    0.4235,
+    0.4468,
+    0.2339,
+    -0.1831,
+    0.254,
+    -0.1092,
+    0.455,
+    0.4132,
+    0.032,
+    -0.2577,
+    0.4029,
+    -0.2631,
+    0.2448,
+    0.4518,
+    -0.1497,
+    -0.2953,
+    0.0162,
+    -0.1259,
+    0.2785,
+    0.5063,
+    -0.1897,
+    -0.2038,
+    0.0316
+   ],
+   "shade_p05_p95": [
+    0.473,
+    1.563
+   ],
+   "after": {
+    "lum_up": 0.38669928908348083,
+    "lum_down": 0.04970156401395798,
+    "ratio_up_over_down": 7.78,
+    "bc_srgb_p02_p98": [
+     0.0,
+     183.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     148.9,
+     68.7,
+     52.5
+    ],
+    "before_mean_srgb": [
+     41.1,
+     32.8,
+     29.8
+    ],
+    "spread_gain": [
+     0.956,
+     1.028,
+     0.963
+    ],
+    "after": {
+     "lum_up": 0.5730870366096497,
+     "lum_down": 0.2458186000585556,
+     "ratio_up_over_down": 2.331,
+     "bc_srgb_p02_p98": [
+      50.5,
+      224.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\SM_salamander.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\SM_salamander.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\salamander\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.14,
+  "orient_scale": 5.63,
+  "remesh_decimate": 12.79,
+  "uv": 0.47,
+  "bake_emit": 17.4,
+  "bake_normal": 4.38,
+  "bake_objnormal": 5.56,
+  "bake_ao": 5.39,
+  "delight_check": 7.63,
+  "export": 1.2,
+  "renders": 0.74
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

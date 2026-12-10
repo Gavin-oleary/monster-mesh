@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "froghemoth",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "b06c0a4d77a1be46b3ccdff961c3e8a5e1b808467284a1d5ddaf5ed3d79378a3",
+  "tris": 372872,
+  "non_manifold_edges": 194512,
+  "boundary_edges": 194512,
+  "shells": 18466,
+  "largest_shell_faces": 5202
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001",
+  "slug": "froghemoth",
+  "measure": "height",
+  "target_cm": 400.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.017479513240472536
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 389977,
+  "bbox_cm": [
+   645.81,
+   702.83,
+   400.01
+  ],
+  "origin_z_min_cm": -0.013,
+  "measure": "height",
+  "measured_cm": 400.01,
+  "target_cm": 400.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\textures\\T_froghemoth_BC_raw.png",
+   "px": 4096,
+   "sha256": "cbbd2ca81c608aa41e6e289374ac45969ca7255ae217c16d0c4fba22ec9a4c3a"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\textures\\T_froghemoth_BC.png",
+   "px": 4096,
+   "sha256": "46957e2f37714e780d0b0c8f4b973977dd5dc315d078827fc0f0c483bd70bec8"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\textures\\T_froghemoth_N.png",
+   "px": 4096,
+   "sha256": "15ec459acbb49d8c7e4fba0493facfb10f8c52ea647b69881bc94ccda5e133f6"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\textures\\T_froghemoth_ORM.png",
+   "px": 4096,
+   "sha256": "ef5afacfaf252b8d2e7a7cc2f30001b113465d319a309576b5f6a108581b6e6b"
+  }
+ },
+ "delight": {
+  "lum_up": 0.37381574511528015,
+  "lum_down": 0.0694088563323021,
+  "ratio_up_over_down": 5.386,
+  "bc_srgb_p02_p98": [
+   0.0,
+   128.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.39477989077568054,
+    "lum_down": 0.06665173918008804,
+    "ratio_up_over_down": 5.923,
+    "bc_srgb_p02_p98": [
+     0.0,
+     133.7
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.5593,
+    -1.9457,
+    -0.558,
+    0.0435,
+    0.3688,
+    0.2848,
+    -0.3517,
+    -1.8691,
+    -0.4725,
+    0.096,
+    0.3652,
+    0.2862,
+    -0.1744,
+    -1.7562,
+    -0.3641,
+    0.1303,
+    0.3704,
+    0.1782,
+    -0.0882,
+    -0.8599,
+    -0.1953,
+    0.124,
+    0.2075,
+    0.1545,
+    -0.0974,
+    -0.4364,
+    -0.2933,
+    0.0378,
+    0.0915,
+    0.1588,
+    -0.0514,
+    -0.1991,
+    -0.2229,
+    0.0049,
+    0.0453,
+    0.1228,
+    0.0085,
+    -0.0734,
+    -0.0875,
+    0.012,
+    0.0182,
+    0.0586,
+    0.0811,
+    0.0589,
+    -0.0054,
+    -0.0174,
+    -0.0155,
+    0.0176,
+    0.1771,
+    0.1154,
+    0.0425,
+    -0.0081,
+    -0.0121,
+    -0.0196,
+    0.2455,
+    0.0778,
+    0.0423,
+    0.0158,
+    -0.0027,
+    -0.0371,
+    0.2879,
+    0.0309,
+    0.0248,
+    0.0355,
+    0.0113,
+    -0.0685,
+    0.303,
+    0.0343,
+    -0.0226,
+    0.0347,
+    0.0117,
+    -0.1277
+   ],
+   "shade_p05_p95": [
+    0.572,
+    1.354
+   ],
+   "after": {
+    "lum_up": 0.37381574511528015,
+    "lum_down": 0.0694088563323021,
+    "ratio_up_over_down": 5.386,
+    "bc_srgb_p02_p98": [
+     0.0,
+     128.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     103.2,
+     99.0,
+     65.5
+    ],
+    "before_mean_srgb": [
+     41.7,
+     42.7,
+     29.4
+    ],
+    "spread_gain": [
+     0.955,
+     0.96,
+     1.094
+    ],
+    "after": {
+     "lum_up": 0.5858637094497681,
+     "lum_down": 0.2918354272842407,
+     "ratio_up_over_down": 2.008,
+     "bc_srgb_p02_p98": [
+      57.3,
+      181.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\SM_froghemoth.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\SM_froghemoth.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.08,
+  "orient_scale": 5.23,
+  "remesh_decimate": 8.71,
+  "uv": 0.74,
+  "bake_emit": 17.16,
+  "bake_normal": 4.62,
+  "bake_objnormal": 5.2,
+  "bake_ao": 5.67,
+  "delight_check": 7.62,
+  "export": 1.28,
+  "renders": 0.72
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

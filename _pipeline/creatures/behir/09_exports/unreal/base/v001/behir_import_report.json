@@ -1,0 +1,88 @@
+{
+ "slug": "behir",
+ "asset": "Behir",
+ "dest": "/Game/ASOT/Creatures/Behir",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Behir/SKM_Behir",
+  "SK": "/Game/ASOT/Creatures/Behir/SK_Behir",
+  "PHYS": "/Game/ASOT/Creatures/Behir/PHYS_Behir",
+  "ABP": "/Game/ASOT/Creatures/Behir/ABP_Behir",
+  "BP": "/Game/ASOT/Creatures/Behir/BP_Behir",
+  "MI": "/Game/ASOT/Creatures/Behir/Materials/MI_Behir",
+  "T_BC": "/Game/ASOT/Creatures/Behir/Textures/T_Behir_BC",
+  "T_N": "/Game/ASOT/Creatures/Behir/Textures/T_Behir_N",
+  "T_ORM": "/Game/ASOT/Creatures/Behir/Textures/T_Behir_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Behir/Materials/MI_Behir.MI_Behir"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Behir/Animations/AS_Behir_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Behir/Animations/AS_Behir_move_walk",
+   "length_s": 1.067,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_climb",
+   "asset": "/Game/ASOT/Creatures/Behir/Animations/AS_Behir_move_climb",
+   "length_s": 1.6,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/Behir/Animations/AS_Behir_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_constrict",
+   "asset": "/Game/ASOT/Creatures/Behir/Animations/AS_Behir_attack_constrict",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.533
+  },
+  {
+   "id": "attack_lightning_breath",
+   "asset": "/Game/ASOT/Creatures/Behir/Animations/AS_Behir_attack_lightning_breath",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.533
+  },
+  {
+   "id": "attack_swallow",
+   "asset": "/Game/ASOT/Creatures/Behir/Animations/AS_Behir_attack_swallow",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.467
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Behir/Animations/AS_Behir_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Behir/Animations/AS_Behir_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

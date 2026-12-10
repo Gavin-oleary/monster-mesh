@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_attachment",
+ "schema_version": "0.1.0",
+ "slug": "hook-horror",
+ "variant": "feathered",
+ "kind": "attachment",
+ "body": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\SM_HookHorror_Bare.glb",
+ "attachments_glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v007\\SM_HookHorror_Feathered_Attachments.glb",
+  "sha256": "db218fba7ebeb84825b642abf4ceef1b1aaa5c00e4f27c516dd6712b1f3bf224"
+ },
+ "tris": 9976,
+ "pieces": {
+  "crest_feathers": 26,
+  "hook_plumes_per_side": 16
+ },
+ "landmarks_m": {
+  "crest": [
+   0.05063924565911293,
+   -0.13057194650173187,
+   2.342374563217163
+  ],
+  "method": "v2 torso-centre + geodesic rings",
+  "hand_l": {
+   "tip": [
+    -0.905766487121582,
+    -1.8356964588165283,
+    1.2616106271743774
+   ],
+   "wrist": [
+    -0.633313775062561,
+    -0.4677680730819702,
+    1.3720484972000122
+   ],
+   "axis_to_tip": [
+    -0.19472560286521912,
+    -0.9776767492294312,
+    -0.07893142849206924
+   ],
+   "ring_radius_m": 0.13700000941753387,
+   "geodesic_to_base_m": 1.418
+  },
+  "hand_r": {
+   "tip": [
+    0.6187049150466919,
+    0.8757115602493286,
+    2.5005533695220947
+   ],
+   "wrist": [
+    0.7582132816314697,
+    0.5471295118331909,
+    2.215348958969116
+   ],
+   "axis_to_tip": [
+    -0.30532747507095337,
+    0.7191334366798401,
+    0.6241973042488098
+   ],
+   "ring_radius_m": 0.13700000941753387,
+   "geodesic_to_base_m": 0.651
+  }
+ },
+ "sockets_at_rig": {
+  "crest": "neck_02",
+  "hand_l": "hand_l",
+  "hand_r": "hand_r"
+ },
+ "lore": [
+  "hook-horror.lore.03",
+  "hook-horror.lore.18"
+ ],
+ "renders": {
+  "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v007\\renders\\feathered_front.png",
+  "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v007\\renders\\feathered_three_quarter.png",
+  "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v007\\renders\\feathered_side.png",
+  "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v007\\renders\\feathered_back.png"
+ },
+ "seed": 3,
+ "note": "First pass: placements come from geometry landmarks on the bare mesh and bind to sockets at the rig stage."
+}

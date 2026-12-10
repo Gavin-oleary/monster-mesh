@@ -1,0 +1,65 @@
+{
+ "slug": "winter-wolf",
+ "asset": "WinterWolf",
+ "bounds_cm": [
+  188.14,
+  244.02,
+  226.81
+ ],
+ "render_bounds_after_nanite_cm": [
+  190.29,
+  247.16,
+  230.73
+ ],
+ "expect_cm": {
+  "axis": "length",
+  "value": 244
+ },
+ "measured_cm": 244.02,
+ "height_error_pct": 0.01,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 94.1,
+  "half_height": 113.4,
+  "extra_capsules": [],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  18.59,
+  58.63,
+  132.94
+ ],
+ "forward_ok": true,
+ "forward_note": "measured by ue_lineup.py in lineup_v003: head bone minus actor location",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)",
+ "facing": {
+  "head_bone": "bone_2",
+  "head_minus_actor_cm": [
+   58.6,
+   -18.6,
+   132.9
+  ],
+  "forward_ok": true,
+  "mesh_yaw_deg": -90
+ },
+ "crowd": {
+  "frame_ms_empty": 9.07,
+  "frame_ms_24_copies": 8.91,
+  "delta_ms": -0.16,
+  "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+  "csv_order": [
+   "empty",
+   "24_copies"
+  ]
+ },
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v003\\winter-wolf.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v003\\lineup.png"
+ ]
+}

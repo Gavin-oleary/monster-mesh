@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "homunculus",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "93d08031bdeebd17f28f82fb56786100000224d0327810240094853371f72b12",
+  "tris": 381917,
+  "non_manifold_edges": 155909,
+  "boundary_edges": 155909,
+  "shells": 12362,
+  "largest_shell_faces": 10655
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001",
+  "slug": "homunculus",
+  "measure": "height",
+  "target_cm": 46.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0011945417418742468
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 96184,
+  "bbox_cm": [
+   47.95,
+   39.92,
+   46.0
+  ],
+  "origin_z_min_cm": 0.002,
+  "measure": "height",
+  "measured_cm": 46.0,
+  "target_cm": 46.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\textures\\T_homunculus_BC_raw.png",
+   "px": 4096,
+   "sha256": "a3195c8c8de722639742e1f1a62676e42e2a0df8c958a21085877686b30e84bc"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\textures\\T_homunculus_BC.png",
+   "px": 4096,
+   "sha256": "38647db87238ecb0009a975a76fad8647726a689e09abdc93bf060fffbf9c216"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\textures\\T_homunculus_N.png",
+   "px": 4096,
+   "sha256": "8659c24329576496df00f319faba1e0034ecbfbcd1235f007a6f018b236da0ef"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\textures\\T_homunculus_ORM.png",
+   "px": 4096,
+   "sha256": "a76c681ef3e22239e1fdb1d6449276fece224d53e1844364b47513e259d1aeae"
+  }
+ },
+ "delight": {
+  "lum_up": 0.5096211433410645,
+  "lum_down": 0.08884038031101227,
+  "ratio_up_over_down": 5.736,
+  "bc_srgb_p02_p98": [
+   0.0,
+   209.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.516947865486145,
+    "lum_down": 0.0817466452717781,
+    "ratio_up_over_down": 6.324,
+    "bc_srgb_p02_p98": [
+     0.0,
+     222.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.9422,
+    -1.1448,
+    -0.51,
+    -0.1231,
+    0.3418,
+    0.0125,
+    -0.6499,
+    -0.5809,
+    -0.3821,
+    -0.0572,
+    0.3634,
+    0.3273,
+    -0.3192,
+    -0.396,
+    -0.2737,
+    -0.1021,
+    0.3899,
+    0.591,
+    -0.1818,
+    -0.151,
+    -0.2986,
+    -0.045,
+    0.463,
+    0.7384,
+    -0.1315,
+    0.0737,
+    -0.3063,
+    -0.1462,
+    0.2129,
+    0.6796,
+    -0.0717,
+    0.2399,
+    -0.0945,
+    -0.0153,
+    0.2806,
+    0.6387,
+    -0.0375,
+    0.3187,
+    0.1298,
+    0.0603,
+    0.1533,
+    0.523,
+    -0.0093,
+    0.4026,
+    0.2177,
+    -0.0367,
+    -0.0229,
+    0.4864,
+    0.017,
+    0.2667,
+    0.2724,
+    -0.1892,
+    -0.1501,
+    0.5015,
+    -0.0301,
+    0.3121,
+    0.0748,
+    -0.1625,
+    -0.1495,
+    0.4688,
+    -0.1,
+    0.1158,
+    0.0427,
+    -0.0617,
+    -0.1637,
+    0.2683,
+    -0.2088,
+    -0.0579,
+    -0.11,
+    0.0934,
+    -0.0051,
+    0.0859
+   ],
+   "shade_p05_p95": [
+    0.522,
+    1.806
+   ],
+   "after": {
+    "lum_up": 0.5096211433410645,
+    "lum_down": 0.08884038031101227,
+    "ratio_up_over_down": 5.736,
+    "bc_srgb_p02_p98": [
+     0.0,
+     209.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     179.9,
+     162.5,
+     142.1
+    ],
+    "before_mean_srgb": [
+     60.6,
+     55.2,
+     48.5
+    ],
+    "spread_gain": [
+     0.7,
+     0.702,
+     0.738
+    ],
+    "after": {
+     "lum_up": 0.8356558084487915,
+     "lum_down": 0.550373911857605,
+     "ratio_up_over_down": 1.518,
+     "bc_srgb_p02_p98": [
+      125.4,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\SM_homunculus.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\SM_homunculus.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.22,
+  "orient_scale": 6.96,
+  "remesh_decimate": 18.83,
+  "uv": 0.23,
+  "bake_emit": 16.11,
+  "bake_normal": 4.16,
+  "bake_objnormal": 4.86,
+  "bake_ao": 5.36,
+  "delight_check": 7.38,
+  "export": 1.08,
+  "renders": 0.72
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

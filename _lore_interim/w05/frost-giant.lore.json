@@ -1,0 +1,208 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Frost Giant",
+ "slug": "frost-giant",
+ "index_id": "frost-giant-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Frost Giant",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/149",
+   "statblock_sha256": "8bc4892cd1b66e162fe4941719e14863e5aad0e1e7c96796f94aa00b51ebd579",
+   "size": [
+    "H"
+   ],
+   "type": "giant",
+   "cr": "8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Frost Giant",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/161",
+   "statblock_sha256": "0d7a05ade64a4936bace00dcf40fa76f76b2fd6f74a843f8ea475b88ad26f603",
+   "size": [
+    "H"
+   ],
+   "type": "giant",
+   "cr": "8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Frost_giant",
+   "kind": "fr_wiki",
+   "title": "Frost giant",
+   "url": "https://forgottenrealms.fandom.com/wiki/Frost_giant",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Frost Giant",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Frost Giant",
+   "present": true,
+   "chars": 1064,
+   "images": [
+    "bestiary/XMM/Frost Giant.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "frost-giant.lore.01",
+   "category": "appearance",
+   "text": "Huge true giant with skin and hair in shades of blue and white; long beards often crusted with frost.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Frost_giant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One",
+     "Giantcraft",
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5",
+     "Monster Manual v.3.5"
+    ]
+   }
+  },
+  {
+   "id": "frost-giant.lore.02",
+   "category": "appearance",
+   "text": "Wears furs and crude iron armour and horned helms; carries greataxes or battleaxes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Frost_giant",
+    "locator": "Description + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One",
+     "Giantcraft",
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5",
+     "Monster Manual v.3.5",
+     "Monster Manual 2 4th edition",
+     "dragon/254/...The Harder They Fall"
+    ]
+   }
+  },
+  {
+   "id": "frost-giant.lore.03",
+   "category": "scale",
+   "text": "Stands about 21 ft (640 cm) and weighs around 8,000 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Frost_giant",
+    "locator": "Description + infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One",
+     "Giantcraft",
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5",
+     "Monster Manual v.3.5",
+     "Volo's Guide to Monsters",
+     "Monster Manual 2 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "frost-giant.lore.04",
+   "category": "behaviour",
+   "text": "Ambushes from snowy heights, hurls boulders first, then closes in with axes; values strength and battle prowess.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Frost_giant",
+    "locator": "Combat + Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One",
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "Monster Manual 2 4th edition",
+     "Monster Manual v.3.5",
+     "dragon/254/...The Harder They Fall"
+    ]
+   }
+  },
+  {
+   "id": "frost-giant.lore.05",
+   "category": "habitat",
+   "text": "Cold mountains, glaciers and frozen northlands.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Frost Giant",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Frost_giant"
+  ],
+  "scale": [
+   "wiki-Frost_giant"
+  ],
+  "behaviour": [
+   "wiki-Frost_giant"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

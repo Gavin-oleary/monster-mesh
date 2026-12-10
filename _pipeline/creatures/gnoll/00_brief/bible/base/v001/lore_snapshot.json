@@ -1,0 +1,155 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Gnoll",
+ "slug": "gnoll",
+ "index_id": "gnoll-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Gnoll",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/192",
+   "statblock_sha256": "e45ca9ed72b938674b5f66889ca68bdc9ca9949ccb23d78832c3fe46bef2c1d8",
+   "size": [
+    "M"
+   ],
+   "type": "humanoid",
+   "cr": "1/2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Gnoll",
+   "kind": "fr_wiki",
+   "title": "Gnoll",
+   "url": "https://forgottenrealms.fandom.com/wiki/Gnoll",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Gnoll",
+   "present": true,
+   "chars": 1852,
+   "images": [
+    "bestiary/MM/Gnoll.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gnoll.lore.01",
+   "category": "appearance",
+   "text": "Tall, lean hyena-headed humanoid with greenish-grey skin under brown, often spotted fur.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gnoll",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/367/Playing Gnolls",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "gnoll.lore.02",
+   "category": "appearance",
+   "text": "A coarse yellowish to reddish-grey mane that bristles when angry.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gnoll",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/367/Playing Gnolls",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "gnoll.lore.03",
+   "category": "scale",
+   "text": "Very tall for a Medium creature; modelled about 7 ft (213 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gnoll",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "gnoll.lore.04",
+   "category": "behaviour",
+   "text": "Quick, ferocious raiders that hunt in packs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gnoll",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/367/Playing Gnolls",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "gnoll.lore.05",
+   "category": "habitat",
+   "text": "Roams wild lands in war bands.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gnoll",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Gnoll"
+  ],
+  "scale": [
+   "wiki-Gnoll"
+  ],
+  "behaviour": [
+   "wiki-Gnoll"
+  ],
+  "habitat": [
+   "wiki-Gnoll"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

@@ -1,0 +1,233 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "carrion-crawler",
+ "index_id": "carrion-crawler-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Carrion Crawler",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/74",
+    "statblock_sha256": "1e1c53545acae2931c6dc1636959e61fad3383f8c139388eac5134c61bf6a554",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/87",
+    "statblock_sha256": "74285b29f9b1047fef8de4f1a34085f78acd84718b6343db1ddbd372849f20c6",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "L",
+  "cr": "2"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 300,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "carrion-crawler.lore.03",
+     "source_id": "wiki-Carrion_crawler",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "carrion-crawler.lore.01",
+    "text": "Large pale yellow-green centipede-like aberration with eight paralysing tentacles beside its head.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "carrion-crawler.lore.01",
+     "source_id": "wiki-Carrion_crawler",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "carrion-crawler.lore.02",
+    "text": "Two eye stalks and a keen sense of smell for hunting in the dark.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "carrion-crawler.lore.02",
+     "source_id": "wiki-Carrion_crawler",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "chitin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Carrion crawler",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.carrion_crawler.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "climb": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_tentacles",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tentacles",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_paralyzing_tentacles",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Paralyzing Tentacles",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "carrion-crawler.lore.04",
+    "text": "Lays eggs in carrion or waste; hatchlings eat one another.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "carrion-crawler.lore.04",
+     "source_id": "wiki-Carrion_crawler",
+     "locator": "Behavior"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "carrion-crawler.lore.json",
+  "source_sha256": "ce244aa4e5688254d3d26a8d3dc7be7ac003e7f5ebced4449e0a6bd21839e9d6",
+  "fact_ids": [
+   "carrion-crawler.lore.01",
+   "carrion-crawler.lore.02",
+   "carrion-crawler.lore.03",
+   "carrion-crawler.lore.04",
+   "carrion-crawler.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

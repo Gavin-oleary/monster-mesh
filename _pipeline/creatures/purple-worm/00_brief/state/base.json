@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "character": "purple-worm",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T03:57:03.379028+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5550,
+            "sha256": "dd1700842709506422e79558ad8657df279cb5e3730a9b9b9557bb3bbe1a66db"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "3b59a08e56385baa423f190e6fa61941a22441df5ad6c330880c47f05965ad15"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T03:57:03.386840+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d8fc4d255b5bca6558fc72f8c4aa9b7b693ab74788be53d432d3fc10431f8026",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T03:57:03.393774+00:00",
+          "fingerprint": "d8fc4d255b5bca6558fc72f8c4aa9b7b693ab74788be53d432d3fc10431f8026",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d8fc4d255b5bca6558fc72f8c4aa9b7b693ab74788be53d432d3fc10431f8026"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T03:57:03.412650+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5550,
+            "sha256": "dd1700842709506422e79558ad8657df279cb5e3730a9b9b9557bb3bbe1a66db"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1982,
+            "sha256": "609068496013f83b756456bdf12e17d3a83f54ed78fdaf13ce6c04a368eef45a"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\purple-worm\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 5268,
+            "sha256": "dfb67cd85fcf70d06e35fae972be94ea1fe8c68b3bed0bd067109568f7453d4d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "d8fc4d255b5bca6558fc72f8c4aa9b7b693ab74788be53d432d3fc10431f8026"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T03:57:03.430873+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "0d38999746eba571cb17039f9ac217b27c207afa3850bb5d042d7263ee36ec2a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T03:57:03.449520+00:00",
+          "fingerprint": "0d38999746eba571cb17039f9ac217b27c207afa3850bb5d042d7263ee36ec2a",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "0d38999746eba571cb17039f9ac217b27c207afa3850bb5d042d7263ee36ec2a"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T03:57:03.370278+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T03:57:03.379058+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T03:57:03.386850+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T03:57:03.393783+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T03:57:03.412693+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T03:57:03.430881+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T03:57:03.449531+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    }
+  ]
+}

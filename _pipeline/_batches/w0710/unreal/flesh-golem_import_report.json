@@ -1,0 +1,60 @@
+{
+ "slug": "flesh-golem",
+ "asset": "FleshGolem",
+ "dest": "/Game/ASOT/Creatures/FleshGolem",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/FleshGolem/SKM_FleshGolem",
+  "SK": "/Game/ASOT/Creatures/FleshGolem/SK_FleshGolem",
+  "PHYS": "/Game/ASOT/Creatures/FleshGolem/PHYS_FleshGolem",
+  "ABP": "/Game/ASOT/Creatures/FleshGolem/ABP_FleshGolem",
+  "BP": "/Game/ASOT/Creatures/FleshGolem/BP_FleshGolem",
+  "MI": "/Game/ASOT/Creatures/FleshGolem/Materials/MI_FleshGolem",
+  "T_BC": "/Game/ASOT/Creatures/FleshGolem/Textures/T_FleshGolem_BC",
+  "T_N": "/Game/ASOT/Creatures/FleshGolem/Textures/T_FleshGolem_N",
+  "T_ORM": "/Game/ASOT/Creatures/FleshGolem/Textures/T_FleshGolem_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/FleshGolem/Materials/MI_FleshGolem.MI_FleshGolem"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/FleshGolem/Animations/AS_FleshGolem_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/FleshGolem/Animations/AS_FleshGolem_move_walk",
+   "length_s": 0.733,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_slam",
+   "asset": "/Game/ASOT/Creatures/FleshGolem/Animations/AS_FleshGolem_attack_slam",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.533
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/FleshGolem/Animations/AS_FleshGolem_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/FleshGolem/Animations/AS_FleshGolem_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

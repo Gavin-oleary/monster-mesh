@@ -1,0 +1,1439 @@
+{
+  "schema_version": 2,
+  "character": "umber-hulk",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:27.957377+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 6111,
+            "sha256": "551e7553e078e73eb9e0a34ed477b5a9546d26acb547bca59f830c0dbab76a2c"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "74ebb5dba07d1a1aca154303a44a81598374fbc9eda89fac091d9f29ac8b08a5"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T01:12:27.963845+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ba44727605f55277f6e744c8bfa9681c13ab91471dc21eb6dc39909cf9e0ff6f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:27.970119+00:00",
+          "fingerprint": "ba44727605f55277f6e744c8bfa9681c13ab91471dc21eb6dc39909cf9e0ff6f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ba44727605f55277f6e744c8bfa9681c13ab91471dc21eb6dc39909cf9e0ff6f"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:27.986390+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 6111,
+            "sha256": "551e7553e078e73eb9e0a34ed477b5a9546d26acb547bca59f830c0dbab76a2c"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2157,
+            "sha256": "4ae043feb76beebd6bd396cce5d145d7ebc94c0646bc8cdebe06e1089f3f9e75"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 5242,
+            "sha256": "47d9f644e641222f8c932ad856ec7c26560da54c15514ea203cc3514aeaf1da2"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "ba44727605f55277f6e744c8bfa9681c13ab91471dc21eb6dc39909cf9e0ff6f"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T01:12:28.001524+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "61e0aaa7993fca82b2a2a75580eacda112478257558c7d5ffd1f9cc93982b3b8",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:28.020801+00:00",
+          "fingerprint": "61e0aaa7993fca82b2a2a75580eacda112478257558c7d5ffd1f9cc93982b3b8",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "61e0aaa7993fca82b2a2a75580eacda112478257558c7d5ffd1f9cc93982b3b8"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:52.037043+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 545,
+            "sha256": "7f39e1514fe7bce9a23f84ebaaafd7375ae6b35bc3d59c6a7798c0d33130a209"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "61e0aaa7993fca82b2a2a75580eacda112478257558c7d5ffd1f9cc93982b3b8"
+          }
+        },
+        "notes": "Wave-4 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T04:16:52.059462+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "13a759efdf54da77c10629caa7941a3adb6e9bfe8f6017f8b97f89500455b3ae",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:52.122387+00:00",
+          "fingerprint": "13a759efdf54da77c10629caa7941a3adb6e9bfe8f6017f8b97f89500455b3ae",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "13a759efdf54da77c10629caa7941a3adb6e9bfe8f6017f8b97f89500455b3ae"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:52.193763+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\candidate_manifest.json",
+            "bytes": 2919,
+            "sha256": "f1a70fdfcd46b30b50cf207610b67771b740fce9bfbf3492c86edbea3ea15dfd"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\SM_umber-hulk.glb",
+            "bytes": 41073348,
+            "sha256": "10167d37daa65d033d1099142f3b93cb3f6d8596b224928d6e5fd20ed54ccf8e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\front.png",
+            "bytes": 1093522,
+            "sha256": "328daf4a2b237dbb1b9282b93049bd98e432b91ca73906867dc66b283ef3c715"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\side_left.png",
+            "bytes": 1128042,
+            "sha256": "3ee10309e3f06c2c5050c4c263c64264e22825e63a104f2bc70c21382e0c1338"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\back.png",
+            "bytes": 1048449,
+            "sha256": "326d27040fccb18e4dbe3569923a67975318d40c470d7c1ae3991392e9a1f906"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\three_quarter_front.png",
+            "bytes": 999226,
+            "sha256": "c77652c7f3de6d56610c03fcf4fb69412a73ee7a270324b1bcf60954f4ab9ea9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\head_front.png",
+            "bytes": 997399,
+            "sha256": "9aa96151876f52dfda958c323800ae4e8f2be1040858ea2bfd8ee369b2af5a22"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\head_side.png",
+            "bytes": 1086990,
+            "sha256": "3b295adbcec83721f687b86a1b1c2bde781be1dd5a201ae747d515e73de62423"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "13a759efdf54da77c10629caa7941a3adb6e9bfe8f6017f8b97f89500455b3ae"
+          }
+        },
+        "notes": "3D-first gap-fill views v003",
+        "validation": {
+          "at": "2026-12-09T04:16:52.264146+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "cc37d2581d5b0ea0bc16063c017aa4ba93a0b03f7fb0bbc245db3040c37d1908",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:52.356106+00:00",
+          "fingerprint": "cc37d2581d5b0ea0bc16063c017aa4ba93a0b03f7fb0bbc245db3040c37d1908",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "cc37d2581d5b0ea0bc16063c017aa4ba93a0b03f7fb0bbc245db3040c37d1908"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:52.496808+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3226,
+            "sha256": "9b64db344043002c6673989416b5a030d76a1c01287b318c12c11ce308a72416"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 6334,
+            "sha256": "c752ae2ab467f3c937e679df2ff39ee30a3153b85253e7855d489cdb034935af"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\SM_umber-hulk.glb",
+            "bytes": 41073348,
+            "sha256": "10167d37daa65d033d1099142f3b93cb3f6d8596b224928d6e5fd20ed54ccf8e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\front.png",
+            "bytes": 1093522,
+            "sha256": "328daf4a2b237dbb1b9282b93049bd98e432b91ca73906867dc66b283ef3c715"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\side_left.png",
+            "bytes": 1128042,
+            "sha256": "3ee10309e3f06c2c5050c4c263c64264e22825e63a104f2bc70c21382e0c1338"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\back.png",
+            "bytes": 1048449,
+            "sha256": "326d27040fccb18e4dbe3569923a67975318d40c470d7c1ae3991392e9a1f906"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\three_quarter_front.png",
+            "bytes": 999226,
+            "sha256": "c77652c7f3de6d56610c03fcf4fb69412a73ee7a270324b1bcf60954f4ab9ea9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\head_front.png",
+            "bytes": 997399,
+            "sha256": "9aa96151876f52dfda958c323800ae4e8f2be1040858ea2bfd8ee369b2af5a22"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\head_side.png",
+            "bytes": 1086990,
+            "sha256": "3b295adbcec83721f687b86a1b1c2bde781be1dd5a201ae747d515e73de62423"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "cc37d2581d5b0ea0bc16063c017aa4ba93a0b03f7fb0bbc245db3040c37d1908"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T04:16:52.615872+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "90a2d837beca23794580a23e6d4a8878a4efe3ba26bd3eb8192e25bd156d0340",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:52.803958+00:00",
+          "fingerprint": "90a2d837beca23794580a23e6d4a8878a4efe3ba26bd3eb8192e25bd156d0340",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "90a2d837beca23794580a23e6d4a8878a4efe3ba26bd3eb8192e25bd156d0340"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:52.930198+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 124,
+            "sha256": "0df4538842cd0158d353dfd45133517dabd234de92ed799bcd1ba1538762e7f0"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "90a2d837beca23794580a23e6d4a8878a4efe3ba26bd3eb8192e25bd156d0340"
+          }
+        },
+        "notes": "3e colour art, painted wash keyed (key_wash_bg.py); route G",
+        "validation": {
+          "at": "2026-12-09T04:16:53.094068+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "f77bd4776f82afe6a3df7dd5145c8f23703695330a9a006870285136383b9bd4",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:53.373917+00:00",
+          "fingerprint": "f77bd4776f82afe6a3df7dd5145c8f23703695330a9a006870285136383b9bd4",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f77bd4776f82afe6a3df7dd5145c8f23703695330a9a006870285136383b9bd4"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:53.609592+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 475,
+            "sha256": "dde5b115074885602471f454c4f93e1386c4f02409556dac5e72bff11500bee9"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+            "bytes": 53593460,
+            "sha256": "5c0d7e1e14b44195468ed374139b9e6f34c410226c3ac2002e3a63a6da3987a4"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+            "bytes": 53593460,
+            "sha256": "5c0d7e1e14b44195468ed374139b9e6f34c410226c3ac2002e3a63a6da3987a4"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "f77bd4776f82afe6a3df7dd5145c8f23703695330a9a006870285136383b9bd4"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 0, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T04:16:53.803812+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2fb8efcb423dffd982c72094796f615e6579ed2241b0e0305831e9c74bb8d025",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:54.120374+00:00",
+          "fingerprint": "2fb8efcb423dffd982c72094796f615e6579ed2241b0e0305831e9c74bb8d025",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2fb8efcb423dffd982c72094796f615e6579ed2241b0e0305831e9c74bb8d025"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:54.473913+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\SM_umber-hulk.glb",
+            "bytes": 41073348,
+            "sha256": "10167d37daa65d033d1099142f3b93cb3f6d8596b224928d6e5fd20ed54ccf8e"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\SM_umber-hulk.blend",
+            "bytes": 52303268,
+            "sha256": "d8349595e8b7f59a5a633a023f4fa89cba4c965bc168ea2c850617e80d074331"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\mesh_report.json",
+            "bytes": 5985,
+            "sha256": "3210e6d6af8cdff652f93f48c5745c039f777d965b1d20c23cae0d9fa903431a"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\textures\\T_umber-hulk_BC.png",
+            "bytes": 10079421,
+            "sha256": "9cba1000179b67f7a43486f06effbe332511df18d601acd1316f731c81be63e9"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+            "bytes": 53593460,
+            "sha256": "5c0d7e1e14b44195468ed374139b9e6f34c410226c3ac2002e3a63a6da3987a4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\textures\\T_umber-hulk_BC_raw.png",
+            "bytes": 9523814,
+            "sha256": "6b3f5f50288ce6d6de0cb8c9bbaf212d69086b3e2a31af302bec2410d22b16e6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\textures\\T_umber-hulk_BC.png",
+            "bytes": 10079421,
+            "sha256": "9cba1000179b67f7a43486f06effbe332511df18d601acd1316f731c81be63e9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\textures\\T_umber-hulk_N.png",
+            "bytes": 11408125,
+            "sha256": "493402bb59e376b631abcef85e1ebbd291dbb385ce928e034392da8784510dd3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\textures\\T_umber-hulk_ORM.png",
+            "bytes": 8137179,
+            "sha256": "7b0ac5cac2244ed5e00b58e967f67037c84d38004882bdfa7740a674335a49e9"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "2fb8efcb423dffd982c72094796f615e6579ed2241b0e0305831e9c74bb8d025"
+          }
+        },
+        "notes": "finished v003",
+        "validation": {
+          "at": "2026-12-09T04:16:54.808349+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=11.229 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 95.4] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "fae34b9894151411fdfffc3251d1518bfb5336140e96aab760aefc6c09be2bcd",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:55.897159+00:00",
+          "fingerprint": "fae34b9894151411fdfffc3251d1518bfb5336140e96aab760aefc6c09be2bcd",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "fae34b9894151411fdfffc3251d1518bfb5336140e96aab760aefc6c09be2bcd"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-09T05:04:30.176424+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_v001\\SKM_UmberHulk.blend",
+            "bytes": 45722126,
+            "sha256": "fcb738d0c229ad57330b3e8c39e18d2ebc1af9463ed6eb98f4ef00211c70e6da"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 625,
+            "sha256": "07bf048f09d2be05442642d5fe2c57f3e70cffbff05ccb05707b63738936ad03"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "eadd6200407191dfbe2b660edb982e5a828fab8776c183979eaf89e2e7247f2b"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 540124,
+            "sha256": "6e8ba5f8b926bb3b06c5fbc40ff86d859f818b55fd72959cc3341549d8799193"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "fae34b9894151411fdfffc3251d1518bfb5336140e96aab760aefc6c09be2bcd"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:04:30.561083+00:00",
+          "errors": [
+            "RG-R1 all required family bones present (SKELETON_ANIMATION_STANDARD.md): family_bones_missing=['head', 'spine'] len_le0 None"
+          ],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "54d79f1b2b8b4514831eda48c5759d6b7a8c08ac01556f7be239f76220babad9",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "54d79f1b2b8b4514831eda48c5759d6b7a8c08ac01556f7be239f76220babad9"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-09T05:18:30.426910+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\SKM_UmberHulk.blend",
+            "bytes": 47502784,
+            "sha256": "6a1e0434df9cf4b080bd9a12e3bfb395c5dc57fa02ccc1ed673a1cbf463f594e"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\skeleton_map.json",
+            "bytes": 816,
+            "sha256": "9c1234328ec8ada33d68d9e840acc748272b12d6816399e7a3dd1f5eff309c0f"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "9af4c6b0d81d1a1cdaa75ab63ed6b5f29cd5550fabfaff95a0713e59393b4bcb"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\deformation_sheet.jpg",
+            "bytes": 539276,
+            "sha256": "c0c3203a82d9cb0c6a493c44c713d7604791c8afb96626c6b129bbca2b267817"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "fae34b9894151411fdfffc3251d1518bfb5336140e96aab760aefc6c09be2bcd"
+          }
+        },
+        "notes": "SkinTokens rig + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:18:30.854400+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "4ac21ee53240470585755e605266b2c6b1d748b6df5e1b03437371dee783eb6a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:18:31.635855+00:00",
+          "fingerprint": "4ac21ee53240470585755e605266b2c6b1d748b6df5e1b03437371dee783eb6a",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "4ac21ee53240470585755e605266b2c6b1d748b6df5e1b03437371dee783eb6a"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:18:32.208612+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\clip_manifest.json",
+            "bytes": 8995,
+            "sha256": "504a981cea999c8ea85caf4965565a0f80c0a79e45ea77b6507faebba170e7b0"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\SKM_UmberHulk.blend",
+            "bytes": 47502784,
+            "sha256": "6a1e0434df9cf4b080bd9a12e3bfb395c5dc57fa02ccc1ed673a1cbf463f594e"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\review\\UmberHulk_motion_proof.mp4",
+            "bytes": 1375868,
+            "sha256": "04231c8676fc3ad705c2f0eec9538797ab9c05a97ede13cb0f9dc95ce94d9aed"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\SKM_UmberHulk.glb",
+            "bytes": 46189048,
+            "sha256": "8ef05fc540aa4eff02bf216268fdb7fa7c47684630060740b9e6f305c087ba0e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\skintokens_a1\\umber-hulk_skintokens.glb",
+            "bytes": 46018624,
+            "sha256": "1c0bd1a88cd9f0aac9dea801f46ba7345796b65f7ff13991329741c815313836"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 2,
+            "fingerprint": "4ac21ee53240470585755e605266b2c6b1d748b6df5e1b03437371dee783eb6a"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T05:18:32.721701+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "5e8a76df81ec97c98cd22951a303a75828c005135dfecee33505ba3e78f8e0c6",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:20:32.526564+00:00",
+          "fingerprint": "5e8a76df81ec97c98cd22951a303a75828c005135dfecee33505ba3e78f8e0c6",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "5e8a76df81ec97c98cd22951a303a75828c005135dfecee33505ba3e78f8e0c6"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:20:33.118265+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\packages\\base\\v002\\SKM_UmberHulk.fbx",
+            "bytes": 33983068,
+            "sha256": "d954251b321d57dbda5f0944912c39cefdfba4ee7785aa4bf2188a1e373f21cc"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\packages\\base\\v002\\dependency_manifest.json",
+            "bytes": 4647,
+            "sha256": "37391b270fb1f388690e9ec6055af58c58917484458ae090d5da68c62cb1391b"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\packages\\base\\v002\\roundtrip_report.json",
+            "bytes": 563,
+            "sha256": "e6e34059fadaae097116ebb92a042efdd11350b3775257b83932842ba2bf1556"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\packages\\base\\v002\\SKM_UmberHulk.fbx",
+            "bytes": 33983068,
+            "sha256": "d954251b321d57dbda5f0944912c39cefdfba4ee7785aa4bf2188a1e373f21cc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\packages\\base\\v002\\textures\\T_umber-hulk_BC.png",
+            "bytes": 10079421,
+            "sha256": "9cba1000179b67f7a43486f06effbe332511df18d601acd1316f731c81be63e9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\packages\\base\\v002\\textures\\T_umber-hulk_N.png",
+            "bytes": 11408125,
+            "sha256": "493402bb59e376b631abcef85e1ebbd291dbb385ce928e034392da8784510dd3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\packages\\base\\v002\\textures\\T_umber-hulk_ORM.png",
+            "bytes": 8137179,
+            "sha256": "7b0ac5cac2244ed5e00b58e967f67037c84d38004882bdfa7740a674335a49e9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\clip_manifest.json",
+            "bytes": 8995,
+            "sha256": "504a981cea999c8ea85caf4965565a0f80c0a79e45ea77b6507faebba170e7b0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\SKM_UmberHulk.blend",
+            "bytes": 47502784,
+            "sha256": "6a1e0434df9cf4b080bd9a12e3bfb395c5dc57fa02ccc1ed673a1cbf463f594e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\07_rig\\base\\motion_proof_st_v001\\SKM_UmberHulk.glb",
+            "bytes": 46189048,
+            "sha256": "8ef05fc540aa4eff02bf216268fdb7fa7c47684630060740b9e6f305c087ba0e"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "5e8a76df81ec97c98cd22951a303a75828c005135dfecee33505ba3e78f8e0c6"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-10T03:20:33.703980+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2cc7359ab147530eda21e80a43e422bab5813ac91e1551fb22d220bff1cbee5f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:20:34.855262+00:00",
+          "fingerprint": "2cc7359ab147530eda21e80a43e422bab5813ac91e1551fb22d220bff1cbee5f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2cc7359ab147530eda21e80a43e422bab5813ac91e1551fb22d220bff1cbee5f"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-10T03:20:35.464284+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\unreal\\base\\v001\\umber-hulk_import_report.json",
+            "bytes": 2577,
+            "sha256": "cde7239c5e648d0d00eef51004c67fe296b60827f9ad29806980b7021ae114bd"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\unreal\\base\\v001\\umber-hulk_engine_check.json",
+            "bytes": 1467,
+            "sha256": "43d9ef36cb1db3bb33fbf11fa80289e99804a004832ca2c741b45ad020641e1a"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\unreal\\base\\v001\\umber-hulk.png",
+            "bytes": 2176910,
+            "sha256": "d14b9e8fc615c2b9965a2307d7e9569f4058117cfd14b1556b39a5f5163f1b05"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "2cc7359ab147530eda21e80a43e422bab5813ac91e1551fb22d220bff1cbee5f"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/UmberHulk); lineup lineup_v003",
+        "validation": {
+          "at": "2026-12-10T03:20:36.064858+00:00",
+          "errors": [
+            "UE-5 actor forward is +X: forward_ok=False eq True"
+          ],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "521d77e994498682d794a2ab0ecb69d07f4600a3fdc6060bf1c45ff62b50afa1",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "521d77e994498682d794a2ab0ecb69d07f4600a3fdc6060bf1c45ff62b50afa1"
+      },
+      {
+        "version": 2,
+        "status": "created",
+        "created_at": "2026-12-10T03:20:59.849353+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\umber-hulk_import_report.json",
+            "bytes": 2577,
+            "sha256": "cde7239c5e648d0d00eef51004c67fe296b60827f9ad29806980b7021ae114bd"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\umber-hulk_engine_check.json",
+            "bytes": 1467,
+            "sha256": "43d9ef36cb1db3bb33fbf11fa80289e99804a004832ca2c741b45ad020641e1a"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\umber-hulk.png",
+            "bytes": 2176910,
+            "sha256": "d14b9e8fc615c2b9965a2307d7e9569f4058117cfd14b1556b39a5f5163f1b05"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "2cc7359ab147530eda21e80a43e422bab5813ac91e1551fb22d220bff1cbee5f"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/UmberHulk); lineup lineup_v003 (re-recorded from unreal_stage_rec2 after a failed validation)",
+        "validation": {
+          "at": "2026-12-10T03:21:00.472300+00:00",
+          "errors": [
+            "UE-5 actor forward is +X: forward_ok=False eq True"
+          ],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "5d5133c5e0ac5bbdd23a37e34961760155616cf51e1777f3f1515144105c6ed5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "5d5133c5e0ac5bbdd23a37e34961760155616cf51e1777f3f1515144105c6ed5"
+      },
+      {
+        "version": 3,
+        "status": "approved",
+        "created_at": "2026-12-10T03:21:18.806165+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\unreal\\base\\v001\\unreal_stage_rec3\\umber-hulk_import_report.json",
+            "bytes": 2577,
+            "sha256": "cde7239c5e648d0d00eef51004c67fe296b60827f9ad29806980b7021ae114bd"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\unreal\\base\\v001\\unreal_stage_rec3\\umber-hulk_engine_check.json",
+            "bytes": 1635,
+            "sha256": "46da8e74a0ae2cd0b49f109c086cf2d124de69b3c20a00804138145390e20c5e"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\unreal\\base\\v001\\unreal_stage_rec3\\umber-hulk.png",
+            "bytes": 2176910,
+            "sha256": "d14b9e8fc615c2b9965a2307d7e9569f4058117cfd14b1556b39a5f5163f1b05"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "2cc7359ab147530eda21e80a43e422bab5813ac91e1551fb22d220bff1cbee5f"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/UmberHulk); lineup lineup_v003 (re-recorded from unreal_stage_rec3 after a failed validation)",
+        "validation": {
+          "at": "2026-12-10T03:21:19.406813+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "1a9a992ec11f1ba77f60cd5d7d22f4fc2db5fd0bd162145d30db722e529c0935",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:21:20.637208+00:00",
+          "fingerprint": "1a9a992ec11f1ba77f60cd5d7d22f4fc2db5fd0bd162145d30db722e529c0935",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "1a9a992ec11f1ba77f60cd5d7d22f4fc2db5fd0bd162145d30db722e529c0935"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T03:21:41.680362+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 7026,
+            "sha256": "0aa026c1faa83a6d0009143ec29dc644130bcd6f683c61c600b29d7e76ddfd6b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 3,
+            "fingerprint": "1a9a992ec11f1ba77f60cd5d7d22f4fc2db5fd0bd162145d30db722e529c0935"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-10T03:21:42.284169+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "f0af6acf4ba22403b34ffb40e9bbf0a9ce07077362b263a17df54ad45b491eed",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "f0af6acf4ba22403b34ffb40e9bbf0a9ce07077362b263a17df54ad45b491eed"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T01:12:27.949817+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T01:12:27.957400+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:27.963851+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:27.970128+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:12:27.986428+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:28.001532+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:28.020812+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:52.037079+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:52.059471+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:52.068688+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:52.078140+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:52.087071+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:52.122399+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:52.193812+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:52.264158+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:52.356117+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:52.496852+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:52.615890+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:52.803970+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:52.930240+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:53.094081+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:53.373928+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:53.609645+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:53.803822+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:54.120391+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:54.473966+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:54.808359+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=11.229 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 95.4] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:16:54.947980+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:55.086419+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:55.225427+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:55.368802+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:55.897169+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T05:04:30.176469+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:04:30.561094+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [
+        "RG-R1 all required family bones present (SKELETON_ANIMATION_STANDARD.md): family_bones_missing=['head', 'spine'] len_le0 None"
+      ],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:18:30.426970+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 2
+    },
+    {
+      "time": "2026-12-09T05:18:30.854413+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:18:31.635874+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:18:32.208684+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:18:32.721712+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:31.491551+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:31.587063+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:31.686016+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:32.526564+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:20:33.118265+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:33.703980+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:34.855262+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:20:35.464284+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:36.064858+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [
+        "UE-5 actor forward is +X: forward_ok=False eq True"
+      ],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:20:59.849353+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-10T03:21:00.472300+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [
+        "UE-5 actor forward is +X: forward_ok=False eq True"
+      ],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:21:18.806165+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 3
+    },
+    {
+      "time": "2026-12-10T03:21:19.406813+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:21:19.417141+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:21:19.427686+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:21:19.438139+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:21:20.637208+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 3,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:21:41.680362+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:21:42.284169+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "13a759efdf54da77c10629caa7941a3adb6e9bfe8f6017f8b97f89500455b3ae",
+      "version": 1,
+      "at": "2026-12-09T04:16:52.068680+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "13a759efdf54da77c10629caa7941a3adb6e9bfe8f6017f8b97f89500455b3ae",
+      "version": 1,
+      "at": "2026-12-09T04:16:52.078131+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "13a759efdf54da77c10629caa7941a3adb6e9bfe8f6017f8b97f89500455b3ae",
+      "version": 1,
+      "at": "2026-12-09T04:16:52.087064+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "fae34b9894151411fdfffc3251d1518bfb5336140e96aab760aefc6c09be2bcd",
+      "version": 1,
+      "at": "2026-12-09T04:16:54.947967+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "fae34b9894151411fdfffc3251d1518bfb5336140e96aab760aefc6c09be2bcd",
+      "version": 1,
+      "at": "2026-12-09T04:16:55.086404+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "fae34b9894151411fdfffc3251d1518bfb5336140e96aab760aefc6c09be2bcd",
+      "version": 1,
+      "at": "2026-12-09T04:16:55.225412+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "fae34b9894151411fdfffc3251d1518bfb5336140e96aab760aefc6c09be2bcd",
+      "version": 1,
+      "at": "2026-12-09T04:16:55.368785+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "5e8a76df81ec97c98cd22951a303a75828c005135dfecee33505ba3e78f8e0c6",
+      "version": 1,
+      "at": "2026-12-10T03:20:31.491551+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "5e8a76df81ec97c98cd22951a303a75828c005135dfecee33505ba3e78f8e0c6",
+      "version": 1,
+      "at": "2026-12-10T03:20:31.587063+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "5e8a76df81ec97c98cd22951a303a75828c005135dfecee33505ba3e78f8e0c6",
+      "version": 1,
+      "at": "2026-12-10T03:20:31.686016+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "1a9a992ec11f1ba77f60cd5d7d22f4fc2db5fd0bd162145d30db722e529c0935",
+      "version": 3,
+      "at": "2026-12-10T03:21:19.417141+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "1a9a992ec11f1ba77f60cd5d7d22f4fc2db5fd0bd162145d30db722e529c0935",
+      "version": 3,
+      "at": "2026-12-10T03:21:19.427686+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "1a9a992ec11f1ba77f60cd5d7d22f4fc2db5fd0bd162145d30db722e529c0935",
+      "version": 3,
+      "at": "2026-12-10T03:21:19.438139+00:00"
+    }
+  ]
+}

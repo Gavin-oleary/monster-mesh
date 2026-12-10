@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "flesh-golem",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\SM_flesh-golem.glb",
+  "sha256": "2561f61ee2645901f23c8383591aae0df00754321c666f8473e5e8b9313b3a0a"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "c1b6192eb9b44b30039fcd885ad772c2914de4a8f30d982273b7b64f1e0b099e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "24ac6ce37608652e0be01460105153ffe85b3b8c9baff055676d18d98fd2ca9d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "d17469ac924011c75108d2e5ae8425163ae39d2178ee0b8b1f233cebced1e69c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "af08b33477aa2f93f90c7731660a2404e6f7d2d8e4e2ea1494d65c6741f07ce3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "f143a7ed3bf9952ce91094d05f0ac3e2e0c47abfb62da1cbbcf84226d89e5f9c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "3c1ea599d0bce2a6915711468eb32f3e1d081547e7c77a7ff4b558bf96a2d21a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  106.2,
+  131.2,
+  244.0
+ ]
+}

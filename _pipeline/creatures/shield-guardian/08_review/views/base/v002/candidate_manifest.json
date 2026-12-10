@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "shield-guardian",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v002\\SM_shield-guardian.glb",
+  "sha256": "66a0f899ac1f515a137bad65d7534d208e077ebe8534004df6c82e5f49a1bd97"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "8a4d0991518c00bb10179865a7fe74d47e0c79f3538f9830b1a86d7616ca1b39",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "86cbff9793887ff5b099d46b724ee3590dea066e6f130590cc0d9b10459dfb33",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "80ddd8f89154f7f30f54fd53eff28cb616040d3f491bb4e37f14c49e135784e9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "ae04092029f3fc5b6cdf6b452df988faddcdc69dbde51851ef5171fd57d54398",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "09ffce074c4427a02428f37bbe4f4fe253edeb7f102688a1a01f0e5014896826",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "bf6c0afa47c8422732747dd186f886a5a946d504bfd658b0f3709bc68b87c251",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  257.7,
+  150.2,
+  274.0
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "cloaker",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "6e74328f6a27bf8ff76da4fbb4b4b0d5b4150933d64108753738041b49053fe3",
+  "tris": 391236,
+  "non_manifold_edges": 149012,
+  "boundary_edges": 149004,
+  "shells": 9620,
+  "largest_shell_faces": 11256
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001",
+  "slug": "cloaker",
+  "measure": "length",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.01629370369210371
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 201362,
+  "bbox_cm": [
+   587.88,
+   244.0,
+   493.46
+  ],
+  "origin_z_min_cm": 0.004,
+  "measure": "length",
+  "measured_cm": 244.0,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\textures\\T_cloaker_BC_raw.png",
+   "px": 4096,
+   "sha256": "8b016529e085a6797919409975f5d4cd467e60480899c0ce6f652b11a5d80af1"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\textures\\T_cloaker_BC.png",
+   "px": 4096,
+   "sha256": "b43d3864d64b246fcb7ec2d8c893936b7597312f5e76a80714d8e5af9bca6e55"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\textures\\T_cloaker_N.png",
+   "px": 4096,
+   "sha256": "937eadc0090da3d61b2958c5639d453b5b508d943a5bc127f98b5d6f8851ac71"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\textures\\T_cloaker_ORM.png",
+   "px": 4096,
+   "sha256": "7bd1290d0de426c8e747f366a6c8f2c2fcfd80ef56ab04c452d7d652f6e126cf"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2477065473794937,
+  "lum_down": 0.03883543610572815,
+  "ratio_up_over_down": 6.378,
+  "bc_srgb_p02_p98": [
+   0.0,
+   139.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.237934410572052,
+    "lum_down": 0.03503478318452835,
+    "ratio_up_over_down": 6.791,
+    "bc_srgb_p02_p98": [
+     0.0,
+     152.3
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6511,
+    -0.9727,
+    -1.0273,
+    -1.1163,
+    -0.6626,
+    -0.205,
+    0.0094,
+    -0.9244,
+    -0.6696,
+    -0.1866,
+    -0.0009,
+    -0.0645,
+    0.1453,
+    -0.6369,
+    -0.3704,
+    0.0684,
+    0.1779,
+    0.1535,
+    -0.0208,
+    -0.287,
+    -0.1687,
+    -0.0364,
+    0.1355,
+    0.3936,
+    -0.1388,
+    -0.2154,
+    -0.3743,
+    -0.1667,
+    0.2674,
+    0.6289,
+    -0.3041,
+    -0.0516,
+    0.0871,
+    0.1036,
+    0.4209,
+    -0.0227,
+    -0.4225,
+    0.2436,
+    0.2048,
+    0.6141,
+    0.622,
+    0.0204,
+    -0.2746,
+    0.9741,
+    0.8894,
+    0.8559,
+    0.4791,
+    0.2798,
+    -0.1637,
+    0.4492,
+    0.7472,
+    0.9142,
+    0.3105,
+    0.3276,
+    -0.1455,
+    0.1788,
+    0.7783,
+    0.5579,
+    0.2166,
+    0.2553,
+    -0.2356,
+    0.5842,
+    0.4971,
+    0.5836,
+    0.2529,
+    0.0398,
+    -0.6451,
+    0.7555,
+    -0.1647,
+    -0.285,
+    -0.3789,
+    -0.4756
+   ],
+   "shade_p05_p95": [
+    0.525,
+    1.876
+   ],
+   "after": {
+    "lum_up": 0.2477065473794937,
+    "lum_down": 0.03883543610572815,
+    "ratio_up_over_down": 6.378,
+    "bc_srgb_p02_p98": [
+     0.0,
+     139.5
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     109.8,
+     107.6,
+     97.4
+    ],
+    "before_mean_srgb": [
+     29.8,
+     32.5,
+     27.6
+    ],
+    "spread_gain": [
+     1.426,
+     1.204,
+     1.098
+    ],
+    "after": {
+     "lum_up": 0.5724385380744934,
+     "lum_down": 0.3148089051246643,
+     "ratio_up_over_down": 1.818,
+     "bc_srgb_p02_p98": [
+      68.2,
+      235.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\SM_cloaker.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\SM_cloaker.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 2.27,
+  "remesh_decimate": 2.47,
+  "uv": 0.39,
+  "bake_emit": 16.13,
+  "bake_normal": 4.69,
+  "bake_objnormal": 4.89,
+  "bake_ao": 6.22,
+  "delight_check": 7.69,
+  "export": 1.09,
+  "renders": 0.7
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

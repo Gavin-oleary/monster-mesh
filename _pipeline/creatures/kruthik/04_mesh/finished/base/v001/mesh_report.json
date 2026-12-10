@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "kruthik",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "761d10d498761610ac7588dafdb386afb68e065259f0f7f267ee8f9f02bc6d23",
+  "tris": 379312,
+  "non_manifold_edges": 197526,
+  "boundary_edges": 197526,
+  "shells": 16312,
+  "largest_shell_faces": 3033
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001",
+  "slug": "kruthik",
+  "measure": "length",
+  "target_cm": 152.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004057651163893013
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 2,
+  "largest_shell_faces": 233149,
+  "bbox_cm": [
+   163.15,
+   152.0,
+   131.95
+  ],
+  "origin_z_min_cm": -0.0,
+  "measure": "length",
+  "measured_cm": 152.0,
+  "target_cm": 152.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\textures\\T_kruthik_BC_raw.png",
+   "px": 4096,
+   "sha256": "a4d26cb19de06dfcd998fdafc50c1480db5ada60bda651cd12dddb15a6e9ee54"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\textures\\T_kruthik_BC.png",
+   "px": 4096,
+   "sha256": "0d17a5c88eefee7818d4f24fbcec507fe2a7015e34924e5a059e31e9a6a15d4c"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\textures\\T_kruthik_N.png",
+   "px": 4096,
+   "sha256": "7e411c17d6ad0affc9e6e57713c5fdefdec4110e6cacd037e328673e5b83e34d"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\textures\\T_kruthik_ORM.png",
+   "px": 4096,
+   "sha256": "2ceff75666cd213a4eaaca31060d36fc6ca2bd0d774e06f320081dd0d7479663"
+  }
+ },
+ "delight": {
+  "lum_up": 0.25985196232795715,
+  "lum_down": 0.028986264020204544,
+  "ratio_up_over_down": 8.965,
+  "bc_srgb_p02_p98": [
+   0.0,
+   112.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.27114149928092957,
+    "lum_down": 0.024924175813794136,
+    "ratio_up_over_down": 10.879,
+    "bc_srgb_p02_p98": [
+     0.0,
+     113.8
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4883,
+    -1.0916,
+    -0.3803,
+    -0.1998,
+    -0.192,
+    -0.292,
+    -0.3031,
+    -1.222,
+    -0.4711,
+    -0.2141,
+    -0.2606,
+    0.0404,
+    -0.116,
+    -0.9922,
+    -0.3712,
+    -0.2093,
+    -0.1154,
+    0.0739,
+    0.0466,
+    -0.5889,
+    -0.3264,
+    -0.0821,
+    0.0226,
+    0.0011,
+    0.0686,
+    -0.1827,
+    -0.2217,
+    0.05,
+    0.1802,
+    0.0885,
+    0.1188,
+    0.1073,
+    -0.0772,
+    0.1457,
+    0.2738,
+    0.087,
+    0.0327,
+    0.3002,
+    0.1559,
+    0.1965,
+    0.3273,
+    0.169,
+    -0.0774,
+    0.3392,
+    0.3344,
+    0.3673,
+    0.2986,
+    0.1518,
+    -0.2041,
+    0.3559,
+    0.3749,
+    0.4208,
+    0.2869,
+    0.2795,
+    -0.2642,
+    0.2051,
+    0.3034,
+    0.2762,
+    0.3052,
+    0.3205,
+    -0.3091,
+    0.2465,
+    0.2836,
+    0.2871,
+    0.2554,
+    0.1432,
+    -0.4306,
+    0.2962,
+    0.3958,
+    0.3281,
+    0.258,
+    0.1633
+   ],
+   "shade_p05_p95": [
+    0.624,
+    1.397
+   ],
+   "after": {
+    "lum_up": 0.25985196232795715,
+    "lum_down": 0.028986264020204544,
+    "ratio_up_over_down": 8.965,
+    "bc_srgb_p02_p98": [
+     0.0,
+     112.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     102.4,
+     71.1,
+     82.5
+    ],
+    "before_mean_srgb": [
+     27.2,
+     21.5,
+     24.4
+    ],
+    "spread_gain": [
+     0.95,
+     1.214,
+     1.259
+    ],
+    "after": {
+     "lum_up": 0.5027919411659241,
+     "lum_down": 0.23791426420211792,
+     "ratio_up_over_down": 2.113,
+     "bc_srgb_p02_p98": [
+      52.2,
+      181.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\SM_kruthik.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\SM_kruthik.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\kruthik\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 2.21,
+  "orient_scale": 5.8,
+  "remesh_decimate": 13.49,
+  "uv": 0.54,
+  "bake_emit": 17.76,
+  "bake_normal": 4.31,
+  "bake_objnormal": 5.48,
+  "bake_ao": 5.96,
+  "delight_check": 6.97,
+  "export": 1.33,
+  "renders": 2.15
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

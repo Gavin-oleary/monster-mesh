@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "frost-giant",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\SM_frost-giant.glb",
+  "sha256": "f7031e8178ac4bff00870259b2ed585fc10e5174bcf27d8aaf090bd6353b2edc"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "38fd046b023499dee12e09a70cb2ecfa556170c3771714ce21240cc63133d3bf",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "09293e4711e2ceed2f814c5b7257516d85c4ccf129cd9c2711804e7adfbc2333",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "ecc6d7c5e83bbf4a1caea6d574681aa0b08cdd9246a33e1cd3c603e175c6f053",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "96569d7f93849b32d69123bfd6d2157d8cfaa52c232bbc9d4fa15d71d7494440",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "13bf4501b1b840a3653dd60d4190ec807728e0634e805fbbe152d65aa58fafc1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "2b06d1aec73e75d4d862cdc4a4c4b7b7076866023f3f1c34ac149effb01281f6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  573.4,
+  764.1,
+  640.0
+ ]
+}

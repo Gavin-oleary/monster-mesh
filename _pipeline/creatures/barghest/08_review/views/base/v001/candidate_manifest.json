@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "barghest",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\04_mesh\\finished\\base\\v001\\SM_barghest.glb",
+  "sha256": "0edd9651f25498cf08adc465300b00b44629e12198201d07f4ce8e100b7804b8"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "d2b87c5283d6bf2176f14d837b446d7e9168660251b7be53b8dfe10531c44664",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "44ea6a27d6275af7c8b06d6a0bdcd08ade4110ee23fdf133a965d09187e22a25",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "8f7eedc2823d690d4a17934380f14154e05847be4026fa0eeb58859c267c6015",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "7ef526374d6fc0f8e677d6223d2dd1de9ccfdb6146f1bf073e82da88910abf4e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "c8f440c9b12b314f5b24e7059d1eb2f5015fc2f53a8f9b178bf51aa93edff9b8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "5b04406bb80fee2e5eac4d82c6636b75c04b10684dcf6276eb2e3200a921b8ee",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "fdf9036610d9a97786bd87e8de420ad394f38e351fa2faab171948e972591940",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\barghest\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  482.9,
+  244.0,
+  219.5
+ ]
+}

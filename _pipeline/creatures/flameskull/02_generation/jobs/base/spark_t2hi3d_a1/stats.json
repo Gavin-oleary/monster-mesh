@@ -1,0 +1,54 @@
+{
+  "name": "w02_flameskull_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 30,
+    "measure": "height",
+    "upright": "none"
+  },
+  "faces": 395289,
+  "vertices": 519273,
+  "extents": [
+    0.8109,
+    0.996,
+    0.8732
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 188.1,
+    "refine_s": 419.3,
+    "retexture_s": 103.3
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 30.0,
+    "measure": "height",
+    "pivot": "base",
+    "domain": null,
+    "class": "tiny",
+    "scale_from_raw": 0.30121,
+    "raw_extents": [
+      0.8109,
+      0.996,
+      0.8732
+    ],
+    "final_cm": {
+      "width_x": 24.4,
+      "height_y": 30.0,
+      "depth_z": 26.3
+    }
+  }
+}

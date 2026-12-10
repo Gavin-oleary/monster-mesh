@@ -1,0 +1,182 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Drider",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\09_exports\\packages\\base\\v001\\SKM_Drider.fbx",
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b"
+  },
+  {
+   "role": "texture",
+   "name": "T_drider_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\09_exports\\packages\\base\\v001\\textures\\T_drider_BC.png",
+   "sha256": "322e04244ca962b74060d63dc2e54e8666f69dd7b511a7f8dca13a40a8441032"
+  },
+  {
+   "role": "texture",
+   "name": "T_drider_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\09_exports\\packages\\base\\v001\\textures\\T_drider_N.png",
+   "sha256": "cc6a39aae92c2e927eb787b28d362379c6e67d5da97dc1e3e093fa3e9d6a5905"
+  },
+  {
+   "role": "texture",
+   "name": "T_drider_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\09_exports\\packages\\base\\v001\\textures\\T_drider_ORM.png",
+   "sha256": "bb7ba9c6dbfe98ca902301b3c68ef74d22c5e50af28674ff07595de278000c7a"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Drider_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Drider_move_walk",
+   "frames": 22,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_climb",
+   "take": "AS_Drider_move_climb",
+   "frames": 49,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_Drider_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_longsword",
+   "take": "AS_Drider_attack_longsword",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_longbow",
+   "take": "AS_Drider_attack_longbow",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_foreleg",
+   "take": "AS_Drider_attack_foreleg",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_poison_burst",
+   "take": "AS_Drider_attack_poison_burst",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Drider_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Drider_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "cast",
+   "take": "AS_Drider_cast",
+   "frames": 46,
+   "loop": false,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "43053b8d20ccf4809001abf8752f6c3ee27e715d693ede02daeefec3c01eed1b",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "8984932845cbe8aa928e27df4f275b62acd4d4e148a21d32ce42c4e73dbf2de1"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\07_rig\\base\\motion_proof_v001\\SKM_Drider.blend",
+   "sha256": "ad482855a86635415ed644239cdba06aa645f620ace3556bd0568aa5cae64251"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\07_rig\\base\\motion_proof_v001\\SKM_Drider.glb",
+   "sha256": "1877df2f74db2d3c61dc8983e0a532afef69e319255cda9259213be26b996918"
+  }
+ },
+ "all_hashed": true
+}

@@ -1,0 +1,181 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Animated Armor",
+ "slug": "animated-armor",
+ "index_id": "animated-armor-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Animated Armor",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/28",
+   "statblock_sha256": "009982fdfeaa82ec33fcc96f14d00b2707811eccc3e4eda3c2de8ad474361292",
+   "size": [
+    "M"
+   ],
+   "type": "construct",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Animated Armor",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/28",
+   "statblock_sha256": "ae64e5d41a7b7540726de50b5ebb7cfcf25001ea7830baffdc08ed347d81dc9e",
+   "size": [
+    "M"
+   ],
+   "type": "construct",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Animated_armor",
+   "kind": "fr_wiki",
+   "title": "Animated armor",
+   "url": "https://forgottenrealms.fandom.com/wiki/Animated_armor",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Animated Armor",
+   "present": true,
+   "chars": 0,
+   "images": [
+    "bestiary/MM/Animated Armor.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Animated Armor",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "animated-armor.lore.01",
+   "category": "appearance",
+   "text": "An empty suit of plate armour moved by magic.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Animated_armor",
+    "locator": "Intro",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "animated-armor.lore.02",
+   "category": "appearance",
+   "text": "Can stand still indefinitely and pass for armour on display.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Animated_armor",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "The Book of Lairs"
+    ]
+   }
+  },
+  {
+   "id": "animated-armor.lore.03",
+   "category": "scale",
+   "text": "Medium construct; human-sized, about 6 ft (183 cm) tall.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Animated_armor",
+    "locator": "Intro (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "animated-armor.lore.04",
+   "category": "behaviour",
+   "text": "Attacks directly with weapons or slams; no complex tactics.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Animated_armor",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "animated-armor.lore.05",
+   "category": "habitat",
+   "text": "Guards strongholds, temples and tombs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Animated_armor",
+    "locator": "History",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "game/Baldur's Gate: Dark Alliance II",
+     "adventurers league/Secrets of Sokol Keep",
+     "adventurers league/Blood Above, Blood Below",
+     "adventurers league/Beneath the City of the Dead",
+     "Baldur's Gate: Descent into Avernus",
+     "game/Baldur's Gate III"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Animated_armor"
+  ],
+  "scale": [
+   "wiki-Animated_armor"
+  ],
+  "behaviour": [
+   "wiki-Animated_armor"
+  ],
+  "habitat": [
+   "wiki-Animated_armor"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

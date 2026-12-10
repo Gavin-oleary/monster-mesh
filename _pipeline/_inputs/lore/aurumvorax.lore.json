@@ -1,0 +1,151 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Aurumvorax",
+ "slug": "aurumvorax",
+ "index_id": "aurumvorax-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Aurumvorax",
+   "source": "JttRC",
+   "file": "bestiary_jttrc.json",
+   "file_sha256": "b5fce184819cf9daefa54c00c3553d89f1f17c3f3eec50993b42151a654d4466",
+   "pointer": "/monster/10",
+   "statblock_sha256": "5b1487138f7c311ab70e711e6c78136bd2e947c9dbd85922946010e210b833d0",
+   "size": [
+    "S"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": false,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Aurumvorax",
+   "kind": "fr_wiki",
+   "title": "Aurumvorax",
+   "url": "https://forgottenrealms.fandom.com/wiki/Aurumvorax",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "aurumvorax.lore.01",
+   "category": "appearance",
+   "text": "Small eight-legged badger-like beast with long golden fur, silver eyes and coppery claws and teeth.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Aurumvorax",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "aurumvorax.lore.02",
+   "category": "combat",
+   "text": "Locks its jaws on a foe and rakes with its claws; it does not let go until one of them dies.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Aurumvorax",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 1st edition",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "aurumvorax.lore.03",
+   "category": "scale",
+   "text": "Small monstrosity; modelled about 5 ft (150 cm) long including tail (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Aurumvorax",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "aurumvorax.lore.04",
+   "category": "behaviour",
+   "text": "Tolerates small animals but warns off larger creatures with a growling bark.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Aurumvorax",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 1st edition",
+     "Monstrous Manual",
+     "dragon/132/The Ecology of the Aurumvorax",
+     "Elminster's Ecologies/The Thunder Peaks and the Storm Horns"
+    ]
+   }
+  },
+  {
+   "id": "aurumvorax.lore.05",
+   "category": "habitat",
+   "text": "Dens dug near deposits of gold, which it eats.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Aurumvorax",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 1st edition",
+     "Monstrous Manual",
+     "dragon/132/The Ecology of the Aurumvorax",
+     "Elminster's Ecologies/The Thunder Peaks and the Storm Horns"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Aurumvorax"
+  ],
+  "scale": [
+   "wiki-Aurumvorax"
+  ],
+  "behaviour": [
+   "wiki-Aurumvorax"
+  ],
+  "habitat": [
+   "wiki-Aurumvorax"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

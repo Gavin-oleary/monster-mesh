@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "spinagon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "4fa8cf838d84fbb070e2240ec95074fd502026661b735a137b56e6d886adc4e1",
+  "tris": 384239,
+  "non_manifold_edges": 229488,
+  "boundary_edges": 229480,
+  "shells": 16760,
+  "largest_shell_faces": 2205
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001",
+  "slug": "spinagon",
+  "measure": "height",
+  "target_cm": 91.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004368405718922254
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 90214,
+  "bbox_cm": [
+   145.99,
+   175.46,
+   90.98
+  ],
+  "origin_z_min_cm": -0.005,
+  "measure": "height",
+  "measured_cm": 90.98,
+  "target_cm": 91.0,
+  "scale_error_pct": -0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\textures\\T_spinagon_BC_raw.png",
+   "px": 4096,
+   "sha256": "aead0da7d33fc08775ab8bedb98f50bfb9033a099214e029a22761e6ad5280b3"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\textures\\T_spinagon_BC.png",
+   "px": 4096,
+   "sha256": "bfba77e9adefe523e5a4b1bf18830cc135dc3895d5c032b3dc3ce9427c360d06"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\textures\\T_spinagon_N.png",
+   "px": 4096,
+   "sha256": "893819963b7c11f46486e3735c0aa76898827a4199801583985d87b9c295f999"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\textures\\T_spinagon_ORM.png",
+   "px": 4096,
+   "sha256": "82e178fb48fdf9c60dc11cfd0b64fb4965cb0c0ccaa11c011cf7ee8dccfa56fe"
+  }
+ },
+ "delight": {
+  "lum_up": 0.21661166846752167,
+  "lum_down": 0.037411246448755264,
+  "ratio_up_over_down": 5.79,
+  "bc_srgb_p02_p98": [
+   0.0,
+   105.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2164771556854248,
+    "lum_down": 0.03558456525206566,
+    "ratio_up_over_down": 6.083,
+    "bc_srgb_p02_p98": [
+     0.0,
+     102.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.2991,
+    -0.5897,
+    -0.3959,
+    -0.0934,
+    0.2547,
+    0.0623,
+    -0.3734,
+    -0.5061,
+    -0.2872,
+    -0.153,
+    0.0085,
+    0.5461,
+    -0.3702,
+    -0.5275,
+    -0.3857,
+    -0.0773,
+    -0.0762,
+    0.1643,
+    -0.175,
+    -0.4427,
+    -0.3494,
+    -0.1362,
+    -0.0675,
+    -0.1113,
+    -0.1291,
+    -0.417,
+    -0.413,
+    -0.1195,
+    -0.1121,
+    -0.162,
+    -0.1183,
+    -0.2402,
+    -0.3678,
+    -0.1802,
+    -0.1193,
+    -0.1804,
+    -0.0858,
+    -0.1736,
+    -0.2802,
+    -0.2182,
+    -0.0394,
+    -0.2333,
+    0.0471,
+    -0.0842,
+    -0.2054,
+    -0.2109,
+    -0.0726,
+    -0.1294,
+    -0.0454,
+    -0.0743,
+    -0.2114,
+    -0.1602,
+    -0.0689,
+    -0.0237,
+    0.0189,
+    -0.0488,
+    -0.1156,
+    -0.1128,
+    0.2042,
+    0.0546,
+    -0.1368,
+    -0.0984,
+    -0.1849,
+    -0.086,
+    0.3817,
+    0.4769,
+    -0.0646,
+    0.0162,
+    -0.0678,
+    -0.0434,
+    0.0874,
+    0.0899
+   ],
+   "shade_p05_p95": [
+    0.673,
+    1.727
+   ],
+   "after": {
+    "lum_up": 0.21661166846752167,
+    "lum_down": 0.037411246448755264,
+    "ratio_up_over_down": 5.79,
+    "bc_srgb_p02_p98": [
+     0.0,
+     105.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     120.2,
+     94.1,
+     110.3
+    ],
+    "before_mean_srgb": [
+     25.4,
+     19.9,
+     19.4
+    ],
+    "spread_gain": [
+     1.291,
+     1.546,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.591095507144928,
+     "lum_down": 0.32750651240348816,
+     "ratio_up_over_down": 1.805,
+     "bc_srgb_p02_p98": [
+      69.6,
+      221.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\SM_spinagon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\SM_spinagon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\spinagon\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.21,
+  "orient_scale": 2.85,
+  "remesh_decimate": 4.81,
+  "uv": 0.21,
+  "bake_emit": 16.32,
+  "bake_normal": 4.08,
+  "bake_objnormal": 4.93,
+  "bake_ao": 5.49,
+  "delight_check": 7.66,
+  "export": 1.03,
+  "renders": 0.69
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "aurochs",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v001\\SM_aurochs.glb",
+  "sha256": "5bdf36e508f3d7afa62e525efc23c8688ee0e791c3443d03820e390f370e4f9a"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "4744dce65df6e5406aa8bb218a943eebac4faa7a70193ef7acb4ce4c3a32919c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "c86a21c5410a7042da1fb8cf696cfcaf488d8d0e5c6d6b40cf7fe803152264c0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "581dd4a015f9496fbbf3407c840833c03f440f20e165fdffa926f9a5e4d84c7c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "3110160e8b7f9d7a8a89090af06eeb3865aa8c1e2cb5314f5e7f41ba65b24f42",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "7f70a3d861df1977b472a969c911ac54918e2d841d5a326bb2c8ef4a8b2aecff",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "9068cd360fa7e053e37cf432808542b63172e3b2c56c4c1ab10ebcc59c971cc5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "5a098ce36e360e026ee8eb345f44d736f5e708325392a086700c7c6c14ac3f3b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  572.1,
+  300.0,
+  386.0
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "WinterWolf",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\SKM_WinterWolf.fbx",
+   "sha256": "f58c162045bedb684c196bd47f7d2e74b253e4314145b0a4da0772e5b9d0efaa"
+  },
+  {
+   "role": "texture",
+   "name": "T_winter-wolf_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\textures\\T_winter-wolf_BC.png",
+   "sha256": "3a4231d50088b52fa98cffe467e23529601688318b588a93a07782d30489791e"
+  },
+  {
+   "role": "texture",
+   "name": "T_winter-wolf_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\textures\\T_winter-wolf_N.png",
+   "sha256": "26cfa16de965a6a3e9e95543edbb2b418fa6f6c6ee0c34541386c0e0384aa93f"
+  },
+  {
+   "role": "texture",
+   "name": "T_winter-wolf_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\textures\\T_winter-wolf_ORM.png",
+   "sha256": "3d4853baa01e683db38c3f8fe56b21bbbbc2ca6e0d413cb23553937fd064cbdf"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_WinterWolf_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "f58c162045bedb684c196bd47f7d2e74b253e4314145b0a4da0772e5b9d0efaa",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_WinterWolf_move_walk",
+   "frames": 16,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "f58c162045bedb684c196bd47f7d2e74b253e4314145b0a4da0772e5b9d0efaa",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_WinterWolf_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "f58c162045bedb684c196bd47f7d2e74b253e4314145b0a4da0772e5b9d0efaa",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_cold_breath",
+   "take": "AS_WinterWolf_attack_cold_breath",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "f58c162045bedb684c196bd47f7d2e74b253e4314145b0a4da0772e5b9d0efaa",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_WinterWolf_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "f58c162045bedb684c196bd47f7d2e74b253e4314145b0a4da0772e5b9d0efaa",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_WinterWolf_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "f58c162045bedb684c196bd47f7d2e74b253e4314145b0a4da0772e5b9d0efaa",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "630e1509ec47ae7ee182aa2bad4c025c98e1c23fc5957a449b4b56bdeef373ec"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\SKM_WinterWolf.blend",
+   "sha256": "289598db352bceda1c3d641b72fb5dca3799e0112537e5cbe02947d09125e222"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\SKM_WinterWolf.glb",
+   "sha256": "ba90bafc45f8b778f75e7a4fc258e3b88d52ed13bbed0517ff526cff8dd16c87"
+  }
+ },
+ "all_hashed": true
+}

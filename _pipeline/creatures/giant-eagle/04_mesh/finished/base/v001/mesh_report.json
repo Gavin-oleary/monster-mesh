@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "giant-eagle",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "f4972cb6617f4fb51e382e3dad0490cdc4b098768707f9f77b5f740e7c6a8465",
+  "tris": 387684,
+  "non_manifold_edges": 218236,
+  "boundary_edges": 218236,
+  "shells": 19274,
+  "largest_shell_faces": 9854
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001",
+  "slug": "giant-eagle",
+  "measure": "length",
+  "target_cm": 610.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.07187704511244537
+ },
+ "finished": {
+  "tris": 275652,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 137826,
+  "bbox_cm": [
+   2889.25,
+   610.0,
+   1469.47
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 610.0,
+  "target_cm": 610.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\textures\\T_giant-eagle_BC_raw.png",
+   "px": 4096,
+   "sha256": "298ffccd24b1da47deb200cff196a0c511ac767c0c67dfe6229195b4df9b807d"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\textures\\T_giant-eagle_BC.png",
+   "px": 4096,
+   "sha256": "5ec87aaaa376830b181dc6e2823b338b047fe23d2c57609533bb5127aafc53df"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\textures\\T_giant-eagle_N.png",
+   "px": 4096,
+   "sha256": "e4fbddca5f7943af8555ac537a35d951ba88aaeb1041de29b98838129ebe25da"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\textures\\T_giant-eagle_ORM.png",
+   "px": 4096,
+   "sha256": "44a8b481cd14a04b9f9bbf237fd77972fb7794c833dd8ca53f783df90c92084d"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3993300199508667,
+  "lum_down": 0.06005115061998367,
+  "ratio_up_over_down": 6.65,
+  "bc_srgb_p02_p98": [
+   0.0,
+   220.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3881600797176361,
+    "lum_down": 0.05137181282043457,
+    "ratio_up_over_down": 7.556,
+    "bc_srgb_p02_p98": [
+     0.0,
+     234.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.1839,
+    -0.3711,
+    -0.1993,
+    0.8156,
+    -0.4645,
+    -0.42,
+    0.1218,
+    -0.526,
+    -0.3492,
+    0.412,
+    -0.6834,
+    -0.8256,
+    0.0691,
+    -0.2583,
+    -0.1739,
+    0.3457,
+    -0.7154,
+    -0.8657,
+    0.1672,
+    0.7234,
+    0.6559,
+    0.9623,
+    0.4388,
+    -0.5609,
+    0.2786,
+    0.7785,
+    -0.1136,
+    0.5706,
+    -0.036,
+    0.0509,
+    0.5393,
+    1.1136,
+    0.3226,
+    0.4214,
+    0.7891,
+    0.8272,
+    0.642,
+    1.2323,
+    0.7663,
+    0.1675,
+    0.4124,
+    0.5256,
+    0.1742,
+    1.1935,
+    1.0887,
+    0.6856,
+    0.6796,
+    0.2114,
+    -0.4197,
+    0.5467,
+    1.4737,
+    0.8073,
+    0.6823,
+    0.1017,
+    -0.9144,
+    1.1152,
+    1.5411,
+    0.9351,
+    0.7344,
+    0.1289,
+    -0.7784,
+    0.8788,
+    1.2039,
+    0.5785,
+    0.4399,
+    0.1597,
+    -0.7953,
+    1.1416,
+    0.8306,
+    0.3784,
+    0.3087,
+    0.1876
+   ],
+   "shade_p05_p95": [
+    0.421,
+    2.287
+   ],
+   "after": {
+    "lum_up": 0.3993300199508667,
+    "lum_down": 0.06005115061998367,
+    "ratio_up_over_down": 6.65,
+    "bc_srgb_p02_p98": [
+     0.0,
+     220.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     89.3,
+     72.4,
+     54.8
+    ],
+    "before_mean_srgb": [
+     59.6,
+     47.7,
+     33.4
+    ],
+    "spread_gain": [
+     0.7,
+     0.7,
+     0.7
+    ],
+    "after": {
+     "lum_up": 0.4375603497028351,
+     "lum_down": 0.2000751495361328,
+     "ratio_up_over_down": 2.187,
+     "bc_srgb_p02_p98": [
+      40.3,
+      194.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\SM_giant-eagle.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\SM_giant-eagle.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-eagle\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.08,
+  "orient_scale": 1.41,
+  "remesh_decimate": 0.03,
+  "uv": 0.32,
+  "bake_emit": 14.54,
+  "bake_normal": 4.4,
+  "bake_objnormal": 4.39,
+  "bake_ao": 5.12,
+  "delight_check": 7.56,
+  "export": 0.96,
+  "renders": 0.63
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

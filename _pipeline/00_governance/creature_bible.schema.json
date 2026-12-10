@@ -1,0 +1,665 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "asot.creature_bible/1.0.0",
+ "title": "ASOT creature bible (creature.json)",
+ "description": "Machine record for one creature species and its variants. BIBLE.md is generated from it. Every fact carries provenance. Validated by tools/validate_bible.py (stdlib subset of JSON Schema plus cross-field rules).",
+ "type": "object",
+ "required": [
+  "format",
+  "schema_version",
+  "kind",
+  "slug",
+  "index_id",
+  "identity",
+  "scale",
+  "appearance",
+  "variants",
+  "behaviour",
+  "lore",
+  "references",
+  "production",
+  "provisional"
+ ],
+ "additionalProperties": false,
+ "$defs": {
+  "slug": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "provenance": {
+   "type": "object",
+   "required": [
+    "status"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "status": {
+     "enum": [
+      "source_confirmed",
+      "provisional_lore",
+      "provisional_artistic",
+      "provisional_default",
+      "gavin_decided"
+     ]
+    },
+    "source_id": {
+     "type": "string"
+    },
+    "locator": {
+     "type": "string"
+    },
+    "fact_id": {
+     "type": "string"
+    },
+    "decided_by": {
+     "type": "string"
+    },
+    "date": {
+     "type": "string"
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "fact": {
+   "type": "object",
+   "required": [
+    "id",
+    "text",
+    "provenance"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string"
+    },
+    "text": {
+     "type": "string",
+     "minLength": 1
+    },
+    "provenance": {
+     "$ref": "#/$defs/provenance"
+    }
+   }
+  },
+  "statblock": {
+   "type": "object",
+   "required": [
+    "source",
+    "file",
+    "file_sha256",
+    "pointer",
+    "statblock_sha256"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "source": {
+     "type": "string"
+    },
+    "file": {
+     "type": "string"
+    },
+    "file_sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "pointer": {
+     "type": "string",
+     "pattern": "^/monster/[0-9]+$"
+    },
+    "statblock_sha256": {
+     "type": "string",
+     "pattern": "^[0-9a-f]{64}$"
+    },
+    "role": {
+     "enum": [
+      "primary",
+      "reprint",
+      "alternate"
+     ]
+    }
+   }
+  },
+  "measure": {
+   "type": "object",
+   "required": [
+    "cm",
+    "provenance"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "cm": {
+     "type": "number",
+     "minimum": 1
+    },
+    "provenance": {
+     "$ref": "#/$defs/provenance"
+    }
+   }
+  }
+ },
+ "properties": {
+  "format": {
+   "const": "asot.creature_bible"
+  },
+  "schema_version": {
+   "const": "1.0.0"
+  },
+  "kind": {
+   "const": "creature"
+  },
+  "slug": {
+   "$ref": "#/$defs/slug"
+  },
+  "index_id": {
+   "type": "string"
+  },
+  "bible_version": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "identity": {
+   "type": "object",
+   "required": [
+    "name",
+    "statblocks",
+    "creature_type",
+    "size_category",
+    "cr"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "name": {
+     "type": "string"
+    },
+    "aliases": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "model_list_row": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "statblocks": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/statblock"
+     }
+    },
+    "creature_type": {
+     "type": "string"
+    },
+    "size_category": {
+     "enum": [
+      "T",
+      "S",
+      "M",
+      "L",
+      "H",
+      "G"
+     ]
+    },
+    "cr": {
+     "type": "string"
+    }
+   }
+  },
+  "scale": {
+   "type": "object",
+   "required": [
+    "primary_measure",
+    "measures",
+    "forward",
+    "up",
+    "origin",
+    "tolerance_pct"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "primary_measure": {
+     "enum": [
+      "height",
+      "length",
+      "wingspan",
+      "diameter"
+     ]
+    },
+    "measures": {
+     "type": "object",
+     "minProperties": 1,
+     "additionalProperties": false,
+     "properties": {
+      "height": {
+       "$ref": "#/$defs/measure"
+      },
+      "length": {
+       "$ref": "#/$defs/measure"
+      },
+      "wingspan": {
+       "$ref": "#/$defs/measure"
+      },
+      "diameter": {
+       "$ref": "#/$defs/measure"
+      }
+     }
+    },
+    "stance": {
+     "enum": [
+      "upright_biped",
+      "hunched_biped",
+      "quadruped",
+      "serpentine",
+      "flyer",
+      "hover",
+      "amorphous",
+      "object"
+     ]
+    },
+    "forward": {
+     "const": "+X_actor"
+    },
+    "up": {
+     "const": "+Z"
+    },
+    "origin": {
+     "const": "ground_center"
+    },
+    "tolerance_pct": {
+     "type": "number",
+     "minimum": 0,
+     "maximum": 25
+    },
+    "space_ft": {
+     "type": "number"
+    },
+    "capsule_cm": {
+     "type": "object",
+     "properties": {
+      "radius": {
+       "type": "number"
+      },
+      "half_height": {
+       "type": "number"
+      }
+     },
+     "additionalProperties": false
+    }
+   }
+  },
+  "appearance": {
+   "type": "object",
+   "required": [
+    "canon_edition",
+    "features"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "canon_edition": {
+     "type": "string"
+    },
+    "canon_reason": {
+     "type": "string"
+    },
+    "features": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/fact"
+     }
+    },
+    "palette": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "hex"
+      ],
+      "properties": {
+       "name": {
+        "type": "string"
+       },
+       "hex": {
+        "type": "string",
+        "pattern": "^#[0-9A-Fa-f]{6}$"
+       },
+       "provenance": {
+        "$ref": "#/$defs/provenance"
+       }
+      },
+      "additionalProperties": false
+     }
+    },
+    "materials": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "part",
+       "surface"
+      ],
+      "properties": {
+       "part": {
+        "type": "string"
+       },
+       "surface": {
+        "enum": [
+         "chitin",
+         "skin",
+         "scales",
+         "fur",
+         "feathers",
+         "bone",
+         "horn",
+         "metal",
+         "stone",
+         "wood",
+         "cloth",
+         "ooze",
+         "eye",
+         "teeth_claws",
+         "other"
+        ]
+       },
+       "shading": {
+        "enum": [
+         "default_lit",
+         "subsurface",
+         "masked",
+         "translucent"
+        ]
+       }
+      },
+      "additionalProperties": false
+     }
+    }
+   }
+  },
+  "variants": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "kind",
+     "label",
+     "default",
+     "statblocks"
+    ],
+    "additionalProperties": false,
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+     },
+     "kind": {
+      "enum": [
+       "base",
+       "look",
+       "material",
+       "attachment",
+       "scale",
+       "form"
+      ]
+     },
+     "label": {
+      "type": "string"
+     },
+     "variant_of": {
+      "type": "string"
+     },
+     "default": {
+      "type": "boolean"
+     },
+     "statblocks": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "asset_key": {
+      "type": "string",
+      "pattern": "^creature\\.[a-z0-9_]+\\.[a-z0-9_]+$"
+     },
+     "changes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "provenance": {
+      "$ref": "#/$defs/provenance"
+     }
+    }
+   }
+  },
+  "behaviour": {
+   "type": "object",
+   "required": [
+    "movement_modes",
+    "clips"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "movement_modes": {
+     "type": "object",
+     "minProperties": 1,
+     "additionalProperties": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "propertyNames": {
+      "enum": [
+       "walk",
+       "fly",
+       "hover",
+       "swim",
+       "climb",
+       "burrow"
+      ]
+     }
+    },
+    "clips": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "category",
+       "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9_]+$"
+       },
+       "category": {
+        "enum": [
+         "idle",
+         "move",
+         "attack",
+         "hit_react",
+         "death",
+         "cast",
+         "ambient"
+        ]
+       },
+       "status": {
+        "enum": [
+         "required",
+         "not_required",
+         "optional"
+        ]
+       },
+       "source_action": {
+        "type": "string"
+       },
+       "mode": {
+        "type": "string"
+       },
+       "reason": {
+        "type": "string"
+       },
+       "root_motion": {
+        "type": "boolean"
+       },
+       "loop": {
+        "type": "boolean"
+       },
+       "notes": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    "idle_notes": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/fact"
+     }
+    }
+   }
+  },
+  "lore": {
+   "type": "object",
+   "required": [
+    "status",
+    "source_file",
+    "fact_ids"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "status": {
+     "enum": [
+      "provisional_lore",
+      "kb_confirmed"
+     ]
+    },
+    "source_file": {
+     "type": "string"
+    },
+    "source_sha256": {
+     "type": "string"
+    },
+    "fact_ids": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "conflicts_open": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "references": {
+   "type": "object",
+   "required": [
+    "manifest",
+    "approved_views"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "manifest": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "approved_views": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "required_views": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "production": {
+   "type": "object",
+   "required": [
+    "family",
+    "route",
+    "budget_class",
+    "render_path"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "family": {
+     "enum": [
+      "biped_humanoid",
+      "biped_monster",
+      "quadruped",
+      "winged_quadruped",
+      "flyer",
+      "serpentine",
+      "many_legged",
+      "swimmer",
+      "hover",
+      "amorphous",
+      "rigid_object"
+     ]
+    },
+    "route": {
+     "enum": [
+      "K",
+      "G",
+      "G_gapfill",
+      "D_rescrape",
+      "B",
+      "S",
+      "undecided"
+     ]
+    },
+    "budget_class": {
+     "enum": [
+      "T",
+      "S",
+      "M",
+      "L",
+      "H",
+      "G"
+     ]
+    },
+    "render_path": {
+     "enum": [
+      "nanite_skinned",
+      "classic_lod"
+     ]
+    },
+    "render_path_reason": {
+     "type": "string"
+    },
+    "tools": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "provisional": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Ids of PROVISIONAL_DEFAULTS.md entries this bible relies on."
+  }
+ }
+}

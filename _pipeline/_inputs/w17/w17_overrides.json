@@ -1,0 +1,17 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 17 provisional overrides (Claude, 2026-12-10); facts from _lore_interim/w17. Verbeeg dropped: no statblock in the bestiary.",
+ "notes": {
+  "amnizu": "Winged robed devil, 183 cm.",
+  "canoloth": "Eyeless dog-like yugoloth, 300 cm long.",
+  "arcanaloth": "Jackal-headed robed yugoloth, 183 cm.",
+  "braxat": "Armoured psionic giant, 305 cm."
+ },
+ "creatures": {
+  "amnizu": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 183, "fact_id": "amnizu.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Amnizu", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "canoloth": {"family": "quadruped", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 300, "fact_id": "canoloth.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Canoloth", "default": true}], "materials": [{"part": "body", "surface": "chitin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "arcanaloth": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 183, "fact_id": "arcanaloth.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Arcanaloth", "default": true}], "materials": [{"part": "body", "surface": "fur", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "braxat": {"family": "biped_monster", "stance": "hunched_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 305, "fact_id": "braxat.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Braxat", "default": true}], "materials": [{"part": "body", "surface": "scales", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]}
+ }
+}

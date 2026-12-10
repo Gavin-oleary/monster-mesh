@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "drider",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "sha256": "09c78c04f37e35b37336119324921b069d42ff41f39b0fe04ac184eef267c733",
+  "tris": 397389,
+  "non_manifold_edges": 191361,
+  "boundary_edges": 191361,
+  "shells": 12658,
+  "largest_shell_faces": 4094
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003",
+  "slug": "drider",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 700.0,
+  "close": "voxel",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+  "voxel_m": 0.004531203294783646
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 288426,
+  "bbox_cm": [
+   317.06,
+   299.99,
+   275.85
+  ],
+  "origin_z_min_cm": -0.021,
+  "measure": "length",
+  "measured_cm": 299.99,
+  "target_cm": 300.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\textures\\T_drider_BC_raw.png",
+   "px": 4096,
+   "sha256": "ef938ead86b84589423de95dd6f48f34812b8cf89168c4a4cafdb8c213bcc0e7"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\textures\\T_drider_BC.png",
+   "px": 4096,
+   "sha256": "322e04244ca962b74060d63dc2e54e8666f69dd7b511a7f8dca13a40a8441032"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\textures\\T_drider_N.png",
+   "px": 4096,
+   "sha256": "cc6a39aae92c2e927eb787b28d362379c6e67d5da97dc1e3e093fa3e9d6a5905"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\textures\\T_drider_ORM.png",
+   "px": 4096,
+   "sha256": "bb7ba9c6dbfe98ca902301b3c68ef74d22c5e50af28674ff07595de278000c7a"
+  }
+ },
+ "delight": {
+  "lum_up": 0.20881836116313934,
+  "lum_down": 0.016825934872031212,
+  "ratio_up_over_down": 12.411,
+  "bc_srgb_p02_p98": [
+   0.0,
+   87.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.21352429687976837,
+    "lum_down": 0.013917377218604088,
+    "ratio_up_over_down": 15.342,
+    "bc_srgb_p02_p98": [
+     0.0,
+     87.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.2578,
+    -0.47,
+    -0.5527,
+    -0.6866,
+    -0.7675,
+    -0.8759,
+    -0.2245,
+    -0.429,
+    -0.4624,
+    -0.4368,
+    -0.5645,
+    -0.6953,
+    -0.1107,
+    -0.3267,
+    -0.2273,
+    -0.3145,
+    -0.3358,
+    -0.1744,
+    -0.0191,
+    -0.1833,
+    -0.0491,
+    -0.0667,
+    -0.0739,
+    -0.0348,
+    0.0212,
+    -0.094,
+    -0.0399,
+    0.0573,
+    0.0524,
+    0.2075,
+    0.0517,
+    0.0242,
+    0.0437,
+    0.1294,
+    0.1725,
+    0.2347,
+    0.0814,
+    0.1178,
+    0.1098,
+    0.1504,
+    0.1823,
+    0.3314,
+    0.1428,
+    0.2008,
+    0.1578,
+    0.221,
+    0.201,
+    0.2868,
+    0.1402,
+    0.2974,
+    0.211,
+    0.2233,
+    0.285,
+    0.4678,
+    0.1343,
+    0.2921,
+    0.1995,
+    0.1888,
+    0.3208,
+    0.6141,
+    0.0098,
+    0.2365,
+    0.2106,
+    0.1728,
+    0.1259,
+    0.255,
+    -0.0924,
+    0.148,
+    0.2611,
+    0.1495,
+    0.0674,
+    0.1156
+   ],
+   "shade_p05_p95": [
+    0.773,
+    1.223
+   ],
+   "after": {
+    "lum_up": 0.20881836116313934,
+    "lum_down": 0.016825934872031212,
+    "ratio_up_over_down": 12.411,
+    "bc_srgb_p02_p98": [
+     0.0,
+     87.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+    "ref_mean_srgb": [
+     69.1,
+     65.5,
+     71.0
+    ],
+    "before_mean_srgb": [
+     14.5,
+     13.1,
+     14.3
+    ],
+    "spread_gain": [
+     1.369,
+     1.394,
+     1.362
+    ],
+    "after": {
+     "lum_up": 0.47632893919944763,
+     "lum_down": 0.21147660911083221,
+     "ratio_up_over_down": 2.252,
+     "bc_srgb_p02_p98": [
+      48.0,
+      169.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\SM_drider.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\SM_drider.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\drider\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 14.7,
+  "remesh_decimate": 42.11,
+  "uv": 0.5,
+  "bake_emit": 18.7,
+  "bake_normal": 4.39,
+  "bake_objnormal": 5.4,
+  "bake_ao": 5.78,
+  "delight_check": 7.57,
+  "export": 1.98,
+  "renders": 0.87
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

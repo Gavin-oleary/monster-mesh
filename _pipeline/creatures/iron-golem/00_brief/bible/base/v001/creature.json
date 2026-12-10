@@ -1,0 +1,244 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "iron-golem",
+ "index_id": "iron-golem-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Iron Golem",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/238",
+    "statblock_sha256": "832a916ea828f0f27bf997017cdaa0f6870431741e66a115739e5af564c03de0",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/261",
+    "statblock_sha256": "e5871029d81cf7eb522415811d1a30d415c695821ee98af32a9df2cad2d8070e",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "construct",
+  "size_category": "L",
+  "cr": "16"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 366,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "iron-golem.lore.03",
+     "source_id": "wiki-Iron_golem",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "upright_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 183.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "iron-golem.lore.01",
+    "text": "Bipedal construct of iron shaped like an armoured guardian, smoother than a stone golem.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "iron-golem.lore.01",
+     "source_id": "wiki-Iron_golem",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "iron-golem.lore.02",
+    "text": "Often carries a sword built into its body.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "iron-golem.lore.02",
+     "source_id": "wiki-Iron_golem",
+     "locator": "Combat"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "metal",
+    "shading": "default_lit"
+   },
+   {
+    "part": "sword",
+    "surface": "metal",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Iron golem",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.iron_golem.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_slam",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Slam",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_sword",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Sword",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_poison_breath",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Poison Breath",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_bladed_arm",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bladed Arm",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_fiery_bolt",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Fiery Bolt",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "iron-golem.lore.04",
+    "text": "Obeys its maker absolutely; stands dormant when idle; fights with brute strength and breathes poison gas.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "iron-golem.lore.04",
+     "source_id": "wiki-Iron_golem",
+     "locator": "Behavior + Combat"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "iron-golem.lore.json",
+  "source_sha256": "48ededaf190e1c44fd3349034cee4a92670180f75ce55a17bc3d7400d13e0578",
+  "fact_ids": [
+   "iron-golem.lore.01",
+   "iron-golem.lore.02",
+   "iron-golem.lore.03",
+   "iron-golem.lore.04",
+   "iron-golem.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

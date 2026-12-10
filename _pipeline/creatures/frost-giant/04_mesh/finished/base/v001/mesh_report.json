@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "frost-giant",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "e4b4102394f27c17b2186513f73896e80d8c45856d66193f44a095bcc166507e",
+  "tris": 392427,
+  "non_manifold_edges": 256131,
+  "boundary_edges": 256131,
+  "shells": 23347,
+  "largest_shell_faces": 4759
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001",
+  "slug": "frost-giant",
+  "measure": "height",
+  "target_cm": 640.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.01903949919723697
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 383736,
+  "bbox_cm": [
+   573.4,
+   764.08,
+   640.01
+  ],
+  "origin_z_min_cm": 0.007,
+  "measure": "height",
+  "measured_cm": 640.01,
+  "target_cm": 640.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\textures\\T_frost-giant_BC_raw.png",
+   "px": 4096,
+   "sha256": "1bc24ab11f3a3816735a3fbbe961de4fb907fcfeb81a26cdf86846594a23f7e8"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\textures\\T_frost-giant_BC.png",
+   "px": 4096,
+   "sha256": "090e08427569240f54fb927d05c0f284de499b9ad9985a2856ef215020948e1d"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\textures\\T_frost-giant_N.png",
+   "px": 4096,
+   "sha256": "c9259eb110a74057105813e3224faa34f365d4d878b9b25a28023fc814a04e62"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\textures\\T_frost-giant_ORM.png",
+   "px": 4096,
+   "sha256": "022e39ac82b48d0d0bf045447225024fec6f499615d60bcd42b19dcce7726366"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4048468768596649,
+  "lum_down": 0.049410589039325714,
+  "ratio_up_over_down": 8.194,
+  "bc_srgb_p02_p98": [
+   0.0,
+   191.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.48995450139045715,
+    "lum_down": 0.047667521983385086,
+    "ratio_up_over_down": 10.279,
+    "bc_srgb_p02_p98": [
+     0.0,
+     195.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.2065,
+    -1.2125,
+    -0.4596,
+    -0.1824,
+    0.5469,
+    1.1062,
+    -0.7384,
+    -1.2087,
+    -0.5367,
+    -0.419,
+    0.061,
+    0.9682,
+    -0.3343,
+    -0.9087,
+    -0.4439,
+    -0.3523,
+    -0.1363,
+    0.8099,
+    -0.2366,
+    -0.5315,
+    -0.4968,
+    -0.202,
+    -0.1485,
+    0.4213,
+    -0.1535,
+    -0.2809,
+    -0.6065,
+    -0.0337,
+    0.1832,
+    -0.0096,
+    -0.0504,
+    0.0123,
+    -0.391,
+    -0.1695,
+    0.2328,
+    0.2687,
+    -0.0533,
+    -0.0899,
+    -0.0827,
+    -0.2576,
+    0.072,
+    0.4022,
+    -0.1903,
+    -0.1313,
+    0.2182,
+    -0.1461,
+    -0.077,
+    0.158,
+    -0.2757,
+    -0.1957,
+    0.1909,
+    0.2153,
+    -0.1239,
+    0.2773,
+    -0.2752,
+    -0.0678,
+    0.053,
+    0.3441,
+    0.1215,
+    0.3493,
+    -0.2196,
+    -0.1467,
+    0.0184,
+    0.3609,
+    0.4501,
+    0.4359,
+    -0.2281,
+    -0.0888,
+    0.6448,
+    0.9781,
+    1.1153,
+    0.7511
+   ],
+   "shade_p05_p95": [
+    0.403,
+    3.023
+   ],
+   "after": {
+    "lum_up": 0.4048468768596649,
+    "lum_down": 0.049410589039325714,
+    "ratio_up_over_down": 8.194,
+    "bc_srgb_p02_p98": [
+     0.0,
+     191.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     93.8,
+     87.9,
+     87.5
+    ],
+    "before_mean_srgb": [
+     35.9,
+     35.3,
+     37.6
+    ],
+    "spread_gain": [
+     0.8,
+     0.836,
+     0.822
+    ],
+    "after": {
+     "lum_up": 0.5688318014144897,
+     "lum_down": 0.2746846675872803,
+     "ratio_up_over_down": 2.071,
+     "bc_srgb_p02_p98": [
+      59.7,
+      217.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\SM_frost-giant.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\SM_frost-giant.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\frost-giant\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.17,
+  "orient_scale": 5.47,
+  "remesh_decimate": 11.13,
+  "uv": 0.83,
+  "bake_emit": 22.01,
+  "bake_normal": 4.78,
+  "bake_objnormal": 6.55,
+  "bake_ao": 7.6,
+  "delight_check": 7.53,
+  "export": 1.59,
+  "renders": 0.92
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

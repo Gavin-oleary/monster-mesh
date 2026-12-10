@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "balor",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\balor\\04_mesh\\finished\\base\\v002\\SM_balor.glb",
+  "sha256": "c734836ad3ec1626ab9648084efdde6cd965e3227f2b5e04e0e4899d0b8ba3cf"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\balor\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "c5999698f1794006226a93b769f1203209b0deb967313f554aa4fadecce790c2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\balor\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "8040a77909ba92109760b92bf7a95128186bb44157dbaed4677c7b01d572d467",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\balor\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "20c63b6dd9e6269fac56117b45103094508c76eaa236f9fba4f3f448bf29ed9a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\balor\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "49c16c878fac2da58cd3d7afabde76350a22befc696007eb081163d4e9ad9bee",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\balor\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "84a829d615283f002f81c5d42ea5fbc3cac41010ba913e71d08c042b8a34c66c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\balor\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "ce25c4668df41b07f80ee16485aea3b2725ee270919e506891b1de16c400cff5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\balor\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  643.9,
+  266.6,
+  366.0
+ ]
+}

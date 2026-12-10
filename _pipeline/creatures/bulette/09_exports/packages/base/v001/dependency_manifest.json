@@ -1,0 +1,127 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Bulette",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\09_exports\\packages\\base\\v001\\SKM_Bulette.fbx",
+   "sha256": "a96845c3c07597a60d119f72f4d8eaf986012ba5f297a8f032b8e6a41e8aca8b"
+  },
+  {
+   "role": "texture",
+   "name": "T_bulette_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\09_exports\\packages\\base\\v001\\textures\\T_bulette_BC.png",
+   "sha256": "c19f0c6568064f02372f0e7e3b4334c56bca6203641bca8e2250697e4429e34a"
+  },
+  {
+   "role": "texture",
+   "name": "T_bulette_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\09_exports\\packages\\base\\v001\\textures\\T_bulette_N.png",
+   "sha256": "f1ee16d1748081aabda77bd1036d7c9d36e7ae4ab0c90afaf885457d96afffaa"
+  },
+  {
+   "role": "texture",
+   "name": "T_bulette_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\09_exports\\packages\\base\\v001\\textures\\T_bulette_ORM.png",
+   "sha256": "eb66b026eacdc5da4bcabfac0549c07687fd052071e2cce3afa2347ac0eb3997"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Bulette_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "a96845c3c07597a60d119f72f4d8eaf986012ba5f297a8f032b8e6a41e8aca8b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Bulette_move_walk",
+   "frames": 20,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "a96845c3c07597a60d119f72f4d8eaf986012ba5f297a8f032b8e6a41e8aca8b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_burrow",
+   "take": "AS_Bulette_move_burrow",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "a96845c3c07597a60d119f72f4d8eaf986012ba5f297a8f032b8e6a41e8aca8b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_Bulette_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "a96845c3c07597a60d119f72f4d8eaf986012ba5f297a8f032b8e6a41e8aca8b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_deadly_leap",
+   "take": "AS_Bulette_attack_deadly_leap",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "a96845c3c07597a60d119f72f4d8eaf986012ba5f297a8f032b8e6a41e8aca8b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Bulette_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "a96845c3c07597a60d119f72f4d8eaf986012ba5f297a8f032b8e6a41e8aca8b",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Bulette_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "a96845c3c07597a60d119f72f4d8eaf986012ba5f297a8f032b8e6a41e8aca8b",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "0684c7c809b17f3a70531081e4307463cac82631ee4638a5c9f97cc637d0dfff"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\07_rig\\base\\motion_proof_v001\\SKM_Bulette.blend",
+   "sha256": "abdd6b1a957937373b321ce36a3a877243a20885db4ccb26970f6135e1f6c2da"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\07_rig\\base\\motion_proof_v001\\SKM_Bulette.glb",
+   "sha256": "5faa707d6e47a7eecf59b49676c85d4c2e1f8644e9dccd1932af0c9340e29e85"
+  }
+ },
+ "all_hashed": true
+}

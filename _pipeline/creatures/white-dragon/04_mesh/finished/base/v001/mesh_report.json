@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "white-dragon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "75302cc15aae7dde278956870a1265f877ce82fe82e72c29a64c5b0f83b4b9aa",
+  "tris": 397262,
+  "non_manifold_edges": 383978,
+  "boundary_edges": 383978,
+  "shells": 47005,
+  "largest_shell_faces": 1636
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001",
+  "slug": "white-dragon",
+  "measure": "length",
+  "target_cm": 1200.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.03170270916489244
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 338413,
+  "bbox_cm": [
+   1262.57,
+   1200.04,
+   498.28
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 1200.04,
+  "target_cm": 1200.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_white-dragon_BC_raw.png",
+   "px": 4096,
+   "sha256": "e3288f7edf49d61bb95bf25b09095abfe8961182084035011166c44e825e8241"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_white-dragon_BC.png",
+   "px": 4096,
+   "sha256": "01ce3475cdea024158977b238c0e6aaaf1177d85fbf55013bff1ce436142af24"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_white-dragon_N.png",
+   "px": 4096,
+   "sha256": "1f4fd1aa7f87f81157446df04649da99b1b098cb28c1af6684544eb180128706"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_white-dragon_ORM.png",
+   "px": 4096,
+   "sha256": "40b16aca8465ba4d5fdb9706dbc35925a77c70842dcf6d1fe5542d017d2eba2b"
+  }
+ },
+ "delight": {
+  "lum_up": 0.6713298559188843,
+  "lum_down": 0.14065371453762054,
+  "ratio_up_over_down": 4.773,
+  "bc_srgb_p02_p98": [
+   0.0,
+   239.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.7374615669250488,
+    "lum_down": 0.1407638043165207,
+    "ratio_up_over_down": 5.239,
+    "bc_srgb_p02_p98": [
+     0.0,
+     243.3
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.0554,
+    -0.5448,
+    -0.1104,
+    -0.125,
+    -0.0537,
+    0.5835,
+    -0.9963,
+    -0.7305,
+    -0.1671,
+    -0.106,
+    -0.0019,
+    0.1077,
+    -0.6311,
+    -1.0206,
+    -0.1955,
+    -0.0442,
+    0.0707,
+    0.0494,
+    -0.2713,
+    -0.9437,
+    -0.2846,
+    -0.1076,
+    0.041,
+    -0.0346,
+    -0.2144,
+    -0.817,
+    -0.4751,
+    -0.0693,
+    0.0259,
+    -0.1171,
+    -0.1451,
+    -0.7162,
+    -0.5501,
+    -0.0867,
+    0.0246,
+    -0.0123,
+    -0.0692,
+    -0.4208,
+    -0.3261,
+    -0.1055,
+    -0.0122,
+    -0.0157,
+    -0.0153,
+    -0.2609,
+    -0.1161,
+    -0.119,
+    -0.0893,
+    -0.0062,
+    0.0117,
+    -0.1796,
+    -0.0492,
+    -0.0634,
+    -0.068,
+    -0.039,
+    0.0346,
+    -0.106,
+    0.0437,
+    0.0644,
+    0.0048,
+    -0.0675,
+    0.0551,
+    0.0546,
+    0.1934,
+    0.2379,
+    0.0887,
+    -0.0563,
+    0.0794,
+    0.564,
+    0.5386,
+    0.473,
+    0.4194,
+    0.03
+   ],
+   "shade_p05_p95": [
+    0.369,
+    1.792
+   ],
+   "after": {
+    "lum_up": 0.6713298559188843,
+    "lum_down": 0.14065371453762054,
+    "ratio_up_over_down": 4.773,
+    "bc_srgb_p02_p98": [
+     0.0,
+     239.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     166.0,
+     162.9,
+     145.1
+    ],
+    "before_mean_srgb": [
+     77.6,
+     73.2,
+     65.5
+    ],
+    "spread_gain": [
+     0.7,
+     0.7,
+     0.7
+    ],
+    "after": {
+     "lum_up": 0.8859111666679382,
+     "lum_down": 0.5257284641265869,
+     "ratio_up_over_down": 1.685,
+     "bc_srgb_p02_p98": [
+      110.8,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\SM_white-dragon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\SM_white-dragon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\white-dragon\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.13,
+  "orient_scale": 4.02,
+  "remesh_decimate": 4.66,
+  "uv": 0.68,
+  "bake_emit": 17.47,
+  "bake_normal": 4.65,
+  "bake_objnormal": 5.3,
+  "bake_ao": 5.86,
+  "delight_check": 7.74,
+  "export": 1.32,
+  "renders": 0.65
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

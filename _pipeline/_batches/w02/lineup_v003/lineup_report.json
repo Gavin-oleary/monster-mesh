@@ -1,0 +1,289 @@
+{
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v003\\lineup.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v003\\fire-giant.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v003\\bronze-dragon.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v003\\bulette.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v003\\displacer-beast.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v003\\manticore.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v003\\earth-elemental.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v003\\flameskull.png"
+ ],
+ "crowd": {
+  "fire-giant": {
+   "frame_ms_empty": 9.26,
+   "frame_ms_24_copies": 8.71,
+   "delta_ms": -0.55,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214619).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214622).csv"
+   },
+   "gpu_ms_empty": 3.441,
+   "gpu_ms_24_copies": 3.724,
+   "gpu_delta_ms": 0.283,
+   "render_thread_delta_ms": 0.0,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming",
+    "GPU/NaniteReadback",
+    "GPU/FXSystemPreRender"
+   ]
+  },
+  "bronze-dragon": {
+   "frame_ms_empty": 9.01,
+   "frame_ms_24_copies": 9.1,
+   "delta_ms": 0.08,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214624).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214626).csv"
+   },
+   "gpu_ms_empty": 3.25,
+   "gpu_ms_24_copies": 4.312,
+   "gpu_delta_ms": 1.062,
+   "render_thread_delta_ms": 5.525,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPUSceneInstanceCount",
+    "GPUTime",
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming"
+   ]
+  },
+  "bulette": {
+   "frame_ms_empty": 9.4,
+   "frame_ms_24_copies": 8.77,
+   "delta_ms": -0.63,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214628).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214630).csv"
+   },
+   "gpu_ms_empty": 3.387,
+   "gpu_ms_24_copies": 3.495,
+   "gpu_delta_ms": 0.108,
+   "render_thread_delta_ms": -1.106,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPUSceneInstanceCount",
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming",
+    "GPU/NaniteReadback"
+   ]
+  },
+  "displacer-beast": {
+   "frame_ms_empty": 8.99,
+   "frame_ms_24_copies": 8.74,
+   "delta_ms": -0.26,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214632).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214634).csv"
+   },
+   "gpu_ms_empty": 3.232,
+   "gpu_ms_24_copies": 3.458,
+   "gpu_delta_ms": 0.226,
+   "render_thread_delta_ms": 0.165,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPUSceneInstanceCount",
+    "GPUTime",
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming"
+   ]
+  },
+  "manticore": {
+   "frame_ms_empty": 9.01,
+   "frame_ms_24_copies": 8.89,
+   "delta_ms": -0.12,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214636).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214638).csv"
+   },
+   "gpu_ms_empty": 3.147,
+   "gpu_ms_24_copies": 3.445,
+   "gpu_delta_ms": 0.298,
+   "render_thread_delta_ms": 0.033,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPUSceneInstanceCount",
+    "GPUTime",
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming"
+   ]
+  },
+  "earth-elemental": {
+   "frame_ms_empty": 8.97,
+   "frame_ms_24_copies": 8.9,
+   "delta_ms": -0.07,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214640).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214642).csv"
+   },
+   "gpu_ms_empty": 3.129,
+   "gpu_ms_24_copies": 3.538,
+   "gpu_delta_ms": 0.409,
+   "render_thread_delta_ms": 0.161,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPUSceneInstanceCount",
+    "GPUTime",
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming"
+   ]
+  },
+  "flameskull": {
+   "frame_ms_empty": 8.95,
+   "frame_ms_24_copies": 8.88,
+   "delta_ms": -0.07,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214644).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261208_214646).csv"
+   },
+   "gpu_ms_empty": 3.175,
+   "gpu_ms_24_copies": 3.273,
+   "gpu_delta_ms": 0.098,
+   "render_thread_delta_ms": -0.016,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPUSceneInstanceCount",
+    "GPUTime",
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming"
+   ]
+  }
+ },
+ "facing": {
+  "fire-giant": {
+   "head_bone": "bone_5",
+   "head_minus_actor_cm": [
+    26.8,
+    -29.0,
+    400.0
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": 0
+  },
+  "bronze-dragon": {
+   "head_bone": "bone_34",
+   "head_minus_actor_cm": [
+    -162.1,
+    -178.4,
+    1108.8
+   ],
+   "forward_ok": false,
+   "mesh_yaw_deg": -90
+  },
+  "bulette": {
+   "head_bone": "bone_24",
+   "head_minus_actor_cm": [
+    152.5,
+    -97.1,
+    87.3
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": -90
+  },
+  "displacer-beast": {
+   "head_bone": "bone_5",
+   "head_minus_actor_cm": [
+    96.0,
+    32.4,
+    57.4
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": 90
+  },
+  "manticore": {
+   "head_bone": "bone_19",
+   "head_minus_actor_cm": [
+    62.6,
+    -20.9,
+    156.7
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": -90
+  },
+  "earth-elemental": {
+   "head_bone": "bone_5",
+   "head_minus_actor_cm": [
+    80.1,
+    10.9,
+    279.1
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": 90
+  },
+  "flameskull": {
+   "head_bone": "jaw",
+   "head_minus_actor_cm": [
+    7.5,
+    -0.6,
+    129.5
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": 90
+  }
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "slug": "pit-fiend",
+ "asset": "PitFiend",
+ "dest": "/Game/ASOT/Creatures/PitFiend",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/PitFiend/SKM_PitFiend",
+  "SK": "/Game/ASOT/Creatures/PitFiend/SK_PitFiend",
+  "PHYS": "/Game/ASOT/Creatures/PitFiend/PHYS_PitFiend",
+  "ABP": "/Game/ASOT/Creatures/PitFiend/ABP_PitFiend",
+  "BP": "/Game/ASOT/Creatures/PitFiend/BP_PitFiend",
+  "MI": "/Game/ASOT/Creatures/PitFiend/Materials/MI_PitFiend",
+  "T_BC": "/Game/ASOT/Creatures/PitFiend/Textures/T_PitFiend_BC",
+  "T_N": "/Game/ASOT/Creatures/PitFiend/Textures/T_PitFiend_N",
+  "T_ORM": "/Game/ASOT/Creatures/PitFiend/Textures/T_PitFiend_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/PitFiend/Materials/MI_PitFiend.MI_PitFiend"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_move_walk",
+   "length_s": 1.067,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_fly",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_move_fly",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_claw",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_attack_claw",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_mace",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_attack_mace",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_tail",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_attack_tail",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_devilish_claw",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_attack_devilish_claw",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_fiery_mace",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_attack_fiery_mace",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "cast",
+   "asset": "/Game/ASOT/Creatures/PitFiend/Animations/AS_PitFiend_cast",
+   "length_s": 1.5,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

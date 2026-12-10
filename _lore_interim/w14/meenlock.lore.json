@@ -1,0 +1,163 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Meenlock",
+ "slug": "meenlock",
+ "index_id": "meenlock-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Meenlock",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/153",
+   "statblock_sha256": "02cf3fc34d02a5dbe64bab7e695c97674ad931722bd35866a11495748baa45d5",
+   "size": [
+    "S"
+   ],
+   "type": "fey",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Meenlock",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/81",
+   "statblock_sha256": "f8a93fac4033ff7e5469352cd40f5ac8fd5e8dfcba6180e58d4496f430f494ae",
+   "size": [
+    "S"
+   ],
+   "type": "fey",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Meenlock",
+   "kind": "fr_wiki",
+   "title": "Meenlock",
+   "url": "https://forgottenrealms.fandom.com/wiki/Meenlock",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "meenlock.lore.01",
+   "category": "appearance",
+   "text": "Hunched, deformed fey whose long claws drag on the ground; shaggy spine-like hair over a sore-covered hide.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Meenlock",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 3rd edition",
+     "Monstrous Compendium Annual Volume Two"
+    ]
+   }
+  },
+  {
+   "id": "meenlock.lore.02",
+   "category": "appearance",
+   "text": "Pale hairless head with flat nose, small toothy mouth and yellow insect-like eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Meenlock",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 3rd edition",
+     "Monstrous Compendium Annual Volume Two"
+    ]
+   }
+  },
+  {
+   "id": "meenlock.lore.03",
+   "category": "scale",
+   "text": "Small fey, stooped; modelled about 3 ft (91 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Meenlock",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "meenlock.lore.04",
+   "category": "behaviour",
+   "text": "Avoids open fights; stalks and torments victims one at a time, speaking telepathically.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Meenlock",
+    "locator": "Personality/Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 3rd edition",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "meenlock.lore.05",
+   "category": "habitat",
+   "text": "Small broods in hidden underground lairs with disguised entrances.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Meenlock",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual II 3rd edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Meenlock"
+  ],
+  "scale": [
+   "wiki-Meenlock"
+  ],
+  "behaviour": [
+   "wiki-Meenlock"
+  ],
+  "habitat": [
+   "wiki-Meenlock"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

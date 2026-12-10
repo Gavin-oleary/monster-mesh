@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "hellwasp",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\04_mesh\\finished\\base\\v002\\SM_hellwasp.glb",
+  "sha256": "48a7b7bed937ee148a51c2856291871d845bd8c07b6a4e86a9a0d493b64e1de1"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "6d30bda97a407d65db75d618798daf0e7fbf41c889be9f152fc8ce0365dd7893",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "3d73e452eaab632c40b92bcafca571172b656d717e1d1d3dc02321b6f161d961",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "36c9e7b6a74caec247a83f227cbebdb93b257d1e4d91b71763ff57be53ea44c7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "e5254f086c59b07ec2cd00905c2d7795a8ffdd1cd9cb6a2cd2f028e18951640b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "f4cf2e4d9fecfb86d5ca13c5a9fe9b39d06d94b95fbfec2ccb3301358ea01edb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "26b508e98e93b6d0fd813a4a78da3c7df83e6f6a551dea443fea81d49f9fd309",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "15f11039be16765a3b77ecb980ee0ca5d1be8804cb59a3e314b3e57b31b8e54f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\hellwasp\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  254.3,
+  240.0,
+  178.8
+ ]
+}

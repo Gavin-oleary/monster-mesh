@@ -1,0 +1,3 @@
+$cmd = 'powershell -NoProfile -ExecutionPolicy Bypass -File C:\AI\_claude\w01_rig_one.ps1 -Ver w810 pit-fiend neh-thalggu red-dragon scarecrow white-dragon drider chitine black-dragon flesh-golem green-dragon ochre-jelly banderhobb brass-dragon devourer gold-dragon lemure'
+$r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{CommandLine = $cmd}
+"LAUNCHED $($r.ReturnValue)"

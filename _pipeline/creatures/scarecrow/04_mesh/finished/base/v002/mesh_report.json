@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "scarecrow",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "62ac1cfc71ba631003898af800f7c7d8867918c08299ac8de06b21f58c2597fa",
+  "tris": 380407,
+  "non_manifold_edges": 291715,
+  "boundary_edges": 291715,
+  "shells": 36781,
+  "largest_shell_faces": 1245
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002",
+  "slug": "scarecrow",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.005212772698801578
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 2,
+  "largest_shell_faces": 226883,
+  "bbox_cm": [
+   131.91,
+   109.34,
+   183.03
+  ],
+  "origin_z_min_cm": -0.023,
+  "measure": "height",
+  "measured_cm": 183.03,
+  "target_cm": 183.0,
+  "scale_error_pct": 0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\textures\\T_scarecrow_BC_raw.png",
+   "px": 4096,
+   "sha256": "4d4c4ac086188f307b16cd12fa6babb790716e9b226abc0b9922f69c780980ff"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\textures\\T_scarecrow_BC.png",
+   "px": 4096,
+   "sha256": "2f194990ac4493004595e7b56b016b8d3219f4cee0048fc3bcfe2dfeff6f896a"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\textures\\T_scarecrow_N.png",
+   "px": 4096,
+   "sha256": "ac52e688a7b329b78ba621e508797b91255dcfed6800a2e39be4f9bd95c40c6c"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\textures\\T_scarecrow_ORM.png",
+   "px": 4096,
+   "sha256": "2ad82d54519267bca2b14e47a8bf95bb7f5df1859ebcdbbef0f236fabebeb098"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4099850356578827,
+  "lum_down": 0.04684995859861374,
+  "ratio_up_over_down": 8.751,
+  "bc_srgb_p02_p98": [
+   0.0,
+   149.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4417705237865448,
+    "lum_down": 0.04031287506222725,
+    "ratio_up_over_down": 10.959,
+    "bc_srgb_p02_p98": [
+     0.0,
+     136.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.0401,
+    -0.577,
+    0.0242,
+    0.1959,
+    0.2516,
+    0.2543,
+    -0.8581,
+    -0.713,
+    -0.1368,
+    0.1382,
+    0.2115,
+    0.2681,
+    -0.325,
+    -0.4813,
+    -0.1868,
+    0.1322,
+    0.2087,
+    0.2624,
+    -0.1007,
+    -0.2234,
+    -0.1626,
+    0.1382,
+    0.2161,
+    0.2625,
+    -0.0408,
+    -0.0784,
+    -0.1229,
+    0.1411,
+    0.2284,
+    0.2652,
+    -0.0058,
+    0.0143,
+    -0.0037,
+    0.1347,
+    0.2291,
+    0.2752,
+    0.0392,
+    0.1053,
+    0.0816,
+    0.1592,
+    0.2293,
+    0.2956,
+    0.0649,
+    0.1543,
+    0.1384,
+    0.1935,
+    0.2194,
+    0.2964,
+    0.0543,
+    0.1527,
+    0.1699,
+    0.2086,
+    0.2313,
+    0.2808,
+    0.0394,
+    0.1561,
+    0.1703,
+    0.1953,
+    0.2433,
+    0.275,
+    -0.0354,
+    0.144,
+    0.1782,
+    0.2346,
+    0.285,
+    0.3155,
+    0.0408,
+    0.1444,
+    0.2358,
+    0.274,
+    0.3011,
+    0.3411
+   ],
+   "shade_p05_p95": [
+    0.424,
+    1.345
+   ],
+   "after": {
+    "lum_up": 0.4099850356578827,
+    "lum_down": 0.04684995859861374,
+    "ratio_up_over_down": 8.751,
+    "bc_srgb_p02_p98": [
+     0.0,
+     149.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     104.1,
+     91.1,
+     71.7
+    ],
+    "before_mean_srgb": [
+     40.3,
+     32.0,
+     25.1
+    ],
+    "spread_gain": [
+     0.7,
+     0.783,
+     0.964
+    ],
+    "after": {
+     "lum_up": 0.5780931711196899,
+     "lum_down": 0.2977953255176544,
+     "ratio_up_over_down": 1.941,
+     "bc_srgb_p02_p98": [
+      66.7,
+      181.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\SM_scarecrow.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\SM_scarecrow.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\scarecrow\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.08,
+  "orient_scale": 3.69,
+  "remesh_decimate": 6.02,
+  "uv": 0.44,
+  "bake_emit": 17.84,
+  "bake_normal": 4.38,
+  "bake_objnormal": 5.26,
+  "bake_ao": 5.61,
+  "delight_check": 7.47,
+  "export": 1.07,
+  "renders": 0.68
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

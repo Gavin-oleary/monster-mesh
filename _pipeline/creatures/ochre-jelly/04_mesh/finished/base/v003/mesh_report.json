@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "ochre-jelly",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "3d479513590000beb53d83363a87866a89f124342c85f986dbcfd1a97bbb279f",
+  "tris": 378028,
+  "non_manifold_edges": 119602,
+  "boundary_edges": 119602,
+  "shells": 6631,
+  "largest_shell_faces": 10741
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003",
+  "slug": "ochre-jelly",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.009148495893290504
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 252123,
+  "bbox_cm": [
+   296.01,
+   300.03,
+   239.14
+  ],
+  "origin_z_min_cm": -0.023,
+  "measure": "length",
+  "measured_cm": 300.03,
+  "target_cm": 300.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\textures\\T_ochre-jelly_BC_raw.png",
+   "px": 4096,
+   "sha256": "a3d5eb7a4e2fe1e2e1a32c8f398ac722cb57f098c4322cda7d766601ddfb3499"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\textures\\T_ochre-jelly_BC.png",
+   "px": 4096,
+   "sha256": "3a4412ef085af8b8ba78c1f0abbe03ec40142ba87de5664e2f867461c32e9d20"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\textures\\T_ochre-jelly_N.png",
+   "px": 4096,
+   "sha256": "8c74acfdb55ea7580a2698ee598a5fe89f368d020b17dda1029637fa9434f9df"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\textures\\T_ochre-jelly_ORM.png",
+   "px": 4096,
+   "sha256": "753f7f6902a79de303223e0fcf56b61dc40031979dc74041117054733600eced"
+  }
+ },
+ "delight": {
+  "lum_up": 0.38854771852493286,
+  "lum_down": 0.08511430770158768,
+  "ratio_up_over_down": 4.565,
+  "bc_srgb_p02_p98": [
+   0.0,
+   168.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4003377854824066,
+    "lum_down": 0.07922641932964325,
+    "ratio_up_over_down": 5.053,
+    "bc_srgb_p02_p98": [
+     0.0,
+     177.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.0959,
+    0.1133,
+    -0.8504,
+    -0.6324,
+    -0.7782,
+    -0.2542,
+    0.061,
+    -0.1857,
+    -0.7228,
+    -0.7005,
+    -0.7614,
+    -0.53,
+    0.2275,
+    -0.1959,
+    -0.7577,
+    -0.5326,
+    -0.37,
+    -0.4221,
+    0.2158,
+    0.264,
+    -0.5444,
+    -0.3125,
+    -0.1421,
+    -0.0856,
+    0.0446,
+    0.3571,
+    -0.4905,
+    -0.2151,
+    0.0332,
+    0.223,
+    -0.0342,
+    0.2989,
+    -0.5826,
+    -0.1093,
+    0.1618,
+    0.3353,
+    0.0169,
+    0.4469,
+    -0.4947,
+    -0.1408,
+    0.3147,
+    0.2094,
+    -0.0796,
+    0.1369,
+    -0.4075,
+    -0.0379,
+    0.532,
+    0.3821,
+    -0.2755,
+    -0.0286,
+    -0.317,
+    -0.0014,
+    0.5324,
+    0.6238,
+    -0.5441,
+    -0.2527,
+    -0.1371,
+    0.0469,
+    0.4886,
+    0.6845,
+    -0.6611,
+    -0.4967,
+    -0.1478,
+    0.2463,
+    0.344,
+    0.501,
+    -0.5068,
+    -0.3997,
+    -0.0182,
+    0.3286,
+    0.1919,
+    0.4228
+   ],
+   "shade_p05_p95": [
+    0.516,
+    1.866
+   ],
+   "after": {
+    "lum_up": 0.38854771852493286,
+    "lum_down": 0.08511430770158768,
+    "ratio_up_over_down": 4.565,
+    "bc_srgb_p02_p98": [
+     0.0,
+     168.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     147.1,
+     115.4,
+     71.4
+    ],
+    "before_mean_srgb": [
+     59.3,
+     46.3,
+     32.8
+    ],
+    "spread_gain": [
+     0.827,
+     0.876,
+     0.762
+    ],
+    "after": {
+     "lum_up": 0.6367177963256836,
+     "lum_down": 0.37726229429244995,
+     "ratio_up_over_down": 1.688,
+     "bc_srgb_p02_p98": [
+      77.7,
+      219.1
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\SM_ochre-jelly.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\SM_ochre-jelly.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 3.22,
+  "orient_scale": 6.38,
+  "remesh_decimate": 13.14,
+  "uv": 0.55,
+  "bake_emit": 24.29,
+  "bake_normal": 4.6,
+  "bake_objnormal": 6.07,
+  "bake_ao": 5.84,
+  "delight_check": 7.78,
+  "export": 3.77,
+  "renders": 3.03
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

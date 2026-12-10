@@ -1,0 +1,147 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Giant Sea Horse",
+ "slug": "giant-sea-horse",
+ "index_id": "giant-sea-horse-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Giant Sea Horse",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/177",
+   "statblock_sha256": "f9e3245ec982b20a19d1a9ac82bdec2349b3ec609c3cbf3cd7f6a9deedd016ec",
+   "size": [
+    "L"
+   ],
+   "type": "beast",
+   "cr": "1/2",
+   "hasFluff": true,
+   "hasFluffImages": false,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Giant_sea_horse",
+   "kind": "fr_wiki",
+   "title": "Giant sea horse",
+   "url": "https://forgottenrealms.fandom.com/wiki/Giant_sea_horse",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "giant-sea-horse.lore.01",
+   "category": "appearance",
+   "text": "Large, flamboyantly coloured sea horse with a long body and curled tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_sea_horse",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "giant-sea-horse.lore.02",
+   "category": "behaviour",
+   "text": "Shy herbivore that avoids surface dwellers; favoured mount of sea elves and tritons.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_sea_horse",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "giant-sea-horse.lore.03",
+   "category": "scale",
+   "text": "Large beast; modelled about 10 ft (300 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_sea_horse",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "giant-sea-horse.lore.04",
+   "category": "combat",
+   "text": "Defends itself by headbutting; trained ones also strike with the tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_sea_horse",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "giant-sea-horse.lore.05",
+   "category": "habitat",
+   "text": "Most oceans except the coldest, e.g. around the Moonshae Isles.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_sea_horse",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Moonshae"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Giant_sea_horse"
+  ],
+  "scale": [
+   "wiki-Giant_sea_horse"
+  ],
+  "behaviour": [
+   "wiki-Giant_sea_horse"
+  ],
+  "habitat": [
+   "wiki-Giant_sea_horse"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "gorgon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\SM_gorgon.glb",
+  "sha256": "736c2c6f7c289664f3d82fcea3e07eac6c2fe9a8d7953b81fe8f95ab7ffad5b5"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "6a7f8924c4f0c542166e0e752a2786b15901fb6112b8b149e54409e4f4f4b957",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "5af037e7d0b457a44b2055f18e835d2b66e22102f46052a6ef816545f639eb43",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "7b44d82f21912f90604d7cc65a7d7501dbd62bed7292c1929a542328645d751b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "4dd02529b204c57f37af32b499cc01e52af7e0f5d94cd4cd19910f283084b702",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "f3628450d58d06f91be2746d40934f0b3a9b1e5f9140c340b8295bbc9a8f5f37",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "893778ccb3a0034880b9c5f4b9ea9a2d3c6749b89df7accd56e42753b5345db7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "5be9201c3625101dc41d8cae36c42204a7bf14787c7f8e3dee77a25f3ecbffbd",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  394.4,
+  300.0,
+  279.0
+ ]
+}

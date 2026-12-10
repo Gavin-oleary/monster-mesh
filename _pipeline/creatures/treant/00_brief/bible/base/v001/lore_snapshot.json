@@ -1,0 +1,180 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Treant",
+ "slug": "treant",
+ "index_id": "treant-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Treant",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/390",
+   "statblock_sha256": "57246d03645528ab4edcc51579aa172e587f394d185156613a27f0c44d6720d0",
+   "size": [
+    "H"
+   ],
+   "type": "plant",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Treant",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/439",
+   "statblock_sha256": "64b49186772c5fa3915510277ee1c41950d9d7a4713e141153308eb5eebc13cd",
+   "size": [
+    "H"
+   ],
+   "type": "plant",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Treant",
+   "kind": "fr_wiki",
+   "title": "Treant",
+   "url": "https://forgottenrealms.fandom.com/wiki/Treant",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Treant",
+   "present": true,
+   "chars": 1983,
+   "images": [
+    "bestiary/MM/Treant.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Treant",
+   "present": true,
+   "chars": 1062,
+   "images": [
+    "bestiary/XMM/Treant.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "treant.lore.01",
+   "category": "appearance",
+   "text": "A walking tree with a face in its bark, a trunk split into legs and long branches for arms.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Treant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Elminster's Ecologies/Cormanthor"
+    ]
+   }
+  },
+  {
+   "id": "treant.lore.02",
+   "category": "appearance",
+   "text": "Wood that looks stone-hard but is full of water-carrying tubes; leafy crown.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Treant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Elminster's Ecologies/Cormanthor"
+    ]
+   }
+  },
+  {
+   "id": "treant.lore.03",
+   "category": "scale",
+   "text": "Huge plant; modelled about 18 ft (549 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Treant",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "treant.lore.04",
+   "category": "behaviour",
+   "text": "Young treants are restless; old ones stand rooted in long contemplation like ordinary trees.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Treant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Elminster's Ecologies/Cormanthor"
+    ]
+   }
+  },
+  {
+   "id": "treant.lore.05",
+   "category": "habitat",
+   "text": "Ancient forests they guard.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Treant",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Treant"
+  ],
+  "scale": [
+   "wiki-Treant"
+  ],
+  "behaviour": [
+   "wiki-Treant"
+  ],
+  "habitat": [
+   "wiki-Treant"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

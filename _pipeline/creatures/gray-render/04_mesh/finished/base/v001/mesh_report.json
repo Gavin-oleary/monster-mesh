@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "gray-render",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "d6d3ac8c333256387dc2392ab73e066f7e336ca05aa54ef0fa4e6f0103444a3f",
+  "tris": 390678,
+  "non_manifold_edges": 192428,
+  "boundary_edges": 192428,
+  "shells": 13026,
+  "largest_shell_faces": 2767
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001",
+  "slug": "gray-render",
+  "measure": "height",
+  "target_cm": 274.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006812952181492927
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 273623,
+  "bbox_cm": [
+   217.71,
+   265.41,
+   274.01
+  ],
+  "origin_z_min_cm": -0.008,
+  "measure": "height",
+  "measured_cm": 274.01,
+  "target_cm": 274.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\textures\\T_gray-render_BC_raw.png",
+   "px": 4096,
+   "sha256": "628bdd83fe9a8f104a644395f86e29169818f060f834acf4c0ad5416878a6efc"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\textures\\T_gray-render_BC.png",
+   "px": 4096,
+   "sha256": "55686b961796a72f5abdbc0b514422c3a7401337b375e84fd9ece626c6baf4a3"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\textures\\T_gray-render_N.png",
+   "px": 4096,
+   "sha256": "aa5ca0d428b7fc2e3ab2067f240ef8aafc586e8b0c705fe985201f4440a6c026"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\textures\\T_gray-render_ORM.png",
+   "px": 4096,
+   "sha256": "d0a6c01ca5451b81575ab6b4d8477439e0ba137e55264a1cd347f0bae326c13e"
+  }
+ },
+ "delight": {
+  "lum_up": 0.32526224851608276,
+  "lum_down": 0.040135689079761505,
+  "ratio_up_over_down": 8.104,
+  "bc_srgb_p02_p98": [
+   0.0,
+   143.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.34779223799705505,
+    "lum_down": 0.036553755402565,
+    "ratio_up_over_down": 9.515,
+    "bc_srgb_p02_p98": [
+     0.0,
+     146.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.2723,
+    -1.4155,
+    -0.6983,
+    -0.4122,
+    -0.0847,
+    0.212,
+    -0.0768,
+    -1.5992,
+    -0.6448,
+    -0.2702,
+    -0.1536,
+    0.2314,
+    0.0549,
+    -1.4833,
+    -0.512,
+    -0.2745,
+    -0.1789,
+    0.0536,
+    0.1041,
+    -0.9867,
+    -0.5745,
+    -0.3583,
+    -0.0429,
+    0.1291,
+    0.0805,
+    -0.593,
+    -0.7711,
+    -0.4283,
+    -0.009,
+    0.2438,
+    0.0107,
+    -0.4846,
+    -0.8697,
+    -0.4476,
+    0.0528,
+    0.3444,
+    0.0108,
+    -0.4412,
+    -0.7354,
+    -0.2679,
+    0.0779,
+    0.329,
+    -0.0118,
+    -0.2861,
+    -0.5652,
+    -0.1341,
+    0.1417,
+    0.4128,
+    -0.0687,
+    -0.2221,
+    -0.2102,
+    0.019,
+    0.1761,
+    0.4607,
+    -0.1203,
+    -0.0201,
+    0.019,
+    0.2291,
+    0.1669,
+    0.5049,
+    -0.0615,
+    0.1731,
+    0.0538,
+    0.0821,
+    0.1447,
+    0.5248,
+    -0.0516,
+    0.0927,
+    0.0146,
+    0.188,
+    0.2024,
+    0.4901
+   ],
+   "shade_p05_p95": [
+    0.568,
+    1.657
+   ],
+   "after": {
+    "lum_up": 0.32526224851608276,
+    "lum_down": 0.040135689079761505,
+    "ratio_up_over_down": 8.104,
+    "bc_srgb_p02_p98": [
+     0.0,
+     143.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     94.8,
+     88.9,
+     86.0
+    ],
+    "before_mean_srgb": [
+     28.7,
+     27.9,
+     27.6
+    ],
+    "spread_gain": [
+     1.199,
+     1.192,
+     1.251
+    ],
+    "after": {
+     "lum_up": 0.6090353727340698,
+     "lum_down": 0.26813632249832153,
+     "ratio_up_over_down": 2.271,
+     "bc_srgb_p02_p98": [
+      56.3,
+      227.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\SM_gray-render.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\SM_gray-render.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\gray-render\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.23,
+  "orient_scale": 7.45,
+  "remesh_decimate": 17.63,
+  "uv": 0.52,
+  "bake_emit": 17.21,
+  "bake_normal": 4.44,
+  "bake_objnormal": 5.17,
+  "bake_ao": 5.53,
+  "delight_check": 7.45,
+  "export": 1.17,
+  "renders": 0.81
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

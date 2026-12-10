@@ -1,0 +1,1264 @@
+{
+  "schema_version": 2,
+  "character": "rust-monster",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:28.649175+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5563,
+            "sha256": "6ddc24553225b6c6e5adab40dee7559fb29ab47d3d6980d24852ea3bb3432ee5"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "6baacb55a345595b0d73972654245df42abb006838c3962d609da94394ee5c0f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T01:12:28.656143+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "623c954b979ad5ded27b26b247f6ef3575d2acc349bbf7f0a261305c2ee39efd",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:28.662673+00:00",
+          "fingerprint": "623c954b979ad5ded27b26b247f6ef3575d2acc349bbf7f0a261305c2ee39efd",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "623c954b979ad5ded27b26b247f6ef3575d2acc349bbf7f0a261305c2ee39efd"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:28.679063+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5563,
+            "sha256": "6ddc24553225b6c6e5adab40dee7559fb29ab47d3d6980d24852ea3bb3432ee5"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1956,
+            "sha256": "e48c16f1b3dde95e15bc3f28c09c364a1a16a9ee18444bfaae19b020a8c1daf4"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 5220,
+            "sha256": "c1970b9d156576f58881022e2e4a1af7b94bc5f1cf363b779dbd141ecff509a6"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "623c954b979ad5ded27b26b247f6ef3575d2acc349bbf7f0a261305c2ee39efd"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T01:12:28.694948+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "7d725063bbe2add72f4f22a6bca498a99a70218344b50371e697faf74cd47c3f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:28.714610+00:00",
+          "fingerprint": "7d725063bbe2add72f4f22a6bca498a99a70218344b50371e697faf74cd47c3f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "7d725063bbe2add72f4f22a6bca498a99a70218344b50371e697faf74cd47c3f"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:33.881498+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 553,
+            "sha256": "e698df264c9f6cde832c37217022eaa6368bdd6ee4287101e828a2fcbb392305"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "7d725063bbe2add72f4f22a6bca498a99a70218344b50371e697faf74cd47c3f"
+          }
+        },
+        "notes": "Wave-3 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T04:16:33.904415+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "895271da5e6ebad4122607c32b6044de74ed9d40536712b24c3cb08a341b3250",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:33.967292+00:00",
+          "fingerprint": "895271da5e6ebad4122607c32b6044de74ed9d40536712b24c3cb08a341b3250",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "895271da5e6ebad4122607c32b6044de74ed9d40536712b24c3cb08a341b3250"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:34.046160+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\candidate_manifest.json",
+            "bytes": 3276,
+            "sha256": "5f3c610718db0d3793bbe50faa978a18972d2c59ed0dea7b3a47413e9d125110"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\SM_rust-monster.glb",
+            "bytes": 44767280,
+            "sha256": "2505c90fb1e1defd60df26ba2ed26532e3470c8aa3b6f67d1aa33022a9387016"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 654845,
+            "sha256": "328500bb696caa9a9b5378003f47946e129c5491154e2ba3a3020c9a817f8bb7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 787789,
+            "sha256": "3581e08ec286418954f106f2e1326a553b304bd907d510b59f8810b003f9320b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 644126,
+            "sha256": "0c7f67fdea2555a0ba8f3cd0dc99c89ae63b71990597a31986ac7994ff0130f5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 715058,
+            "sha256": "50501c12421cb5c3043ccce54f19c024f2cdfe617f1f6b65b576d0163b769629"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1166538,
+            "sha256": "1791e13f0eb30cad8d0eef7cb279aa2b6dd26c02770da2a38865756f8152e7a0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 868891,
+            "sha256": "16a71ab3a59406eaf51db0c59bffd082b4ea7aaf75d07031101477d5ee06f317"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 782305,
+            "sha256": "727d675484827d070ce6fcfde51f28301df17385611d0dcddb1df111a621947c"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "895271da5e6ebad4122607c32b6044de74ed9d40536712b24c3cb08a341b3250"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-09T04:16:34.139937+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e5d57aabc8d67b2f3da20f58c61bca8ca2eaf78d7a19e87a6fac59322cc847c0",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:34.235488+00:00",
+          "fingerprint": "e5d57aabc8d67b2f3da20f58c61bca8ca2eaf78d7a19e87a6fac59322cc847c0",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e5d57aabc8d67b2f3da20f58c61bca8ca2eaf78d7a19e87a6fac59322cc847c0"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:34.370475+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3593,
+            "sha256": "3fe7c3af4342a7c575a44debbb1eed27818676959f12f4ac92d51503998c268f"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5799,
+            "sha256": "d99881e204b621866611101e981963d23f13013d660d1f6e44fee1e3f36c6b92"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\SM_rust-monster.glb",
+            "bytes": 44767280,
+            "sha256": "2505c90fb1e1defd60df26ba2ed26532e3470c8aa3b6f67d1aa33022a9387016"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 654845,
+            "sha256": "328500bb696caa9a9b5378003f47946e129c5491154e2ba3a3020c9a817f8bb7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 787789,
+            "sha256": "3581e08ec286418954f106f2e1326a553b304bd907d510b59f8810b003f9320b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 644126,
+            "sha256": "0c7f67fdea2555a0ba8f3cd0dc99c89ae63b71990597a31986ac7994ff0130f5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 715058,
+            "sha256": "50501c12421cb5c3043ccce54f19c024f2cdfe617f1f6b65b576d0163b769629"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1166538,
+            "sha256": "1791e13f0eb30cad8d0eef7cb279aa2b6dd26c02770da2a38865756f8152e7a0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 868891,
+            "sha256": "16a71ab3a59406eaf51db0c59bffd082b4ea7aaf75d07031101477d5ee06f317"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 782305,
+            "sha256": "727d675484827d070ce6fcfde51f28301df17385611d0dcddb1df111a621947c"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "e5d57aabc8d67b2f3da20f58c61bca8ca2eaf78d7a19e87a6fac59322cc847c0"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T04:16:34.512118+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c80a91597730891deaa7759da16af0ecafd6c0d62f92a258964ae11c44a05db7",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:34.718192+00:00",
+          "fingerprint": "c80a91597730891deaa7759da16af0ecafd6c0d62f92a258964ae11c44a05db7",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c80a91597730891deaa7759da16af0ecafd6c0d62f92a258964ae11c44a05db7"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:34.854405+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 94,
+            "sha256": "01137a1f1f13f6bda6ef1a979ee2939b381ae94d23003307bb3c3414e29232f8"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "c80a91597730891deaa7759da16af0ecafd6c0d62f92a258964ae11c44a05db7"
+          }
+        },
+        "notes": "MM 5e art, side view; route G",
+        "validation": {
+          "at": "2026-12-09T04:16:34.988733+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e3a5d1cbb608cc63d888bf772e814cdff16790b620fd92f99d4554d0bb35f720",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:35.271748+00:00",
+          "fingerprint": "e3a5d1cbb608cc63d888bf772e814cdff16790b620fd92f99d4554d0bb35f720",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e3a5d1cbb608cc63d888bf772e814cdff16790b620fd92f99d4554d0bb35f720"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:35.492934+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 424,
+            "sha256": "bdfd61b479157594ad2553fb2236815180fd6fddb27c505a6c9abdb6680546bd"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 40696628,
+            "sha256": "8e323b05552c9f4e2bd4ad64f0c0ce990ea163feb561a46ea4b69827d44f5903"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 40696628,
+            "sha256": "8e323b05552c9f4e2bd4ad64f0c0ce990ea163feb561a46ea4b69827d44f5903"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "e3a5d1cbb608cc63d888bf772e814cdff16790b620fd92f99d4554d0bb35f720"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 90, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T04:16:35.683397+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "7eb239b62f80162ff46fba798519627ce4c11013a9002f54ee30ae3709b3231e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:36.006413+00:00",
+          "fingerprint": "7eb239b62f80162ff46fba798519627ce4c11013a9002f54ee30ae3709b3231e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "7eb239b62f80162ff46fba798519627ce4c11013a9002f54ee30ae3709b3231e"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:36.346923+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\SM_rust-monster.glb",
+            "bytes": 44767280,
+            "sha256": "2505c90fb1e1defd60df26ba2ed26532e3470c8aa3b6f67d1aa33022a9387016"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\SM_rust-monster.blend",
+            "bytes": 40271758,
+            "sha256": "f86c4b177a35eaa6cdd6b2d0d0fd480206d5799cab14b09d37c79923ef8669d9"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 6029,
+            "sha256": "5173d19ad8e68da50e7b8b917f4d6979da9fe45789f87eda25dbc6d482c96bc0"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\textures\\T_rust-monster_BC.png",
+            "bytes": 13114662,
+            "sha256": "c9618c10148525a5cc55bd527799cfb823322fda52e5f0369a1e2e96b2fbed0b"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 40696628,
+            "sha256": "8e323b05552c9f4e2bd4ad64f0c0ce990ea163feb561a46ea4b69827d44f5903"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\textures\\T_rust-monster_BC_raw.png",
+            "bytes": 13399341,
+            "sha256": "d113dcdfac77589b1a931385622c96048a220410a4b71fa00f035146548308d4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\textures\\T_rust-monster_BC.png",
+            "bytes": 13114662,
+            "sha256": "c9618c10148525a5cc55bd527799cfb823322fda52e5f0369a1e2e96b2fbed0b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\textures\\T_rust-monster_N.png",
+            "bytes": 11727101,
+            "sha256": "3401dcdcf6cc82553993a72572a2c17f58f728daa3c24093d19e6716d608b40b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\textures\\T_rust-monster_ORM.png",
+            "bytes": 9853169,
+            "sha256": "dc72f3e0c28076d0de31b1cc7e11d6f6572a309dbb23bd40e5ac20fb8893168f"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "7eb239b62f80162ff46fba798519627ce4c11013a9002f54ee30ae3709b3231e"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-09T04:16:36.668919+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.975 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 145.6] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "ed5bdbd8accd4256ea8c1ef9e0940a9794c4719f40c5c739df4c40c69538ca68",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:37.716910+00:00",
+          "fingerprint": "ed5bdbd8accd4256ea8c1ef9e0940a9794c4719f40c5c739df4c40c69538ca68",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ed5bdbd8accd4256ea8c1ef9e0940a9794c4719f40c5c739df4c40c69538ca68"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:03:57.482984+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\SKM_RustMonster.blend",
+            "bytes": 49714099,
+            "sha256": "191f6c28880ee377f2daeb647b8e2f263d530ed3f5e13beefb8eb4504fa138f1"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 840,
+            "sha256": "1ce3e0f7cea4cebea17f061fdbf0c9aa83e756d5f4078b2710b11505af930df5"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "623ecb584383dab75cdfe36dbf437ae7b44c30d831f6f781861a0f73b49954e2"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 212451,
+            "sha256": "445ddb881e666bb78188264257a1f1d917ade79c1b2d1b349866320c9ab4e2c9"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "ed5bdbd8accd4256ea8c1ef9e0940a9794c4719f40c5c739df4c40c69538ca68"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:03:57.859250+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "42ffd2bbef0993bb23cbf1fade4551767d1b5cb8370753e9e9b28fe24e76f565",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:03:58.545802+00:00",
+          "fingerprint": "42ffd2bbef0993bb23cbf1fade4551767d1b5cb8370753e9e9b28fe24e76f565",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "42ffd2bbef0993bb23cbf1fade4551767d1b5cb8370753e9e9b28fe24e76f565"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:03:58.999554+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 6369,
+            "sha256": "89c9def303f9075d723e9a5ef5575d9f7209bdbba0e88658dfc175abc43f01de"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\SKM_RustMonster.blend",
+            "bytes": 49714099,
+            "sha256": "191f6c28880ee377f2daeb647b8e2f263d530ed3f5e13beefb8eb4504fa138f1"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\review\\RustMonster_motion_proof.mp4",
+            "bytes": 465311,
+            "sha256": "c555c1760a617907d5308f966e97c8c88dedce42c3bbc1c05920c167647a2dd7"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\SKM_RustMonster.glb",
+            "bytes": 48994292,
+            "sha256": "edb1977d1882ac1c5e1c1861e8c82931f62bc870852b2b8f860594a100ffdb5f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\studio_unirig_a1\\rust-monster_rig_unirig.glb",
+            "bytes": 48841228,
+            "sha256": "4cbb8b1eb4cfebdb69cebd03fbff603432179c6ab074b788747592bfa589d865"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "42ffd2bbef0993bb23cbf1fade4551767d1b5cb8370753e9e9b28fe24e76f565"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T05:03:59.486371+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "82f14d44cee749f0977347c430f8a55dad22725f44d03b37097ba8a78e55a487",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:19:51.413304+00:00",
+          "fingerprint": "82f14d44cee749f0977347c430f8a55dad22725f44d03b37097ba8a78e55a487",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "82f14d44cee749f0977347c430f8a55dad22725f44d03b37097ba8a78e55a487"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:19:52.003920+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\SKM_RustMonster.fbx",
+            "bytes": 26432748,
+            "sha256": "74f2bdbd5c594cc02e1a5361fa3d3c1aa9c46956b0cc12f131bceb60d712d6b2"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 3730,
+            "sha256": "b4d055222fbb2c430818209614bdb5c627e121ab051d12a0a81c48b458bbfbbf"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 565,
+            "sha256": "da2908c0ea3f557b0619a52ae9800db096388bc50907171e12b7e863c5030cbb"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\SKM_RustMonster.fbx",
+            "bytes": 26432748,
+            "sha256": "74f2bdbd5c594cc02e1a5361fa3d3c1aa9c46956b0cc12f131bceb60d712d6b2"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\textures\\T_rust-monster_BC.png",
+            "bytes": 13114662,
+            "sha256": "c9618c10148525a5cc55bd527799cfb823322fda52e5f0369a1e2e96b2fbed0b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\textures\\T_rust-monster_N.png",
+            "bytes": 11727101,
+            "sha256": "3401dcdcf6cc82553993a72572a2c17f58f728daa3c24093d19e6716d608b40b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\textures\\T_rust-monster_ORM.png",
+            "bytes": 9853169,
+            "sha256": "dc72f3e0c28076d0de31b1cc7e11d6f6572a309dbb23bd40e5ac20fb8893168f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 6369,
+            "sha256": "89c9def303f9075d723e9a5ef5575d9f7209bdbba0e88658dfc175abc43f01de"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\SKM_RustMonster.blend",
+            "bytes": 49714099,
+            "sha256": "191f6c28880ee377f2daeb647b8e2f263d530ed3f5e13beefb8eb4504fa138f1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\SKM_RustMonster.glb",
+            "bytes": 48994292,
+            "sha256": "edb1977d1882ac1c5e1c1861e8c82931f62bc870852b2b8f860594a100ffdb5f"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "82f14d44cee749f0977347c430f8a55dad22725f44d03b37097ba8a78e55a487"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-10T03:19:52.584937+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "5abac68e95d4cd65ba316b5949a0c4e3528ec187f45f1c48a3a9e41126fa3015",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:19:53.625532+00:00",
+          "fingerprint": "5abac68e95d4cd65ba316b5949a0c4e3528ec187f45f1c48a3a9e41126fa3015",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "5abac68e95d4cd65ba316b5949a0c4e3528ec187f45f1c48a3a9e41126fa3015"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:19:54.217562+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\unreal\\base\\v001\\rust-monster_import_report.json",
+            "bytes": 2057,
+            "sha256": "f964eb9984603f89d936ab19695cfdc24c7516a1aec5a9a3b6f77e9120aff604"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\unreal\\base\\v001\\rust-monster_engine_check.json",
+            "bytes": 1608,
+            "sha256": "9f5987764d1ba28ddaedb349cbb224df97e5c2f22f62355f95d7f8717e22cca8"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\unreal\\base\\v001\\rust-monster.png",
+            "bytes": 2207564,
+            "sha256": "a9a186f5f484c0453a4313626a2e44ecf7b6ac9c903fe21baba986fc8611652e"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "5abac68e95d4cd65ba316b5949a0c4e3528ec187f45f1c48a3a9e41126fa3015"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/RustMonster); lineup lineup_v004",
+        "validation": {
+          "at": "2026-12-10T03:19:54.797045+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "13e0c099eb0ea795b4f7c2b99887065c2fa3c3d42ac4d2701dd2ad96e7d0d336",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:19:56.011676+00:00",
+          "fingerprint": "13e0c099eb0ea795b4f7c2b99887065c2fa3c3d42ac4d2701dd2ad96e7d0d336",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "13e0c099eb0ea795b4f7c2b99887065c2fa3c3d42ac4d2701dd2ad96e7d0d336"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T03:21:33.204524+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6611,
+            "sha256": "f133c84a3e57ce2102a43efa372cc6194b904b92f5a548d01ac4059f6065016c"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "13e0c099eb0ea795b4f7c2b99887065c2fa3c3d42ac4d2701dd2ad96e7d0d336"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-10T03:21:33.787714+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "4b4ebb1f66567d407d4c67ab904ee548d9a953ca0c0b622f06fd9995335a2baa",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "4b4ebb1f66567d407d4c67ab904ee548d9a953ca0c0b622f06fd9995335a2baa"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T01:12:28.641101+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T01:12:28.649200+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:28.656150+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:28.662681+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:12:28.679100+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:28.694958+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:28.714620+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:33.881533+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:33.904425+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:33.913891+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:33.922954+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:33.932031+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:33.967303+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:34.046231+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:34.139948+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:34.235499+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:34.370520+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:34.512128+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:34.718203+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:34.854436+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:34.988742+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:35.271758+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:35.492987+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:35.683407+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:36.006425+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:36.346979+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:36.668928+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.975 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 145.6] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:16:36.797151+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:36.926100+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:37.063077+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:37.197068+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:37.716921+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T05:03:57.483063+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:03:57.859264+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:03:58.545820+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:03:58.999626+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:03:59.486385+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:19:50.410775+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:50.511789+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:50.608528+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:51.413304+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:19:52.003920+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:19:52.584937+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:19:53.625532+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:19:54.217562+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:19:54.797045+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:19:54.807223+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:54.818133+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:54.827738+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:56.011676+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:21:33.204524+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:21:33.787714+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "895271da5e6ebad4122607c32b6044de74ed9d40536712b24c3cb08a341b3250",
+      "version": 1,
+      "at": "2026-12-09T04:16:33.913883+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "895271da5e6ebad4122607c32b6044de74ed9d40536712b24c3cb08a341b3250",
+      "version": 1,
+      "at": "2026-12-09T04:16:33.922947+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "895271da5e6ebad4122607c32b6044de74ed9d40536712b24c3cb08a341b3250",
+      "version": 1,
+      "at": "2026-12-09T04:16:33.932025+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "ed5bdbd8accd4256ea8c1ef9e0940a9794c4719f40c5c739df4c40c69538ca68",
+      "version": 1,
+      "at": "2026-12-09T04:16:36.797139+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "ed5bdbd8accd4256ea8c1ef9e0940a9794c4719f40c5c739df4c40c69538ca68",
+      "version": 1,
+      "at": "2026-12-09T04:16:36.926085+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "ed5bdbd8accd4256ea8c1ef9e0940a9794c4719f40c5c739df4c40c69538ca68",
+      "version": 1,
+      "at": "2026-12-09T04:16:37.063064+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "ed5bdbd8accd4256ea8c1ef9e0940a9794c4719f40c5c739df4c40c69538ca68",
+      "version": 1,
+      "at": "2026-12-09T04:16:37.197055+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "82f14d44cee749f0977347c430f8a55dad22725f44d03b37097ba8a78e55a487",
+      "version": 1,
+      "at": "2026-12-10T03:19:50.410775+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "82f14d44cee749f0977347c430f8a55dad22725f44d03b37097ba8a78e55a487",
+      "version": 1,
+      "at": "2026-12-10T03:19:50.511789+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "82f14d44cee749f0977347c430f8a55dad22725f44d03b37097ba8a78e55a487",
+      "version": 1,
+      "at": "2026-12-10T03:19:50.608528+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "13e0c099eb0ea795b4f7c2b99887065c2fa3c3d42ac4d2701dd2ad96e7d0d336",
+      "version": 1,
+      "at": "2026-12-10T03:19:54.807223+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "13e0c099eb0ea795b4f7c2b99887065c2fa3c3d42ac4d2701dd2ad96e7d0d336",
+      "version": 1,
+      "at": "2026-12-10T03:19:54.818133+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "13e0c099eb0ea795b4f7c2b99887065c2fa3c3d42ac4d2701dd2ad96e7d0d336",
+      "version": 1,
+      "at": "2026-12-10T03:19:54.827738+00:00"
+    }
+  ]
+}

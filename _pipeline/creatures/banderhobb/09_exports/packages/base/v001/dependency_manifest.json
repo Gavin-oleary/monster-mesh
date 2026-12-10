@@ -1,0 +1,132 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Banderhobb",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\09_exports\\packages\\base\\v001\\SKM_Banderhobb.fbx",
+   "sha256": "e4ed1df7262b2f3eaa93fb5b8598fa450ff42f9a830b35a75f3c1198af92b95f"
+  },
+  {
+   "role": "texture",
+   "name": "T_banderhobb_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\09_exports\\packages\\base\\v001\\textures\\T_banderhobb_BC.png",
+   "sha256": "fc441f2f9b0413d33586a799fd73c51ba7dffb66236f88f28dc3eb5f97301baf"
+  },
+  {
+   "role": "texture",
+   "name": "T_banderhobb_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\09_exports\\packages\\base\\v001\\textures\\T_banderhobb_N.png",
+   "sha256": "d9d7d8c9b5fae8b95ab49b170836596ac2c9d293876db5042e9e95a2657e64eb"
+  },
+  {
+   "role": "texture",
+   "name": "T_banderhobb_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\09_exports\\packages\\base\\v001\\textures\\T_banderhobb_ORM.png",
+   "sha256": "bed3b2c9c119edcfdc5899a0d5a0d1afdda20edfac9c69d4992ca1772fcfce89"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Banderhobb_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "e4ed1df7262b2f3eaa93fb5b8598fa450ff42f9a830b35a75f3c1198af92b95f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Banderhobb_move_walk",
+   "frames": 25,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "e4ed1df7262b2f3eaa93fb5b8598fa450ff42f9a830b35a75f3c1198af92b95f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_Banderhobb_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "e4ed1df7262b2f3eaa93fb5b8598fa450ff42f9a830b35a75f3c1198af92b95f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_tongue",
+   "take": "AS_Banderhobb_attack_tongue",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "e4ed1df7262b2f3eaa93fb5b8598fa450ff42f9a830b35a75f3c1198af92b95f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_swallow",
+   "take": "AS_Banderhobb_attack_swallow",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 15
+    }
+   ],
+   "sha256": "e4ed1df7262b2f3eaa93fb5b8598fa450ff42f9a830b35a75f3c1198af92b95f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Banderhobb_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "e4ed1df7262b2f3eaa93fb5b8598fa450ff42f9a830b35a75f3c1198af92b95f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Banderhobb_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "e4ed1df7262b2f3eaa93fb5b8598fa450ff42f9a830b35a75f3c1198af92b95f",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "8ba0e6d36469b336efc570a22d4aca269cc4fefb0ed5154cf80275c9fa13170d"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\07_rig\\base\\motion_proof_v001\\SKM_Banderhobb.blend",
+   "sha256": "c80282df47fb6ea599df532e62c5b2bf0f41dd38f2c6db2b64302858deaf39e9"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\07_rig\\base\\motion_proof_v001\\SKM_Banderhobb.glb",
+   "sha256": "ca1be17451b60c7da9f424d681e2b84597cbc84d954c7fbecf523a65dec0daf1"
+  }
+ },
+ "all_hashed": true
+}

@@ -1,0 +1,96 @@
+[
+ {
+  "slug": "horse",
+  "asset": "Horse",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/horse/09_exports/packages/base/v001/SKM_Horse.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/horse/09_exports/packages/base/v001/textures/T_horse_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/horse/09_exports/packages/base/v001/textures/T_horse_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/horse/09_exports/packages/base/v001/textures/T_horse_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "length",
+   "value": 244
+  },
+  "head_bone": "bone_4",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "attack_hooves",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Horse/SKM_Horse"
+  ]
+ },
+ {
+  "slug": "elephant",
+  "asset": "Elephant",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/elephant/09_exports/packages/base/v001/SKM_Elephant.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/elephant/09_exports/packages/base/v001/textures/T_elephant_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/elephant/09_exports/packages/base/v001/textures/T_elephant_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/elephant/09_exports/packages/base/v001/textures/T_elephant_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "length",
+   "value": 550
+  },
+  "head_bone": "bone_12",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "attack_gore",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_stomp",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_trample",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Elephant/SKM_Elephant"
+  ]
+ }
+]

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "animated-armor",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "b9d5c77bd69f3d450b56ad6ce4b579d35e88f373c435ba6540dde7da90762eb6",
+  "tris": 379597,
+  "non_manifold_edges": 142865,
+  "boundary_edges": 142865,
+  "shells": 6357,
+  "largest_shell_faces": 4389
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001",
+  "slug": "animated-armor",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004552737451413078
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 251022,
+  "bbox_cm": [
+   116.68,
+   89.31,
+   183.0
+  ],
+  "origin_z_min_cm": -0.006,
+  "measure": "height",
+  "measured_cm": 183.0,
+  "target_cm": 183.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\textures\\T_animated-armor_BC_raw.png",
+   "px": 4096,
+   "sha256": "80acf69ea8539469dcb02c811065836d0f447ebdfb83c75321f1c5c6ffe109b2"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\textures\\T_animated-armor_BC.png",
+   "px": 4096,
+   "sha256": "bbc8e23a0069864f742a3c43711a97a98a39f038bceae81d77c892719d57c1c7"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\textures\\T_animated-armor_N.png",
+   "px": 4096,
+   "sha256": "b921f887ac1193f95c9b8a0f10675ad3df6726364f3dc4a80332513bf20777e4"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\textures\\T_animated-armor_ORM.png",
+   "px": 4096,
+   "sha256": "c6aac89552da82c4ab99f4bd5488694c90920c0c80cddd0ac10056ec25dbcaab"
+  }
+ },
+ "delight": {
+  "lum_up": 0.48160919547080994,
+  "lum_down": 0.04746128246188164,
+  "ratio_up_over_down": 10.147,
+  "bc_srgb_p02_p98": [
+   0.0,
+   235.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5340685248374939,
+    "lum_down": 0.035970289260149,
+    "ratio_up_over_down": 14.847,
+    "bc_srgb_p02_p98": [
+     0.0,
+     235.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.2427,
+    -1.5381,
+    -1.0505,
+    -0.6221,
+    -0.1805,
+    -0.5128,
+    -1.2151,
+    -1.464,
+    -0.9548,
+    -0.4289,
+    -0.1688,
+    -0.2515,
+    -0.5008,
+    -1.2907,
+    -0.8532,
+    -0.3729,
+    -0.1918,
+    -0.1584,
+    0.0106,
+    -0.909,
+    -0.6578,
+    -0.3613,
+    -0.207,
+    0.0108,
+    0.4709,
+    -0.5789,
+    -0.5159,
+    -0.1233,
+    0.03,
+    0.3575,
+    0.7392,
+    -0.2601,
+    -0.2169,
+    0.1233,
+    0.1345,
+    0.5546,
+    0.8069,
+    0.0125,
+    -0.0654,
+    0.0659,
+    0.0409,
+    0.5472,
+    0.7263,
+    0.1355,
+    0.0587,
+    -0.0139,
+    0.0153,
+    0.497,
+    0.374,
+    -0.2358,
+    -0.0661,
+    -0.0965,
+    0.0697,
+    0.5022,
+    0.3286,
+    -0.2493,
+    -0.0225,
+    0.0626,
+    0.1622,
+    0.4322,
+    0.3761,
+    -0.3671,
+    -0.041,
+    0.1631,
+    0.3395,
+    0.3997,
+    0.6649,
+    -0.2313,
+    -0.0265,
+    0.2048,
+    0.3378,
+    0.3928
+   ],
+   "shade_p05_p95": [
+    0.289,
+    2.094
+   ],
+   "after": {
+    "lum_up": 0.48160919547080994,
+    "lum_down": 0.04746128246188164,
+    "ratio_up_over_down": 10.147,
+    "bc_srgb_p02_p98": [
+     0.0,
+     235.5
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     147.3,
+     131.0,
+     125.6
+    ],
+    "before_mean_srgb": [
+     45.8,
+     44.0,
+     40.7
+    ],
+    "spread_gain": [
+     0.924,
+     1.082,
+     1.056
+    ],
+    "after": {
+     "lum_up": 0.7997304797172546,
+     "lum_down": 0.38590505719184875,
+     "ratio_up_over_down": 2.072,
+     "bc_srgb_p02_p98": [
+      87.9,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\SM_animated-armor.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\SM_animated-armor.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 5.07,
+  "remesh_decimate": 11.33,
+  "uv": 0.61,
+  "bake_emit": 27.83,
+  "bake_normal": 4.52,
+  "bake_objnormal": 5.6,
+  "bake_ao": 7.09,
+  "delight_check": 8.97,
+  "export": 2.31,
+  "renders": 1.56
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

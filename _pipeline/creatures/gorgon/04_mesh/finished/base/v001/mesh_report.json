@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "gorgon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "447d0fe4e2207184e53f88db0ddb541ee472f9ffcd6622155003ebc8ee7f2ef2",
+  "tris": 398566,
+  "non_manifold_edges": 119968,
+  "boundary_edges": 119968,
+  "shells": 6061,
+  "largest_shell_faces": 5902
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001",
+  "slug": "gorgon",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.00980403327800297
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 222107,
+  "bbox_cm": [
+   394.41,
+   300.0,
+   279.01
+  ],
+  "origin_z_min_cm": -0.007,
+  "measure": "length",
+  "measured_cm": 300.0,
+  "target_cm": 300.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\textures\\T_gorgon_BC_raw.png",
+   "px": 4096,
+   "sha256": "3121bdc90570a64499586844dc451ef0ffd17790f3b6662f516f9eae499a6ff1"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\textures\\T_gorgon_BC.png",
+   "px": 4096,
+   "sha256": "e86d9fdc98010ea63b8154b683c7e7c159673aa097d5811cca4f1bab57934fb3"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\textures\\T_gorgon_N.png",
+   "px": 4096,
+   "sha256": "cea0b5da5a40aac9b8dd13eeceb2600a78559026569f05dc7307b218438ce295"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\textures\\T_gorgon_ORM.png",
+   "px": 4096,
+   "sha256": "33c265a3c1c14e2e7348bf6132b1abc9a75a3e4f7629a6c022c8d96b6e230a5e"
+  }
+ },
+ "delight": {
+  "lum_up": 0.39140385389328003,
+  "lum_down": 0.07852058112621307,
+  "ratio_up_over_down": 4.985,
+  "bc_srgb_p02_p98": [
+   0.0,
+   188.2
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4304969310760498,
+    "lum_down": 0.07207510620355606,
+    "ratio_up_over_down": 5.973,
+    "bc_srgb_p02_p98": [
+     0.0,
+     213.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.2361,
+    -1.589,
+    -0.5904,
+    -0.4035,
+    -0.2503,
+    -0.0392,
+    -2.1444,
+    -1.4333,
+    -0.5029,
+    -0.3,
+    -0.2741,
+    0.2811,
+    -1.6362,
+    -1.1085,
+    -0.4529,
+    -0.2729,
+    -0.1868,
+    0.1543,
+    -0.5485,
+    -0.3983,
+    -0.4204,
+    -0.2063,
+    -0.1482,
+    -0.0118,
+    -0.31,
+    -0.1167,
+    -0.3426,
+    -0.1628,
+    -0.1667,
+    -0.1111,
+    0.1336,
+    0.1602,
+    0.1272,
+    0.0185,
+    0.0988,
+    0.1834,
+    0.1992,
+    0.4857,
+    0.3407,
+    0.2083,
+    0.086,
+    0.2211,
+    0.5541,
+    0.682,
+    0.5993,
+    0.2039,
+    0.032,
+    -0.1273,
+    0.9606,
+    0.8358,
+    0.9193,
+    0.4286,
+    0.0369,
+    -0.1054,
+    1.0898,
+    1.1062,
+    1.3183,
+    0.589,
+    0.0329,
+    -0.0739,
+    1.3541,
+    1.3118,
+    1.4286,
+    0.6505,
+    0.0591,
+    -0.0634,
+    1.1384,
+    1.2586,
+    0.8336,
+    0.1784,
+    -0.0417,
+    0.0559
+   ],
+   "shade_p05_p95": [
+    0.657,
+    1.625
+   ],
+   "after": {
+    "lum_up": 0.39140385389328003,
+    "lum_down": 0.07852058112621307,
+    "ratio_up_over_down": 4.985,
+    "bc_srgb_p02_p98": [
+     0.0,
+     188.2
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     118.2,
+     120.4,
+     116.7
+    ],
+    "before_mean_srgb": [
+     53.1,
+     53.7,
+     52.3
+    ],
+    "spread_gain": [
+     0.78,
+     0.825,
+     0.838
+    ],
+    "after": {
+     "lum_up": 0.6173352003097534,
+     "lum_down": 0.3611856997013092,
+     "ratio_up_over_down": 1.709,
+     "bc_srgb_p02_p98": [
+      76.0,
+      228.3
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\SM_gorgon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\SM_gorgon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\gorgon\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.1,
+  "orient_scale": 2.92,
+  "remesh_decimate": 3.88,
+  "uv": 0.39,
+  "bake_emit": 16.14,
+  "bake_normal": 4.42,
+  "bake_objnormal": 4.79,
+  "bake_ao": 5.16,
+  "delight_check": 8.01,
+  "export": 1.22,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

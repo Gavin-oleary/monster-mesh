@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "flesh-golem",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "67e7d31ca30853c54fdd33f649a6dd8fbae57479517e78f9e88d9c540cb0b844",
+  "tris": 392766,
+  "non_manifold_edges": 198882,
+  "boundary_edges": 198873,
+  "shells": 15816,
+  "largest_shell_faces": 2918
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001",
+  "slug": "flesh-golem",
+  "measure": "height",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006066600832131167
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 193633,
+  "bbox_cm": [
+   106.24,
+   131.2,
+   244.0
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "height",
+  "measured_cm": 244.0,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\textures\\T_flesh-golem_BC_raw.png",
+   "px": 4096,
+   "sha256": "8fea03dab02053fd9a4fc8051030206ab70771969072ad82852550b1c70b2af5"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\textures\\T_flesh-golem_BC.png",
+   "px": 4096,
+   "sha256": "ac268903ca7dde23d4fbc750fac39d79a9c5f3c59931c08fb4320798439ddf9c"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\textures\\T_flesh-golem_N.png",
+   "px": 4096,
+   "sha256": "4369d09de437a298f24eb13fd2e8506c66cabcb6c630dc6d329d349d1f31a372"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\textures\\T_flesh-golem_ORM.png",
+   "px": 4096,
+   "sha256": "f45a4778e5aa8149ddb4f7371853900ea75da05a4c0e17022df916cf4f62c922"
+  }
+ },
+ "delight": {
+  "lum_up": 0.31959912180900574,
+  "lum_down": 0.04035961255431175,
+  "ratio_up_over_down": 7.919,
+  "bc_srgb_p02_p98": [
+   0.0,
+   140.7
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.37095385789871216,
+    "lum_down": 0.03552815690636635,
+    "ratio_up_over_down": 10.441,
+    "bc_srgb_p02_p98": [
+     0.0,
+     145.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.477,
+    -0.6853,
+    -0.077,
+    -0.0369,
+    -0.3498,
+    -0.3762,
+    -1.0603,
+    -0.8473,
+    -0.1222,
+    0.052,
+    -0.0024,
+    -0.1992,
+    -0.5837,
+    -0.6278,
+    -0.3258,
+    -0.063,
+    0.0141,
+    0.1165,
+    -0.3604,
+    -0.0989,
+    -0.1122,
+    -0.1102,
+    0.1222,
+    0.2149,
+    -0.4993,
+    -0.0069,
+    0.0505,
+    -0.0202,
+    -0.1259,
+    0.1652,
+    -0.496,
+    -0.2922,
+    -0.0234,
+    -0.1305,
+    -0.1594,
+    0.0611,
+    -0.745,
+    -0.5488,
+    -0.1816,
+    -0.1963,
+    -0.1263,
+    0.1429,
+    -0.8289,
+    -0.5123,
+    0.0037,
+    -0.2224,
+    0.0658,
+    0.1782,
+    -0.5369,
+    -0.3341,
+    -0.0022,
+    -0.1602,
+    0.1685,
+    0.3028,
+    -0.7354,
+    -0.2548,
+    -0.0998,
+    -0.1084,
+    0.0878,
+    0.4003,
+    -0.7039,
+    -0.2645,
+    -0.2017,
+    0.0196,
+    0.22,
+    0.7688,
+    -0.5769,
+    -0.576,
+    -0.4952,
+    -0.2207,
+    0.231,
+    0.9423
+   ],
+   "shade_p05_p95": [
+    0.534,
+    1.492
+   ],
+   "after": {
+    "lum_up": 0.31959912180900574,
+    "lum_down": 0.04035961255431175,
+    "ratio_up_over_down": 7.919,
+    "bc_srgb_p02_p98": [
+     0.0,
+     140.7
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     127.8,
+     82.5,
+     65.6
+    ],
+    "before_mean_srgb": [
+     51.3,
+     38.2,
+     32.2
+    ],
+    "spread_gain": [
+     0.7,
+     0.849,
+     0.918
+    ],
+    "after": {
+     "lum_up": 0.4874321222305298,
+     "lum_down": 0.25996771454811096,
+     "ratio_up_over_down": 1.875,
+     "bc_srgb_p02_p98": [
+      57.9,
+      172.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\SM_flesh-golem.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\SM_flesh-golem.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\flesh-golem\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.11,
+  "orient_scale": 2.1,
+  "remesh_decimate": 1.93,
+  "uv": 0.37,
+  "bake_emit": 16.27,
+  "bake_normal": 4.53,
+  "bake_objnormal": 4.99,
+  "bake_ao": 5.32,
+  "delight_check": 7.86,
+  "export": 1.15,
+  "renders": 0.71
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

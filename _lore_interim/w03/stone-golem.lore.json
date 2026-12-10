@@ -1,0 +1,192 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Stone Golem",
+ "slug": "stone-golem",
+ "index_id": "stone-golem-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Stone Golem",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/373",
+   "statblock_sha256": "a98c18ffad0896f45e8c71335996c93148750d397d9482d51ce61803787c6898",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Stone Golem",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/419",
+   "statblock_sha256": "786b51b9914c29e8409e8cc7897530780564854a19a9a536865eb444146d8212",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Stone_golem",
+   "kind": "fr_wiki",
+   "title": "Stone golem",
+   "url": "https://forgottenrealms.fandom.com/wiki/Stone_golem",
+   "revid": 1110878,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1110878",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Stone Golem",
+   "present": true,
+   "chars": 0,
+   "images": [
+    "bestiary/MM/Stone Golem.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Stone Golem",
+   "present": true,
+   "chars": 1403,
+   "images": [
+    "bestiary/XMM/Stone Golem.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "stone-golem.lore.01",
+   "category": "appearance",
+   "text": "Bipedal humanoid statue carved from a single block of hard stone, styled to suit its maker.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stone_golem",
+    "locator": "Description + Creation",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110878",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monstrous Compendium Volume One",
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5",
+     "Dungeon Master's Guide 5th edition",
+     "Lands of Intrigue/Erlkazar and Folk of Intrigue"
+    ]
+   }
+  },
+  {
+   "id": "stone-golem.lore.02",
+   "category": "appearance",
+   "text": "Almost never carries weapons or armour.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stone_golem",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110878",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monstrous Compendium Volume One",
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "stone-golem.lore.03",
+   "category": "scale",
+   "text": "About 9 ft tall (274 cm) and about 2,000 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stone_golem",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110878",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monstrous Compendium Volume One",
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "stone-golem.lore.04",
+   "category": "behaviour",
+   "text": "Fights only with its fists and brute strength; can slow foes with magic.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stone_golem",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110878",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One"
+    ]
+   }
+  },
+  {
+   "id": "stone-golem.lore.05",
+   "category": "behaviour",
+   "text": "Emotionless and obedient; can wait dormant as a statue until hostile action wakes it.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stone_golem",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110878",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One",
+     "Monster Manual 1st edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Stone_golem"
+  ],
+  "scale": [
+   "wiki-Stone_golem"
+  ],
+  "behaviour": [
+   "wiki-Stone_golem"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

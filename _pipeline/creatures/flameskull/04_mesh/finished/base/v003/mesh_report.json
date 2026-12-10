@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "flameskull",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\02_generation\\jobs\\base\\spark_t2hi3d_a2\\model.glb",
+  "sha256": "a35a512fd05ce95a4bdd9decbaabc820853a54f1c9c9d88cc149b5bd570d8465",
+  "tris": 393360,
+  "non_manifold_edges": 408562,
+  "boundary_edges": 408562,
+  "shells": 68757,
+  "largest_shell_faces": 1441
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\02_generation\\jobs\\base\\spark_t2hi3d_a2\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003",
+  "slug": "flameskull",
+  "measure": "length",
+  "target_cm": 30.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\02_generation\\jobs\\base\\spark_t2hi3d_a2\\ref.png",
+  "voxel_m": 0.0015532264266347536
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 3,
+  "largest_shell_faces": 65990,
+  "bbox_cm": [
+   43.47,
+   30.01,
+   57.85
+  ],
+  "origin_z_min_cm": 0.001,
+  "measure": "length",
+  "measured_cm": 30.01,
+  "target_cm": 30.0,
+  "scale_error_pct": 0.05,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\textures\\T_flameskull_BC_raw.png",
+   "px": 4096,
+   "sha256": "01c7a9c454da59c1fe3dfa2f06dfc453d9cc03aafeb34910e05ae837970e4dff"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\textures\\T_flameskull_BC.png",
+   "px": 4096,
+   "sha256": "efe598e477c5e9a3119afe3c903d2948301cb1d4c4a059a6f1d13fd04cdd6e13"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\textures\\T_flameskull_N.png",
+   "px": 4096,
+   "sha256": "d9cac1f6c09d2d2f63f441dd5635a1062ba5fee442182b691832e86100ce5a91"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\textures\\T_flameskull_ORM.png",
+   "px": 4096,
+   "sha256": "eff0bc2db962039f6c5693bb72fa8a732fe4617e11df8311e30c01bf331d8035"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2350146621465683,
+  "lum_down": 0.03052550181746483,
+  "ratio_up_over_down": 7.699,
+  "bc_srgb_p02_p98": [
+   0.0,
+   144.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2458876371383667,
+    "lum_down": 0.028088441118597984,
+    "ratio_up_over_down": 8.754,
+    "bc_srgb_p02_p98": [
+     0.0,
+     158.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6197,
+    0.2967,
+    0.1396,
+    0.0945,
+    -0.4176,
+    -0.2755,
+    -0.3227,
+    0.1107,
+    0.0197,
+    0.2578,
+    0.3382,
+    -0.3111,
+    0.4403,
+    0.2764,
+    -0.0132,
+    0.0106,
+    0.0145,
+    -0.633,
+    0.2251,
+    0.1906,
+    -0.0345,
+    -0.0586,
+    0.1671,
+    -0.6496,
+    0.0474,
+    0.1534,
+    -0.1294,
+    -0.0241,
+    0.1966,
+    -0.3426,
+    -0.5877,
+    -0.307,
+    -0.3214,
+    -0.2982,
+    0.0695,
+    -0.1436,
+    -0.2625,
+    -0.4691,
+    -0.5787,
+    -0.5395,
+    -0.2357,
+    0.1963,
+    -0.3134,
+    -0.5397,
+    -0.5817,
+    -0.4331,
+    -0.3548,
+    0.5307,
+    -1.5017,
+    -0.8784,
+    -0.5119,
+    -0.4101,
+    -0.2606,
+    0.4827,
+    -1.3391,
+    -0.8634,
+    -0.5576,
+    -0.3578,
+    -0.0519,
+    0.4269,
+    -1.0605,
+    -0.6537,
+    -0.4467,
+    -0.3966,
+    0.036,
+    0.6833,
+    -0.5617,
+    -0.4674,
+    -0.1514,
+    -0.2382,
+    0.1645,
+    0.6261
+   ],
+   "shade_p05_p95": [
+    0.531,
+    1.98
+   ],
+   "after": {
+    "lum_up": 0.2350146621465683,
+    "lum_down": 0.03052550181746483,
+    "ratio_up_over_down": 7.699,
+    "bc_srgb_p02_p98": [
+     0.0,
+     144.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\02_generation\\jobs\\base\\spark_t2hi3d_a2\\ref.png",
+    "ref_mean_srgb": [
+     137.8,
+     121.0,
+     97.9
+    ],
+    "before_mean_srgb": [
+     26.5,
+     23.7,
+     14.0
+    ],
+    "spread_gain": [
+     1.522,
+     1.6,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.6651340126991272,
+     "lum_down": 0.37734144926071167,
+     "ratio_up_over_down": 1.763,
+     "bc_srgb_p02_p98": [
+      85.6,
+      239.6
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\SM_flameskull.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\SM_flameskull.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.12,
+  "orient_scale": 2.66,
+  "remesh_decimate": 3.24,
+  "uv": 0.16,
+  "bake_emit": 17.3,
+  "bake_normal": 4.18,
+  "bake_objnormal": 4.97,
+  "bake_ao": 5.86,
+  "delight_check": 7.63,
+  "export": 0.98,
+  "renders": 0.8
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

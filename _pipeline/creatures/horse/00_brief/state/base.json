@@ -1,0 +1,786 @@
+{
+  "schema_version": 2,
+  "character": "horse",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:27:15.431810+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 4912,
+            "sha256": "67fdaf87ed2d56fb6b28974413503c646d6e1a9db8e359124df18ec1f34ede2c"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "2104e0dba7a76fd48c7c554b209a1fe1b217454835f1d1962ab3ce61d28f592a"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-10T03:27:15.439343+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "a6ddd3be71aa82d1a28d6c10c2db4adc0e9932feb60f36f852fbd56aa7f434ff",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:27:15.445878+00:00",
+          "fingerprint": "a6ddd3be71aa82d1a28d6c10c2db4adc0e9932feb60f36f852fbd56aa7f434ff",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a6ddd3be71aa82d1a28d6c10c2db4adc0e9932feb60f36f852fbd56aa7f434ff"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:27:15.462879+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 4912,
+            "sha256": "67fdaf87ed2d56fb6b28974413503c646d6e1a9db8e359124df18ec1f34ede2c"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1744,
+            "sha256": "a97e5cecec34373dc7da909e5ef32d97b15819f6b7e59c796cad35a26c87ad7b"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 4531,
+            "sha256": "55fabfd1423a8f41cadd45b10faf565e54507223449bec0df8996e5ba8dcca0b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "a6ddd3be71aa82d1a28d6c10c2db4adc0e9932feb60f36f852fbd56aa7f434ff"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-10T03:27:15.478622+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "38e405acea1d76090472f45d9d8c5830f683221e087056393eda74eaf25e78ab",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:27:15.496886+00:00",
+          "fingerprint": "38e405acea1d76090472f45d9d8c5830f683221e087056393eda74eaf25e78ab",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "38e405acea1d76090472f45d9d8c5830f683221e087056393eda74eaf25e78ab"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T05:57:05.975712+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 551,
+            "sha256": "9b5c130e409bf7b3fa833c1cdfa44216adeeeea307b31c9b132840716f84169c"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\base\\w11\\v001\\w11_13_looks_for_review.jpg",
+            "bytes": 767825,
+            "sha256": "84aae8d742cf988c1359b6eeb709d1b0e689c14726b21aaff723342c25ade8ea"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "38e405acea1d76090472f45d9d8c5830f683221e087056393eda74eaf25e78ab"
+          }
+        },
+        "notes": "Wave 11-13 look approved by Gavin (thread message)",
+        "validation": {
+          "at": "2026-12-10T05:57:05.995613+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "8ff633b37c35851e0b3ed4a4a212218cc8374e200b0e302ee96e78ce207a5054",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+          "at": "2026-12-10T05:57:06.054975+00:00",
+          "fingerprint": "8ff633b37c35851e0b3ed4a4a212218cc8374e200b0e302ee96e78ce207a5054",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "8ff633b37c35851e0b3ed4a4a212218cc8374e200b0e302ee96e78ce207a5054"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T05:57:06.129340+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\candidate_manifest.json",
+            "bytes": 3200,
+            "sha256": "18a7078057f340949bdef1dab028eaddc13378642778d5d9219804b48229da63"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\base\\w11\\v001\\w11_13_looks_for_review.jpg",
+            "bytes": 767825,
+            "sha256": "84aae8d742cf988c1359b6eeb709d1b0e689c14726b21aaff723342c25ade8ea"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\SM_horse.glb",
+            "bytes": 44019104,
+            "sha256": "545b6ebef962fd17f8b58fc1a82416a46d528ccd4d33fd2303bfde49f06c645a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 687540,
+            "sha256": "1b71eb52d807b558d1e36b7684e6d0404339f16651d3ab63621e7ca033d76c59"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 862291,
+            "sha256": "954cc669dd16698abfa1ca5cdca44286af075c187bdbbd300d4908851dbb8310"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 673375,
+            "sha256": "88ae383698d5490698d0a20310fa9ec36efb006f360789195608844493cf65e1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 631245,
+            "sha256": "cea87c8968c55fd8fda06b44cca9b58dc7f0b046c1a9ac429a3f2e38c2ccb00c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1345852,
+            "sha256": "0a071a5aef9a4bc093eeb6ceb245c29f05490427d2af44c223a66cbf91556001"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 1160709,
+            "sha256": "9f5ae91b3b78fa1ff462393b1668e19a69499c6768f6351cacdd33faad4f7c92"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 656176,
+            "sha256": "1934f196c9e749c3a75f4d43b75383830afd8de0e8012fbac336ac9aec4b0382"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "8ff633b37c35851e0b3ed4a4a212218cc8374e200b0e302ee96e78ce207a5054"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-10T05:57:06.203214+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d82288227c9acec16025f71ebb7467e3e2be7cef75f573447ca9faf6ffbb6ab5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T05:57:06.296653+00:00",
+          "fingerprint": "d82288227c9acec16025f71ebb7467e3e2be7cef75f573447ca9faf6ffbb6ab5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d82288227c9acec16025f71ebb7467e3e2be7cef75f573447ca9faf6ffbb6ab5"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T05:57:06.442018+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3517,
+            "sha256": "b9c34ec752f4e84cb5d9a63bd9caf0630ebe578446a37ad3def5f7d4125c31fb"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5141,
+            "sha256": "d9f7adb257bcb1202da59176a216a80bacaeaabdd51652c9683afc154978263d"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\base\\w11\\v001\\w11_13_looks_for_review.jpg",
+            "bytes": 767825,
+            "sha256": "84aae8d742cf988c1359b6eeb709d1b0e689c14726b21aaff723342c25ade8ea"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\SM_horse.glb",
+            "bytes": 44019104,
+            "sha256": "545b6ebef962fd17f8b58fc1a82416a46d528ccd4d33fd2303bfde49f06c645a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 687540,
+            "sha256": "1b71eb52d807b558d1e36b7684e6d0404339f16651d3ab63621e7ca033d76c59"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 862291,
+            "sha256": "954cc669dd16698abfa1ca5cdca44286af075c187bdbbd300d4908851dbb8310"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 673375,
+            "sha256": "88ae383698d5490698d0a20310fa9ec36efb006f360789195608844493cf65e1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 631245,
+            "sha256": "cea87c8968c55fd8fda06b44cca9b58dc7f0b046c1a9ac429a3f2e38c2ccb00c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1345852,
+            "sha256": "0a071a5aef9a4bc093eeb6ceb245c29f05490427d2af44c223a66cbf91556001"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 1160709,
+            "sha256": "9f5ae91b3b78fa1ff462393b1668e19a69499c6768f6351cacdd33faad4f7c92"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 656176,
+            "sha256": "1934f196c9e749c3a75f4d43b75383830afd8de0e8012fbac336ac9aec4b0382"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "d82288227c9acec16025f71ebb7467e3e2be7cef75f573447ca9faf6ffbb6ab5"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-10T05:57:06.565399+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "971bc1181c7214577d78c3af8e18d87e3479505cdacd8e9e0f8034331aece352",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+          "at": "2026-12-10T05:57:06.756538+00:00",
+          "fingerprint": "971bc1181c7214577d78c3af8e18d87e3479505cdacd8e9e0f8034331aece352",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "971bc1181c7214577d78c3af8e18d87e3479505cdacd8e9e0f8034331aece352"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T05:57:06.881610+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 83,
+            "sha256": "5cdf542388e576d3305694655015608dbdbf18619dfef621bb7eb6553e2b18f6"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "971bc1181c7214577d78c3af8e18d87e3479505cdacd8e9e0f8034331aece352"
+          }
+        },
+        "notes": "art keyed; route G",
+        "validation": {
+          "at": "2026-12-10T05:57:07.012082+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "f4733ef30f12e3211641a22f17c709c55491590337354db7a18657e2c4656d69",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T05:57:07.257932+00:00",
+          "fingerprint": "f4733ef30f12e3211641a22f17c709c55491590337354db7a18657e2c4656d69",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f4733ef30f12e3211641a22f17c709c55491590337354db7a18657e2c4656d69"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T05:57:07.486018+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 436,
+            "sha256": "6921c61e129583dc0420b822f4c4f4816414b9cf479320a7875e3aee6e498d1c"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 50430940,
+            "sha256": "8af6847317cd889ba31074c09aa1c0f40fbad902e166be16cd682cccc7847dc1"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\base\\w11\\v001\\w11_13_looks_for_review.jpg",
+            "bytes": 767825,
+            "sha256": "84aae8d742cf988c1359b6eeb709d1b0e689c14726b21aaff723342c25ade8ea"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 50430940,
+            "sha256": "8af6847317cd889ba31074c09aa1c0f40fbad902e166be16cd682cccc7847dc1"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "f4733ef30f12e3211641a22f17c709c55491590337354db7a18657e2c4656d69"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 90, colour-matched)",
+        "validation": {
+          "at": "2026-12-10T05:57:07.697470+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ce6cd7d26c2a75583fda403616030880f48c37b0ac7fe3968b2dab8c82e4779e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T05:57:08.009036+00:00",
+          "fingerprint": "ce6cd7d26c2a75583fda403616030880f48c37b0ac7fe3968b2dab8c82e4779e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ce6cd7d26c2a75583fda403616030880f48c37b0ac7fe3968b2dab8c82e4779e"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T05:57:08.347226+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\SM_horse.glb",
+            "bytes": 44019104,
+            "sha256": "545b6ebef962fd17f8b58fc1a82416a46d528ccd4d33fd2303bfde49f06c645a"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\SM_horse.blend",
+            "bytes": 48773847,
+            "sha256": "f295e027e3306f22efc8e90373545e92d8fe0eea57bcea649191caa9826e495d"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 5920,
+            "sha256": "7f8a6d51afec415c2bf9a7129c34bfe0b1c7c0269e380be682e80c770e4db7d8"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\textures\\T_horse_BC.png",
+            "bytes": 11752829,
+            "sha256": "c388f326d045c6f10871a6cb4a736f8ce2104cddde8a5c8358bd4a8378ef1499"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\08_review\\base\\w11\\v001\\w11_13_looks_for_review.jpg",
+            "bytes": 767825,
+            "sha256": "84aae8d742cf988c1359b6eeb709d1b0e689c14726b21aaff723342c25ade8ea"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 50430940,
+            "sha256": "8af6847317cd889ba31074c09aa1c0f40fbad902e166be16cd682cccc7847dc1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\textures\\T_horse_BC_raw.png",
+            "bytes": 11600255,
+            "sha256": "3b7760da3eee6f94b690ef75895f1d1b1254d1383a0686d33dda418c2483e4ce"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\textures\\T_horse_BC.png",
+            "bytes": 11752829,
+            "sha256": "c388f326d045c6f10871a6cb4a736f8ce2104cddde8a5c8358bd4a8378ef1499"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\textures\\T_horse_N.png",
+            "bytes": 11797766,
+            "sha256": "1a39dc9a2727aeaacea33754c4db9761fe2bd74cbc638015e4a4e419f26a1e56"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\04_mesh\\finished\\base\\v002\\textures\\T_horse_ORM.png",
+            "bytes": 10060902,
+            "sha256": "983016b413a5f8a3f4f010c84a8e0786fb05717c7f82334a87c5e5aa212b0dd5"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "ce6cd7d26c2a75583fda403616030880f48c37b0ac7fe3968b2dab8c82e4779e"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-10T05:57:08.711348+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=7.096 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 209.8] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "6141d75aa0fbc951201006c916cc4f26b5e081e081722b7550ea210e80ca0d56",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+          "at": "2026-12-10T05:57:09.810824+00:00",
+          "fingerprint": "6141d75aa0fbc951201006c916cc4f26b5e081e081722b7550ea210e80ca0d56",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "6141d75aa0fbc951201006c916cc4f26b5e081e081722b7550ea210e80ca0d56"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-10T03:27:15.425703+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-10T03:27:15.431810+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:27:15.439343+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:27:15.445878+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:27:15.462879+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:27:15.478622+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:27:15.496886+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T05:57:05.975712+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T05:57:05.995613+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T05:57:06.004612+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T05:57:06.015015+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T05:57:06.020594+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T05:57:06.054975+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T05:57:06.129340+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T05:57:06.203214+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T05:57:06.296653+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T05:57:06.442018+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T05:57:06.565399+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T05:57:06.756538+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T05:57:06.881610+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T05:57:07.012082+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T05:57:07.257932+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T05:57:07.486018+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T05:57:07.697470+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T05:57:08.009036+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T05:57:08.347226+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T05:57:08.711348+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=7.096 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 209.8] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-10T05:57:08.846031+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T05:57:08.991299+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T05:57:09.130797+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T05:57:09.269412+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T05:57:09.810824+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+      "fingerprint": "8ff633b37c35851e0b3ed4a4a212218cc8374e200b0e302ee96e78ce207a5054",
+      "version": 1,
+      "at": "2026-12-10T05:57:06.004612+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+      "fingerprint": "8ff633b37c35851e0b3ed4a4a212218cc8374e200b0e302ee96e78ce207a5054",
+      "version": 1,
+      "at": "2026-12-10T05:57:06.015015+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+      "fingerprint": "8ff633b37c35851e0b3ed4a4a212218cc8374e200b0e302ee96e78ce207a5054",
+      "version": 1,
+      "at": "2026-12-10T05:57:06.020594+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+      "fingerprint": "6141d75aa0fbc951201006c916cc4f26b5e081e081722b7550ea210e80ca0d56",
+      "version": 1,
+      "at": "2026-12-10T05:57:08.846031+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+      "fingerprint": "6141d75aa0fbc951201006c916cc4f26b5e081e081722b7550ea210e80ca0d56",
+      "version": 1,
+      "at": "2026-12-10T05:57:08.991299+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+      "fingerprint": "6141d75aa0fbc951201006c916cc4f26b5e081e081722b7550ea210e80ca0d56",
+      "version": 1,
+      "at": "2026-12-10T05:57:09.130797+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T05:56:36Z after choosing 'Hold some, I'll name them' on 'Approve these nine looks from waves 11 to 13?': 'hold everything in the 1111_13 list except elephant and horse'",
+      "fingerprint": "6141d75aa0fbc951201006c916cc4f26b5e081e081722b7550ea210e80ca0d56",
+      "version": 1,
+      "at": "2026-12-10T05:57:09.269412+00:00"
+    }
+  ]
+}

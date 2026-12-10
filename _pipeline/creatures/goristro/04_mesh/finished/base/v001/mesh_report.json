@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "goristro",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "1d884b07996af0aed3d72cd249c033a30c0bf079c8fae3416f30c1fae23a95da",
+  "tris": 384777,
+  "non_manifold_edges": 149103,
+  "boundary_edges": 149103,
+  "shells": 9175,
+  "largest_shell_faces": 4118
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001",
+  "slug": "goristro",
+  "measure": "height",
+  "target_cm": 549.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.014814877484611797
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 421604,
+  "bbox_cm": [
+   595.75,
+   506.27,
+   548.95
+  ],
+  "origin_z_min_cm": 0.042,
+  "measure": "height",
+  "measured_cm": 548.95,
+  "target_cm": 549.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\textures\\T_goristro_BC_raw.png",
+   "px": 4096,
+   "sha256": "1118f0b5a6ad2017843846e799d5250fdd5c1407130de6d3f4d5b8af0ff9aa2c"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\textures\\T_goristro_BC.png",
+   "px": 4096,
+   "sha256": "9ee383fa800e83a22c85a3f4d5df939e43e4abfe0aca4ff7c671be080b47220c"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\textures\\T_goristro_N.png",
+   "px": 4096,
+   "sha256": "87789da2230926627f1a61d1e21e2bbd6f6f37402d6b4155fbe87f77a7524915"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\textures\\T_goristro_ORM.png",
+   "px": 4096,
+   "sha256": "b8b6f300adc9eecaeb84efed0a50c98df3f412908253bfe4216936f160d01e8e"
+  }
+ },
+ "delight": {
+  "lum_up": 0.333891361951828,
+  "lum_down": 0.04917459189891815,
+  "ratio_up_over_down": 6.79,
+  "bc_srgb_p02_p98": [
+   0.0,
+   165.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3597026467323303,
+    "lum_down": 0.04703563451766968,
+    "ratio_up_over_down": 7.647,
+    "bc_srgb_p02_p98": [
+     0.0,
+     183.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.2086,
+    -0.875,
+    -0.2476,
+    -0.3884,
+    -0.4675,
+    0.6637,
+    -0.1604,
+    -1.2131,
+    -0.3706,
+    -0.5344,
+    -0.3666,
+    0.6714,
+    0.0892,
+    -1.1756,
+    -0.5946,
+    -0.5845,
+    -0.2276,
+    0.7334,
+    -0.0098,
+    -0.7228,
+    -0.5879,
+    -0.4025,
+    -0.2466,
+    0.4905,
+    -0.0781,
+    -0.3259,
+    -0.3634,
+    -0.2612,
+    -0.1431,
+    0.2144,
+    -0.0877,
+    0.0405,
+    -0.2518,
+    -0.1412,
+    -0.1051,
+    0.1041,
+    -0.0209,
+    0.2004,
+    0.0103,
+    -0.0025,
+    0.0079,
+    -0.0501,
+    0.0382,
+    0.2835,
+    0.3671,
+    0.2408,
+    0.0578,
+    -0.1139,
+    0.0598,
+    0.2775,
+    0.5715,
+    0.5507,
+    0.1532,
+    -0.0874,
+    0.1776,
+    0.2867,
+    0.7266,
+    0.8154,
+    0.2065,
+    -0.0032,
+    0.0487,
+    0.4419,
+    0.582,
+    0.4093,
+    0.2912,
+    0.0088,
+    -0.1267,
+    0.5831,
+    0.3723,
+    0.2583,
+    0.3267,
+    0.0521
+   ],
+   "shade_p05_p95": [
+    0.627,
+    1.942
+   ],
+   "after": {
+    "lum_up": 0.333891361951828,
+    "lum_down": 0.04917459189891815,
+    "ratio_up_over_down": 6.79,
+    "bc_srgb_p02_p98": [
+     0.0,
+     165.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     110.6,
+     68.2,
+     57.7
+    ],
+    "before_mean_srgb": [
+     40.1,
+     31.1,
+     29.4
+    ],
+    "spread_gain": [
+     0.7,
+     0.787,
+     0.773
+    ],
+    "after": {
+     "lum_up": 0.4562094509601593,
+     "lum_down": 0.2387727051973343,
+     "ratio_up_over_down": 1.911,
+     "bc_srgb_p02_p98": [
+      51.3,
+      177.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\SM_goristro.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\SM_goristro.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.38,
+  "orient_scale": 9.33,
+  "remesh_decimate": 24.1,
+  "uv": 0.94,
+  "bake_emit": 17.47,
+  "bake_normal": 4.45,
+  "bake_objnormal": 5.29,
+  "bake_ao": 5.79,
+  "delight_check": 7.37,
+  "export": 1.55,
+  "renders": 0.89
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "tyrannosaurus",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "e0a8dedce96cb2e741ce051630acb346180386daae8479dfb052610fa4486dd3",
+  "tris": 382968,
+  "non_manifold_edges": 148428,
+  "boundary_edges": 148428,
+  "shells": 10258,
+  "largest_shell_faces": 6887
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001",
+  "slug": "tyrannosaurus",
+  "measure": "length",
+  "target_cm": 1200.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.047643049100740464
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 306186,
+  "bbox_cm": [
+   1913.72,
+   1200.0,
+   1225.53
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 1200.0,
+  "target_cm": 1200.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\textures\\T_tyrannosaurus_BC_raw.png",
+   "px": 4096,
+   "sha256": "79505b5add0eceb87f4a4295abb208793f42fdc2bc9370dafba58c5a946715e5"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\textures\\T_tyrannosaurus_BC.png",
+   "px": 4096,
+   "sha256": "4acd5658fe8da1eff6d60c7ad7c8937692d8c765e159ef026c3d3735cfff2dbf"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\textures\\T_tyrannosaurus_N.png",
+   "px": 4096,
+   "sha256": "04ee162139e484877afcb3383dca1644f796e4e942fa1e8d0b1343bbfa019f9e"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\textures\\T_tyrannosaurus_ORM.png",
+   "px": 4096,
+   "sha256": "cd940fe6f5cdb4df26d57f6be8aa86c0a9269133bb159d4dbaacf3a4cb8f6c1a"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2403947114944458,
+  "lum_down": 0.04874115064740181,
+  "ratio_up_over_down": 4.932,
+  "bc_srgb_p02_p98": [
+   0.0,
+   133.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2591138780117035,
+    "lum_down": 0.05246133729815483,
+    "ratio_up_over_down": 4.939,
+    "bc_srgb_p02_p98": [
+     0.0,
+     140.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.0071,
+    0.1011,
+    0.6502,
+    0.772,
+    0.7769,
+    1.1311,
+    -0.8183,
+    -0.0421,
+    0.7462,
+    0.9266,
+    0.7465,
+    0.939,
+    -0.6074,
+    0.0763,
+    0.3654,
+    0.5125,
+    0.4761,
+    0.4417,
+    -0.264,
+    0.1308,
+    0.0828,
+    0.4773,
+    0.4342,
+    0.0436,
+    -0.0273,
+    0.2592,
+    0.0725,
+    0.0704,
+    0.0404,
+    -0.389,
+    -0.0956,
+    0.3727,
+    -0.0262,
+    -0.0574,
+    0.1632,
+    -0.2997,
+    -0.1393,
+    0.5013,
+    0.1919,
+    -0.141,
+    0.2672,
+    -0.1433,
+    -0.3532,
+    0.1421,
+    0.2236,
+    -0.112,
+    -0.012,
+    0.0319,
+    0.3021,
+    0.3823,
+    0.0802,
+    0.0952,
+    -0.0529,
+    -0.2307,
+    0.5633,
+    0.3055,
+    0.4567,
+    0.0135,
+    0.0806,
+    -0.6895,
+    0.9373,
+    0.4123,
+    0.8177,
+    0.2649,
+    0.2651,
+    -0.9346,
+    1.0634,
+    1.2173,
+    1.1468,
+    0.5248,
+    0.1746,
+    -1.174
+   ],
+   "shade_p05_p95": [
+    0.365,
+    2.896
+   ],
+   "after": {
+    "lum_up": 0.2403947114944458,
+    "lum_down": 0.04874115064740181,
+    "ratio_up_over_down": 4.932,
+    "bc_srgb_p02_p98": [
+     0.0,
+     133.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     89.2,
+     68.2,
+     57.5
+    ],
+    "before_mean_srgb": [
+     34.9,
+     30.3,
+     25.1
+    ],
+    "spread_gain": [
+     1.013,
+     1.093,
+     1.033
+    ],
+    "after": {
+     "lum_up": 0.40927186608314514,
+     "lum_down": 0.20435580611228943,
+     "ratio_up_over_down": 2.003,
+     "bc_srgb_p02_p98": [
+      38.8,
+      181.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\SM_tyrannosaurus.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\SM_tyrannosaurus.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.18,
+  "orient_scale": 3.43,
+  "remesh_decimate": 2.83,
+  "uv": 0.67,
+  "bake_emit": 16.2,
+  "bake_normal": 4.59,
+  "bake_objnormal": 4.78,
+  "bake_ao": 5.56,
+  "delight_check": 7.71,
+  "export": 1.36,
+  "renders": 0.74
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,19 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 12 provisional overrides (Claude, 2026-12-10); facts from _lore_interim/w12",
+ "notes": {
+  "merrow": "Fish-tailed fiend with arms; serpentine family, length 300 cm.",
+  "shambling-mound": "Hunched vegetable biped, 244 cm.",
+  "animated-armor": "Upright biped, 183 cm.",
+  "kruthik": "Six-limbed chitinous hunter, 152 cm long.",
+  "elephant": "Quadruped, 550 cm long."
+ },
+ "creatures": {
+  "merrow": {"family": "serpentine", "stance": "serpentine", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 300, "fact_id": "merrow.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Merrow", "default": true}], "materials": [{"part": "body", "surface": "scales", "shading": "default_lit"}, {"part": "harpoon", "surface": "metal", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "shambling-mound": {"family": "biped_monster", "stance": "hunched_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 244, "fact_id": "shambling-mound.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Shambling mound", "default": true}], "materials": [{"part": "body", "surface": "wood", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "animated-armor": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 183, "fact_id": "animated-armor.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Animated armor", "default": true}], "materials": [{"part": "body", "surface": "metal", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "kruthik": {"family": "many_legged", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 152, "fact_id": "kruthik.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Adult kruthik", "default": true}], "materials": [{"part": "body", "surface": "chitin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "elephant": {"family": "quadruped", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 550, "fact_id": "elephant.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Elephant", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}, {"part": "tusks", "surface": "teeth_claws", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]}
+ }
+}

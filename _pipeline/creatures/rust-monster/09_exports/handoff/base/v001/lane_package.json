@@ -1,0 +1,213 @@
+{
+ "format": "asot.creature_lane_package",
+ "schema_version": "0.1.0",
+ "created": "2026-12-10T03:21:32+00:00",
+ "slug": "rust-monster",
+ "variant": "base",
+ "name": "Rust Monster",
+ "bible": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\00_brief\\bible\\base\\v002\\creature.json",
+ "asset_keys": [
+  {
+   "asset_key": "creature.rust_monster.base",
+   "actor_class": "/Game/ASOT/Creatures/RustMonster/BP_RustMonster.BP_RustMonster_C",
+   "content_root": "/Game/ASOT/Creatures/RustMonster",
+   "shared_dependencies": [
+    "/Game/ASOT/Creatures/_Shared/M_CreatureMaster",
+    "/Game/ASOT/Creatures/_Shared/AN_Hit"
+   ],
+   "assets": {
+    "SKM": "/Game/ASOT/Creatures/RustMonster/SKM_RustMonster",
+    "SK": "/Game/ASOT/Creatures/RustMonster/SK_RustMonster",
+    "PHYS": "/Game/ASOT/Creatures/RustMonster/PHYS_RustMonster",
+    "ABP": "/Game/ASOT/Creatures/RustMonster/ABP_RustMonster",
+    "BP": "/Game/ASOT/Creatures/RustMonster/BP_RustMonster",
+    "MI": "/Game/ASOT/Creatures/RustMonster/Materials/MI_RustMonster",
+    "T_BC": "/Game/ASOT/Creatures/RustMonster/Textures/T_RustMonster_BC",
+    "T_N": "/Game/ASOT/Creatures/RustMonster/Textures/T_RustMonster_N",
+    "T_ORM": "/Game/ASOT/Creatures/RustMonster/Textures/T_RustMonster_ORM"
+   },
+   "source_project": "X:\\UE_Projects\\ASOT_YP_Rebuild"
+  }
+ ],
+ "statblock_binding": {
+  "primary": {
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/341",
+   "statblock_sha256": "f03449aba84756f40b5cdfa33655ac8470901b8f3ef8a9f978f9d3252b7e32b9",
+   "role": "primary",
+   "file_sha_ok": true,
+   "statblock_sha_recomputed": "f03449aba84756f40b5cdfa33655ac8470901b8f3ef8a9f978f9d3252b7e32b9",
+   "statblock_sha_ok": true,
+   "name_in_file": "Rust Monster",
+   "speed": {
+    "walk": 40
+   }
+  },
+  "all_pins": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/341",
+    "statblock_sha256": "f03449aba84756f40b5cdfa33655ac8470901b8f3ef8a9f978f9d3252b7e32b9",
+    "role": "primary",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "f03449aba84756f40b5cdfa33655ac8470901b8f3ef8a9f978f9d3252b7e32b9",
+    "statblock_sha_ok": true,
+    "name_in_file": "Rust Monster",
+    "speed": {
+     "walk": 40
+    }
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/377",
+    "statblock_sha256": "58c5888f0126491ae485ef7e8bc07df514ed4a17cffcb3a3089a3497f15bfdac",
+    "role": "reprint",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "58c5888f0126491ae485ef7e8bc07df514ed4a17cffcb3a3089a3497f15bfdac",
+    "statblock_sha_ok": true,
+    "name_in_file": "Rust Monster",
+    "speed": {
+     "walk": 40
+    }
+   }
+  ],
+  "note": "pin = file sha256 + JSON pointer + canonical entry sha256 (draft_bible.canon_sha)"
+ },
+ "statblock_pins_ok": true,
+ "catalog_entry": {
+  "asset_key": "creature.rust_monster.base",
+  "actor_class": "/Game/ASOT/Creatures/RustMonster/BP_RustMonster.BP_RustMonster_C",
+  "note": "for the scene UASOTAssemblyCatalog; the Yawning Portal catalog list is hard-coded in ASOTDmGameMode.cpp, so the integration owner adds it"
+ },
+ "layout_example": {
+  "id": "rust-monster_01",
+  "asset_key": "creature.rust_monster.base",
+  "translation_cm": [
+   0,
+   0,
+   0
+  ],
+  "quaternion": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ],
+  "entity": {
+   "id": "cc:instance:waterdeep-1482:rust_monster_01",
+   "campaign_id": "waterdeep-1482"
+  }
+ },
+ "body_contract": {
+  "units": "cm",
+  "up": "Z",
+  "forward": "+X",
+  "forward_ok": true,
+  "root_bone": "root",
+  "origin": "ground",
+  "query_collision": true,
+  "simulate_physics": false,
+  "capsule_cm": {
+   "radius": 43.6,
+   "half_height": 43.6,
+   "extra_capsules": [
+    {
+     "name": "Body_0",
+     "x_cm": -32.5,
+     "y_cm": -0.4
+    },
+    {
+     "name": "Body_1",
+     "x_cm": 32.3,
+     "y_cm": -0.4
+    }
+   ],
+   "collision": "QueryOnly, Pawn profile"
+  },
+  "size_error_pct": 0.0,
+  "render_path": "nanite_skinned",
+  "nanite_ok": true,
+  "crowd_gpu_ms_24_copies": null,
+  "root_motion": "from montages; idle has none",
+  "hit_notify": "_Shared/AN_Hit on attack clips",
+  "clips": [
+   {
+    "id": "idle",
+    "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_idle",
+    "length_s": 2.0,
+    "root_motion": false,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_walk",
+    "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_move_walk",
+    "length_s": 0.5,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "attack_bite",
+    "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_attack_bite",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_antennae",
+    "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_attack_antennae",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_hit_react",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "death",
+    "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_death",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   }
+  ]
+ },
+ "movement": {
+  "statblock_walk_ft": 40,
+  "statblock_walk_cm_per_round": 1219.2,
+  "note": "ASOT reads walk speed from the statblock; the move clip is not yet matched to it (MP-4 warning)"
+ },
+ "approvals": {
+  "look_canon": "approved",
+  "mesh_finish": "approved",
+  "rig": "approved",
+  "motion_proof": "approved",
+  "export": "approved",
+  "unreal_stage": "approved"
+ },
+ "provenance": {
+  "pipeline": "CREATURE_BIBLE_FIRST_V1",
+  "mesh_route": "G",
+  "licence_basis": "ASOT is private and non-commercial (Gavin, D1 2026-12-05)",
+  "lore": "provisional_lore (D6 stopgap)"
+ },
+ "migration": {
+  "how": "Migrate /Game/ASOT/Creatures/RustMonster (and _Shared) from the staging project into ASOT_Unreal via the Dnd-Engine lane; this package does not write the live project.",
+  "owner": "integration owner (D19, not named yet)"
+ },
+ "known_issues": []
+}

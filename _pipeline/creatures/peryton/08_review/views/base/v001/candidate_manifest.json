@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "peryton",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\peryton\\04_mesh\\finished\\base\\v001\\SM_peryton.glb",
+  "sha256": "389bae5455d8ad6f0fc44db624854a6f111dc3480e690fe80bb5b96c1bb7e032"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\peryton\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "3fd0ccba2b8805f32666b6986fec85dff00e3cd356e27dabf3527db25c1711f1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\peryton\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "3bb0e985a190b8434545d08e57b573b834b471b2a89b0b0d4ed05a1466908e31",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\peryton\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "6fdaf0bad07371c5582a9f326f6aaf437e5b8066105e35bd72dc1afe30dfce5e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\peryton\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "83f409882dc85ef3ef4c77379100cbfefc44c7fc48bee619b06788d45c5561e2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\peryton\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "3e2eedcb328d4ddcaa811f164c67d7e1ece5a62b4e45fcb5288f9294c9f48908",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\peryton\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "fc4eed643e41a23e578f9656226f59c0dba47f5aec8f2cdb9f58beed654348c1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\peryton\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "9000c02fa9d7ccb9123a9009863baee1430f83aede28ef45d0879227efbee765",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\peryton\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  275.3,
+  200.0,
+  269.5
+ ]
+}

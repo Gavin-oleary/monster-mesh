@@ -1,0 +1,54 @@
+{
+  "name": "w02_earth-elemental_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 366,
+    "measure": "height",
+    "upright": "none"
+  },
+  "faces": 399434,
+  "vertices": 625534,
+  "extents": [
+    0.9975,
+    0.9973,
+    0.7547
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 203.3,
+    "refine_s": 408.1,
+    "retexture_s": 161.1
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 366.0,
+    "measure": "height",
+    "pivot": "base",
+    "domain": null,
+    "class": "large",
+    "scale_from_raw": 3.669851,
+    "raw_extents": [
+      0.9975,
+      0.9973,
+      0.7547
+    ],
+    "final_cm": {
+      "width_x": 366.1,
+      "height_y": 366.0,
+      "depth_z": 277.0
+    }
+  }
+}

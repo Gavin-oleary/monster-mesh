@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "gnoll",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gnoll\\04_mesh\\finished\\base\\v002\\SM_gnoll.glb",
+  "sha256": "624f8831b5c7a5409b2620567461db95416077abe586a7dc3b732c3e72969b2c"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gnoll\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "8cca5a355347e4c10586171e15b8c3a4f1078ad875b73177228b4430dd95255a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gnoll\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "7bc1d1c021f949c8d49767ca67a499663bd65dfdf653283efb98a350e6eb2767",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gnoll\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "dcafe5c8edfd8ba31cd8d34283b4f3c31e6eb618efd08418b09d800d6326bc6c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gnoll\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "7906f497d163e357a4be9ff2e132013e79f89ac5285949fa3d195fb632afebd2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gnoll\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "cf29a281666701acf9c63abeae8052485870db0e26d92df348c438ac2cb0d656",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gnoll\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "19429a7b57fce1ade303287605756adefa1e0be15beb9f2fafdfc6b349bafa02",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\gnoll\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  237.4,
+  165.1,
+  213.0
+ ]
+}

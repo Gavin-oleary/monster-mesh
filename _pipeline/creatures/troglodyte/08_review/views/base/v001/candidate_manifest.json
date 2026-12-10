@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "troglodyte",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\04_mesh\\finished\\base\\v001\\SM_troglodyte.glb",
+  "sha256": "67fc1132c7e40fc5e396ff2e2b34291f783c3c33adb0885527b08498f0a5d301"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "be1b466a7486ea9933f8829fb3f19b33d2ed047b3768182bedc201ac0f7aab9a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "bf0bc9541da39947c5043b168e55bb629175506ac24d8f1685a5685c1d4c2be1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "dd2c186fce6728b851972bd5e874aea5968a7b9dc5418a5d1249e72a84775fe7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "50d8544465d96076cc3a608328c1b8cecf7d042dfc4e309b5b8c40abf94c702f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "723b88c4b7089db1b52b7dbc6db5766b35ba739934f391b470730ade4ea692bb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "510807f85bde3665b58ab3d71a89cedc81b68a59948a55cdd15c68a6a8fe0d72",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  131.7,
+  123.0,
+  168.0
+ ]
+}

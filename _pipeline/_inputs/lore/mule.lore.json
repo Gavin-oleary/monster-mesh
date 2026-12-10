@@ -1,0 +1,160 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Mule",
+ "slug": "mule",
+ "index_id": "mule-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Mule",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/279",
+   "statblock_sha256": "c270a8235d193c7b7074be2a5a42dc76bc4497e13ba0ebfba9e020c86def40fe",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1/8",
+   "hasFluff": false,
+   "hasFluffImages": false,
+   "copy": false
+  },
+  {
+   "creature": "Mule",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/310",
+   "statblock_sha256": "3a52976d0b18a6b7f71bee85bdd05d71c11e2cd68c58efa810cc430532adc4bd",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1/8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Mule",
+   "kind": "fr_wiki",
+   "title": "Mule",
+   "url": "https://forgottenrealms.fandom.com/wiki/Mule",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "mule.lore.01",
+   "category": "appearance",
+   "text": "Cross between a horse and a donkey, bred as a pack animal; the reference carries packs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Mule",
+    "locator": "Intro",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "mule.lore.02",
+   "category": "behaviour",
+   "text": "Sure-footed, hardy and longer-lived than a horse; faster and smarter than a donkey.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Mule",
+    "locator": "Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "web/Forging the Realms/Horl, Breeder of Mules"
+    ]
+   }
+  },
+  {
+   "id": "mule.lore.03",
+   "category": "scale",
+   "text": "Medium beast; modelled about 6.5 ft (200 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Mule",
+    "locator": "Intro (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "mule.lore.04",
+   "category": "combat",
+   "text": "Kicks with its hooves when threatened.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Mule",
+    "locator": "Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "web/Forging the Realms/Horl, Breeder of Mules"
+    ]
+   }
+  },
+  {
+   "id": "mule.lore.05",
+   "category": "habitat",
+   "text": "Farms, roads and towns across the Realms.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Mule",
+    "locator": "History",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Murder in Baldur's Gate/Campaign Guide"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Mule"
+  ],
+  "scale": [
+   "wiki-Mule"
+  ],
+  "behaviour": [
+   "wiki-Mule"
+  ],
+  "habitat": [
+   "wiki-Mule"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

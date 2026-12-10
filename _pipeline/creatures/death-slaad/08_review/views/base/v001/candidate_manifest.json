@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "death-slaad",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v001\\SM_death-slaad.glb",
+  "sha256": "c7b765ddd2a9bbe103d3d83907f10255d5e920351c2012e3f53e307de475b0f0"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "2624cfcb89b5482b690077f266968ef5e57c7cb4524e872970d1420468442c82",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "bdfca6575c2e29df0934e52fc264acdbd2ffdb9f41ae73a902ed03e163dd4754",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "8d89f13f5adae332b73b9ca5c43cc4454a65fbda48b7269dfa69e9b94ed4c13f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "b00a68d971decd01c2106572381c249927db573cfdf5287e0f1e5a6b7663c24f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "1cb13a39912c22ec3d8978f0cb136ac457d61094f50a98a3485696b6d5baba15",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "a722542fdb3c4233d3e29386397973b2b152bf5d934b4e0b5d2c6b8a81e10877",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  202.8,
+  232.3,
+  244.0
+ ]
+}

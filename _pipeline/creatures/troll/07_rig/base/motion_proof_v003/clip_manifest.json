@@ -1,0 +1,173 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Troll",
+ "variant": "base",
+ "family": "biped_monster",
+ "fps": 30,
+ "missing_required": [],
+ "root_motion_ok": true,
+ "worst_loop_error_cm": 0.0,
+ "worst_loop_error_deg": 0.0,
+ "attacks_have_hit_notify": true,
+ "worst_speed_error_pct": 1.13,
+ "speed_rule": "move clip root speed = statblock feet * 30.48 / 6 cm/s (ASOT FASOTNpcRaceWalkSpeed)",
+ "clips": [
+  {
+   "id": "idle",
+   "action": "Troll_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "move_walk",
+   "action": "Troll_move_walk",
+   "frames": 25,
+   "seconds": 0.809,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 1.52 m/s",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 1.5413,
+   "target_speed_m_s": 1.524,
+   "speed_error_pct": 1.13
+  },
+  {
+   "id": "attack_bite",
+   "action": "Troll_attack_bite",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Bite",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_claw",
+   "action": "Troll_attack_claw",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Claw",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_rend",
+   "action": "Troll_attack_rend",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Rend",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "hit_react",
+   "action": "Troll_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "death",
+   "action": "Troll_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  }
+ ],
+ "skipped": [
+  {
+   "id": "cast",
+   "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+  }
+ ],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\SKM_Troll.glb",
+  "sha256": "52f435438fa2efafebeb73be6ca2f95eb950faad08909cff877394ab70a8d397"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\SKM_Troll.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\Troll_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_bite_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_bite_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_bite_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_bite_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_claw_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_claw_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_claw_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_claw_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_rend_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_rend_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_rend_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\attack_rend_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v003\\review\\death_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\studio_unirig_a1\\troll_rig_unirig.glb",
+  "sha256": "498239b85e2a22903bb6ad7b761f8b6f4441719e17c6f7cc47857536fe525c39"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

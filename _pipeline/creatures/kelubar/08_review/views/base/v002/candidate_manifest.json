@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "kelubar",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\04_mesh\\finished\\base\\v002\\SM_kelubar.glb",
+  "sha256": "02b1c75f59c8993a8a8bc73a90cd12ffd3e26b33e98d7dd085f64ace4bc3a1c3"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "d5cd56aec88a9a07c6d9843ca072dde8b0e5c99a2cded9ea5b53a455a54880c9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "3935d29cc192c43348d1f388f6e1f944c6b73331ea02b182dc5a46c517eb9a4f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "17c281e574c1b30fc24dd860d439eeec7c7f1ac3fe0aa2397b06d2ba9b22be19",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "05601489cb65b18fd53ca54feba3a15949b10ba6c30da7757fc01ccad02d206f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "b81bc18a53ad0b1c0191a91a9c49efc83eb37f8e720bdb03b93af3d9965fe8a8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "4c4892852b832183c577b2c1ef88bd75a7f0f3eee572242a300cb407053cfb87",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\kelubar\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  207.6,
+  118.3,
+  213.0
+ ]
+}

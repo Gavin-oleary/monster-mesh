@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "homunculus",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\04_mesh\\finished\\base\\v001\\SM_homunculus.glb",
+  "sha256": "7671ca753dd8c86333e3508383b7e6b6d5080a2ce9df5b88ad71099b40a700da"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "6017619ea24153b309bb159a6aecfd58a19537fd6461c01c0f3475c02dfdcbec",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "ea49ac04bbe5dc99e9aaf213f7c17fb0be75d68b031e083f5cecea3d311abbbf",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "00b91e0d6e66512f42b23acc09c03bd2151b68226ce85b334a6828fe7854bfa6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "2e5994ef1a0c4cbd30274488facd40bc43dc3e9110eeb320c3a14da2c33d873e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "2ffeb30f03eb780b4415f9f8436b47140c5ef0b887486a50023b9c8f295f4da1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "a6de3a4839194096df69d7450c616505de016228e546dc0e29024f4158adc7bf",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\homunculus\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  47.9,
+  39.9,
+  46.0
+ ]
+}

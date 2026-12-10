@@ -1,0 +1,184 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Ochre Jelly",
+ "slug": "ochre-jelly",
+ "index_id": "ochre-jelly-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Ochre Jelly",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/292",
+   "statblock_sha256": "bc2a36adc6f05930bcca9f39c0b7a25fefca4f13e9ee8a0e5699618039a9853e",
+   "size": [
+    "L"
+   ],
+   "type": "ooze",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Ochre Jelly",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/325",
+   "statblock_sha256": "611900000f1c8127656286f5b20ffff617b5c97d7b2e447edd78918fbe61e442",
+   "size": [
+    "L"
+   ],
+   "type": "ooze",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Ochre_jelly",
+   "kind": "fr_wiki",
+   "title": "Ochre jelly",
+   "url": "https://forgottenrealms.fandom.com/wiki/Ochre_jelly",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Ochre Jelly",
+   "present": true,
+   "chars": 0,
+   "images": [
+    "bestiary/MM/Ochre Jelly.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Ochre Jelly",
+   "present": true,
+   "chars": 1228,
+   "images": [
+    "bestiary/XMM/Ochre Jelly.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "ochre-jelly.lore.01",
+   "category": "appearance",
+   "text": "A giant dark yellow amoeba-like ooze.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ochre_jelly",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual v.3.5"
+    ]
+   }
+  },
+  {
+   "id": "ochre-jelly.lore.02",
+   "category": "appearance",
+   "text": "Thin spreading mass that pushes out pseudopods and squeezes through narrow gaps.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ochre_jelly",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual v.3.5"
+    ]
+   }
+  },
+  {
+   "id": "ochre-jelly.lore.03",
+   "category": "scale",
+   "text": "Large ooze; modelled at about 10 ft (300 cm) across (provisional; mature jellies reach 15 ft).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ochre_jelly",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual v.3.5"
+    ]
+   }
+  },
+  {
+   "id": "ochre-jelly.lore.04",
+   "category": "behaviour",
+   "text": "Creeps along floors, walls and ceilings; strikes with acidic pseudopods and splits when cut.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ochre_jelly",
+    "locator": "Combat + Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual v.3.5",
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "ochre-jelly.lore.05",
+   "category": "habitat",
+   "text": "Dungeons and caves.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ochre_jelly",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Sons of Gruumsh",
+     "game/Baldur's Gate",
+     "Planes of Chaos/The Book of Chaos"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Ochre_jelly"
+  ],
+  "scale": [
+   "wiki-Ochre_jelly"
+  ],
+  "behaviour": [
+   "wiki-Ochre_jelly"
+  ],
+  "habitat": [
+   "wiki-Ochre_jelly"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

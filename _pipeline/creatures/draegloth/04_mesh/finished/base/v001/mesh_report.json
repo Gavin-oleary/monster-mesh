@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "draegloth",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "edc6330e1f2686923d728e8fd5816419ec32f9413c2f699e382ccc83f00a7b0f",
+  "tris": 389992,
+  "non_manifold_edges": 349042,
+  "boundary_edges": 349038,
+  "shells": 50478,
+  "largest_shell_faces": 1066
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001",
+  "slug": "draegloth",
+  "measure": "height",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006077815793057794
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 269933,
+  "bbox_cm": [
+   211.97,
+   155.93,
+   244.02
+  ],
+  "origin_z_min_cm": -0.02,
+  "measure": "height",
+  "measured_cm": 244.02,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\textures\\T_draegloth_BC_raw.png",
+   "px": 4096,
+   "sha256": "95c796b60ecc78bdaab872d5d4ef7c1e1c9e59511c294c7bec2e8c9e6f085295"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\textures\\T_draegloth_BC.png",
+   "px": 4096,
+   "sha256": "c2bd8eb66b17c9841dd4ab004066eae13abdb186581b784c7350375660da3821"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\textures\\T_draegloth_N.png",
+   "px": 4096,
+   "sha256": "7e6527127bcebc534ca1fce31bace9f5f222fdfe650b012325d5d79da7e84503"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\textures\\T_draegloth_ORM.png",
+   "px": 4096,
+   "sha256": "63f7f874be843c1fb4d74277dc1419b533350e90b4af9988cfa55251ebf4035b"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3175443708896637,
+  "lum_down": 0.029607197269797325,
+  "ratio_up_over_down": 10.725,
+  "bc_srgb_p02_p98": [
+   0.0,
+   181.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.37562739849090576,
+    "lum_down": 0.02834700234234333,
+    "ratio_up_over_down": 13.251,
+    "bc_srgb_p02_p98": [
+     0.0,
+     177.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.4606,
+    0.1835,
+    -0.6101,
+    -0.9488,
+    -1.1594,
+    -1.4481,
+    0.3806,
+    -0.1411,
+    -0.2391,
+    -0.5079,
+    -0.6688,
+    -0.8527,
+    0.1441,
+    -0.33,
+    -0.3478,
+    -0.3722,
+    -0.4165,
+    -0.6128,
+    -0.1833,
+    -0.0372,
+    -0.2781,
+    -0.185,
+    -0.1796,
+    -0.4068,
+    -0.2555,
+    -0.095,
+    -0.298,
+    -0.1064,
+    -0.0646,
+    -0.1609,
+    -0.3175,
+    -0.006,
+    -0.2555,
+    -0.0942,
+    0.1494,
+    0.0543,
+    -0.3391,
+    0.1981,
+    -0.2224,
+    -0.1074,
+    0.1776,
+    0.2899,
+    -0.3546,
+    0.3009,
+    -0.3898,
+    -0.2971,
+    0.1191,
+    0.473,
+    -0.4516,
+    0.0114,
+    -0.312,
+    -0.3178,
+    0.0708,
+    0.63,
+    -0.3289,
+    0.4143,
+    -0.1256,
+    -0.2677,
+    0.2073,
+    1.2374,
+    -0.1444,
+    0.4796,
+    -0.0038,
+    0.1063,
+    0.6109,
+    1.5636,
+    -0.2217,
+    0.6757,
+    0.3252,
+    0.5215,
+    1.2175,
+    2.0069
+   ],
+   "shade_p05_p95": [
+    0.543,
+    3.447
+   ],
+   "after": {
+    "lum_up": 0.3175443708896637,
+    "lum_down": 0.029607197269797325,
+    "ratio_up_over_down": 10.725,
+    "bc_srgb_p02_p98": [
+     0.0,
+     181.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     90.0,
+     80.5,
+     82.6
+    ],
+    "before_mean_srgb": [
+     22.1,
+     22.1,
+     22.3
+    ],
+    "spread_gain": [
+     1.195,
+     1.2,
+     1.178
+    ],
+    "after": {
+     "lum_up": 0.5839327573776245,
+     "lum_down": 0.2540633976459503,
+     "ratio_up_over_down": 2.298,
+     "bc_srgb_p02_p98": [
+      56.2,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\SM_draegloth.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\SM_draegloth.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\draegloth\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.27,
+  "orient_scale": 7.76,
+  "remesh_decimate": 17.76,
+  "uv": 0.48,
+  "bake_emit": 17.4,
+  "bake_normal": 4.24,
+  "bake_objnormal": 5.48,
+  "bake_ao": 5.88,
+  "delight_check": 7.1,
+  "export": 1.15,
+  "renders": 0.74
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

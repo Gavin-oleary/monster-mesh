@@ -1,0 +1,851 @@
+{
+ "format": "asot.creature_family_skeleton",
+ "schema_version": "0.1.0",
+ "family": "quadruped",
+ "status": "provisional template (built from Rigify metarig layout)",
+ "source": "Rigify horse metarig (Blender 5.3)",
+ "units": "metres in the .blend; FBX exported in cm (FBX_SCALE_ALL); creature faces -Y in Blender; root at (0,0,0)",
+ "height_m": 1.7841,
+ "bone_count": 40,
+ "deform_bone_count": 39,
+ "author_motion_roles": {
+  "leg_front_l/r": "clavicle -> upperarm -> lowerarm -> hand -> hand_toe[-> hand_toe_end]",
+  "leg_hind_l/r": "thigh -> calf -> foot -> ball[-> ball_end]",
+  "head": "neck_01.. -> head -> jaw",
+  "tail": "tail_01..",
+  "spine": "pelvis -> spine_0N",
+  "wing_l/r": "wing_clavicle -> wing_upperarm -> wing_lowerarm -> wing_hand -> wing_primary_0N"
+ },
+ "bones": [
+  {
+   "name": "root",
+   "parent": null,
+   "role": "root",
+   "deform": false,
+   "head": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "pelvis",
+   "parent": "root",
+   "role": "spine",
+   "deform": true,
+   "head_m": [
+    0.0,
+    0.8059,
+    1.395
+   ],
+   "tail_m": [
+    0.0,
+    0.3939,
+    1.395
+   ],
+   "head_frac_h": [
+    0.0,
+    0.4517,
+    0.7819
+   ]
+  },
+  {
+   "name": "spine_01",
+   "parent": "pelvis",
+   "role": "spine",
+   "deform": true,
+   "head_m": [
+    0.0,
+    0.3939,
+    1.395
+   ],
+   "tail_m": [
+    -0.0,
+    0.2088,
+    1.327
+   ],
+   "head_frac_h": [
+    0.0,
+    0.2208,
+    0.7819
+   ]
+  },
+  {
+   "name": "spine_02",
+   "parent": "spine_01",
+   "role": "spine",
+   "deform": true,
+   "head_m": [
+    -0.0,
+    0.2088,
+    1.327
+   ],
+   "tail_m": [
+    -0.0,
+    0.0294,
+    1.2857
+   ],
+   "head_frac_h": [
+    -0.0,
+    0.117,
+    0.7438
+   ]
+  },
+  {
+   "name": "spine_03",
+   "parent": "spine_02",
+   "role": "spine",
+   "deform": true,
+   "head_m": [
+    -0.0,
+    0.0294,
+    1.2857
+   ],
+   "tail_m": [
+    -0.0,
+    -0.1769,
+    1.2735
+   ],
+   "head_frac_h": [
+    -0.0,
+    0.0165,
+    0.7206
+   ]
+  },
+  {
+   "name": "spine_04",
+   "parent": "spine_03",
+   "role": "spine",
+   "deform": true,
+   "head_m": [
+    -0.0,
+    -0.1769,
+    1.2735
+   ],
+   "tail_m": [
+    -0.0,
+    -0.3674,
+    1.2808
+   ],
+   "head_frac_h": [
+    -0.0,
+    -0.0992,
+    0.7138
+   ]
+  },
+  {
+   "name": "spine_05",
+   "parent": "spine_04",
+   "role": "spine",
+   "deform": true,
+   "head_m": [
+    -0.0,
+    -0.3674,
+    1.2808
+   ],
+   "tail_m": [
+    0.0,
+    -0.7593,
+    1.3826
+   ],
+   "head_frac_h": [
+    -0.0,
+    -0.2059,
+    0.7179
+   ]
+  },
+  {
+   "name": "neck_01",
+   "parent": "spine_05",
+   "role": "neck",
+   "deform": true,
+   "head_m": [
+    0.0,
+    -0.7593,
+    1.3826
+   ],
+   "tail_m": [
+    0.0,
+    -0.9004,
+    1.5475
+   ],
+   "head_frac_h": [
+    0.0,
+    -0.4256,
+    0.775
+   ]
+  },
+  {
+   "name": "neck_02",
+   "parent": "neck_01",
+   "role": "neck",
+   "deform": true,
+   "head_m": [
+    0.0,
+    -0.9004,
+    1.5475
+   ],
+   "tail_m": [
+    0.0,
+    -1.0348,
+    1.7032
+   ],
+   "head_frac_h": [
+    0.0,
+    -0.5047,
+    0.8674
+   ]
+  },
+  {
+   "name": "neck_03",
+   "parent": "neck_02",
+   "role": "neck",
+   "deform": true,
+   "head_m": [
+    0.0,
+    -1.0348,
+    1.7032
+   ],
+   "tail_m": [
+    0.0,
+    -1.1618,
+    1.7694
+   ],
+   "head_frac_h": [
+    0.0,
+    -0.58,
+    0.9547
+   ]
+  },
+  {
+   "name": "neck_04",
+   "parent": "neck_03",
+   "role": "neck",
+   "deform": true,
+   "head_m": [
+    0.0,
+    -1.1618,
+    1.7694
+   ],
+   "tail_m": [
+    -0.0,
+    -1.2836,
+    1.7841
+   ],
+   "head_frac_h": [
+    0.0,
+    -0.6512,
+    0.9918
+   ]
+  },
+  {
+   "name": "head",
+   "parent": "neck_04",
+   "role": "head",
+   "deform": true,
+   "head_m": [
+    -0.0,
+    -1.2836,
+    1.7841
+   ],
+   "tail_m": [
+    -0.0,
+    -1.6414,
+    1.707
+   ],
+   "head_frac_h": [
+    -0.0,
+    -0.7195,
+    1.0
+   ]
+  },
+  {
+   "name": "jaw",
+   "parent": "head",
+   "role": "head",
+   "deform": true,
+   "head_m": [
+    0.0,
+    -1.3507,
+    1.5819
+   ],
+   "tail_m": [
+    0.0,
+    -1.5599,
+    1.321
+   ],
+   "head_frac_h": [
+    0.0,
+    -0.7571,
+    0.8867
+   ]
+  },
+  {
+   "name": "tail_01",
+   "parent": "pelvis",
+   "role": "tail",
+   "deform": true,
+   "head_m": [
+    -0.0,
+    0.897,
+    1.4526
+   ],
+   "tail_m": [
+    0.0,
+    1.0033,
+    1.442
+   ],
+   "head_frac_h": [
+    -0.0,
+    0.5028,
+    0.8142
+   ]
+  },
+  {
+   "name": "tail_02",
+   "parent": "tail_01",
+   "role": "tail",
+   "deform": true,
+   "head_m": [
+    0.0,
+    1.0033,
+    1.442
+   ],
+   "tail_m": [
+    -0.0,
+    1.1423,
+    1.3128
+   ],
+   "head_frac_h": [
+    0.0,
+    0.5624,
+    0.8083
+   ]
+  },
+  {
+   "name": "tail_03",
+   "parent": "tail_02",
+   "role": "tail",
+   "deform": true,
+   "head_m": [
+    -0.0,
+    1.1423,
+    1.3128
+   ],
+   "tail_m": [
+    -0.0,
+    1.3779,
+    1.1589
+   ],
+   "head_frac_h": [
+    -0.0,
+    0.6403,
+    0.7358
+   ]
+  },
+  {
+   "name": "tail_04",
+   "parent": "tail_03",
+   "role": "tail",
+   "deform": true,
+   "head_m": [
+    -0.0,
+    1.3779,
+    1.1589
+   ],
+   "tail_m": [
+    -0.0,
+    1.5754,
+    1.1088
+   ],
+   "head_frac_h": [
+    -0.0,
+    0.7723,
+    0.6496
+   ]
+  },
+  {
+   "name": "tail_05",
+   "parent": "tail_04",
+   "role": "tail",
+   "deform": true,
+   "head_m": [
+    -0.0,
+    1.5754,
+    1.1088
+   ],
+   "tail_m": [
+    -0.0,
+    1.761,
+    1.1153
+   ],
+   "head_frac_h": [
+    -0.0,
+    0.883,
+    0.6215
+   ]
+  },
+  {
+   "name": "clavicle_l",
+   "parent": "spine_04",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    0.0936,
+    -0.5035,
+    1.5783
+   ],
+   "tail_m": [
+    0.1868,
+    -0.6945,
+    1.1976
+   ],
+   "head_frac_h": [
+    0.0525,
+    -0.2822,
+    0.8846
+   ]
+  },
+  {
+   "name": "clavicle_r",
+   "parent": "spine_04",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    -0.0936,
+    -0.5035,
+    1.5783
+   ],
+   "tail_m": [
+    -0.1868,
+    -0.6945,
+    1.1976
+   ],
+   "head_frac_h": [
+    -0.0525,
+    -0.2822,
+    0.8846
+   ]
+  },
+  {
+   "name": "upperarm_l",
+   "parent": "clavicle_l",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    0.1639,
+    -0.6896,
+    1.1597
+   ],
+   "tail_m": [
+    0.1639,
+    -0.5323,
+    0.8412
+   ],
+   "head_frac_h": [
+    0.0919,
+    -0.3865,
+    0.65
+   ]
+  },
+  {
+   "name": "upperarm_r",
+   "parent": "clavicle_r",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    -0.1639,
+    -0.6896,
+    1.1597
+   ],
+   "tail_m": [
+    -0.1639,
+    -0.5323,
+    0.8412
+   ],
+   "head_frac_h": [
+    -0.0919,
+    -0.3865,
+    0.65
+   ]
+  },
+  {
+   "name": "lowerarm_l",
+   "parent": "upperarm_l",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    0.1639,
+    -0.5323,
+    0.8412
+   ],
+   "tail_m": [
+    0.1639,
+    -0.5386,
+    0.4807
+   ],
+   "head_frac_h": [
+    0.0919,
+    -0.2984,
+    0.4715
+   ]
+  },
+  {
+   "name": "lowerarm_r",
+   "parent": "upperarm_r",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    -0.1639,
+    -0.5323,
+    0.8412
+   ],
+   "tail_m": [
+    -0.1639,
+    -0.5386,
+    0.4807
+   ],
+   "head_frac_h": [
+    -0.0919,
+    -0.2984,
+    0.4715
+   ]
+  },
+  {
+   "name": "hand_l",
+   "parent": "lowerarm_l",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    0.1639,
+    -0.5386,
+    0.4807
+   ],
+   "tail_m": [
+    0.1639,
+    -0.5158,
+    0.2212
+   ],
+   "head_frac_h": [
+    0.0919,
+    -0.3019,
+    0.2694
+   ]
+  },
+  {
+   "name": "hand_r",
+   "parent": "lowerarm_r",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    -0.1639,
+    -0.5386,
+    0.4807
+   ],
+   "tail_m": [
+    -0.1639,
+    -0.5158,
+    0.2212
+   ],
+   "head_frac_h": [
+    -0.0919,
+    -0.3019,
+    0.2694
+   ]
+  },
+  {
+   "name": "hand_toe_l",
+   "parent": "hand_l",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    0.1639,
+    -0.5158,
+    0.2212
+   ],
+   "tail_m": [
+    0.1639,
+    -0.5722,
+    0.0941
+   ],
+   "head_frac_h": [
+    0.0919,
+    -0.2891,
+    0.124
+   ]
+  },
+  {
+   "name": "hand_toe_r",
+   "parent": "hand_r",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    -0.1639,
+    -0.5158,
+    0.2212
+   ],
+   "tail_m": [
+    -0.1639,
+    -0.5722,
+    0.0941
+   ],
+   "head_frac_h": [
+    -0.0919,
+    -0.2891,
+    0.124
+   ]
+  },
+  {
+   "name": "hand_toe_end_l",
+   "parent": "hand_toe_l",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    0.1639,
+    -0.5722,
+    0.0941
+   ],
+   "tail_m": [
+    0.1639,
+    -0.6384,
+    0.0007
+   ],
+   "head_frac_h": [
+    0.0919,
+    -0.3207,
+    0.0527
+   ]
+  },
+  {
+   "name": "hand_toe_end_r",
+   "parent": "hand_toe_r",
+   "role": "leg_front",
+   "deform": true,
+   "head_m": [
+    -0.1639,
+    -0.5722,
+    0.0941
+   ],
+   "tail_m": [
+    -0.1639,
+    -0.6384,
+    0.0007
+   ],
+   "head_frac_h": [
+    -0.0919,
+    -0.3207,
+    0.0527
+   ]
+  },
+  {
+   "name": "thigh_l",
+   "parent": "pelvis",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    0.1922,
+    0.6243,
+    1.409
+   ],
+   "tail_m": [
+    0.1933,
+    0.5569,
+    1.0335
+   ],
+   "head_frac_h": [
+    0.1077,
+    0.3499,
+    0.7898
+   ]
+  },
+  {
+   "name": "thigh_r",
+   "parent": "pelvis",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    -0.1922,
+    0.6243,
+    1.409
+   ],
+   "tail_m": [
+    -0.1933,
+    0.5569,
+    1.0335
+   ],
+   "head_frac_h": [
+    -0.1077,
+    0.3499,
+    0.7898
+   ]
+  },
+  {
+   "name": "calf_l",
+   "parent": "thigh_l",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    0.1933,
+    0.5569,
+    1.0335
+   ],
+   "tail_m": [
+    0.1933,
+    0.7635,
+    0.6074
+   ],
+   "head_frac_h": [
+    0.1083,
+    0.3121,
+    0.5793
+   ]
+  },
+  {
+   "name": "calf_r",
+   "parent": "thigh_r",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    -0.1933,
+    0.5569,
+    1.0335
+   ],
+   "tail_m": [
+    -0.1933,
+    0.7635,
+    0.6074
+   ],
+   "head_frac_h": [
+    -0.1083,
+    0.3121,
+    0.5793
+   ]
+  },
+  {
+   "name": "foot_l",
+   "parent": "calf_l",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    0.1933,
+    0.7635,
+    0.6074
+   ],
+   "tail_m": [
+    0.1933,
+    0.69,
+    0.2011
+   ],
+   "head_frac_h": [
+    0.1083,
+    0.4279,
+    0.3405
+   ]
+  },
+  {
+   "name": "foot_r",
+   "parent": "calf_r",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    -0.1933,
+    0.7635,
+    0.6074
+   ],
+   "tail_m": [
+    -0.1933,
+    0.69,
+    0.2011
+   ],
+   "head_frac_h": [
+    -0.1083,
+    0.4279,
+    0.3405
+   ]
+  },
+  {
+   "name": "ball_l",
+   "parent": "foot_l",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    0.1933,
+    0.69,
+    0.2011
+   ],
+   "tail_m": [
+    0.1933,
+    0.6341,
+    0.1052
+   ],
+   "head_frac_h": [
+    0.1083,
+    0.3867,
+    0.1127
+   ]
+  },
+  {
+   "name": "ball_r",
+   "parent": "foot_r",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    -0.1933,
+    0.69,
+    0.2011
+   ],
+   "tail_m": [
+    -0.1933,
+    0.6341,
+    0.1052
+   ],
+   "head_frac_h": [
+    -0.1083,
+    0.3867,
+    0.1127
+   ]
+  },
+  {
+   "name": "ball_end_l",
+   "parent": "ball_l",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    0.1933,
+    0.6341,
+    0.1052
+   ],
+   "tail_m": [
+    0.1933,
+    0.5916,
+    0.0007
+   ],
+   "head_frac_h": [
+    0.1083,
+    0.3554,
+    0.059
+   ]
+  },
+  {
+   "name": "ball_end_r",
+   "parent": "ball_r",
+   "role": "leg_hind",
+   "deform": true,
+   "head_m": [
+    -0.1933,
+    0.6341,
+    0.1052
+   ],
+   "tail_m": [
+    -0.1933,
+    0.5916,
+    0.0007
+   ],
+   "head_frac_h": [
+    -0.1083,
+    0.3554,
+    0.059
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "format": "asot.creature_lane_package",
+ "schema_version": "0.1.0",
+ "created": "2026-12-07T23:50:16+00:00",
+ "slug": "guard-drake",
+ "variant": "base",
+ "name": "Guard Drake",
+ "bible": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\00_brief\\bible\\base\\v002\\creature.json",
+ "asset_keys": [
+  {
+   "asset_key": "creature.guard_drake.base",
+   "actor_class": "/Game/ASOT/Creatures/GuardDrake/BP_GuardDrake.BP_GuardDrake_C",
+   "content_root": "/Game/ASOT/Creatures/GuardDrake",
+   "shared_dependencies": [
+    "/Game/ASOT/Creatures/_Shared/M_CreatureMaster",
+    "/Game/ASOT/Creatures/_Shared/AN_Hit"
+   ],
+   "assets": {
+    "SKM": "/Game/ASOT/Creatures/GuardDrake/SKM_GuardDrake",
+    "SK": "/Game/ASOT/Creatures/GuardDrake/SK_GuardDrake",
+    "PHYS": "/Game/ASOT/Creatures/GuardDrake/PHYS_GuardDrake",
+    "ABP": "/Game/ASOT/Creatures/GuardDrake/ABP_GuardDrake",
+    "BP": "/Game/ASOT/Creatures/GuardDrake/BP_GuardDrake",
+    "MI": "/Game/ASOT/Creatures/GuardDrake/Materials/MI_GuardDrake",
+    "T_BC": "/Game/ASOT/Creatures/GuardDrake/Textures/T_GuardDrake_BC",
+    "T_N": "/Game/ASOT/Creatures/GuardDrake/Textures/T_GuardDrake_N",
+    "T_ORM": "/Game/ASOT/Creatures/GuardDrake/Textures/T_GuardDrake_ORM"
+   },
+   "source_project": "X:\\UE_Projects\\ASOT_YP_Rebuild"
+  }
+ ],
+ "statblock_binding": {
+  "primary": {
+   "source": "HotDQ",
+   "file": "bestiary_hotdq.json",
+   "file_sha256": "03da72224c9919505c35cd4c18bd1c1090ec036687006594077c425d29f56a29",
+   "pointer": "/monster/10",
+   "statblock_sha256": "3f4d5b32b80bd7fd8bd20fbc4a2dd0b7cddac1244365bdab03b06121aa01dc7d",
+   "role": "primary",
+   "file_sha_ok": true,
+   "statblock_sha_recomputed": "3f4d5b32b80bd7fd8bd20fbc4a2dd0b7cddac1244365bdab03b06121aa01dc7d",
+   "statblock_sha_ok": true,
+   "name_in_file": "Guard Drake",
+   "speed": {
+    "walk": 30
+   }
+  },
+  "all_pins": [
+   {
+    "source": "HotDQ",
+    "file": "bestiary_hotdq.json",
+    "file_sha256": "03da72224c9919505c35cd4c18bd1c1090ec036687006594077c425d29f56a29",
+    "pointer": "/monster/10",
+    "statblock_sha256": "3f4d5b32b80bd7fd8bd20fbc4a2dd0b7cddac1244365bdab03b06121aa01dc7d",
+    "role": "primary",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "3f4d5b32b80bd7fd8bd20fbc4a2dd0b7cddac1244365bdab03b06121aa01dc7d",
+    "statblock_sha_ok": true,
+    "name_in_file": "Guard Drake",
+    "speed": {
+     "walk": 30
+    }
+   },
+   {
+    "source": "MPMM",
+    "file": "bestiary_mpmm.json",
+    "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+    "pointer": "/monster/124",
+    "statblock_sha256": "1c85f23a564c98c7ff95a8ea2ffe8df14c8d6640329f4f1f8e17b8426a57ad3a",
+    "role": "reprint",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "1c85f23a564c98c7ff95a8ea2ffe8df14c8d6640329f4f1f8e17b8426a57ad3a",
+    "statblock_sha_ok": true,
+    "name_in_file": "Guard Drake",
+    "speed": {
+     "walk": 30
+    }
+   }
+  ],
+  "note": "pin = file sha256 + JSON pointer + canonical entry sha256 (draft_bible.canon_sha)"
+ },
+ "statblock_pins_ok": true,
+ "catalog_entry": {
+  "asset_key": "creature.guard_drake.base",
+  "actor_class": "/Game/ASOT/Creatures/GuardDrake/BP_GuardDrake.BP_GuardDrake_C",
+  "note": "for the scene UASOTAssemblyCatalog; the Yawning Portal catalog list is hard-coded in ASOTDmGameMode.cpp, so the integration owner adds it"
+ },
+ "layout_example": {
+  "id": "guard-drake_01",
+  "asset_key": "creature.guard_drake.base",
+  "translation_cm": [
+   0,
+   0,
+   0
+  ],
+  "quaternion": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ],
+  "entity": {
+   "id": "cc:instance:waterdeep-1482:guard_drake_01",
+   "campaign_id": "waterdeep-1482"
+  }
+ },
+ "body_contract": {
+  "units": "cm",
+  "up": "Z",
+  "forward": "+X",
+  "forward_ok": true,
+  "root_bone": "root",
+  "origin": "ground",
+  "query_collision": true,
+  "simulate_physics": false,
+  "capsule_cm": {
+   "radius": 29.3,
+   "half_height": 30.7,
+   "extra_capsules": [
+    {
+     "name": "Body_0",
+     "x_cm": -60.6,
+     "y_cm": 0.3
+    },
+    {
+     "name": "Body_1",
+     "x_cm": -20.2,
+     "y_cm": 0.3
+    },
+    {
+     "name": "Body_2",
+     "x_cm": 20.3,
+     "y_cm": 0.3
+    },
+    {
+     "name": "Body_3",
+     "x_cm": 60.7,
+     "y_cm": 0.3
+    }
+   ],
+   "collision": "QueryOnly, Pawn profile"
+  },
+  "size_error_pct": -0.0,
+  "render_path": "nanite_skinned",
+  "nanite_ok": true,
+  "crowd_gpu_ms_24_copies": -0.428,
+  "root_motion": "from montages; idle has none",
+  "hit_notify": "_Shared/AN_Hit on attack clips",
+  "clips": [
+   {
+    "id": "idle",
+    "asset": "/Game/ASOT/Creatures/GuardDrake/Animations/AS_GuardDrake_idle",
+    "length_s": 2.0,
+    "root_motion": false,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_walk",
+    "asset": "/Game/ASOT/Creatures/GuardDrake/Animations/AS_GuardDrake_move_walk",
+    "length_s": 0.5,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "attack_bite",
+    "asset": "/Game/ASOT/Creatures/GuardDrake/Animations/AS_GuardDrake_attack_bite",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_tail",
+    "asset": "/Game/ASOT/Creatures/GuardDrake/Animations/AS_GuardDrake_attack_tail",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "asset": "/Game/ASOT/Creatures/GuardDrake/Animations/AS_GuardDrake_hit_react",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "death",
+    "asset": "/Game/ASOT/Creatures/GuardDrake/Animations/AS_GuardDrake_death",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   }
+  ]
+ },
+ "movement": {
+  "statblock_walk_ft": 30,
+  "statblock_walk_cm_per_round": 914.4,
+  "note": "ASOT reads walk speed from the statblock; the move clip is not yet matched to it (MP-4 warning)"
+ },
+ "approvals": {
+  "look_canon": "approved",
+  "mesh_finish": "approved",
+  "rig": "approved",
+  "motion_proof": "approved",
+  "export": "approved",
+  "unreal_stage": "approved"
+ },
+ "provenance": {
+  "pipeline": "CREATURE_BIBLE_FIRST_V1",
+  "mesh_route": "G_gapfill",
+  "licence_basis": "ASOT is private and non-commercial (Gavin, D1 2026-12-05)",
+  "lore": "provisional_lore (D6 stopgap)"
+ },
+ "migration": {
+  "how": "Migrate /Game/ASOT/Creatures/GuardDrake (and _Shared) from the staging project into ASOT_Unreal via the Dnd-Engine lane; this package does not write the live project.",
+  "owner": "integration owner (D19, not named yet)"
+ },
+ "known_issues": []
+}

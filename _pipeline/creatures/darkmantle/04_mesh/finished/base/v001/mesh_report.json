@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "darkmantle",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "a44efaafd3100f3cdce6a17d534cf3a78bf98bd853daa4f9019c7d86526993dc",
+  "tris": 397434,
+  "non_manifold_edges": 149504,
+  "boundary_edges": 149504,
+  "shells": 7610,
+  "largest_shell_faces": 7139
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001",
+  "slug": "darkmantle",
+  "measure": "height",
+  "target_cm": 91.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.002265705974548813
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 93955,
+  "bbox_cm": [
+   66.48,
+   75.35,
+   91.01
+  ],
+  "origin_z_min_cm": 0.005,
+  "measure": "height",
+  "measured_cm": 91.01,
+  "target_cm": 91.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\textures\\T_darkmantle_BC_raw.png",
+   "px": 4096,
+   "sha256": "3cdb7ea85cfc45eeb5ef83450a8fe50f1dd7117c98c4840ce1050523813c2832"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\textures\\T_darkmantle_BC.png",
+   "px": 4096,
+   "sha256": "4fdea11cfc8340faeadeab86d0f828267e7c81d3a990d0bc5f014f3227816365"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\textures\\T_darkmantle_N.png",
+   "px": 4096,
+   "sha256": "bae9a4af39fe93e8229c7531a9ab2b155a799965581366ad28721bc8e2877bdd"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\textures\\T_darkmantle_ORM.png",
+   "px": 4096,
+   "sha256": "2474504b616fabcb955a1e9e991f71ebebff7bdb7659fc2057fde0beee4c480a"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3835556209087372,
+  "lum_down": 0.045568376779556274,
+  "ratio_up_over_down": 8.417,
+  "bc_srgb_p02_p98": [
+   0.0,
+   153.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4400359094142914,
+    "lum_down": 0.045542068779468536,
+    "ratio_up_over_down": 9.662,
+    "bc_srgb_p02_p98": [
+     0.0,
+     158.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.1736,
+    -1.5521,
+    -0.0868,
+    0.4523,
+    0.4574,
+    0.155,
+    -0.1891,
+    -1.7508,
+    -0.3383,
+    0.4035,
+    0.469,
+    -0.0373,
+    -0.0835,
+    -1.3235,
+    -0.4221,
+    0.3122,
+    0.3606,
+    -0.2647,
+    -0.0672,
+    -0.6736,
+    -0.3835,
+    0.3072,
+    0.3556,
+    -0.393,
+    -0.1703,
+    -0.3468,
+    -0.1884,
+    0.3157,
+    0.183,
+    -0.4361,
+    -0.1474,
+    -0.165,
+    -0.1044,
+    0.1839,
+    0.1099,
+    -0.5326,
+    -0.1396,
+    -0.085,
+    -0.0788,
+    -0.0356,
+    0.1675,
+    -0.3217,
+    0.079,
+    -0.0512,
+    -0.0733,
+    -0.0745,
+    0.1398,
+    -0.2993,
+    0.2427,
+    -0.1212,
+    -0.1942,
+    -0.0252,
+    0.1397,
+    -0.083,
+    0.3429,
+    -0.2202,
+    -0.204,
+    0.0726,
+    0.1848,
+    0.0196,
+    0.4246,
+    -0.2369,
+    -0.1815,
+    0.2168,
+    0.411,
+    0.175,
+    0.439,
+    -0.41,
+    -0.3585,
+    0.3479,
+    0.492,
+    0.3768
+   ],
+   "shade_p05_p95": [
+    0.647,
+    1.551
+   ],
+   "after": {
+    "lum_up": 0.3835556209087372,
+    "lum_down": 0.045568376779556274,
+    "ratio_up_over_down": 8.417,
+    "bc_srgb_p02_p98": [
+     0.0,
+     153.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     115.3,
+     90.7,
+     80.4
+    ],
+    "before_mean_srgb": [
+     45.0,
+     37.4,
+     29.8
+    ],
+    "spread_gain": [
+     0.813,
+     0.713,
+     0.79
+    ],
+    "after": {
+     "lum_up": 0.5457935929298401,
+     "lum_down": 0.2950662076473236,
+     "ratio_up_over_down": 1.85,
+     "bc_srgb_p02_p98": [
+      66.6,
+      180.3
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\SM_darkmantle.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\SM_darkmantle.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\darkmantle\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 3.3,
+  "remesh_decimate": 6.46,
+  "uv": 0.19,
+  "bake_emit": 15.67,
+  "bake_normal": 4.17,
+  "bake_objnormal": 4.86,
+  "bake_ao": 5.12,
+  "delight_check": 7.46,
+  "export": 0.8,
+  "renders": 0.69
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

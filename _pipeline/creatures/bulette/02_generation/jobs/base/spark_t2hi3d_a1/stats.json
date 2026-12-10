@@ -1,0 +1,54 @@
+{
+  "name": "w02_bulette_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 366,
+    "measure": "length",
+    "upright": "none"
+  },
+  "faces": 386544,
+  "vertices": 274105,
+  "extents": [
+    1.0,
+    0.3382,
+    0.5504
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 126.6,
+    "refine_s": 103.9,
+    "retexture_s": 101.9
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 366.0,
+    "measure": "length",
+    "pivot": "base",
+    "domain": null,
+    "class": "large",
+    "scale_from_raw": 3.660037,
+    "raw_extents": [
+      1.0,
+      0.3382,
+      0.5504
+    ],
+    "final_cm": {
+      "width_x": 366.0,
+      "height_y": 123.8,
+      "depth_z": 201.5
+    }
+  }
+}

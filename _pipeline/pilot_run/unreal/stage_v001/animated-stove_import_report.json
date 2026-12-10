@@ -1,0 +1,66 @@
+{
+ "slug": "animated-stove",
+ "asset": "AnimatedStove",
+ "dest": "/Game/ASOT/Creatures/AnimatedStove",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/AnimatedStove/SKM_AnimatedStove",
+  "SK": "/Game/ASOT/Creatures/AnimatedStove/SK_AnimatedStove",
+  "PHYS": "/Game/ASOT/Creatures/AnimatedStove/PHYS_AnimatedStove",
+  "ABP": "/Game/ASOT/Creatures/AnimatedStove/ABP_AnimatedStove",
+  "BP": "/Game/ASOT/Creatures/AnimatedStove/BP_AnimatedStove",
+  "MI": "/Game/ASOT/Creatures/AnimatedStove/Materials/MI_AnimatedStove",
+  "T_BC": "/Game/ASOT/Creatures/AnimatedStove/Textures/T_AnimatedStove_BC",
+  "T_N": "/Game/ASOT/Creatures/AnimatedStove/Textures/T_AnimatedStove_N",
+  "T_ORM": "/Game/ASOT/Creatures/AnimatedStove/Textures/T_AnimatedStove_ORM"
+ },
+ "notes": [
+  "removed earlier test import /Game/ASOT/Creatures/AnimatedStove/SKM_AnimatedStove"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_move_walk",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_slam",
+   "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_attack_slam",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.533
+  },
+  {
+   "id": "attack_belch_fire",
+   "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_attack_belch_fire",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.3
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

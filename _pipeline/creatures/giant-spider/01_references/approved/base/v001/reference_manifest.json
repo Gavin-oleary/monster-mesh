@@ -1,0 +1,101 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "giant-spider",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\SM_giant-spider.glb",
+  "sha256": "a427be78e0f01c41eceaa71d2545c1101f52f55d13490849d0ff5424679604bf"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\front.png",
+   "sha256": "83f5b44f5bf87fd711fc77d32c78a7e7397df493cd8097cf87520a0cb0cdafde",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\side_left.png",
+   "sha256": "edceef640fdc64cb8286261d481376ae4e5e0b4a135f0066700fd637719430eb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\back.png",
+   "sha256": "82290bdedfb0fd6de4f96d02a2a148e77e6a88e14f5abc8e2de4eccc14d944c8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\three_quarter_front.png",
+   "sha256": "f5636d50ac544a606c022b4ac66d68aaad1e1e03e5b43a85ba0ff2bbc66b2c53",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\head_front.png",
+   "sha256": "91d1ef9d7a0b1ecbcf662752889af38c906dbc0a8b953c99b27a2a21ec9d5c7b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\head_side.png",
+   "sha256": "f497bf144dedeb0b3acc26cd2a161f15b262d11e0f937b5466ffe7e17c47a862",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\top.png",
+   "sha256": "b0aeee5bdee76eef0bc54857db84178f026f8cca72db875dbd5b7479d70f6fb3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\scale_check.png",
+ "bbox_cm": [
+  309.7,
+  300.0,
+  168.3
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

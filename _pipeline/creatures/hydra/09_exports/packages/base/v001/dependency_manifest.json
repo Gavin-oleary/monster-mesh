@@ -1,0 +1,112 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Hydra",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\09_exports\\packages\\base\\v001\\SKM_Hydra.fbx",
+   "sha256": "af264e1d92b7d9c978168aea7984b305857aef401f91bf16570e021f8f708d39"
+  },
+  {
+   "role": "texture",
+   "name": "T_hydra_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\09_exports\\packages\\base\\v001\\textures\\T_hydra_BC.png",
+   "sha256": "308fea856c8022ce635cdb9d552f282dbaaeea63f4aa297b7ebe9f08079b8731"
+  },
+  {
+   "role": "texture",
+   "name": "T_hydra_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\09_exports\\packages\\base\\v001\\textures\\T_hydra_N.png",
+   "sha256": "75c972611b874b921fa7306556a6717476eba21e2ad179d66a3cde51e54fc5bb"
+  },
+  {
+   "role": "texture",
+   "name": "T_hydra_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\09_exports\\packages\\base\\v001\\textures\\T_hydra_ORM.png",
+   "sha256": "7905affd108a83bc95d8abdda33079e08b73c247b7cf7c32908ada8950e0c5cc"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Hydra_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "af264e1d92b7d9c978168aea7984b305857aef401f91bf16570e021f8f708d39",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Hydra_move_walk",
+   "frames": 33,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "af264e1d92b7d9c978168aea7984b305857aef401f91bf16570e021f8f708d39",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_swim",
+   "take": "AS_Hydra_move_swim",
+   "frames": 37,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "af264e1d92b7d9c978168aea7984b305857aef401f91bf16570e021f8f708d39",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_Hydra_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "af264e1d92b7d9c978168aea7984b305857aef401f91bf16570e021f8f708d39",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Hydra_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "af264e1d92b7d9c978168aea7984b305857aef401f91bf16570e021f8f708d39",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Hydra_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "af264e1d92b7d9c978168aea7984b305857aef401f91bf16570e021f8f708d39",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "d5c0d0837aab3510631cd57922a5c17c07c9ec85c4bfd9baf9a9bcffb35c0290"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\07_rig\\base\\motion_proof_v001\\SKM_Hydra.blend",
+   "sha256": "8364d3e277c56af1d55a7f54423ad2cf7d8656073cc0ad51a111e12263e7df66"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\07_rig\\base\\motion_proof_v001\\SKM_Hydra.glb",
+   "sha256": "cc85153f2a43b875bc965df40f6cff2171f00ee4c2f34cebe207e4e40c41afd5"
+  }
+ },
+ "all_hashed": true
+}

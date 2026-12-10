@@ -1,0 +1,1374 @@
+{
+  "schema_version": 2,
+  "character": "yeti",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T02:13:29.558227+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5509,
+            "sha256": "7785f04fca4749fac78b6be3e144f4beb4335a0cfb6c4cbf11e12bc63f4287e7"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "25e4f1d5f58d679f237efa3dc5c1a7128f74320524f0e34c621dbd35766a939b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T02:13:29.565468+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e474060e2822c7a7e30b4764b4f65f047fd28d47b03b2fcceb60d446467218ef",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T02:13:29.571617+00:00",
+          "fingerprint": "e474060e2822c7a7e30b4764b4f65f047fd28d47b03b2fcceb60d446467218ef",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e474060e2822c7a7e30b4764b4f65f047fd28d47b03b2fcceb60d446467218ef"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T02:13:29.587373+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5509,
+            "sha256": "7785f04fca4749fac78b6be3e144f4beb4335a0cfb6c4cbf11e12bc63f4287e7"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1929,
+            "sha256": "087722b5e3b420924084eb44f1d22da55b9597dc7e6c2e9253e0537e4367aa2b"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 5678,
+            "sha256": "82d0868e26952309a2c88c55c5ef99385363fa78bf598e92223e8b77ec264a84"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "e474060e2822c7a7e30b4764b4f65f047fd28d47b03b2fcceb60d446467218ef"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T02:13:29.601590+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "53b6cbdcc14514ac6df1d5326ad2cf209c9463ab66645d71490a892b7139f8e4",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T02:13:29.618734+00:00",
+          "fingerprint": "53b6cbdcc14514ac6df1d5326ad2cf209c9463ab66645d71490a892b7139f8e4",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "53b6cbdcc14514ac6df1d5326ad2cf209c9463ab66645d71490a892b7139f8e4"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:11.988958+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 521,
+            "sha256": "5887641936ae6e829b1014869bf6efe5caf9c3216e6113793ab120bc27a65408"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "53b6cbdcc14514ac6df1d5326ad2cf209c9463ab66645d71490a892b7139f8e4"
+          }
+        },
+        "notes": "Wave-4 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T04:17:12.011939+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "f67df2d09e21cc76b7b5075682630b713353eebb67d564f6eba4ed9fbecbbaa4",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+          "at": "2026-12-09T04:17:12.078823+00:00",
+          "fingerprint": "f67df2d09e21cc76b7b5075682630b713353eebb67d564f6eba4ed9fbecbbaa4",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f67df2d09e21cc76b7b5075682630b713353eebb67d564f6eba4ed9fbecbbaa4"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:12.157299+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\candidate_manifest.json",
+            "bytes": 2859,
+            "sha256": "c3a0235252f2669bf1d700bd206d20da210fd9d434a27c7f30dbb8de6d908f7f"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\SM_yeti.glb",
+            "bytes": 39303908,
+            "sha256": "e1987288d04897c8401874c0202da85f55ff04c085c09813203d7f319b5aea44"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 870707,
+            "sha256": "719c3fa71102c884900c86a6031fbd3387b6146c80c670a2fcd6f334e95b8fe0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 793702,
+            "sha256": "9d9911e163cac95580f1f3c2b8b4122c468cb2158544f31bf775ad1456e58b09"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 866188,
+            "sha256": "f746ec0022df748d6e6ebe90e51e3cb0f4b155cc8f4354649556b57d54441927"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 841474,
+            "sha256": "8134c857db5d614bf293aec0110fb6853f631c331135c3a910afe5d8be8404f8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 720625,
+            "sha256": "282de04aa47105861c2e476d2b6b290473f82af325bd058926b1c8ae57f5215b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 717996,
+            "sha256": "ff811458ddbed5b484bee1f7a526c48a6cf675b589a90ea2709effd636888f7c"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "f67df2d09e21cc76b7b5075682630b713353eebb67d564f6eba4ed9fbecbbaa4"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-09T04:17:12.226858+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e0183facc900f983b5c0ba20a5f7d0209851c673271af4c086ba3e39711aaa7d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:17:12.317144+00:00",
+          "fingerprint": "e0183facc900f983b5c0ba20a5f7d0209851c673271af4c086ba3e39711aaa7d",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e0183facc900f983b5c0ba20a5f7d0209851c673271af4c086ba3e39711aaa7d"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:12.439208+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3166,
+            "sha256": "d92ae748570de2dcd98d6efba4e84dd08fb3d95cff0ab7b4e61e392fb575b915"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5726,
+            "sha256": "8f1931845d156feb6e7e318d36f4c2f19f67aee7f5caba8ceed0ff62744a223f"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\SM_yeti.glb",
+            "bytes": 39303908,
+            "sha256": "e1987288d04897c8401874c0202da85f55ff04c085c09813203d7f319b5aea44"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 870707,
+            "sha256": "719c3fa71102c884900c86a6031fbd3387b6146c80c670a2fcd6f334e95b8fe0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 793702,
+            "sha256": "9d9911e163cac95580f1f3c2b8b4122c468cb2158544f31bf775ad1456e58b09"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 866188,
+            "sha256": "f746ec0022df748d6e6ebe90e51e3cb0f4b155cc8f4354649556b57d54441927"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 841474,
+            "sha256": "8134c857db5d614bf293aec0110fb6853f631c331135c3a910afe5d8be8404f8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 720625,
+            "sha256": "282de04aa47105861c2e476d2b6b290473f82af325bd058926b1c8ae57f5215b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 717996,
+            "sha256": "ff811458ddbed5b484bee1f7a526c48a6cf675b589a90ea2709effd636888f7c"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "e0183facc900f983b5c0ba20a5f7d0209851c673271af4c086ba3e39711aaa7d"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T04:17:12.557768+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "a8368e6c246c4679c88e7eaa7d03e2a171267f104e7c29aff7814a6ff439c8e3",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+          "at": "2026-12-09T04:17:12.742284+00:00",
+          "fingerprint": "a8368e6c246c4679c88e7eaa7d03e2a171267f104e7c29aff7814a6ff439c8e3",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a8368e6c246c4679c88e7eaa7d03e2a171267f104e7c29aff7814a6ff439c8e3"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:12.866265+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 83,
+            "sha256": "68b7e2dcedcedabda1e5946770e7c56e561564ffc6308052050145f85585864f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "a8368e6c246c4679c88e7eaa7d03e2a171267f104e7c29aff7814a6ff439c8e3"
+          }
+        },
+        "notes": "MM 5e art; route G",
+        "validation": {
+          "at": "2026-12-09T04:17:12.986453+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "9a5cd75103a2f4e3a04ad59f955de312301cfaff8f1e9f5ba21bfb12705afcec",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:17:13.238034+00:00",
+          "fingerprint": "9a5cd75103a2f4e3a04ad59f955de312301cfaff8f1e9f5ba21bfb12705afcec",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "9a5cd75103a2f4e3a04ad59f955de312301cfaff8f1e9f5ba21bfb12705afcec"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:13.441543+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 463,
+            "sha256": "b3c42a302a1fe2b31257bf8f961d51b11dd9d5b52e8caa5bfc5788b34d20bc99"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 39585432,
+            "sha256": "ab0f8418e2b103a9d9f5f0b0dd66056cf5eb767599598039fa9cc07acc19623a"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 39585432,
+            "sha256": "ab0f8418e2b103a9d9f5f0b0dd66056cf5eb767599598039fa9cc07acc19623a"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "9a5cd75103a2f4e3a04ad59f955de312301cfaff8f1e9f5ba21bfb12705afcec"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 180, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T04:17:13.619636+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "31e14575130b788c98f319f2044d5dc5cf000bc7e9d5f92ff42170c5de291b3a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:17:13.913875+00:00",
+          "fingerprint": "31e14575130b788c98f319f2044d5dc5cf000bc7e9d5f92ff42170c5de291b3a",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "31e14575130b788c98f319f2044d5dc5cf000bc7e9d5f92ff42170c5de291b3a"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:14.285293+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\SM_yeti.glb",
+            "bytes": 39303908,
+            "sha256": "e1987288d04897c8401874c0202da85f55ff04c085c09813203d7f319b5aea44"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\SM_yeti.blend",
+            "bytes": 39356397,
+            "sha256": "c9eade9f49c91200166f094aedcd3c841042c2aa41ac477d8b57d1fc8725a60c"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 5853,
+            "sha256": "1db3203320661ea5957599950272c93c8945d4bdf33979a412c15be8a7ba3c56"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\textures\\T_yeti_BC.png",
+            "bytes": 7796269,
+            "sha256": "ac37e0ad673a5ca43d6c871ed327ba881c1c41cb5f873aa1af6a3a4dc098c087"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 39585432,
+            "sha256": "ab0f8418e2b103a9d9f5f0b0dd66056cf5eb767599598039fa9cc07acc19623a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\textures\\T_yeti_BC_raw.png",
+            "bytes": 10969697,
+            "sha256": "339e451cf6b8881f4b7a39e5ef85134d00d59ab30e0960b87e2892a62b48942e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\textures\\T_yeti_BC.png",
+            "bytes": 7796269,
+            "sha256": "ac37e0ad673a5ca43d6c871ed327ba881c1c41cb5f873aa1af6a3a4dc098c087"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\textures\\T_yeti_N.png",
+            "bytes": 13121464,
+            "sha256": "6975418533180c04167cfae46a00533915933729b7d6eb0670b813760df9b8c7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\04_mesh\\finished\\base\\v002\\textures\\T_yeti_ORM.png",
+            "bytes": 7927696,
+            "sha256": "42ad97b98b730f49383ce0b09e3429baf1f542b8a590d398cb206f526d163eda"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "31e14575130b788c98f319f2044d5dc5cf000bc7e9d5f92ff42170c5de291b3a"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-09T04:17:14.572746+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.767 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 232.8] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "f8d4ce881fc886d0b7be54cca8680cef1b27a40a18ba2f230b1823aefcd4f7b1",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+          "at": "2026-12-09T04:17:15.526440+00:00",
+          "fingerprint": "f8d4ce881fc886d0b7be54cca8680cef1b27a40a18ba2f230b1823aefcd4f7b1",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f8d4ce881fc886d0b7be54cca8680cef1b27a40a18ba2f230b1823aefcd4f7b1"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:04:39.690895+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\SKM_Yeti.blend",
+            "bytes": 44272083,
+            "sha256": "12cccd817cb3cfdab5af09672d18112b7d1a154bf068662ef21a2a3c3b92c03d"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 889,
+            "sha256": "560d4bd6d2d3108a429377877229c0a59c210f5e34f0e9260e34707a3c9bb740"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "f60e5802764ad94b2764581e06152e919b5028e5dd67b81b9b2e6d7449429dd9"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 377999,
+            "sha256": "b092ed31f103c7f2520dc4aa849298c624737f6d63d26e2c4b5c15917ccd5bf3"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "f8d4ce881fc886d0b7be54cca8680cef1b27a40a18ba2f230b1823aefcd4f7b1"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:04:40.006158+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "06768fe69ab1d4fca9ef9af631986c405a7cc24bc22bd5ac83a8303fbae61f86",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:04:40.646254+00:00",
+          "fingerprint": "06768fe69ab1d4fca9ef9af631986c405a7cc24bc22bd5ac83a8303fbae61f86",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "06768fe69ab1d4fca9ef9af631986c405a7cc24bc22bd5ac83a8303fbae61f86"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:04:41.058252+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7765,
+            "sha256": "789a4908c2b0ef9a80c5efa31ab7185b61abfdfaf1a500314c97dadd96f7c68e"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\SKM_Yeti.blend",
+            "bytes": 44272083,
+            "sha256": "12cccd817cb3cfdab5af09672d18112b7d1a154bf068662ef21a2a3c3b92c03d"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\review\\Yeti_motion_proof.mp4",
+            "bytes": 863985,
+            "sha256": "b9ea5633df1566fe66137e3e2fc1f29b5f88cce69a120100d8f2c13c41dee6fa"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\SKM_Yeti.glb",
+            "bytes": 43863004,
+            "sha256": "ec86eddf71d7912f2148b2eaf90c3e6a30e1dbfea1e10f7d8d160ff398dd531b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\studio_unirig_a1\\yeti_rig_unirig.glb",
+            "bytes": 43635320,
+            "sha256": "f71a3a3d34e4b9d7e051b3d59164648850d62bb2b17f8d0085e0f7b0d1ad815a"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "06768fe69ab1d4fca9ef9af631986c405a7cc24bc22bd5ac83a8303fbae61f86"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T05:04:41.494435+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d0bac59540b765fce6acb2bff091ec9562de1ce3afbda29faea31845fa055337",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:20:28.258985+00:00",
+          "fingerprint": "d0bac59540b765fce6acb2bff091ec9562de1ce3afbda29faea31845fa055337",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d0bac59540b765fce6acb2bff091ec9562de1ce3afbda29faea31845fa055337"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:20:28.796239+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\SKM_Yeti.fbx",
+            "bytes": 30315292,
+            "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 4165,
+            "sha256": "9f7e97e8444719038236d15ec7f5c752de186d26bfa09926800c0bf694139c9d"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 552,
+            "sha256": "8740a96666a2f46527afd61720c5c9d8ceef91801977790bb9bf66304b28f319"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\SKM_Yeti.fbx",
+            "bytes": 30315292,
+            "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\textures\\T_yeti_BC.png",
+            "bytes": 7796269,
+            "sha256": "ac37e0ad673a5ca43d6c871ed327ba881c1c41cb5f873aa1af6a3a4dc098c087"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\textures\\T_yeti_N.png",
+            "bytes": 13121464,
+            "sha256": "6975418533180c04167cfae46a00533915933729b7d6eb0670b813760df9b8c7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\textures\\T_yeti_ORM.png",
+            "bytes": 7927696,
+            "sha256": "42ad97b98b730f49383ce0b09e3429baf1f542b8a590d398cb206f526d163eda"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7765,
+            "sha256": "789a4908c2b0ef9a80c5efa31ab7185b61abfdfaf1a500314c97dadd96f7c68e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\SKM_Yeti.blend",
+            "bytes": 44272083,
+            "sha256": "12cccd817cb3cfdab5af09672d18112b7d1a154bf068662ef21a2a3c3b92c03d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\SKM_Yeti.glb",
+            "bytes": 43863004,
+            "sha256": "ec86eddf71d7912f2148b2eaf90c3e6a30e1dbfea1e10f7d8d160ff398dd531b"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "d0bac59540b765fce6acb2bff091ec9562de1ce3afbda29faea31845fa055337"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-10T03:20:29.327092+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "b2fb0321ba954831afdd297b42dd42bf98a61a51ea537c63643f39dbe20912c2",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:20:30.262963+00:00",
+          "fingerprint": "b2fb0321ba954831afdd297b42dd42bf98a61a51ea537c63643f39dbe20912c2",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b2fb0321ba954831afdd297b42dd42bf98a61a51ea537c63643f39dbe20912c2"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-10T03:20:30.836444+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\unreal\\base\\v001\\yeti_import_report.json",
+            "bytes": 2183,
+            "sha256": "5826c12b86f451cbb53c83ba4f27a93bf94af47a0f1f7bab8f3e606851f39d67"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\unreal\\base\\v001\\yeti_engine_check.json",
+            "bytes": 1450,
+            "sha256": "264063676089271c06515fe2677c4334663ff83691ded8de91ffb512d5334a29"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\unreal\\base\\v001\\yeti.png",
+            "bytes": 1990325,
+            "sha256": "4b331a23bdfd8d91aa4e75678e269a1dc203dcdd797229215b0e40b2db6fff90"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "b2fb0321ba954831afdd297b42dd42bf98a61a51ea537c63643f39dbe20912c2"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/Yeti); lineup lineup_v003",
+        "validation": {
+          "at": "2026-12-10T03:20:31.396068+00:00",
+          "errors": [
+            "UE-5 actor forward is +X: forward_ok=False eq True"
+          ],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "fe35491a857e312dc3bca3532f7004b36243aab71b17bebc8bb4e41971c66ae7",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "fe35491a857e312dc3bca3532f7004b36243aab71b17bebc8bb4e41971c66ae7"
+      },
+      {
+        "version": 2,
+        "status": "created",
+        "created_at": "2026-12-10T03:20:58.066314+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\yeti_import_report.json",
+            "bytes": 2183,
+            "sha256": "5826c12b86f451cbb53c83ba4f27a93bf94af47a0f1f7bab8f3e606851f39d67"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\yeti_engine_check.json",
+            "bytes": 1450,
+            "sha256": "264063676089271c06515fe2677c4334663ff83691ded8de91ffb512d5334a29"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\yeti.png",
+            "bytes": 1990325,
+            "sha256": "4b331a23bdfd8d91aa4e75678e269a1dc203dcdd797229215b0e40b2db6fff90"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "b2fb0321ba954831afdd297b42dd42bf98a61a51ea537c63643f39dbe20912c2"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/Yeti); lineup lineup_v003 (re-recorded from unreal_stage_rec2 after a failed validation)",
+        "validation": {
+          "at": "2026-12-10T03:20:58.611130+00:00",
+          "errors": [
+            "UE-5 actor forward is +X: forward_ok=False eq True"
+          ],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "336bbead3db22fb57472b728c37a872235bfa00270a43409125aafbc446966fe",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "336bbead3db22fb57472b728c37a872235bfa00270a43409125aafbc446966fe"
+      },
+      {
+        "version": 3,
+        "status": "approved",
+        "created_at": "2026-12-10T03:21:15.941923+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\unreal\\base\\v001\\unreal_stage_rec3\\yeti_import_report.json",
+            "bytes": 2183,
+            "sha256": "5826c12b86f451cbb53c83ba4f27a93bf94af47a0f1f7bab8f3e606851f39d67"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\unreal\\base\\v001\\unreal_stage_rec3\\yeti_engine_check.json",
+            "bytes": 1618,
+            "sha256": "3a0aa2daca319bb6582714fdf362de2cdb612c3bad87ddebc8c41fbb3712dcfe"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\unreal\\base\\v001\\unreal_stage_rec3\\yeti.png",
+            "bytes": 1990325,
+            "sha256": "4b331a23bdfd8d91aa4e75678e269a1dc203dcdd797229215b0e40b2db6fff90"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "b2fb0321ba954831afdd297b42dd42bf98a61a51ea537c63643f39dbe20912c2"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/Yeti); lineup lineup_v003 (re-recorded from unreal_stage_rec3 after a failed validation)",
+        "validation": {
+          "at": "2026-12-10T03:21:16.483062+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "ad26a8d8e711f687ef663596cd9b08e1638820013549093762ab4fec44982d06",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:21:17.597638+00:00",
+          "fingerprint": "ad26a8d8e711f687ef663596cd9b08e1638820013549093762ab4fec44982d06",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ad26a8d8e711f687ef663596cd9b08e1638820013549093762ab4fec44982d06"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T03:21:40.521746+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6548,
+            "sha256": "7cec1771d6551c36feef6567d646cff276ca0d98628064a4824dafc8d5a66134"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 3,
+            "fingerprint": "ad26a8d8e711f687ef663596cd9b08e1638820013549093762ab4fec44982d06"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-10T03:21:41.066721+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "a30a452cb08b761ae5dad226d23966d3d8fa251a8c4c95e847326c7e8d875867",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "a30a452cb08b761ae5dad226d23966d3d8fa251a8c4c95e847326c7e8d875867"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T02:13:29.548932+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T02:13:29.558261+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T02:13:29.565475+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T02:13:29.571625+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T02:13:29.587412+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T02:13:29.601597+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T02:13:29.618746+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:11.988995+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:12.011948+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:12.021193+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:12.030547+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:12.039725+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:12.078839+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:17:12.157346+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:12.226869+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:12.317155+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:12.439251+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:12.557778+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:12.742296+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:17:12.866300+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:12.986462+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:13.238046+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:13.441619+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:13.619646+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:13.913887+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:14.285345+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:14.572757+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.767 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 232.8] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:17:14.685607+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:14.799686+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:14.914152+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:15.030821+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:15.526454+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T05:04:39.690950+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:04:40.006171+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:04:40.646268+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:04:41.058304+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:04:41.494448+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:27.349596+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:27.436658+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:27.529303+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:28.258985+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:20:28.796239+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:29.327092+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:30.262963+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:20:30.836444+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:31.396068+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [
+        "UE-5 actor forward is +X: forward_ok=False eq True"
+      ],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:20:58.066314+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-10T03:20:58.611130+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [
+        "UE-5 actor forward is +X: forward_ok=False eq True"
+      ],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:21:15.943926+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 3
+    },
+    {
+      "time": "2026-12-10T03:21:16.483062+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:21:16.493287+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:21:16.504180+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:21:16.515216+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:21:17.597638+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 3,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:21:40.521746+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:21:41.066721+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "f67df2d09e21cc76b7b5075682630b713353eebb67d564f6eba4ed9fbecbbaa4",
+      "version": 1,
+      "at": "2026-12-09T04:17:12.021184+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "f67df2d09e21cc76b7b5075682630b713353eebb67d564f6eba4ed9fbecbbaa4",
+      "version": 1,
+      "at": "2026-12-09T04:17:12.030538+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "f67df2d09e21cc76b7b5075682630b713353eebb67d564f6eba4ed9fbecbbaa4",
+      "version": 1,
+      "at": "2026-12-09T04:17:12.039719+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "f8d4ce881fc886d0b7be54cca8680cef1b27a40a18ba2f230b1823aefcd4f7b1",
+      "version": 1,
+      "at": "2026-12-09T04:17:14.685595+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "f8d4ce881fc886d0b7be54cca8680cef1b27a40a18ba2f230b1823aefcd4f7b1",
+      "version": 1,
+      "at": "2026-12-09T04:17:14.799671+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "f8d4ce881fc886d0b7be54cca8680cef1b27a40a18ba2f230b1823aefcd4f7b1",
+      "version": 1,
+      "at": "2026-12-09T04:17:14.914138+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "f8d4ce881fc886d0b7be54cca8680cef1b27a40a18ba2f230b1823aefcd4f7b1",
+      "version": 1,
+      "at": "2026-12-09T04:17:15.030806+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "d0bac59540b765fce6acb2bff091ec9562de1ce3afbda29faea31845fa055337",
+      "version": 1,
+      "at": "2026-12-10T03:20:27.349596+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "d0bac59540b765fce6acb2bff091ec9562de1ce3afbda29faea31845fa055337",
+      "version": 1,
+      "at": "2026-12-10T03:20:27.436658+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "d0bac59540b765fce6acb2bff091ec9562de1ce3afbda29faea31845fa055337",
+      "version": 1,
+      "at": "2026-12-10T03:20:27.529303+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "ad26a8d8e711f687ef663596cd9b08e1638820013549093762ab4fec44982d06",
+      "version": 3,
+      "at": "2026-12-10T03:21:16.493287+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "ad26a8d8e711f687ef663596cd9b08e1638820013549093762ab4fec44982d06",
+      "version": 3,
+      "at": "2026-12-10T03:21:16.504180+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "ad26a8d8e711f687ef663596cd9b08e1638820013549093762ab4fec44982d06",
+      "version": 3,
+      "at": "2026-12-10T03:21:16.515216+00:00"
+    }
+  ]
+}

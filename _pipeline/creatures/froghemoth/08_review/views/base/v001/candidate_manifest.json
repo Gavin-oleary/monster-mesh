@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "froghemoth",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\04_mesh\\finished\\base\\v001\\SM_froghemoth.glb",
+  "sha256": "c4ebb76eae3f9f8524edd11d04ea427adf8855751635ca8aab727748ed0f1a3a"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "4b8ad13fcc1e77fb2d4e6e15e01e03075d6be0585ead7bb6184430ecd0b94e7e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "fca14e985b37d573552c1fb506eeef125ed5faba2f8f2582f88cde46c7719ab0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "eb27a7355dfebb1411394bff7301fdde3fda291df9104c67f51a6b51937d9e19",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "03ea251c37253f49a9fe9fa0af382a347f1e2a566ca48db8f6fbef854eb26c09",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "832d8c92647480ffad787f66096e26d06f0ff8da78ba8f5227704d3e08434edd",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "ea3172622be083db77c76628efa1e1ab27b652e30a943620fcd7e6ea1fea8d18",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\froghemoth\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  645.8,
+  702.8,
+  400.0
+ ]
+}

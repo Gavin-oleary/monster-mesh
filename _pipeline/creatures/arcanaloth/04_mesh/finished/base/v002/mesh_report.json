@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "arcanaloth",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "91de46a9c1dd80bdf997b4e870a5096b25001817f8972e632252dbadd097e82c",
+  "tris": 382628,
+  "non_manifold_edges": 213480,
+  "boundary_edges": 213480,
+  "shells": 19753,
+  "largest_shell_faces": 2796
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002",
+  "slug": "arcanaloth",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004551318319406956
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 263335,
+  "bbox_cm": [
+   147.23,
+   104.87,
+   183.02
+  ],
+  "origin_z_min_cm": -0.008,
+  "measure": "height",
+  "measured_cm": 183.02,
+  "target_cm": 183.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\textures\\T_arcanaloth_BC_raw.png",
+   "px": 4096,
+   "sha256": "0cfde5f5730f6572369a255220be3c5c242da9da38f72dbc1fb235523fea959e"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\textures\\T_arcanaloth_BC.png",
+   "px": 4096,
+   "sha256": "87a46e0003a5bfa33e10d519ea091b69f517f62effeac56b381792e82fe4f2b3"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\textures\\T_arcanaloth_N.png",
+   "px": 4096,
+   "sha256": "d8be2a821e905b8a3cabea888a4a5563e07372b452e3364dbb45b7629632dbb6"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\textures\\T_arcanaloth_ORM.png",
+   "px": 4096,
+   "sha256": "0fdf9954c9a49e553c465be9c83fc34a0f3c6ae28ea3c4432f44897ab5fd388e"
+  }
+ },
+ "delight": {
+  "lum_up": 0.296116441488266,
+  "lum_down": 0.032517265528440475,
+  "ratio_up_over_down": 9.106,
+  "bc_srgb_p02_p98": [
+   0.0,
+   154.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.29323822259902954,
+    "lum_down": 0.029270058497786522,
+    "ratio_up_over_down": 10.018,
+    "bc_srgb_p02_p98": [
+     0.0,
+     165.7
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.7577,
+    -0.0864,
+    0.1263,
+    0.4282,
+    0.5811,
+    -0.0693,
+    -0.7012,
+    -0.477,
+    0.0372,
+    0.2692,
+    0.5615,
+    0.4475,
+    -0.4543,
+    -0.3558,
+    -0.0117,
+    0.6129,
+    0.5937,
+    0.6861,
+    -0.2142,
+    -0.0372,
+    -0.2008,
+    0.3,
+    0.4918,
+    0.6587,
+    -0.0382,
+    0.3137,
+    -0.0888,
+    0.0685,
+    0.4394,
+    0.5244,
+    0.0251,
+    0.1963,
+    -0.2901,
+    -0.0081,
+    0.1658,
+    0.3824,
+    0.0599,
+    0.0495,
+    -0.1092,
+    0.0439,
+    0.2204,
+    0.3497,
+    0.0423,
+    -0.0203,
+    0.1138,
+    0.1282,
+    0.2417,
+    0.2799,
+    0.0458,
+    0.0619,
+    0.2174,
+    0.0167,
+    -0.0511,
+    0.294,
+    0.0981,
+    0.2897,
+    0.0127,
+    -0.0668,
+    -0.2472,
+    0.117,
+    0.0337,
+    0.1769,
+    0.12,
+    0.0305,
+    -0.2639,
+    -0.2721,
+    -0.2078,
+    0.3226,
+    0.6666,
+    0.5003,
+    0.2933,
+    -0.277
+   ],
+   "shade_p05_p95": [
+    0.496,
+    1.753
+   ],
+   "after": {
+    "lum_up": 0.296116441488266,
+    "lum_down": 0.032517265528440475,
+    "ratio_up_over_down": 9.106,
+    "bc_srgb_p02_p98": [
+     0.0,
+     154.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     102.1,
+     80.3,
+     74.4
+    ],
+    "before_mean_srgb": [
+     30.2,
+     25.0,
+     23.8
+    ],
+    "spread_gain": [
+     1.084,
+     1.147,
+     1.185
+    ],
+    "after": {
+     "lum_up": 0.5444505214691162,
+     "lum_down": 0.2519139349460602,
+     "ratio_up_over_down": 2.161,
+     "bc_srgb_p02_p98": [
+      54.9,
+      226.3
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\SM_arcanaloth.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\SM_arcanaloth.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\arcanaloth\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.07,
+  "orient_scale": 6.37,
+  "remesh_decimate": 13.55,
+  "uv": 0.44,
+  "bake_emit": 17.0,
+  "bake_normal": 4.32,
+  "bake_objnormal": 5.2,
+  "bake_ao": 5.52,
+  "delight_check": 7.45,
+  "export": 1.04,
+  "renders": 0.67
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "banderhobb",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v002\\SM_banderhobb.glb",
+  "sha256": "eff6a177a19826fb09a2efe036646b3b52367df8fa3dd052c8b3d34cd0b2c521"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "bc5ff32519740252d310680c8f03be9ae5cfff50e25253ab7ea090e539b07b1d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "4b424afc86035142e1116acec70217867c94f0db62cbd055f0d1782d91b3895f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "e87879f80a7bfe3b000eb31a82129f0b891f8c7d8279b79995acc613d889f1e0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "3409dce5fb53712532e3369cc6d32ac0215dc338a2684e496e2d0bb2ca2213f0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "47bb3a22b86abc05d7b6c10a60a3d97b67f008a02023a189aa4c5e66a3311c5b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "8177d7cf976e19556a872f242358fc46b4b407c9ea05aa86b168114f09f71def",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  188.2,
+  198.7,
+  274.0
+ ]
+}

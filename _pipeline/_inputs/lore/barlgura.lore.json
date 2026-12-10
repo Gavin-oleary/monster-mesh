@@ -1,0 +1,199 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Barlgura",
+ "slug": "barlgura",
+ "index_id": "barlgura-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Barlgura",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/46",
+   "statblock_sha256": "8d80f3de6615e8013e0f0b0e5d71343d3ec4cfb296735ebe997aa5dbab179663",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Barlgura",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/55",
+   "statblock_sha256": "c27db23b98247ff06f3199754d593a3dff415993e216a7efd7d99d3a87ef4849",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Barlgura",
+   "kind": "fr_wiki",
+   "title": "Barlgura",
+   "url": "https://forgottenrealms.fandom.com/wiki/Barlgura",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Barlgura",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Barlgura",
+   "present": true,
+   "chars": 1165,
+   "images": [
+    "bestiary/XMM/Barlgura.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "barlgura.lore.01",
+   "category": "appearance",
+   "text": "Ape-like demon resembling an orangutan: broad shoulders, long arms, short legs, matted reddish-brown fur over bluish-grey skin.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Barlgura",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Book of Vile Darkness",
+     "Monster Manual 5th edition",
+     "Monstrous Compendium Planescape Appendix",
+     "Fiendish Codex I: Hordes of the Abyss"
+    ]
+   }
+  },
+  {
+   "id": "barlgura.lore.02",
+   "category": "appearance",
+   "text": "Two tusks jut from the jaw; six clawed digits on each hand and foot; red eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Barlgura",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Book of Vile Darkness",
+     "Monster Manual 5th edition",
+     "Monstrous Compendium Planescape Appendix",
+     "Fiendish Codex I: Hordes of the Abyss"
+    ]
+   }
+  },
+  {
+   "id": "barlgura.lore.03",
+   "category": "scale",
+   "text": "Usually stands 5 to 6 ft (modelled at 183 cm), rarely near 8 ft; about 650 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Barlgura",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Book of Vile Darkness",
+     "Monster Manual 5th edition",
+     "Monstrous Compendium Planescape Appendix",
+     "Fiendish Codex I: Hordes of the Abyss"
+    ]
+   }
+  },
+  {
+   "id": "barlgura.lore.04",
+   "category": "behaviour",
+   "text": "Can stand upright but usually shambles on all fours; leaps and pummels with fists; can turn invisible.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Barlgura",
+    "locator": "Description + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Book of Vile Darkness",
+     "Monster Manual 5th edition",
+     "Monstrous Compendium Planescape Appendix",
+     "Fiendish Codex I: Hordes of the Abyss"
+    ]
+   }
+  },
+  {
+   "id": "barlgura.lore.05",
+   "category": "habitat",
+   "text": "The Abyss.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Barlgura",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Barlgura"
+  ],
+  "scale": [
+   "wiki-Barlgura"
+  ],
+  "behaviour": [
+   "wiki-Barlgura"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

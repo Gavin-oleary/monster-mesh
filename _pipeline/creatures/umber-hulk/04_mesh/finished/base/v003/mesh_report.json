@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "umber-hulk",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "sha256": "5c0d7e1e14b44195468ed374139b9e6f34c410226c3ac2002e3a63a6da3987a4",
+  "tris": 394992,
+  "non_manifold_edges": 331350,
+  "boundary_edges": 331348,
+  "shells": 42041,
+  "largest_shell_faces": 732
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003",
+  "slug": "umber-hulk",
+  "measure": "height",
+  "target_cm": 259.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+  "voxel_m": 0.0070954728213824085
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 278195,
+  "bbox_cm": [
+   284.72,
+   262.19,
+   258.97
+  ],
+  "origin_z_min_cm": 0.012,
+  "measure": "height",
+  "measured_cm": 258.97,
+  "target_cm": 259.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\textures\\T_umber-hulk_BC_raw.png",
+   "px": 4096,
+   "sha256": "6b3f5f50288ce6d6de0cb8c9bbaf212d69086b3e2a31af302bec2410d22b16e6"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\textures\\T_umber-hulk_BC.png",
+   "px": 4096,
+   "sha256": "9cba1000179b67f7a43486f06effbe332511df18d601acd1316f731c81be63e9"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\textures\\T_umber-hulk_N.png",
+   "px": 4096,
+   "sha256": "493402bb59e376b631abcef85e1ebbd291dbb385ce928e034392da8784510dd3"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\textures\\T_umber-hulk_ORM.png",
+   "px": 4096,
+   "sha256": "7b0ac5cac2244ed5e00b58e967f67037c84d38004882bdfa7740a674335a49e9"
+  }
+ },
+ "delight": {
+  "lum_up": 0.20460650324821472,
+  "lum_down": 0.018221402540802956,
+  "ratio_up_over_down": 11.229,
+  "bc_srgb_p02_p98": [
+   0.0,
+   95.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.20605027675628662,
+    "lum_down": 0.015543934889137745,
+    "ratio_up_over_down": 13.256,
+    "bc_srgb_p02_p98": [
+     0.0,
+     96.8
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.554,
+    -0.8792,
+    -0.4541,
+    0.0543,
+    0.036,
+    0.57,
+    -0.3656,
+    -0.7761,
+    -0.3733,
+    0.1525,
+    0.0729,
+    0.2118,
+    -0.1989,
+    -0.5201,
+    -0.1344,
+    0.1612,
+    0.1349,
+    -0.0027,
+    -0.107,
+    -0.1816,
+    -0.0828,
+    0.123,
+    0.1131,
+    -0.0147,
+    -0.058,
+    -0.1583,
+    -0.2096,
+    0.0377,
+    0.0336,
+    -0.0405,
+    0.0334,
+    0.3215,
+    0.0639,
+    0.0996,
+    0.1951,
+    0.0226,
+    0.0983,
+    0.251,
+    0.1405,
+    0.2292,
+    0.3364,
+    0.1368,
+    0.0934,
+    0.1527,
+    0.2418,
+    0.2548,
+    0.2042,
+    0.0956,
+    0.1352,
+    0.2519,
+    0.262,
+    0.157,
+    0.0601,
+    0.2246,
+    0.1099,
+    0.1146,
+    0.2113,
+    -0.0025,
+    -0.0173,
+    0.1686,
+    0.0957,
+    0.2523,
+    0.104,
+    0.0249,
+    -0.1761,
+    0.0371,
+    -0.0904,
+    0.3416,
+    0.2756,
+    0.0179,
+    -0.0273,
+    -0.0144
+   ],
+   "shade_p05_p95": [
+    0.635,
+    1.29
+   ],
+   "after": {
+    "lum_up": 0.20460650324821472,
+    "lum_down": 0.018221402540802956,
+    "ratio_up_over_down": 11.229,
+    "bc_srgb_p02_p98": [
+     0.0,
+     95.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+    "ref_mean_srgb": [
+     103.3,
+     82.7,
+     62.5
+    ],
+    "before_mean_srgb": [
+     13.7,
+     13.2,
+     10.6
+    ],
+    "spread_gain": [
+     1.6,
+     1.6,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.5692212581634521,
+     "lum_down": 0.2814295291900635,
+     "ratio_up_over_down": 2.023,
+     "bc_srgb_p02_p98": [
+      64.6,
+      215.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\SM_umber-hulk.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\SM_umber-hulk.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.25,
+  "orient_scale": 10.37,
+  "remesh_decimate": 25.84,
+  "uv": 0.5,
+  "bake_emit": 18.28,
+  "bake_normal": 4.22,
+  "bake_objnormal": 5.7,
+  "bake_ao": 6.25,
+  "delight_check": 7.26,
+  "export": 1.16,
+  "renders": 0.96
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

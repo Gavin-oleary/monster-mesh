@@ -1,0 +1,1314 @@
+{
+  "schema_version": 2,
+  "character": "earth-elemental",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T20:46:07.494270+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5772,
+            "sha256": "4ca04f62f43cb2f2110ca5349e12d8628b7b736df9d032bcf391c0171cda3d57"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "0f84432280380e0793c0a3b3a7ffa8a485eb2c647d188ea40c11ed0a9aa1e174"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-08T20:46:07.502043+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "bb1333513f47a7603ab4c5aad6898d4b20ee364ef6939a5a391708283650372c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T20:46:07.508643+00:00",
+          "fingerprint": "bb1333513f47a7603ab4c5aad6898d4b20ee364ef6939a5a391708283650372c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "bb1333513f47a7603ab4c5aad6898d4b20ee364ef6939a5a391708283650372c"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T20:46:07.525774+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5772,
+            "sha256": "4ca04f62f43cb2f2110ca5349e12d8628b7b736df9d032bcf391c0171cda3d57"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2046,
+            "sha256": "1b7ba4e7c111fa1d9451214ae993e3486cabd2ae2714c6afb432605571d66157"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 7119,
+            "sha256": "96b649edf15527e54540f269d8a0d92bf3ef19c688aca886940b7d9926b4b67f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "bb1333513f47a7603ab4c5aad6898d4b20ee364ef6939a5a391708283650372c"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-08T20:46:07.541945+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ad21861a79a9383a7628a184fbdb2dfc134908823fd27a2090bcb148fa0786c6",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T20:46:07.561709+00:00",
+          "fingerprint": "ad21861a79a9383a7628a184fbdb2dfc134908823fd27a2090bcb148fa0786c6",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ad21861a79a9383a7628a184fbdb2dfc134908823fd27a2090bcb148fa0786c6"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:09.065354+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 565,
+            "sha256": "98c5eecfe0153418eeed9c4f4217039b4f24efc646431f6eb460c0a17520aacd"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "ad21861a79a9383a7628a184fbdb2dfc134908823fd27a2090bcb148fa0786c6"
+          }
+        },
+        "notes": "Wave-2 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T00:43:09.090118+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c17cbc8ffa25333ec6d7dbbd37136a18581a628d6c554d53696f576f49b8dba8",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+          "at": "2026-12-09T00:43:09.155317+00:00",
+          "fingerprint": "c17cbc8ffa25333ec6d7dbbd37136a18581a628d6c554d53696f576f49b8dba8",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c17cbc8ffa25333ec6d7dbbd37136a18581a628d6c554d53696f576f49b8dba8"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:09.233781+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\candidate_manifest.json",
+            "bytes": 2969,
+            "sha256": "0ceda933c72587fb9c4a410bc4e297ef107a426c953070f56033fe179b1b20c2"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\SM_earth-elemental.glb",
+            "bytes": 40017916,
+            "sha256": "8e785256741056cb35bf4bd7bfc56aa524b7ae5f054681980fb706209a5d83eb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\front.png",
+            "bytes": 987038,
+            "sha256": "e23079a96e09d74b842cb6855f7a295770ca1d495d73e9f1d2bbe394f5caca27"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\side_left.png",
+            "bytes": 833186,
+            "sha256": "0aa146e1ef7e1a34837f2b0fbecd2ab839ac65454b07141ecbf2d3767e9b5d41"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\back.png",
+            "bytes": 950755,
+            "sha256": "a2468f21ed5f3d20dc7534f499d13669a1acdab011fb30ecaae12baa9c00c2ba"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\three_quarter_front.png",
+            "bytes": 796844,
+            "sha256": "007be1ec480dd38cb5ca284e4d2d645cd70b5cd3a08b3688d44d120dee6c9c8c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\head_front.png",
+            "bytes": 858136,
+            "sha256": "2a26234a28f13f3f4629a0acf99b253a55ed3d09de8c8008c23900e96e734429"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\head_side.png",
+            "bytes": 764593,
+            "sha256": "02d1fd2be188a486763d2862d963ffad52d81f70a2a6be161ed2d41f363ef3a9"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "c17cbc8ffa25333ec6d7dbbd37136a18581a628d6c554d53696f576f49b8dba8"
+          }
+        },
+        "notes": "3D-first gap-fill views v004",
+        "validation": {
+          "at": "2026-12-09T00:43:09.305275+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "5791bc5539daebe94a669de3bd17ddc18026bc49b7d2081a22768d13ca9c2d89",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T00:43:09.395159+00:00",
+          "fingerprint": "5791bc5539daebe94a669de3bd17ddc18026bc49b7d2081a22768d13ca9c2d89",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "5791bc5539daebe94a669de3bd17ddc18026bc49b7d2081a22768d13ca9c2d89"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:09.531589+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3276,
+            "sha256": "03b02ee15a2db1e004882595055ee227abd8542d892f1e9b185726bd87296d6e"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 6000,
+            "sha256": "c9208bda3003d1d727af06d65ddb4e090670a9a011bb400fd1f28aa1585b8afd"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\SM_earth-elemental.glb",
+            "bytes": 40017916,
+            "sha256": "8e785256741056cb35bf4bd7bfc56aa524b7ae5f054681980fb706209a5d83eb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\front.png",
+            "bytes": 987038,
+            "sha256": "e23079a96e09d74b842cb6855f7a295770ca1d495d73e9f1d2bbe394f5caca27"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\side_left.png",
+            "bytes": 833186,
+            "sha256": "0aa146e1ef7e1a34837f2b0fbecd2ab839ac65454b07141ecbf2d3767e9b5d41"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\back.png",
+            "bytes": 950755,
+            "sha256": "a2468f21ed5f3d20dc7534f499d13669a1acdab011fb30ecaae12baa9c00c2ba"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\three_quarter_front.png",
+            "bytes": 796844,
+            "sha256": "007be1ec480dd38cb5ca284e4d2d645cd70b5cd3a08b3688d44d120dee6c9c8c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\head_front.png",
+            "bytes": 858136,
+            "sha256": "2a26234a28f13f3f4629a0acf99b253a55ed3d09de8c8008c23900e96e734429"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\views\\base\\v004\\head_side.png",
+            "bytes": 764593,
+            "sha256": "02d1fd2be188a486763d2862d963ffad52d81f70a2a6be161ed2d41f363ef3a9"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "5791bc5539daebe94a669de3bd17ddc18026bc49b7d2081a22768d13ca9c2d89"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T00:43:09.658777+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "dbe173a7cfc2571a48d91df68b87278a91667e0fe831f949961d94457ae2c2ee",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+          "at": "2026-12-09T00:43:09.842694+00:00",
+          "fingerprint": "dbe173a7cfc2571a48d91df68b87278a91667e0fe831f949961d94457ae2c2ee",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "dbe173a7cfc2571a48d91df68b87278a91667e0fe831f949961d94457ae2c2ee"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:09.965062+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 96,
+            "sha256": "5acec42049410284ef5a8109bdfa683256820d34f48795ab800326e6e9f1893c"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "dbe173a7cfc2571a48d91df68b87278a91667e0fe831f949961d94457ae2c2ee"
+          }
+        },
+        "notes": "5e art, dust keyed out; route G",
+        "validation": {
+          "at": "2026-12-09T00:43:10.085764+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e0536b5367eb8fbf4878f39fdba1bcdac34d5268622e07bba6deb5a070878c39",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T00:43:10.325452+00:00",
+          "fingerprint": "e0536b5367eb8fbf4878f39fdba1bcdac34d5268622e07bba6deb5a070878c39",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e0536b5367eb8fbf4878f39fdba1bcdac34d5268622e07bba6deb5a070878c39"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:10.552764+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 433,
+            "sha256": "7ef077d32ff0c0c0abcfec9f3407df03cee8bce359b249687a9de5f7fabfc858"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+            "bytes": 37364392,
+            "sha256": "487acb22253db852fc39c8f8c9aaf61e5eb1273fb1b030ac94d021b9f99382c9"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+            "bytes": 37364392,
+            "sha256": "487acb22253db852fc39c8f8c9aaf61e5eb1273fb1b030ac94d021b9f99382c9"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "e0536b5367eb8fbf4878f39fdba1bcdac34d5268622e07bba6deb5a070878c39"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 0, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T00:43:10.731153+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "70970a8a649154edf8ab7d270e3d8a4f98acf56a2648d6cde7b2b12c19f277f6",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T00:43:11.034381+00:00",
+          "fingerprint": "70970a8a649154edf8ab7d270e3d8a4f98acf56a2648d6cde7b2b12c19f277f6",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "70970a8a649154edf8ab7d270e3d8a4f98acf56a2648d6cde7b2b12c19f277f6"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:11.333549+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\SM_earth-elemental.glb",
+            "bytes": 40017916,
+            "sha256": "8e785256741056cb35bf4bd7bfc56aa524b7ae5f054681980fb706209a5d83eb"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\SM_earth-elemental.blend",
+            "bytes": 38489876,
+            "sha256": "740e397567ad05f9d981fa53d846bcdb8f6375fd3ebd1887e686b9fae7311798"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\mesh_report.json",
+            "bytes": 6097,
+            "sha256": "ca3f3834f619994710d82a9fb88da3ba3730934e23621cd9ec2b0ad3ee9a752f"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\textures\\T_earth-elemental_BC.png",
+            "bytes": 10406803,
+            "sha256": "3b3b4a5cd027045c375ecaae733992a0ff28dcd4ba916ccbcb3427152cc7eee1"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+            "bytes": 37364392,
+            "sha256": "487acb22253db852fc39c8f8c9aaf61e5eb1273fb1b030ac94d021b9f99382c9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\textures\\T_earth-elemental_BC_raw.png",
+            "bytes": 10405659,
+            "sha256": "ebb889001207a4136228885cad94431238de4ff272d36107db27f588f9ae40cd"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\textures\\T_earth-elemental_BC.png",
+            "bytes": 10406803,
+            "sha256": "3b3b4a5cd027045c375ecaae733992a0ff28dcd4ba916ccbcb3427152cc7eee1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\textures\\T_earth-elemental_N.png",
+            "bytes": 11946923,
+            "sha256": "fc6abd1eaa5de6c47daaf06f39a7f7521932d8d806de87c37f99713088ae9180"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v004\\textures\\T_earth-elemental_ORM.png",
+            "bytes": 7335384,
+            "sha256": "aacbdd5e48e3594c744c8036049baff14fb542f0bbe3636ec7b046faa51f8663"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "70970a8a649154edf8ab7d270e3d8a4f98acf56a2648d6cde7b2b12c19f277f6"
+          }
+        },
+        "notes": "finished v004",
+        "validation": {
+          "at": "2026-12-09T00:43:11.658600+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.721 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 215.3] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "b9b48d6fa371ebb7374e4e32a82ab4b6a71c74f613bdb639958a3b9003a9319f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+          "at": "2026-12-09T00:43:12.640928+00:00",
+          "fingerprint": "b9b48d6fa371ebb7374e4e32a82ab4b6a71c74f613bdb639958a3b9003a9319f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b9b48d6fa371ebb7374e4e32a82ab4b6a71c74f613bdb639958a3b9003a9319f"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:18:00.286778+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\SKM_EarthElemental.blend",
+            "bytes": 45175380,
+            "sha256": "ccfbb15130588809e3b4a854e2a8786533a4dada17949f6cd385b1710b8a53b8"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 873,
+            "sha256": "41915881c948b50e602a71c0657f98356dfcf822aa9c6deb06fb2e11b457ab66"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "fb05ebcf1a0f1e182c67e1f7a54c2472c8729561d178f477c449d107dc9f4c4c"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 324199,
+            "sha256": "edeeab92e52d8a5ee9367b105cb599b98b4d0e4f273bcaedb8d48aec88d19c00"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "b9b48d6fa371ebb7374e4e32a82ab4b6a71c74f613bdb639958a3b9003a9319f"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T04:18:00.627247+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "0161ee1a85d77fba83ca70db4e50c06b4c70632a480d60a6f23f20b8e0ea9ae0",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:18:01.267092+00:00",
+          "fingerprint": "0161ee1a85d77fba83ca70db4e50c06b4c70632a480d60a6f23f20b8e0ea9ae0",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "0161ee1a85d77fba83ca70db4e50c06b4c70632a480d60a6f23f20b8e0ea9ae0"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:18:01.694532+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7361,
+            "sha256": "9e754b56b2e58c30e34fa2cf0822fb33a06fabfa5da956cd3ecefa9e2c309823"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\SKM_EarthElemental.blend",
+            "bytes": 45175380,
+            "sha256": "ccfbb15130588809e3b4a854e2a8786533a4dada17949f6cd385b1710b8a53b8"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\review\\EarthElemental_motion_proof.mp4",
+            "bytes": 840086,
+            "sha256": "a123320d11e609af6a2430e06dda4daec798555151f4db915cae0ffb242cf846"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\SKM_EarthElemental.glb",
+            "bytes": 44404048,
+            "sha256": "9c9e290720854216c9e66729c8135c7d70b98bdadff55fb0f5e8a509c5c29511"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\studio_unirig_a1\\earth-elemental_rig_unirig.glb",
+            "bytes": 44255168,
+            "sha256": "5f035d4b54198a060f79abc7d6a5c66cb555575b152c9bd02fd270bf90bba835"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "0161ee1a85d77fba83ca70db4e50c06b4c70632a480d60a6f23f20b8e0ea9ae0"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T04:18:02.113674+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "f7ecbbb6f69a93dd64f9d0b60b21c2dfbc2a0bc338ae8433a9ecdddb050c929c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+          "at": "2026-12-09T04:18:21.089054+00:00",
+          "fingerprint": "f7ecbbb6f69a93dd64f9d0b60b21c2dfbc2a0bc338ae8433a9ecdddb050c929c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f7ecbbb6f69a93dd64f9d0b60b21c2dfbc2a0bc338ae8433a9ecdddb050c929c"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:18:21.639713+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\SKM_EarthElemental.fbx",
+            "bytes": 29075164,
+            "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 4082,
+            "sha256": "51e04e75c654ec3de4d55b497904a8df61cd01f1cd2cf8af51398b65b1dca842"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 572,
+            "sha256": "3a721430a43efe36ff4528398409cd5a189e9ee897b777bcec4cf0ca0b2ac8a0"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\SKM_EarthElemental.fbx",
+            "bytes": 29075164,
+            "sha256": "7a71cf570fac254170209ab030709c43c5345d267c6cea18ca2408e3b0d7bdd9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\textures\\T_earth-elemental_BC.png",
+            "bytes": 10406803,
+            "sha256": "3b3b4a5cd027045c375ecaae733992a0ff28dcd4ba916ccbcb3427152cc7eee1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\textures\\T_earth-elemental_N.png",
+            "bytes": 11946923,
+            "sha256": "fc6abd1eaa5de6c47daaf06f39a7f7521932d8d806de87c37f99713088ae9180"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\packages\\base\\v001\\textures\\T_earth-elemental_ORM.png",
+            "bytes": 7335384,
+            "sha256": "aacbdd5e48e3594c744c8036049baff14fb542f0bbe3636ec7b046faa51f8663"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7361,
+            "sha256": "9e754b56b2e58c30e34fa2cf0822fb33a06fabfa5da956cd3ecefa9e2c309823"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\SKM_EarthElemental.blend",
+            "bytes": 45175380,
+            "sha256": "ccfbb15130588809e3b4a854e2a8786533a4dada17949f6cd385b1710b8a53b8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\07_rig\\base\\motion_proof_v001\\SKM_EarthElemental.glb",
+            "bytes": 44404048,
+            "sha256": "9c9e290720854216c9e66729c8135c7d70b98bdadff55fb0f5e8a509c5c29511"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "f7ecbbb6f69a93dd64f9d0b60b21c2dfbc2a0bc338ae8433a9ecdddb050c929c"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-09T04:18:22.190916+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "1ed0ea2c96c6ae89b294710954769dec11b04c74a4a3e1fd0ca0e781aef687a8",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:18:23.171975+00:00",
+          "fingerprint": "1ed0ea2c96c6ae89b294710954769dec11b04c74a4a3e1fd0ca0e781aef687a8",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "1ed0ea2c96c6ae89b294710954769dec11b04c74a4a3e1fd0ca0e781aef687a8"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-09T04:18:23.725699+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\unreal\\base\\v001\\earth-elemental_import_report.json",
+            "bytes": 2375,
+            "sha256": "431fcc908178ec59325b6f5fd7ba97025dcad83d15a1272d0c732586696ea49f"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\unreal\\base\\v001\\earth-elemental_engine_check.json",
+            "bytes": 1484,
+            "sha256": "3091841263388c12bd34f7bae9d144b866a0e540c1be3e81cbe7c17f45833784"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\unreal\\base\\v001\\earth-elemental.png",
+            "bytes": 2068508,
+            "sha256": "26e651b32867e8d7e49ee728555db2e13558de7a629e4063d52cca14ab8033bd"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "1ed0ea2c96c6ae89b294710954769dec11b04c74a4a3e1fd0ca0e781aef687a8"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/EarthElemental); lineup lineup_v001",
+        "validation": {
+          "at": "2026-12-09T04:18:24.286009+00:00",
+          "errors": [
+            "UE-5 actor forward is +X: forward_ok=False eq True"
+          ],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "686fb423cbaacd6b298fca57f7ded228ada21532cb8ef641724e0cfc62da272a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "686fb423cbaacd6b298fca57f7ded228ada21532cb8ef641724e0cfc62da272a"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-09T04:41:54.662104+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\earth-elemental_import_report.json",
+            "bytes": 2375,
+            "sha256": "431fcc908178ec59325b6f5fd7ba97025dcad83d15a1272d0c732586696ea49f"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\earth-elemental_engine_check.json",
+            "bytes": 1477,
+            "sha256": "8da5e814cc3108ef6fe69caac355ed8f4f3ce4a03adf1bc01c47b12a8ac8ade6"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\earth-elemental.png",
+            "bytes": 2086677,
+            "sha256": "c56a18c3d7678f6f18a08ceb9efa674a293eaa8d0bf2b8ceb263c778af9e1517"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "1ed0ea2c96c6ae89b294710954769dec11b04c74a4a3e1fd0ca0e781aef687a8"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/EarthElemental); lineup lineup_v002 (re-recorded from unreal_stage_rec2 after a failed validation)",
+        "validation": {
+          "at": "2026-12-09T04:41:55.215831+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "b62cecf8d46d5c2e37753b3185c2ab4ef9691b049a041ab396f67712717e447f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/); facing fixed by mesh_yaw 90 in lineup_v002 after approval (Claude)",
+          "at": "2026-12-09T04:41:56.359662+00:00",
+          "fingerprint": "b62cecf8d46d5c2e37753b3185c2ab4ef9691b049a041ab396f67712717e447f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b62cecf8d46d5c2e37753b3185c2ab4ef9691b049a041ab396f67712717e447f"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-09T04:57:40.704996+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6875,
+            "sha256": "f3e736a613f8ed5b5e3430ab1240f5f45a064ce99ae59d84b376053ef9a4a2d4"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 2,
+            "fingerprint": "b62cecf8d46d5c2e37753b3185c2ab4ef9691b049a041ab396f67712717e447f"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-09T04:57:41.330624+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "5bdbc5d42da90c54e4cc9bb20b7cf52ce7cacee9b4ec6456bb5cd0ac68e70c72",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "5bdbc5d42da90c54e4cc9bb20b7cf52ce7cacee9b4ec6456bb5cd0ac68e70c72"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-08T20:46:07.485801+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-08T20:46:07.494313+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T20:46:07.502054+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T20:46:07.508654+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T20:46:07.525814+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T20:46:07.541955+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T20:46:07.561723+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:43:09.065390+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:09.090128+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:09.100822+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:09.111361+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:09.121795+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:09.155334+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T00:43:09.233833+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:09.305285+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:09.395171+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:43:09.531647+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:09.658787+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:09.842704+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T00:43:09.965095+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:10.085773+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:10.325462+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:43:10.552824+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:10.731163+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:11.034396+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:43:11.333603+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:11.658611+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.721 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 215.3] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T00:43:11.777827+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:11.895729+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:12.011867+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:12.129791+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:12.640947+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:18:00.286824+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:00.627258+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:18:01.267106+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:18:01.694587+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:02.113685+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:18:20.158308+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:20.247307+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:20.336859+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:21.089070+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:18:21.639763+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:22.190927+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:18:23.171987+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:18:23.725736+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:24.286018+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [
+        "UE-5 actor forward is +X: forward_ok=False eq True"
+      ],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:41:54.662142+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-09T04:41:55.215842+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:41:55.227489+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:41:55.239990+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:41:55.252038+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:41:56.359673+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:57:40.705048+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:57:41.330638+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "c17cbc8ffa25333ec6d7dbbd37136a18581a628d6c554d53696f576f49b8dba8",
+      "version": 1,
+      "at": "2026-12-09T00:43:09.100810+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "c17cbc8ffa25333ec6d7dbbd37136a18581a628d6c554d53696f576f49b8dba8",
+      "version": 1,
+      "at": "2026-12-09T00:43:09.111347+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "c17cbc8ffa25333ec6d7dbbd37136a18581a628d6c554d53696f576f49b8dba8",
+      "version": 1,
+      "at": "2026-12-09T00:43:09.121781+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "b9b48d6fa371ebb7374e4e32a82ab4b6a71c74f613bdb639958a3b9003a9319f",
+      "version": 1,
+      "at": "2026-12-09T00:43:11.777814+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "b9b48d6fa371ebb7374e4e32a82ab4b6a71c74f613bdb639958a3b9003a9319f",
+      "version": 1,
+      "at": "2026-12-09T00:43:11.895716+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "b9b48d6fa371ebb7374e4e32a82ab4b6a71c74f613bdb639958a3b9003a9319f",
+      "version": 1,
+      "at": "2026-12-09T00:43:12.011855+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "b9b48d6fa371ebb7374e4e32a82ab4b6a71c74f613bdb639958a3b9003a9319f",
+      "version": 1,
+      "at": "2026-12-09T00:43:12.129778+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "f7ecbbb6f69a93dd64f9d0b60b21c2dfbc2a0bc338ae8433a9ecdddb050c929c",
+      "version": 1,
+      "at": "2026-12-09T04:18:20.158292+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "f7ecbbb6f69a93dd64f9d0b60b21c2dfbc2a0bc338ae8433a9ecdddb050c929c",
+      "version": 1,
+      "at": "2026-12-09T04:18:20.247290+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "f7ecbbb6f69a93dd64f9d0b60b21c2dfbc2a0bc338ae8433a9ecdddb050c929c",
+      "version": 1,
+      "at": "2026-12-09T04:18:20.336842+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/); facing fixed by mesh_yaw 90 in lineup_v002 after approval (Claude)",
+      "fingerprint": "b62cecf8d46d5c2e37753b3185c2ab4ef9691b049a041ab396f67712717e447f",
+      "version": 2,
+      "at": "2026-12-09T04:41:55.227471+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/); facing fixed by mesh_yaw 90 in lineup_v002 after approval (Claude)",
+      "fingerprint": "b62cecf8d46d5c2e37753b3185c2ab4ef9691b049a041ab396f67712717e447f",
+      "version": 2,
+      "at": "2026-12-09T04:41:55.239974+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/); facing fixed by mesh_yaw 90 in lineup_v002 after approval (Claude)",
+      "fingerprint": "b62cecf8d46d5c2e37753b3185c2ab4ef9691b049a041ab396f67712717e447f",
+      "version": 2,
+      "at": "2026-12-09T04:41:55.252025+00:00"
+    }
+  ]
+}

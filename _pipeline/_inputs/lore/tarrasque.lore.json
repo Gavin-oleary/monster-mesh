@@ -1,0 +1,191 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Tarrasque",
+ "slug": "tarrasque",
+ "index_id": "tarrasque-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Tarrasque",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/386",
+   "statblock_sha256": "1f06b030d0c63aaa5b10bea564562032da3d21bddef7f44aae0de4f59e95486a",
+   "size": [
+    "G"
+   ],
+   "type": "monstrosity",
+   "cr": "30",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Tarrasque",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/433",
+   "statblock_sha256": "1c42e95472161f11cb5a01e7498388046b43ced5b6b801b8b1afbff135bfe5c7",
+   "size": [
+    "G"
+   ],
+   "type": "monstrosity",
+   "cr": "30",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Tarrasque",
+   "kind": "fr_wiki",
+   "title": "Tarrasque",
+   "url": "https://forgottenrealms.fandom.com/wiki/Tarrasque",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Tarrasque",
+   "present": true,
+   "chars": 1062,
+   "images": [
+    "bestiary/MM/Tarrasque.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Tarrasque",
+   "present": true,
+   "chars": 2200,
+   "images": [
+    "bestiary/XMM/Tarrasque.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "tarrasque.lore.01",
+   "category": "appearance",
+   "text": "Colossal scaled reptile on two massive legs with a carapace and spikes along its back and a long tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Tarrasque",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "tarrasque.lore.02",
+   "category": "appearance",
+   "text": "Two forward horns on the forehead and a huge toothed maw.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Tarrasque",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "tarrasque.lore.03",
+   "category": "scale",
+   "text": "Gargantuan; modelled at 70 ft (2134 cm) long.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Tarrasque",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "tarrasque.lore.04",
+   "category": "behaviour",
+   "text": "Sleeps for ages, then wakes to devour everything; swallows creatures whole and reflects magic.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Tarrasque",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "dragon/418/History Check",
+     "dragon/359/Ecology of the Tarrasque"
+    ]
+   }
+  },
+  {
+   "id": "tarrasque.lore.05",
+   "category": "habitat",
+   "text": "Slumbers deep underground between rampages.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Tarrasque",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Tarrasque"
+  ],
+  "scale": [
+   "wiki-Tarrasque"
+  ],
+  "behaviour": [
+   "wiki-Tarrasque"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

@@ -1,0 +1,216 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "flail-snail",
+ "index_id": "flail-snail-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Flail Snail",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MPMM",
+    "file": "bestiary_mpmm.json",
+    "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+    "pointer": "/monster/98",
+    "statblock_sha256": "abfefbc840a9553cfdff2deebb87d64b8c926450377941640e35ed5129abcf2a",
+    "role": "primary"
+   },
+   {
+    "source": "VGM",
+    "file": "bestiary_vgm.json",
+    "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+    "pointer": "/monster/51",
+    "statblock_sha256": "7d362014f1e4b8a4b64465821682768ac6ec2932d63689732df917f495d0007f",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "elemental",
+  "size_category": "L",
+  "cr": "3"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 300,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "flail-snail.lore.03",
+     "source_id": "wiki-Flail_snail",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "serpentine",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "flail-snail.lore.01",
+    "text": "Giant snail with four to six (usually five) tentacles that sway constantly, faster when it is agitated.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "flail-snail.lore.01",
+     "source_id": "wiki-Flail_snail",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "flail-snail.lore.02",
+    "text": "Shell shimmers with a magical, multicoloured sheen.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "flail-snail.lore.02",
+     "source_id": "wiki-Flail_snail",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "other",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Flail snail",
+   "default": true,
+   "statblocks": [
+    "MPMM",
+    "VGM"
+   ],
+   "asset_key": "creature.flail_snail.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 10
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_flail_tentacle",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Flail Tentacle",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_scintillating_shell",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Scintillating Shell (Recharges after a Short or Long Rest)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "flail-snail.lore.05",
+    "text": "Slow and docile unless threatened.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "flail-snail.lore.05",
+     "source_id": "wiki-Flail_snail",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "flail-snail.lore.json",
+  "source_sha256": "c7639a9b32e85eedd6a4aa1b7548792b278f48ace4198b82e62893c43fad416c",
+  "fact_ids": [
+   "flail-snail.lore.01",
+   "flail-snail.lore.02",
+   "flail-snail.lore.03",
+   "flail-snail.lore.04",
+   "flail-snail.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "serpentine",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

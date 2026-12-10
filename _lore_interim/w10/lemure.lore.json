@@ -1,0 +1,207 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Lemure",
+ "slug": "lemure",
+ "index_id": "lemure-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Lemure",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/251",
+   "statblock_sha256": "6fcfb95ac02c493b6398a22daa9f071adb0abf6028fccd9f7b425ab6bb87ce34",
+   "size": [
+    "M"
+   ],
+   "type": "fiend",
+   "cr": "0",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Lemure",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/277",
+   "statblock_sha256": "13cb55d76abeb0ad2743326db73319c33ba9438f9f2ad46fd0a4337977621e44",
+   "size": [
+    "M"
+   ],
+   "type": "fiend",
+   "cr": "0",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Lemure",
+   "kind": "fr_wiki",
+   "title": "Lemure",
+   "url": "https://forgottenrealms.fandom.com/wiki/Lemure",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Lemure",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Lemure",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "lemure.lore.01",
+   "category": "appearance",
+   "text": "A blob of molten, stinking flesh that oozes along the ground; formless below the waist.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Lemure",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "web/Hell in the Forgotten Realms",
+     "Monster Manual 3.5",
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Monstrous Compendium Outer Planes Appendix",
+     "Monster Manual 5th edition",
+     "Manual of the Planes 3rd edition",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "lemure.lore.02",
+   "category": "appearance",
+   "text": "Vaguely humanoid head and torso with melting features fixed in a look of horror.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Lemure",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "web/Hell in the Forgotten Realms",
+     "Monster Manual 3.5",
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Monstrous Compendium Outer Planes Appendix",
+     "Monster Manual 5th edition",
+     "Manual of the Planes 3rd edition",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "lemure.lore.03",
+   "category": "scale",
+   "text": "Medium devil; about 5 ft (152 cm) tall.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Lemure",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "web/Hell in the Forgotten Realms",
+     "Monster Manual 3.5",
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Monstrous Compendium Outer Planes Appendix",
+     "Monster Manual 5th edition",
+     "Manual of the Planes 3rd edition",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "lemure.lore.04",
+   "category": "behaviour",
+   "text": "Almost mindless; gibbers constantly and fights in hordes with its fists.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Lemure",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Faces of Evil: The Fiends",
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Monster Manual 3.5",
+     "Player's Guide to Faerûn",
+     "Monstrous Compendium Outer Planes Appendix"
+    ]
+   }
+  },
+  {
+   "id": "lemure.lore.05",
+   "category": "habitat",
+   "text": "The Nine Hells.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Lemure",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Lemure"
+  ],
+  "scale": [
+   "wiki-Lemure"
+  ],
+  "behaviour": [
+   "wiki-Lemure"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

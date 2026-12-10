@@ -1,0 +1,205 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "crown",
+ "tool": "mesh_finish.py 0.2.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\model.glb",
+  "sha256": "8e1f49d97caa3cf5e8d954b2fcd9306332b73cd865e6d1358d3f9692af73839d",
+  "tris": 186962,
+  "non_manifold_edges": 140940,
+  "boundary_edges": 140940,
+  "shells": 11884,
+  "largest_shell_faces": 1116
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel",
+  "slug": "crown",
+  "measure": "height",
+  "target_cm": 18.0,
+  "tris": 100000,
+  "tex": 1024,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "voxel",
+  "min_shell_frac": 0.002,
+  "device": "GPU",
+  "no_delight": false,
+  "voxel_m": 0.0006760867422430723
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 96470,
+  "bbox_cm": [
+   27.04,
+   26.11,
+   18.01
+  ],
+  "origin_z_min_cm": -0.008,
+  "measure": "height",
+  "measured_cm": 18.01,
+  "target_cm": 18.0,
+  "scale_error_pct": 0.05,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\textures\\T_crown_BC_raw.png",
+   "px": 1024,
+   "sha256": "5725012d77ef7e743ae8b69d10a2c66a3aaa01214dbec8687aa95fa5a3115d43"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\textures\\T_crown_BC.png",
+   "px": 1024,
+   "sha256": "da940a2c994344714cda0f9eb7959e22eae13d3618539378dde88565f24e8335"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\textures\\T_crown_N.png",
+   "px": 1024,
+   "sha256": "01a9864fe332fbe4f0494b27d8aa2afc8e9a28c392b4bb63c62e73d1add28c92"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\textures\\T_crown_ORM.png",
+   "px": 1024,
+   "sha256": "b06218fcf218702818c96cfd6aaf01c09852ddb55659c80608253fcec423bfbc"
+  }
+ },
+ "delight": {
+  "lum_up": 0.38780632615089417,
+  "lum_down": 0.32768213748931885,
+  "ratio_up_over_down": 1.183,
+  "bc_srgb_p02_p98": [
+   30.0,
+   130.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.39010316133499146,
+    "lum_down": 0.2892952859401703,
+    "ratio_up_over_down": 1.348,
+    "bc_srgb_p02_p98": [
+     0.0,
+     131.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.2005,
+    -0.069,
+    -0.0885,
+    -0.1278,
+    -0.1556,
+    0.0,
+    -0.1715,
+    -0.0515,
+    -0.0451,
+    -0.0514,
+    0.0175,
+    0.0,
+    -0.0741,
+    -0.0355,
+    -0.0092,
+    -0.006,
+    0.0621,
+    0.0,
+    -0.0215,
+    -0.0137,
+    -0.0108,
+    0.0012,
+    0.0294,
+    0.0134,
+    -0.0009,
+    0.0118,
+    0.0224,
+    0.0352,
+    0.0614,
+    0.0385,
+    0.0174,
+    0.0133,
+    0.0209,
+    0.0277,
+    0.0406,
+    -0.0382,
+    0.0028,
+    0.0129,
+    0.0189,
+    0.0453,
+    0.0793,
+    -0.0133,
+    -0.0017,
+    0.0034,
+    0.0218,
+    0.0594,
+    0.1022,
+    -0.1001,
+    -0.0084,
+    -0.003,
+    0.0073,
+    0.0508,
+    0.1706,
+    0.0,
+    0.0063,
+    -0.0023,
+    -0.0008,
+    0.0404,
+    0.1227,
+    0.0,
+    0.0235,
+    -0.0049,
+    -0.0074,
+    0.018,
+    0.0502,
+    0.0,
+    0.0413,
+    0.0081,
+    0.0197,
+    0.0187,
+    0.0114,
+    0.0
+   ],
+   "shade_p05_p95": [
+    0.929,
+    1.052
+   ],
+   "after": {
+    "lum_up": 0.38780632615089417,
+    "lum_down": 0.32768213748931885,
+    "ratio_up_over_down": 1.183,
+    "bc_srgb_p02_p98": [
+     30.0,
+     130.9
+    ]
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\SM_crown.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\SM_crown.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v006_voxel\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 0.6,
+  "orient_scale": 2.3,
+  "remesh_decimate": 10.73,
+  "uv": 0.19,
+  "bake_emit": 3.85,
+  "bake_normal": 0.87,
+  "bake_objnormal": 0.99,
+  "bake_ao": 1.04,
+  "delight_check": 0.46,
+  "export": 0.3,
+  "renders": 0.84
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

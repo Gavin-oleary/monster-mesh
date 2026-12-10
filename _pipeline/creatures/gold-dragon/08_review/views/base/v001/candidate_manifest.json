@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "gold-dragon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v001\\SM_gold-dragon.glb",
+  "sha256": "7ecee48c2e995a0b92083944fb2c8cbf90467a05c738a9d681f9b0577dbacef7"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "2875fd886ec21e060d9d41ac355c4a3981d3ded0bb193017437ac500c5d5ad87",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "3c1ba419f1d60a8c4c18e8d136646fb3072dca16ef3bd9f813307d1536a3d89f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "43bed033466899e5fe6069f19fe89c7b89f3bad073e891bbbc0261730fe1d6a9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "04aab97e6bea044727380f029703e6407c5586a2c575838e737238f3cee951fc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "3ca1e5d424f2fac094ac130f6fc10d8ed3b44cc3e3c44212ad367b7cfe1e42f6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "aeafe25239aea39a0120b217e5616b9f50a4c10f4da1606edd58288c8fe7bb26",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "158a81c65a1b344ccd3c0f8482f2b905c358ed54f8bb4e9fb79d9f2d5cf9f2c1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  1301.5,
+  1500.1,
+  1489.9
+ ]
+}

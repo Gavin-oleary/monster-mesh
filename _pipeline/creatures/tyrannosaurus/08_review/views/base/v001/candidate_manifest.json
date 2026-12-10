@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "tyrannosaurus",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\04_mesh\\finished\\base\\v001\\SM_tyrannosaurus.glb",
+  "sha256": "93ae24eead0bf9971e866a9cd82ffc33189d66018a8b15d8201979fb28b96df8"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "7e0459418029cf731861899455cb0634489009dc50b3e505866d8050a658ff22",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "3c14b95f03db60b6bdf4ba51cec8e2fb68dc03e20d0d9eac10e583bf28b85f3d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "06e53977e6406bf04b5df1a1b9b13850597f62af72e1d239dfb3d2486a516e94",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "a4899146a819bdafa8d558d915af2616698f9f6cf383125d555f3d573e5b4e8a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "26e5c2dcded9b035750251a92c6f2f3b534edae36a54e43e6230ab442e8530db",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "d330848f979deb70b991e98cd9c8942dc7b00f4db0f6fe89c2de2550842bf8e3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\tyrannosaurus\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  1913.7,
+  1200.0,
+  1225.5
+ ]
+}

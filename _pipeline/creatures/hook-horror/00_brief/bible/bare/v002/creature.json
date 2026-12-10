@@ -1,0 +1,314 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "hook-horror",
+ "index_id": "hook-horror-creature",
+ "bible_version": 2,
+ "identity": {
+  "name": "Hook Horror",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/227",
+    "statblock_sha256": "5f47f91018325620812d1ea8f7d83c37161d12e12d5e208e0aaf044f9fb44409",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/250",
+    "statblock_sha256": "9886eeb6f63e1614a559fa2b547ac1cd2cddec8e6d4b386d873dcd71d854b5d9",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "L",
+  "cr": "3"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 274,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hook-horror.lore.04",
+     "source_id": "wiki-Hook_horror",
+     "locator": "Infobox + Description"
+    }
+   }
+  },
+  "stance": "hunched_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 137.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e (bare chitin) as default; feathered older-edition look as a second variant",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "hook-horror.lore.01",
+    "text": "Vulture-like head with a hooked beak on the torso of an enormous beetle; exoskeleton studded with sharp bony protuberances; long powerful arms and legs ending in curved hooks.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hook-horror.lore.01",
+     "source_id": "5et-fluff-MM",
+     "locator": "intro"
+    }
+   },
+   {
+    "id": "hook-horror.lore.02",
+    "text": "5.5e: beaked predator whose forelimbs end in massive hook-like claws.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hook-horror.lore.02",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Hook Horror"
+    }
+   },
+   {
+    "id": "hook-horror.lore.03",
+    "text": "Mottled grey, very thick chitinous exoskeleton; crest of feathers on the neck; front limbs end in 12 in (30 cm) grey metallic blade-like hooks ringed by red feathers; bird-like legs; multifaceted insect eyes.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hook-horror.lore.03",
+     "source_id": "wiki-Hook_horror",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "chitin",
+    "shading": "default_lit"
+   },
+   {
+    "part": "hooks",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   },
+   {
+    "part": "beak",
+    "surface": "horn",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "bare",
+   "kind": "base",
+   "label": "Bare chitin (5e/5.5e)",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.hook_horror.bare",
+   "provenance": {
+    "status": "gavin_decided",
+    "decided_by": "Gavin",
+    "date": "2026-12-06",
+    "note": "EDITION-LOOK-VARIANTS: build both looks",
+    "fact_id": "hook-horror.lore.17"
+   }
+  },
+  {
+   "id": "feathered",
+   "kind": "attachment",
+   "label": "Feathered crest and hook plumes (older editions)",
+   "default": false,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.hook_horror.feathered",
+   "variant_of": "bare",
+   "changes": [
+    "adds a neck feather crest and red feather rings at the hook bases as separate attachment meshes on sockets (neck_02, hand_l, hand_r)",
+    "same body mesh, skeleton, textures and clips as 'bare'"
+   ],
+   "provenance": {
+    "status": "gavin_decided",
+    "decided_by": "Gavin",
+    "date": "2026-12-06",
+    "note": "EDITION-LOOK-VARIANTS: build both looks",
+    "fact_id": "hook-horror.lore.18"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "climb": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_hook",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Hook",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "hook-horror.lore.05",
+    "text": "Climbs cliffs and cavern walls with its hooks, ambushes prey from above, hunts in packs against large foes and flees up a wall when a fight goes badly.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hook-horror.lore.05",
+     "source_id": "5et-fluff-MM",
+     "locator": "Pack Predators"
+    }
+   },
+   {
+    "id": "hook-horror.lore.06",
+    "text": "Barrels through caves and swings across cavern ceilings.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hook-horror.lore.06",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Hook Horror"
+    }
+   },
+   {
+    "id": "hook-horror.lore.07",
+    "text": "Echolocates by banging on rocks and its own body and by squawks, screams and clicks; communicates by clacking hooks on exoskeleton or stone, carrying for miles.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hook-horror.lore.07",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Hook Horror"
+    }
+   },
+   {
+    "id": "hook-horror.lore.08",
+    "text": "Uses its hooked arms to trip opponents; sleeps about half the time and moves sluggishly when not threatened.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hook-horror.lore.08",
+     "source_id": "wiki-Hook_horror",
+     "locator": "Combat + Ecology"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "hook-horror.lore.json",
+  "source_sha256": "50a3f7b43295dc0f0dfeec67d66598f2afda026a0fb37418337a295fe8ff14a1",
+  "fact_ids": [
+   "hook-horror.lore.01",
+   "hook-horror.lore.02",
+   "hook-horror.lore.03",
+   "hook-horror.lore.04",
+   "hook-horror.lore.05",
+   "hook-horror.lore.06",
+   "hook-horror.lore.07",
+   "hook-horror.lore.08",
+   "hook-horror.lore.09",
+   "hook-horror.lore.10",
+   "hook-horror.lore.11",
+   "hook-horror.lore.12",
+   "hook-horror.lore.13",
+   "hook-horror.lore.14",
+   "hook-horror.lore.15",
+   "hook-horror.lore.16",
+   "hook-horror.lore.17",
+   "hook-horror.lore.18"
+  ],
+  "conflicts_open": [
+   "clan leadership",
+   "creature type"
+  ]
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07",
+  "PD-09"
+ ]
+}

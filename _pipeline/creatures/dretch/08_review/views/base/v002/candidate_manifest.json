@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "dretch",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v002\\SM_dretch.glb",
+  "sha256": "1c7d02a38dd077804dfbc45c77179a067b333fcb02f2320593ae0b0161128770"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "838066fbe5c48598b0d6baa0e576aacc3b996fed36fdb069768a81be1d99693b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "e11333870d12d29d9857ab77d876279bd771662d4ed8724da59235a97dedf6fe",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "4acd2b4626df9c36f7e049df95bf0a55cda036b177745941b9e4da09c84ac51d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "2167d6733d401c80b8eb27e68db52041e9b3295a1be33f3978f10e4cbf4fbf1d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "894f168d517fd3cb2058be50c6d9d242837564956432ac2e98ce0e62f27f5628",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "95ff9bc5dc2c955dc62a76caad08495b057f43d6bfaca272f2ea4c86438c1d2e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  125.0,
+  123.7,
+  122.0
+ ]
+}

@@ -1,0 +1,269 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "troglodyte",
+ "index_id": "troglodyte-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Troglodyte",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/394",
+    "statblock_sha256": "42ce12be507250064b20287d60f6fb3fd2c1e79e59a5d4ae05adebfbea58404c",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/442",
+    "statblock_sha256": "ad73910da4e936e7bfad29287404bfeec5bc972afe0ec893a13d5814f5a3624f",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "humanoid",
+  "size_category": "M",
+  "cr": "1/4"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 168,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troglodyte.lore.04",
+     "source_id": "wiki-Troglodyte",
+     "locator": "Description + Infobox"
+    }
+   }
+  },
+  "stance": "hunched_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 84.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "troglodyte.lore.01",
+    "text": "Reptilian humanoid like a pale cave lizard: lizard head, spindly but muscular arms, squat legs, long slender tail, rough leathery scales.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troglodyte.lore.01",
+     "source_id": "wiki-Troglodyte",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "troglodyte.lore.02",
+    "text": "Grey-brown skin that can shift colour like a chameleon; males have a frill from brow to neck; small black eyes; visible claws and fangs.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troglodyte.lore.02",
+     "source_id": "wiki-Troglodyte",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "troglodyte.lore.03",
+    "text": "5.5e: resembles a pale cave lizard and can change scale colour to blend in.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troglodyte.lore.03",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Troglodyte"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   },
+   {
+    "part": "claws",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Troglodyte",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.troglodyte.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "climb": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_rend",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rend",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "troglodyte.lore.05",
+    "text": "Ambush hunter: climbs cavern walls or bursts from fissures; gives off a nauseating stench, stronger when angry or afraid.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troglodyte.lore.05",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Troglodyte"
+    }
+   },
+   {
+    "id": "troglodyte.lore.06",
+    "text": "Throws javelins then closes with stone axes, claws and teeth; avoids light and fire.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "troglodyte.lore.06",
+     "source_id": "wiki-Troglodyte",
+     "locator": "Combat"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "troglodyte.lore.json",
+  "source_sha256": "eb23f95e3c830df987065ba07b174ad980d5211318158d39c77bfb6769432bd7",
+  "fact_ids": [
+   "troglodyte.lore.01",
+   "troglodyte.lore.02",
+   "troglodyte.lore.03",
+   "troglodyte.lore.04",
+   "troglodyte.lore.05",
+   "troglodyte.lore.06",
+   "troglodyte.lore.07",
+   "troglodyte.lore.08",
+   "troglodyte.lore.09",
+   "troglodyte.lore.10"
+  ],
+  "conflicts_open": [
+   "creature type"
+  ]
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

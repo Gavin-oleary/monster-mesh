@@ -1,0 +1,216 @@
+{
+ "format": "asot.creature_lane_package",
+ "schema_version": "0.1.0",
+ "created": "2026-12-10T03:21:33+00:00",
+ "slug": "hill-giant",
+ "variant": "base",
+ "name": "Hill Giant",
+ "bible": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\00_brief\\bible\\base\\v002\\creature.json",
+ "asset_keys": [
+  {
+   "asset_key": "creature.hill_giant.base",
+   "actor_class": "/Game/ASOT/Creatures/HillGiant/BP_HillGiant.BP_HillGiant_C",
+   "content_root": "/Game/ASOT/Creatures/HillGiant",
+   "shared_dependencies": [
+    "/Game/ASOT/Creatures/_Shared/M_CreatureMaster",
+    "/Game/ASOT/Creatures/_Shared/AN_Hit"
+   ],
+   "assets": {
+    "SKM": "/Game/ASOT/Creatures/HillGiant/SKM_HillGiant",
+    "SK": "/Game/ASOT/Creatures/HillGiant/SK_HillGiant",
+    "PHYS": "/Game/ASOT/Creatures/HillGiant/PHYS_HillGiant",
+    "ABP": "/Game/ASOT/Creatures/HillGiant/ABP_HillGiant",
+    "BP": "/Game/ASOT/Creatures/HillGiant/BP_HillGiant",
+    "MI": "/Game/ASOT/Creatures/HillGiant/Materials/MI_HillGiant",
+    "T_BC": "/Game/ASOT/Creatures/HillGiant/Textures/T_HillGiant_BC",
+    "T_N": "/Game/ASOT/Creatures/HillGiant/Textures/T_HillGiant_N",
+    "T_ORM": "/Game/ASOT/Creatures/HillGiant/Textures/T_HillGiant_ORM"
+   },
+   "source_project": "X:\\UE_Projects\\ASOT_YP_Rebuild"
+  }
+ ],
+ "statblock_binding": {
+  "primary": {
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/221",
+   "statblock_sha256": "52ff842e4389716d3a4609462338ea6eb407b8884a1441bef13f95d8dd68fb3c",
+   "role": "primary",
+   "file_sha_ok": true,
+   "statblock_sha_recomputed": "52ff842e4389716d3a4609462338ea6eb407b8884a1441bef13f95d8dd68fb3c",
+   "statblock_sha_ok": true,
+   "name_in_file": "Hill Giant",
+   "speed": {
+    "walk": 40
+   }
+  },
+  "all_pins": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/221",
+    "statblock_sha256": "52ff842e4389716d3a4609462338ea6eb407b8884a1441bef13f95d8dd68fb3c",
+    "role": "primary",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "52ff842e4389716d3a4609462338ea6eb407b8884a1441bef13f95d8dd68fb3c",
+    "statblock_sha_ok": true,
+    "name_in_file": "Hill Giant",
+    "speed": {
+     "walk": 40
+    }
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/243",
+    "statblock_sha256": "12ac4d041ebd69977221c60b33e3a8302177ea7c05765e3dfc5f132dcf6c79d8",
+    "role": "reprint",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "12ac4d041ebd69977221c60b33e3a8302177ea7c05765e3dfc5f132dcf6c79d8",
+    "statblock_sha_ok": true,
+    "name_in_file": "Hill Giant",
+    "speed": {
+     "walk": 40
+    }
+   }
+  ],
+  "note": "pin = file sha256 + JSON pointer + canonical entry sha256 (draft_bible.canon_sha)"
+ },
+ "statblock_pins_ok": true,
+ "catalog_entry": {
+  "asset_key": "creature.hill_giant.base",
+  "actor_class": "/Game/ASOT/Creatures/HillGiant/BP_HillGiant.BP_HillGiant_C",
+  "note": "for the scene UASOTAssemblyCatalog; the Yawning Portal catalog list is hard-coded in ASOTDmGameMode.cpp, so the integration owner adds it"
+ },
+ "layout_example": {
+  "id": "hill-giant_01",
+  "asset_key": "creature.hill_giant.base",
+  "translation_cm": [
+   0,
+   0,
+   0
+  ],
+  "quaternion": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ],
+  "entity": {
+   "id": "cc:instance:waterdeep-1482:hill_giant_01",
+   "campaign_id": "waterdeep-1482"
+  }
+ },
+ "body_contract": {
+  "units": "cm",
+  "up": "Z",
+  "forward": "+X",
+  "forward_ok": true,
+  "root_bone": "root",
+  "origin": "ground",
+  "query_collision": true,
+  "simulate_physics": false,
+  "capsule_cm": {
+   "radius": 157.0,
+   "half_height": 244.0,
+   "extra_capsules": [],
+   "collision": "QueryOnly, Pawn profile"
+  },
+  "size_error_pct": 0.0,
+  "render_path": "nanite_skinned",
+  "nanite_ok": true,
+  "crowd_gpu_ms_24_copies": null,
+  "root_motion": "from montages; idle has none",
+  "hit_notify": "_Shared/AN_Hit on attack clips",
+  "clips": [
+   {
+    "id": "idle",
+    "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_idle",
+    "length_s": 2.0,
+    "root_motion": false,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_walk",
+    "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_move_walk",
+    "length_s": 1.067,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "attack_greatclub",
+    "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_attack_greatclub",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_rock",
+    "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_attack_rock",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_tree_club",
+    "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_attack_tree_club",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_trash_lob",
+    "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_attack_trash_lob",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_hit_react",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "death",
+    "asset": "/Game/ASOT/Creatures/HillGiant/Animations/AS_HillGiant_death",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   }
+  ]
+ },
+ "movement": {
+  "statblock_walk_ft": 40,
+  "statblock_walk_cm_per_round": 1219.2,
+  "note": "ASOT reads walk speed from the statblock; the move clip is not yet matched to it (MP-4 warning)"
+ },
+ "approvals": {
+  "look_canon": "approved",
+  "mesh_finish": "approved",
+  "rig": "approved",
+  "motion_proof": "approved",
+  "export": "approved",
+  "unreal_stage": "approved"
+ },
+ "provenance": {
+  "pipeline": "CREATURE_BIBLE_FIRST_V1",
+  "mesh_route": "G",
+  "licence_basis": "ASOT is private and non-commercial (Gavin, D1 2026-12-05)",
+  "lore": "provisional_lore (D6 stopgap)"
+ },
+ "migration": {
+  "how": "Migrate /Game/ASOT/Creatures/HillGiant (and _Shared) from the staging project into ASOT_Unreal via the Dnd-Engine lane; this package does not write the live project.",
+  "owner": "integration owner (D19, not named yet)"
+ },
+ "known_issues": []
+}

@@ -1,0 +1,206 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "mimic",
+ "tool": "mesh_finish.py 0.2.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "sha256": "3d502b6a29240a13e20311812bef6eee98e3e7181c90e4450a1a8d91466770dd",
+  "tris": 393156,
+  "non_manifold_edges": 97926,
+  "boundary_edges": 97926,
+  "shells": 3739,
+  "largest_shell_faces": 8694
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001",
+  "slug": "mimic",
+  "measure": "length",
+  "target_cm": 152.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "voxel_m": 0.0037776811755107745
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 269421,
+  "bbox_cm": [
+   106.21,
+   152.01,
+   125.26
+  ],
+  "origin_z_min_cm": 0.003,
+  "measure": "length",
+  "measured_cm": 152.01,
+  "target_cm": 152.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\textures\\T_mimic_BC_raw.png",
+   "px": 4096,
+   "sha256": "08b0c02faeb48a68e3608cf74f4ebaa51222c8ccecbfd415cfc1bcdb71ebfd43"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\textures\\T_mimic_BC.png",
+   "px": 4096,
+   "sha256": "ee5e0269c6d29ee330008e32ecd9077ad34af19f9a6bda8c9aae7211b417b814"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\textures\\T_mimic_N.png",
+   "px": 4096,
+   "sha256": "0e1b6a148414ad7724dff0d96f6d50a0727ea7f1d29dc5673048bf1918b2e3ef"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\textures\\T_mimic_ORM.png",
+   "px": 4096,
+   "sha256": "67a3ee28fc2ff6635593ddf7e91199e7d6592ced475dd805037dd25a43cb57c3"
+  }
+ },
+ "delight": {
+  "lum_up": 0.23656046390533447,
+  "lum_down": 0.13681982457637787,
+  "ratio_up_over_down": 1.729,
+  "bc_srgb_p02_p98": [
+   30.0,
+   117.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.23961561918258667,
+    "lum_down": 0.029962003231048584,
+    "ratio_up_over_down": 7.997,
+    "bc_srgb_p02_p98": [
+     0.0,
+     143.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.5936,
+    -1.1356,
+    -0.1968,
+    0.0485,
+    0.4581,
+    -0.1862,
+    -0.6889,
+    -0.857,
+    -0.4482,
+    -0.5752,
+    -0.4261,
+    0.0323,
+    -0.5386,
+    -0.5589,
+    -0.2396,
+    -0.0993,
+    -0.5524,
+    -0.1234,
+    -0.2858,
+    -0.0384,
+    -0.0372,
+    0.0755,
+    -0.0268,
+    0.1614,
+    -0.1472,
+    -0.1666,
+    0.0625,
+    0.3435,
+    0.2159,
+    0.3002,
+    -0.0163,
+    0.0964,
+    0.5351,
+    0.7523,
+    0.3663,
+    0.527,
+    -0.0641,
+    0.4171,
+    0.8843,
+    0.9617,
+    0.5431,
+    0.5802,
+    -0.31,
+    0.3482,
+    1.0536,
+    1.08,
+    1.0127,
+    0.7661,
+    -0.3523,
+    -0.0704,
+    0.8358,
+    1.1534,
+    1.0309,
+    0.9623,
+    -0.426,
+    -0.259,
+    0.7722,
+    1.2055,
+    0.9357,
+    0.5051,
+    -0.6526,
+    -0.408,
+    -0.0664,
+    0.7229,
+    0.8554,
+    0.526,
+    -0.6589,
+    -0.3281,
+    0.1752,
+    0.6651,
+    0.2772,
+    0.4497
+   ],
+   "shade_p05_p95": [
+    0.517,
+    2.549
+   ],
+   "after": {
+    "lum_up": 0.23656046390533447,
+    "lum_down": 0.13681982457637787,
+    "ratio_up_over_down": 1.729,
+    "bc_srgb_p02_p98": [
+     30.0,
+     117.5
+    ]
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\SM_mimic.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\SM_mimic.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\mimic\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.13,
+  "orient_scale": 8.57,
+  "remesh_decimate": 21.45,
+  "uv": 0.5,
+  "bake_emit": 17.96,
+  "bake_normal": 4.63,
+  "bake_objnormal": 5.7,
+  "bake_ao": 6.37,
+  "delight_check": 5.96,
+  "export": 1.19,
+  "renders": 0.71
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

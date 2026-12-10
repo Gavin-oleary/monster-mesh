@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "ice-troll",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\SM_ice-troll.glb",
+  "sha256": "a360ed910f8670f35085ef6d76c424061744a01b8013e07c5530ac3d2cd2ee44"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "788314145a865d537f09d5d41785749019ae6387e91f740e40553856250b2331",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "9445123292656951b3dc3ef54fbf89f7b328eaffcf3e74fd538d49caa5c16aa5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "2a121e50ea920401b6d0234f3c8526889974ce87996fb8212ccdf1b8affc53f8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "9fdf204a1b8b52afd02ad4d487fe8fdd97b9e993b77dcf0a074627b411a3f6f8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "9e3bb07557ccbbd78ab9db5220688cef93b030e275c0a0c348257e3968ec9619",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "e90c0144d82fc45aac7f0ae033df5de7697a8bf89d1b5935fd86c75bb4891244",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  237.0,
+  219.8,
+  244.0
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "ogre",
+ "asset": "Ogre",
+ "dest": "/Game/ASOT/Creatures/Ogre",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Ogre/SKM_Ogre",
+  "SK": "/Game/ASOT/Creatures/Ogre/SK_Ogre",
+  "PHYS": "/Game/ASOT/Creatures/Ogre/PHYS_Ogre",
+  "ABP": "/Game/ASOT/Creatures/Ogre/ABP_Ogre",
+  "BP": "/Game/ASOT/Creatures/Ogre/BP_Ogre",
+  "MI": "/Game/ASOT/Creatures/Ogre/Materials/MI_Ogre",
+  "T_BC": "/Game/ASOT/Creatures/Ogre/Textures/T_Ogre_BC",
+  "T_N": "/Game/ASOT/Creatures/Ogre/Textures/T_Ogre_N",
+  "T_ORM": "/Game/ASOT/Creatures/Ogre/Textures/T_Ogre_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Ogre/Materials/MI_Ogre.MI_Ogre"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Ogre/Animations/AS_Ogre_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Ogre/Animations/AS_Ogre_move_walk",
+   "length_s": 0.667,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_greatclub",
+   "asset": "/Game/ASOT/Creatures/Ogre/Animations/AS_Ogre_attack_greatclub",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_javelin",
+   "asset": "/Game/ASOT/Creatures/Ogre/Animations/AS_Ogre_attack_javelin",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Ogre/Animations/AS_Ogre_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Ogre/Animations/AS_Ogre_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

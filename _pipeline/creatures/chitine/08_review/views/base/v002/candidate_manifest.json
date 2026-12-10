@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "chitine",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v002\\SM_chitine.glb",
+  "sha256": "ef63c2a07da0c37804b3c7c1e158eb129d4e291a6ad7af7719d0530ac0a8be99"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "afe6bed4083b0aff0a9bb54b6cbf7e79a77f10efb0bc109c2e72d4a47e187f59",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "39fb13969e439a9487c8d5d6d41de904c47284f1fcdf8908c2d2a17a33c0173b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "3a23d6af8ae91bcbb3ead8c52aa44818ef2fc27abec917708f84f26eba08d6bf",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "6739deb50b9b48d7751b7c9fd084b04f6dcb04ce32f3e9d1bbf7768c4ddde8c9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "3ee08096a33063125b493c9ad372529cbfd916b0c1cacbfa176051d4b9626f94",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "5874053eb6b1f965a488a5985ca375187ff11aa516c6a110eac68a7b3804e0c8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  175.2,
+  113.8,
+  122.1
+ ]
+}

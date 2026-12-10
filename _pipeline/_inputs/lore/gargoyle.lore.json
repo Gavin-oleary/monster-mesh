@@ -1,0 +1,185 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Gargoyle",
+ "slug": "gargoyle",
+ "index_id": "gargoyle-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Gargoyle",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/151",
+   "statblock_sha256": "81ef3e6901f0b7303d3f1f441430b0f1420a5d30c981f748b198eebcd6822557",
+   "size": [
+    "M"
+   ],
+   "type": "elemental",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Gargoyle",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/163",
+   "statblock_sha256": "94d583a1eee58e39d562d38446649b3390a07d25771c1aec40c4eeef7026ce4c",
+   "size": [
+    "M"
+   ],
+   "type": "elemental",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Gargoyle",
+   "kind": "fr_wiki",
+   "title": "Gargoyle",
+   "url": "https://forgottenrealms.fandom.com/wiki/Gargoyle",
+   "revid": 1113412,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1113412",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Gargoyle",
+   "present": true,
+   "chars": 2881,
+   "images": [
+    "bestiary/MM/Gargoyle.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Gargoyle",
+   "present": true,
+   "chars": 2245,
+   "images": [
+    "bestiary/XMM/Gargoyle.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gargoyle.lore.01",
+   "category": "appearance",
+   "text": "Looks like a winged statue of a demon-like humanoid, with a rough, thick, stone-like hide.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gargoyle",
+    "locator": "Description + Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113412",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "gargoyle.lore.02",
+   "category": "appearance",
+   "text": "Horned head, clawed hands and feet, bat-like wings; often crouched like a carved roof figure.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Gargoyle",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "gargoyle.lore.03",
+   "category": "scale",
+   "text": "Medium; modelled crouching-capable at about 6 ft (183 cm) standing height (provisional, no source number).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gargoyle",
+    "locator": "infobox (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113412",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "gargoyle.lore.04",
+   "category": "behaviour",
+   "text": "Stays perfectly still to pass as a statue, then strikes by surprise or swoops from a height; cruel to captives.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gargoyle",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113412",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "gargoyle.lore.05",
+   "category": "habitat",
+   "text": "Lairs underground or in ruins in small groups; also guards gates in the Abyss.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gargoyle",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113412",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Gargoyle"
+  ],
+  "scale": [
+   "wiki-Gargoyle"
+  ],
+  "behaviour": [
+   "wiki-Gargoyle"
+  ],
+  "habitat": [
+   "wiki-Gargoyle"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

@@ -1,0 +1,225 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "ochre-jelly",
+ "index_id": "ochre-jelly-creature",
+ "bible_version": 3,
+ "identity": {
+  "name": "Ochre Jelly",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/292",
+    "statblock_sha256": "bc2a36adc6f05930bcca9f39c0b7a25fefca4f13e9ee8a0e5699618039a9853e",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/325",
+    "statblock_sha256": "611900000f1c8127656286f5b20ffff617b5c97d7b2e447edd78918fbe61e442",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "ooze",
+  "size_category": "L",
+  "cr": "2"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 300,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "ochre-jelly.lore.03",
+     "source_id": "wiki-Ochre_jelly",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "amorphous",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "ochre-jelly.lore.01",
+    "text": "A giant dark yellow amoeba-like ooze.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "ochre-jelly.lore.01",
+     "source_id": "wiki-Ochre_jelly",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "ochre-jelly.lore.02",
+    "text": "Thin spreading mass that pushes out pseudopods and squeezes through narrow gaps.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "ochre-jelly.lore.02",
+     "source_id": "wiki-Ochre_jelly",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "ooze",
+    "shading": "translucent"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Ochre jelly",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.ochre_jelly.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 20,
+   "climb": 20
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_pseudopod",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Pseudopod",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "ochre-jelly.lore.04",
+    "text": "Creeps along floors, walls and ceilings; strikes with acidic pseudopods and splits when cut.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "ochre-jelly.lore.04",
+     "source_id": "wiki-Ochre_jelly",
+     "locator": "Combat + Ecology"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "ochre-jelly.lore.json",
+  "source_sha256": "9845f07b8d5c98ed4449867be695ffc2c6566a8ed36cb579d102894ff387a23a",
+  "fact_ids": [
+   "ochre-jelly.lore.01",
+   "ochre-jelly.lore.02",
+   "ochre-jelly.lore.03",
+   "ochre-jelly.lore.04",
+   "ochre-jelly.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": "Z:\\creatures-monsters\\_pipeline\\creatures\\ochre-jelly\\01_references\\approved\\base\\v002\\reference_manifest.json",
+  "approved_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

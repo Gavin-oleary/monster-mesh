@@ -1,0 +1,162 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Devourer",
+ "slug": "devourer",
+ "index_id": "devourer-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Devourer",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/62",
+   "statblock_sha256": "129e7702245f8d5a8a1e4b3d8f4f53a6890f5216e44aa646db4ec43cb179c062",
+   "size": [
+    "L"
+   ],
+   "type": "undead",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Devourer",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/40",
+   "statblock_sha256": "b393ffcb79ad26734b970cf8769c57175cfd58b80d1460c9e511d8a26b904f6e",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Devourer",
+   "kind": "fr_wiki",
+   "title": "Devourer",
+   "url": "https://forgottenrealms.fandom.com/wiki/Devourer",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "devourer.lore.01",
+   "category": "appearance",
+   "text": "Tall, gaunt skeletal fiend-undead.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Devourer",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix III"
+    ]
+   }
+  },
+  {
+   "id": "devourer.lore.02",
+   "category": "appearance",
+   "text": "A smaller figure is trapped inside its open rib cage.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Devourer",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix III"
+    ]
+   }
+  },
+  {
+   "id": "devourer.lore.03",
+   "category": "scale",
+   "text": "Large creature; modelled at about 8 ft (244 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Devourer",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "devourer.lore.04",
+   "category": "behaviour",
+   "text": "Traps a dying humanoid in its rib cage, tortures the soul and turns it into undead; blasts foes with green soul energy.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Devourer",
+    "locator": "Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters",
+     "The Godborn/Hardcover"
+    ]
+   }
+  },
+  {
+   "id": "devourer.lore.05",
+   "category": "habitat",
+   "text": "The Abyss, Astral and Ethereal planes; sent to the Material Plane by Orcus.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Devourer",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix III",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Devourer"
+  ],
+  "scale": [
+   "wiki-Devourer"
+  ],
+  "behaviour": [
+   "wiki-Devourer"
+  ],
+  "habitat": [
+   "wiki-Devourer"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

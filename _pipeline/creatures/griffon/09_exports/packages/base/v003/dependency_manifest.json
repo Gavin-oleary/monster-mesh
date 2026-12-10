@@ -1,0 +1,142 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Griffon",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\SKM_Griffon.fbx",
+   "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd"
+  },
+  {
+   "role": "texture",
+   "name": "T_Griffon_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\textures\\T_Griffon_BC.png",
+   "sha256": "34d3ef7cf87be20bc64be34babb7e2d8f823b73cff17b62d32cb24e3ec294af3"
+  },
+  {
+   "role": "texture",
+   "name": "T_Griffon_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\textures\\T_Griffon_N.png",
+   "sha256": "0319635c39afc96eb61fc7815b61e020a2c45f89af91eacbc693b5f6e78f380e"
+  },
+  {
+   "role": "texture",
+   "name": "T_Griffon_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\textures\\T_Griffon_ORM.png",
+   "sha256": "578473213a4931605a1ce95dd1ef1f3f0f9ba1c5a2b2aefbb65a74a0fef36d14"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Griffon_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Griffon_move_walk",
+   "frames": 18,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_fly",
+   "take": "AS_Griffon_move_fly",
+   "frames": 31,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_beak",
+   "take": "AS_Griffon_attack_beak",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_claws",
+   "take": "AS_Griffon_attack_claws",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_rend",
+   "take": "AS_Griffon_attack_rend",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Griffon_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Griffon_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\clip_manifest.json",
+   "sha256": "d96f4ec09ca0ed0c9046bcc1459e6cb60d33578a0138d9055060328990546c8e"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\SKM_Griffon.blend",
+   "sha256": "82cf822b09b94d6dc79719656fa48164d5e0ebd77711d32eba48aa340c989d5b"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\SKM_Griffon.glb",
+   "sha256": "d7f901899a5e4bfe33eaea268e3db6f356edc77f500ab03addab44f7ac6af414"
+  }
+ },
+ "all_hashed": true
+}

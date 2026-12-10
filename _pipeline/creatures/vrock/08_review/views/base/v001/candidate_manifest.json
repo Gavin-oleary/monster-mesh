@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "vrock",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\SM_vrock.glb",
+  "sha256": "9f7d55d25ba0509f6a65fbabcb1eddca4a2d91a6cd439872e66c80c629dd81ad"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "fdf1922bc358b3823e1e730810628bb0f0fd3d1ed46c5bc2cf754962339ea919",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "09988dd7506097fde29ee5e31f19a4f0bac0882d97def4ba0663962fc0da3b7d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "00b931df5a24a29ccae8100fecf5f7d86a9dbd2824358533c498c4586d38e918",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "342f68aa0a9f976e9dcfd2598486beb805de70adfc41bb83d5996ce9b188a819",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "a527fb230036e952b6a586e0e6d6186dd277838b7e75c632608dc38bc4009c7f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "294738bc469d7f34153e4712a84786782174e23766b56e82a82040a639b10784",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  262.8,
+  246.3,
+  244.0
+ ]
+}

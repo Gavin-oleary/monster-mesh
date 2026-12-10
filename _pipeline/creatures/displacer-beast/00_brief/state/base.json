@@ -1,0 +1,1324 @@
+{
+  "schema_version": 2,
+  "character": "displacer-beast",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T20:46:06.991885+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5740,
+            "sha256": "849335083fcf296ec652ece7ef0032b45fc637c93486be923f7267a1355e99f3"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "cfecebf8d7d82b62b837294d0ef83b0fff5f5a06ec2690a77f9a3a856ed265b3"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-08T20:46:06.999019+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "9d862093bcaf6f77aa090bd9a4004a16ee876104217af6394188ef07ea57a7c7",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T20:46:07.005797+00:00",
+          "fingerprint": "9d862093bcaf6f77aa090bd9a4004a16ee876104217af6394188ef07ea57a7c7",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "9d862093bcaf6f77aa090bd9a4004a16ee876104217af6394188ef07ea57a7c7"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-08T20:46:07.023647+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5740,
+            "sha256": "849335083fcf296ec652ece7ef0032b45fc637c93486be923f7267a1355e99f3"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1907,
+            "sha256": "900f4bb4ea576558099598a8b8261f163b6fb7d2a7c7f9785408b2b765f5d1ce"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 8604,
+            "sha256": "6250fd34d8be0b66ba7972ee3922316a0256a8dbfbb0f709d6092c938a50f29c"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "9d862093bcaf6f77aa090bd9a4004a16ee876104217af6394188ef07ea57a7c7"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-08T20:46:07.039728+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c21f7f1af6066f4ae44ef7fc062833788c0443b54b9aa1ac150be34dfd4730af",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-08T20:46:07.059864+00:00",
+          "fingerprint": "c21f7f1af6066f4ae44ef7fc062833788c0443b54b9aa1ac150be34dfd4730af",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c21f7f1af6066f4ae44ef7fc062833788c0443b54b9aa1ac150be34dfd4730af"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:01.264165+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 565,
+            "sha256": "5de1828b1e3efbce3b5b62bbb8da502fa151278d6b09d90b49dc27dd38483d9a"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "c21f7f1af6066f4ae44ef7fc062833788c0443b54b9aa1ac150be34dfd4730af"
+          }
+        },
+        "notes": "Wave-2 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T00:43:01.286300+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "da077ef607cbb10074b0be7f69f6cc4a5f2e13c6c1111654438c3378029d7a45",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+          "at": "2026-12-09T00:43:01.347885+00:00",
+          "fingerprint": "da077ef607cbb10074b0be7f69f6cc4a5f2e13c6c1111654438c3378029d7a45",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "da077ef607cbb10074b0be7f69f6cc4a5f2e13c6c1111654438c3378029d7a45"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:01.422828+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\candidate_manifest.json",
+            "bytes": 3310,
+            "sha256": "658f51728b4eb3d45c53650acdfc3c0e54e994be10c7b90c4dfbbacee9cc28ec"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\SM_displacer-beast.glb",
+            "bytes": 42111772,
+            "sha256": "458ab6e81df97e968b8f118e5ae4cd7fa5070e890931b6466e6313c009894b55"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\front.png",
+            "bytes": 456992,
+            "sha256": "d3c8de0e302db37f917c097eed5e8fa8ed1bb9c280587344cb3290102011bf87"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\side_left.png",
+            "bytes": 566662,
+            "sha256": "189a552ca7653ffd6e59cf1dddb18ee93e73a3272fedb5d26642cff6e595531b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\back.png",
+            "bytes": 468241,
+            "sha256": "e8f8115efafa036aa011187aad15b1824f7289b5f0e063016d893e73f36ff0c5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\three_quarter_front.png",
+            "bytes": 466481,
+            "sha256": "b99f3db4ef0df32b3de0ca1f9d00d3e656625d157814fd9df7ccbb6eb6d70a37"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\head_front.png",
+            "bytes": 798486,
+            "sha256": "2be105f6a44196b7820e0cb194c04ee727d62d967345961c38e6255ff32d6ab7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\head_side.png",
+            "bytes": 433185,
+            "sha256": "7e456696c2d48ec17a559b4e23b7a03a1afe1d92efa2110f9217c55127d9e3c9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\top.png",
+            "bytes": 561878,
+            "sha256": "36cce6adde99116987cad503dac744808d18a2aa1d227a342d190c575b969dae"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "da077ef607cbb10074b0be7f69f6cc4a5f2e13c6c1111654438c3378029d7a45"
+          }
+        },
+        "notes": "3D-first gap-fill views v006",
+        "validation": {
+          "at": "2026-12-09T00:43:01.496503+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2f90c88e6a00eab641950ca79bb83d79ab4c2e2b336c62b36be58c334884c5eb",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T00:43:01.606991+00:00",
+          "fingerprint": "2f90c88e6a00eab641950ca79bb83d79ab4c2e2b336c62b36be58c334884c5eb",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2f90c88e6a00eab641950ca79bb83d79ab4c2e2b336c62b36be58c334884c5eb"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:01.735868+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3627,
+            "sha256": "9e932503340fd3cc0b15a48e6e1454bd909ecd9f9d2ba49e2e69c5a21ea85395"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5979,
+            "sha256": "7fca1d4cd3be3284d4c0d0e7bc34ac2722e2f0de1bec7508e3d4d08690992245"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\SM_displacer-beast.glb",
+            "bytes": 42111772,
+            "sha256": "458ab6e81df97e968b8f118e5ae4cd7fa5070e890931b6466e6313c009894b55"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\front.png",
+            "bytes": 456992,
+            "sha256": "d3c8de0e302db37f917c097eed5e8fa8ed1bb9c280587344cb3290102011bf87"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\side_left.png",
+            "bytes": 566662,
+            "sha256": "189a552ca7653ffd6e59cf1dddb18ee93e73a3272fedb5d26642cff6e595531b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\back.png",
+            "bytes": 468241,
+            "sha256": "e8f8115efafa036aa011187aad15b1824f7289b5f0e063016d893e73f36ff0c5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\three_quarter_front.png",
+            "bytes": 466481,
+            "sha256": "b99f3db4ef0df32b3de0ca1f9d00d3e656625d157814fd9df7ccbb6eb6d70a37"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\head_front.png",
+            "bytes": 798486,
+            "sha256": "2be105f6a44196b7820e0cb194c04ee727d62d967345961c38e6255ff32d6ab7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\head_side.png",
+            "bytes": 433185,
+            "sha256": "7e456696c2d48ec17a559b4e23b7a03a1afe1d92efa2110f9217c55127d9e3c9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\views\\base\\v006\\top.png",
+            "bytes": 561878,
+            "sha256": "36cce6adde99116987cad503dac744808d18a2aa1d227a342d190c575b969dae"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "2f90c88e6a00eab641950ca79bb83d79ab4c2e2b336c62b36be58c334884c5eb"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T00:43:01.861243+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "addaf274a8dde43e59247329d7cfb7ee141af4b12a3077d84fc2c970f145958e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+          "at": "2026-12-09T00:43:02.067431+00:00",
+          "fingerprint": "addaf274a8dde43e59247329d7cfb7ee141af4b12a3077d84fc2c970f145958e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "addaf274a8dde43e59247329d7cfb7ee141af4b12a3077d84fc2c970f145958e"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:02.199166+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 120,
+            "sha256": "43a426689ad155c36f9dae0849d44e1659cd313e10e4596912047cf3d39d775b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "addaf274a8dde43e59247329d7cfb7ee141af4b12a3077d84fc2c970f145958e"
+          }
+        },
+        "notes": "MM 5e art p81, white keyed from tentacle loops; route G",
+        "validation": {
+          "at": "2026-12-09T00:43:02.327914+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ddb22002100f8432debb6d255cb59d6c60dfedaaf1da8ee6d3807a1e396801be",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T00:43:02.586721+00:00",
+          "fingerprint": "ddb22002100f8432debb6d255cb59d6c60dfedaaf1da8ee6d3807a1e396801be",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ddb22002100f8432debb6d255cb59d6c60dfedaaf1da8ee6d3807a1e396801be"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:02.801160+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 446,
+            "sha256": "cbaa669f181b39034d932a62d2f5ad59ed030aef1184ced4119f461da9fdd300"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+            "bytes": 43136480,
+            "sha256": "a5fb02ed9e9b28b78dd5be6d9155dba25068e6dc77ed04fe84d6e120a2690adf"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+            "bytes": 43136480,
+            "sha256": "a5fb02ed9e9b28b78dd5be6d9155dba25068e6dc77ed04fe84d6e120a2690adf"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "ddb22002100f8432debb6d255cb59d6c60dfedaaf1da8ee6d3807a1e396801be"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw -90, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T00:43:02.989539+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2040c783193e686095b0b5b030e3d203c7e614c717c041b21df1ba821d16c799",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T00:43:03.303862+00:00",
+          "fingerprint": "2040c783193e686095b0b5b030e3d203c7e614c717c041b21df1ba821d16c799",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2040c783193e686095b0b5b030e3d203c7e614c717c041b21df1ba821d16c799"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T00:43:03.647898+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\SM_displacer-beast.glb",
+            "bytes": 42111772,
+            "sha256": "458ab6e81df97e968b8f118e5ae4cd7fa5070e890931b6466e6313c009894b55"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\SM_displacer-beast.blend",
+            "bytes": 41815963,
+            "sha256": "4f5cbe8645c59791a1aabc51338439c06301b2f2adea2125d50a82b0acabc40d"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\mesh_report.json",
+            "bytes": 6111,
+            "sha256": "2a4441ec78a63f61a366c7cee1e2e65a34388f4056f9cd8d699111ae9056f392"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\textures\\T_displacer-beast_BC.png",
+            "bytes": 9798220,
+            "sha256": "78760f6faaf322a788088a51a4d29caf60510915afecc5950e7a7afed56d08af"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\08_review\\base\\w02\\w02_looks_for_review.jpg",
+            "bytes": 502925,
+            "sha256": "312667bbae213465ef23f0f149cb919c2da6ce0e269725c71215261a3c70c85a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+            "bytes": 43136480,
+            "sha256": "a5fb02ed9e9b28b78dd5be6d9155dba25068e6dc77ed04fe84d6e120a2690adf"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\textures\\T_displacer-beast_BC_raw.png",
+            "bytes": 9817540,
+            "sha256": "94b756bb85a29e80f05a785bb791c3a7f6233dd099a7263e27f92f259c00c545"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\textures\\T_displacer-beast_BC.png",
+            "bytes": 9798220,
+            "sha256": "78760f6faaf322a788088a51a4d29caf60510915afecc5950e7a7afed56d08af"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\textures\\T_displacer-beast_N.png",
+            "bytes": 11555864,
+            "sha256": "47d6e012abdddf4794e66f4923a1871bfcc326bab0ee528dd98538520c89cd5a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\textures\\T_displacer-beast_ORM.png",
+            "bytes": 10693451,
+            "sha256": "b404048bf813b38eac5b16cc08c06376ee2a21da1358bb9c0eb62da31a26f5f4"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "2040c783193e686095b0b5b030e3d203c7e614c717c041b21df1ba821d16c799"
+          }
+        },
+        "notes": "finished v006",
+        "validation": {
+          "at": "2026-12-09T00:43:03.958513+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.037 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 67.2] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "570dadae0f8da76cd89dfc959aea35298a08b45de0449756b301969d0dec2726",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+          "at": "2026-12-09T00:43:04.972192+00:00",
+          "fingerprint": "570dadae0f8da76cd89dfc959aea35298a08b45de0449756b301969d0dec2726",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "570dadae0f8da76cd89dfc959aea35298a08b45de0449756b301969d0dec2726"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:51.450083+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\SKM_DisplacerBeast.blend",
+            "bytes": 47298913,
+            "sha256": "9f94684665e0f6fb6b749ea918deb057c070db525fac266ec6f63f6c883fab93"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 871,
+            "sha256": "84435a3a70bf6454762996dac13f9b9fe5dfe383ecbd8e6d95654e5a5351ef4a"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "624665cea382c84519a7cf6b6252f7309c07cb46432763039111c68463a9722b"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 201460,
+            "sha256": "f728e50f7b4251676ffac687000f057686d439f23e64b73224f1cef98e70e99e"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "570dadae0f8da76cd89dfc959aea35298a08b45de0449756b301969d0dec2726"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T04:17:51.803126+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "348988ef5faf5ff247210842e1a0f301989f294dd732279ed2e13c40f68f4175",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:17:52.489158+00:00",
+          "fingerprint": "348988ef5faf5ff247210842e1a0f301989f294dd732279ed2e13c40f68f4175",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "348988ef5faf5ff247210842e1a0f301989f294dd732279ed2e13c40f68f4175"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:52.933487+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 6488,
+            "sha256": "06ab27aab1f10302e2c92d5cdcc4f53d56c688900fe0b25921ffa5ec86d1dcab"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\SKM_DisplacerBeast.blend",
+            "bytes": 47298913,
+            "sha256": "9f94684665e0f6fb6b749ea918deb057c070db525fac266ec6f63f6c883fab93"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\review\\DisplacerBeast_motion_proof.mp4",
+            "bytes": 387406,
+            "sha256": "5590bd18637818f47ffa13e085822ba390394e11cd2ccc441404747a0451ab81"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\SKM_DisplacerBeast.glb",
+            "bytes": 46290064,
+            "sha256": "df741fbb26698d41c85cd2989f5969460714d8ed170f6c2a68f3302069c94afd"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\studio_unirig_a1\\displacer-beast_rig_unirig.glb",
+            "bytes": 46176348,
+            "sha256": "2d1d73a1e975b6f726daa6dd4b8f142884533f598c106a9bc1584b788a2faceb"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "348988ef5faf5ff247210842e1a0f301989f294dd732279ed2e13c40f68f4175"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T04:17:53.394072+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d8e0fc58bdfb1605738051d50e8b3eccd0f7a518cbd2fa37a0b5f733e98b77fa",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+          "at": "2026-12-09T04:18:16.627096+00:00",
+          "fingerprint": "d8e0fc58bdfb1605738051d50e8b3eccd0f7a518cbd2fa37a0b5f733e98b77fa",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d8e0fc58bdfb1605738051d50e8b3eccd0f7a518cbd2fa37a0b5f733e98b77fa"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:18:17.264437+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\packages\\base\\v001\\SKM_DisplacerBeast.fbx",
+            "bytes": 26105292,
+            "sha256": "d0f0ad3d31277601020d52f5a05d0f45a4d580f0169b656a5c3b379658e00663"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 3799,
+            "sha256": "a34e8a1f55e4fedc85edf337bf1aee2d63165f141c448398306a7d77509c4e58"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 572,
+            "sha256": "0a23adb1aea5b38e5f81803eb8090a0240f47164a94b4dff137d890723995c8d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\packages\\base\\v001\\SKM_DisplacerBeast.fbx",
+            "bytes": 26105292,
+            "sha256": "d0f0ad3d31277601020d52f5a05d0f45a4d580f0169b656a5c3b379658e00663"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\packages\\base\\v001\\textures\\T_displacer-beast_BC.png",
+            "bytes": 9798220,
+            "sha256": "78760f6faaf322a788088a51a4d29caf60510915afecc5950e7a7afed56d08af"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\packages\\base\\v001\\textures\\T_displacer-beast_N.png",
+            "bytes": 11555864,
+            "sha256": "47d6e012abdddf4794e66f4923a1871bfcc326bab0ee528dd98538520c89cd5a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\packages\\base\\v001\\textures\\T_displacer-beast_ORM.png",
+            "bytes": 10693451,
+            "sha256": "b404048bf813b38eac5b16cc08c06376ee2a21da1358bb9c0eb62da31a26f5f4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 6488,
+            "sha256": "06ab27aab1f10302e2c92d5cdcc4f53d56c688900fe0b25921ffa5ec86d1dcab"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\SKM_DisplacerBeast.blend",
+            "bytes": 47298913,
+            "sha256": "9f94684665e0f6fb6b749ea918deb057c070db525fac266ec6f63f6c883fab93"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\07_rig\\base\\motion_proof_v001\\SKM_DisplacerBeast.glb",
+            "bytes": 46290064,
+            "sha256": "df741fbb26698d41c85cd2989f5969460714d8ed170f6c2a68f3302069c94afd"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "d8e0fc58bdfb1605738051d50e8b3eccd0f7a518cbd2fa37a0b5f733e98b77fa"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-09T04:18:17.840529+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e4e9a9eac7066faa14417df97f7d4b063efbccc4f18fd8453e899b1e65b13dd4",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:18:18.875187+00:00",
+          "fingerprint": "e4e9a9eac7066faa14417df97f7d4b063efbccc4f18fd8453e899b1e65b13dd4",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e4e9a9eac7066faa14417df97f7d4b063efbccc4f18fd8453e899b1e65b13dd4"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-09T04:18:19.473591+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\unreal\\base\\v001\\displacer-beast_import_report.json",
+            "bytes": 2165,
+            "sha256": "71d99f0710b521ef95689c6e9a0d54d9dedc96e56977e921e5dc1f20fabef3e9"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\unreal\\base\\v001\\displacer-beast_engine_check.json",
+            "bytes": 1629,
+            "sha256": "a0b7219feae3254c6d666a88d5787896bc3d6fbf6929132eda02651148902b5f"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\unreal\\base\\v001\\displacer-beast.png",
+            "bytes": 2056765,
+            "sha256": "ea414374374f7b72c21285fc420eb03a19ecba944057e3b51bdf77081b374e26"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "e4e9a9eac7066faa14417df97f7d4b063efbccc4f18fd8453e899b1e65b13dd4"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/DisplacerBeast); lineup lineup_v001",
+        "validation": {
+          "at": "2026-12-09T04:18:20.049912+00:00",
+          "errors": [
+            "UE-5 actor forward is +X: forward_ok=False eq True"
+          ],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "3beae8da30dc57870b3adb0f56c2cd30b6757eb2bcaa8c2baf3df1a4b6dfc26d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "3beae8da30dc57870b3adb0f56c2cd30b6757eb2bcaa8c2baf3df1a4b6dfc26d"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-09T04:41:51.720092+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\displacer-beast_import_report.json",
+            "bytes": 2165,
+            "sha256": "71d99f0710b521ef95689c6e9a0d54d9dedc96e56977e921e5dc1f20fabef3e9"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\displacer-beast_engine_check.json",
+            "bytes": 1623,
+            "sha256": "07fca671e03f0fd1b8eafa8c2afbc8db23bf26deb088db352f86d80ea36d5e87"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\unreal\\base\\v001\\unreal_stage_rec2\\displacer-beast.png",
+            "bytes": 2043919,
+            "sha256": "5c4b2f4d9f7389e455c6c42339f11d7109d96b6bef8b101378969989cf41d7e9"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "e4e9a9eac7066faa14417df97f7d4b063efbccc4f18fd8453e899b1e65b13dd4"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/DisplacerBeast); lineup lineup_v002 (re-recorded from unreal_stage_rec2 after a failed validation)",
+        "validation": {
+          "at": "2026-12-09T04:41:52.301614+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "0d9695aee49adaf25d0f5a0c0cce8db5b56b7b14c749edb8ae1250f28fb9885f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/); facing fixed by mesh_yaw 90 in lineup_v002 after approval (Claude)",
+          "at": "2026-12-09T04:41:53.522381+00:00",
+          "fingerprint": "0d9695aee49adaf25d0f5a0c0cce8db5b56b7b14c749edb8ae1250f28fb9885f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "0d9695aee49adaf25d0f5a0c0cce8db5b56b7b14c749edb8ae1250f28fb9885f"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-09T04:57:39.177446+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6758,
+            "sha256": "3bf6dec0029447871e3ea4374ba79328aa43140c05c124895f6db469a59533cd"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 2,
+            "fingerprint": "0d9695aee49adaf25d0f5a0c0cce8db5b56b7b14c749edb8ae1250f28fb9885f"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-09T04:57:39.882227+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "bcb4b6cf6abf7359dcdd2de9824cb46aa767ef84ccc645419f709cfcad69501e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "bcb4b6cf6abf7359dcdd2de9824cb46aa767ef84ccc645419f709cfcad69501e"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-08T20:46:06.983066+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-08T20:46:06.991920+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T20:46:06.999030+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T20:46:07.005809+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-08T20:46:07.023688+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-08T20:46:07.039738+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-08T20:46:07.059876+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:43:01.264195+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:01.286308+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:01.295285+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:01.304147+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:01.313079+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:01.347894+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T00:43:01.422874+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:01.496513+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:01.607005+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:43:01.735911+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:01.861258+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:02.067443+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T00:43:02.199198+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:02.327923+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:02.586732+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:43:02.801210+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:02.989549+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T00:43:03.303872+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T00:43:03.647949+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T00:43:03.958521+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.037 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 67.2] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T00:43:04.082996+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:04.208228+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:04.334947+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:04.460480+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T00:43:04.972202+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:17:51.450122+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:51.803136+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:17:52.489170+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:52.933541+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:53.394082+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:18:15.599856+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:15.693306+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:15.786260+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:18:16.627110+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:18:17.264489+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:17.840539+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:18:18.875197+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:18:19.473629+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:18:20.049922+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [
+        "UE-5 actor forward is +X: forward_ok=False eq True"
+      ],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:41:51.720130+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-09T04:41:52.301624+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:41:52.314152+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:41:52.325562+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:41:52.336376+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:41:53.522392+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:57:39.177481+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:57:39.882240+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "da077ef607cbb10074b0be7f69f6cc4a5f2e13c6c1111654438c3378029d7a45",
+      "version": 1,
+      "at": "2026-12-09T00:43:01.295279+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "da077ef607cbb10074b0be7f69f6cc4a5f2e13c6c1111654438c3378029d7a45",
+      "version": 1,
+      "at": "2026-12-09T00:43:01.304141+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "da077ef607cbb10074b0be7f69f6cc4a5f2e13c6c1111654438c3378029d7a45",
+      "version": 1,
+      "at": "2026-12-09T00:43:01.313073+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "570dadae0f8da76cd89dfc959aea35298a08b45de0449756b301969d0dec2726",
+      "version": 1,
+      "at": "2026-12-09T00:43:04.082983+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "570dadae0f8da76cd89dfc959aea35298a08b45de0449756b301969d0dec2726",
+      "version": 1,
+      "at": "2026-12-09T00:43:04.208213+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "570dadae0f8da76cd89dfc959aea35298a08b45de0449756b301969d0dec2726",
+      "version": 1,
+      "at": "2026-12-09T00:43:04.334932+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T00:42:10Z: chose 'Approve all six' on 'Approve the six wave-2 creature looks so rigging can start?' (review sheet _batches/w02/w02_looks_for_review.jpg)",
+      "fingerprint": "570dadae0f8da76cd89dfc959aea35298a08b45de0449756b301969d0dec2726",
+      "version": 1,
+      "at": "2026-12-09T00:43:04.460468+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "d8e0fc58bdfb1605738051d50e8b3eccd0f7a518cbd2fa37a0b5f733e98b77fa",
+      "version": 1,
+      "at": "2026-12-09T04:18:15.599840+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "d8e0fc58bdfb1605738051d50e8b3eccd0f7a518cbd2fa37a0b5f733e98b77fa",
+      "version": 1,
+      "at": "2026-12-09T04:18:15.693291+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/)",
+      "fingerprint": "d8e0fc58bdfb1605738051d50e8b3eccd0f7a518cbd2fa37a0b5f733e98b77fa",
+      "version": 1,
+      "at": "2026-12-09T04:18:15.786243+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/); facing fixed by mesh_yaw 90 in lineup_v002 after approval (Claude)",
+      "fingerprint": "0d9695aee49adaf25d0f5a0c0cce8db5b56b7b14c749edb8ae1250f28fb9885f",
+      "version": 2,
+      "at": "2026-12-09T04:41:52.314141+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/); facing fixed by mesh_yaw 90 in lineup_v002 after approval (Claude)",
+      "fingerprint": "0d9695aee49adaf25d0f5a0c0cce8db5b56b7b14c749edb8ae1250f28fb9885f",
+      "version": 2,
+      "at": "2026-12-09T04:41:52.325554+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:14:57Z: chose Approve all seven on Approve wave-2 motion and Unreal staging for all seven creatures? (review files /mnt/project-files/phase4/w02/review/); facing fixed by mesh_yaw 90 in lineup_v002 after approval (Claude)",
+      "fingerprint": "0d9695aee49adaf25d0f5a0c0cce8db5b56b7b14c749edb8ae1250f28fb9885f",
+      "version": 2,
+      "at": "2026-12-09T04:41:52.336353+00:00"
+    }
+  ]
+}

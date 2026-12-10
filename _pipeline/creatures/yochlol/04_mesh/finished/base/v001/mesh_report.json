@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "yochlol",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "5b303a44cc098bd623f65a80fc2a4a4d5505276641f3359aa4a37bac9e7b916d",
+  "tris": 380122,
+  "non_manifold_edges": 128598,
+  "boundary_edges": 128598,
+  "shells": 5611,
+  "largest_shell_faces": 7575
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001",
+  "slug": "yochlol",
+  "measure": "height",
+  "target_cm": 213.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0052994171297787804
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 258290,
+  "bbox_cm": [
+   168.37,
+   196.32,
+   213.0
+  ],
+  "origin_z_min_cm": 0.003,
+  "measure": "height",
+  "measured_cm": 213.0,
+  "target_cm": 213.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\textures\\T_yochlol_BC_raw.png",
+   "px": 4096,
+   "sha256": "20eb4f16d9300a8fddd08fea3992a84a8f8130ea26f5a1f6234df311ae67f7db"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\textures\\T_yochlol_BC.png",
+   "px": 4096,
+   "sha256": "3994416ddb38b08362f2664ce9d4dc943dbacf1e9de695d438f0b07b00042d3a"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\textures\\T_yochlol_N.png",
+   "px": 4096,
+   "sha256": "0211d6ffd7ebfa94d9db7fecea3a6a1bf1e82dc265b64eadcafbbc62cad9aca6"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\textures\\T_yochlol_ORM.png",
+   "px": 4096,
+   "sha256": "e83616f4900059bc5535677347de888f478029920a8abb609df386a860d58b18"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3724522888660431,
+  "lum_down": 0.04798132926225662,
+  "ratio_up_over_down": 7.762,
+  "bc_srgb_p02_p98": [
+   0.0,
+   164.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3969917893409729,
+    "lum_down": 0.042692046612501144,
+    "ratio_up_over_down": 9.299,
+    "bc_srgb_p02_p98": [
+     0.0,
+     180.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.9641,
+    -1.4304,
+    -0.6643,
+    0.0186,
+    0.2193,
+    -0.3192,
+    -0.4261,
+    -1.1248,
+    -0.3497,
+    0.2073,
+    0.1209,
+    -0.2738,
+    -0.1162,
+    -0.7358,
+    -0.1951,
+    0.12,
+    -0.0406,
+    0.0774,
+    0.1652,
+    -0.5716,
+    -0.3566,
+    -0.0099,
+    0.0529,
+    0.1943,
+    0.4053,
+    -0.5308,
+    -0.4157,
+    -0.143,
+    0.1795,
+    0.1576,
+    0.394,
+    -0.7817,
+    -0.5883,
+    -0.0328,
+    0.1161,
+    0.1207,
+    0.2586,
+    -0.8992,
+    -0.3916,
+    0.0934,
+    0.1215,
+    0.3773,
+    0.1827,
+    -0.9944,
+    -0.1906,
+    0.061,
+    0.0675,
+    0.5819,
+    0.1049,
+    -1.1986,
+    -0.3625,
+    -0.054,
+    0.0138,
+    0.3501,
+    -0.0359,
+    -0.7673,
+    -0.522,
+    -0.135,
+    0.069,
+    0.367,
+    -0.0575,
+    -0.7372,
+    -0.5459,
+    0.061,
+    0.2011,
+    0.5661,
+    -0.1645,
+    -0.7604,
+    -0.4993,
+    -0.023,
+    0.0812,
+    0.4546
+   ],
+   "shade_p05_p95": [
+    0.458,
+    1.761
+   ],
+   "after": {
+    "lum_up": 0.3724522888660431,
+    "lum_down": 0.04798132926225662,
+    "ratio_up_over_down": 7.762,
+    "bc_srgb_p02_p98": [
+     0.0,
+     164.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     158.2,
+     111.1,
+     31.6
+    ],
+    "before_mean_srgb": [
+     52.5,
+     33.0,
+     18.3
+    ],
+    "spread_gain": [
+     0.7,
+     0.965,
+     0.799
+    ],
+    "after": {
+     "lum_up": 0.6501874327659607,
+     "lum_down": 0.37184083461761475,
+     "ratio_up_over_down": 1.749,
+     "bc_srgb_p02_p98": [
+      84.6,
+      223.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\SM_yochlol.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\SM_yochlol.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\yochlol\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.04,
+  "orient_scale": 4.93,
+  "remesh_decimate": 9.66,
+  "uv": 0.43,
+  "bake_emit": 16.55,
+  "bake_normal": 4.44,
+  "bake_objnormal": 5.11,
+  "bake_ao": 5.82,
+  "delight_check": 7.56,
+  "export": 1.02,
+  "renders": 0.71
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

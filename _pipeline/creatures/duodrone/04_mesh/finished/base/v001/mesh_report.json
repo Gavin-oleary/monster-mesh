@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "duodrone",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "9a3eee4e62bb2cc67f9a40da2fb3a06ee9d130495da0f74c2e6bb21475173b68",
+  "tris": 372782,
+  "non_manifold_edges": 118978,
+  "boundary_edges": 118976,
+  "shells": 7529,
+  "largest_shell_faces": 11057
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001",
+  "slug": "duodrone",
+  "measure": "height",
+  "target_cm": 122.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.003239654950261294
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 205282,
+  "bbox_cm": [
+   130.27,
+   52.3,
+   122.0
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "height",
+  "measured_cm": 122.0,
+  "target_cm": 122.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\textures\\T_duodrone_BC_raw.png",
+   "px": 4096,
+   "sha256": "eea29171b76d1a42a1a3c408d834c25d2c50d66e9eb2186316a79e52cd360b0e"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\textures\\T_duodrone_BC.png",
+   "px": 4096,
+   "sha256": "964c0dc23447e25d5305ae433ed3c4090f14310880779b6757272054b127312c"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\textures\\T_duodrone_N.png",
+   "px": 4096,
+   "sha256": "70cca30993cf6a1f29d7ffe3aa5a90d4e54d88044df1a56c7553dcd462092b77"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\textures\\T_duodrone_ORM.png",
+   "px": 4096,
+   "sha256": "d6eda5b7e7b68361a0fbd09f4e1d5b0236e7be8f30df9ebbf3bd3b6c456f1f47"
+  }
+ },
+ "delight": {
+  "lum_up": 0.24441371858119965,
+  "lum_down": 0.07864909619092941,
+  "ratio_up_over_down": 3.108,
+  "bc_srgb_p02_p98": [
+   0.0,
+   131.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.20807544887065887,
+    "lum_down": 0.062385790050029755,
+    "ratio_up_over_down": 3.335,
+    "bc_srgb_p02_p98": [
+     0.0,
+     137.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.9438,
+    0.0021,
+    -0.3404,
+    -0.2645,
+    -0.3369,
+    -0.4786,
+    -2.3588,
+    -0.7665,
+    -0.4491,
+    -0.3623,
+    0.0951,
+    -0.317,
+    -1.8789,
+    -1.2122,
+    -0.436,
+    -0.4328,
+    -0.0522,
+    0.0358,
+    -1.8496,
+    -0.9993,
+    -0.365,
+    -0.343,
+    -0.1802,
+    0.2628,
+    -1.816,
+    -0.8976,
+    -0.3085,
+    -0.3583,
+    -0.0978,
+    0.3709,
+    -1.619,
+    -0.6486,
+    -0.1565,
+    -0.1127,
+    0.0384,
+    0.425,
+    -0.8625,
+    -0.215,
+    -0.215,
+    -0.1208,
+    0.1162,
+    0.5998,
+    0.0,
+    -0.4038,
+    -0.4379,
+    -0.1945,
+    0.0722,
+    0.5285,
+    0.0,
+    -0.3653,
+    -0.4862,
+    -0.1912,
+    0.085,
+    0.5009,
+    0.0,
+    -0.4711,
+    -0.5531,
+    -0.295,
+    -0.1312,
+    0.3166,
+    -0.4232,
+    -0.2736,
+    -0.6328,
+    -0.4152,
+    -0.2349,
+    0.1025,
+    -0.3706,
+    -0.3443,
+    -0.4354,
+    -0.55,
+    -0.9027,
+    0.0316
+   ],
+   "shade_p05_p95": [
+    0.577,
+    1.822
+   ],
+   "after": {
+    "lum_up": 0.24441371858119965,
+    "lum_down": 0.07864909619092941,
+    "ratio_up_over_down": 3.108,
+    "bc_srgb_p02_p98": [
+     0.0,
+     131.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     107.6,
+     96.9,
+     90.2
+    ],
+    "before_mean_srgb": [
+     47.1,
+     41.6,
+     38.8
+    ],
+    "spread_gain": [
+     0.888,
+     0.945,
+     1.041
+    ],
+    "after": {
+     "lum_up": 0.4597667455673218,
+     "lum_down": 0.3041662275791168,
+     "ratio_up_over_down": 1.512,
+     "bc_srgb_p02_p98": [
+      58.8,
+      181.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\SM_duodrone.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\SM_duodrone.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.04,
+  "orient_scale": 2.43,
+  "remesh_decimate": 2.79,
+  "uv": 0.37,
+  "bake_emit": 15.91,
+  "bake_normal": 4.68,
+  "bake_objnormal": 4.81,
+  "bake_ao": 5.01,
+  "delight_check": 7.97,
+  "export": 1.18,
+  "renders": 0.68
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

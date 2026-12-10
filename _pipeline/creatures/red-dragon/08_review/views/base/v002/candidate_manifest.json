@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "red-dragon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-dragon\\04_mesh\\finished\\base\\v002\\SM_red-dragon.glb",
+  "sha256": "cbd2202d3d55dae06a5d7c3e011b6a09722c807cf3dd75a900b3136890e27572"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-dragon\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "3a8f7eaf9cd8e94daf78bd315f8a6574731f4aa30a891d6564c007cbf22151f5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-dragon\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "79d409bc0796b8fe4a839d9fdff370fffa233a50da962bb68d14a3a8f0d532f4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-dragon\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "cf80de506f0d3a9cbd92b1517260fde2b6874d46601987cddd8d6857c85f88ca",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-dragon\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "92f786b9f31125f43a09ba9d5395bd3031e7509a1604eb9e329cefc70d031efc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-dragon\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "109b47af23ab06bc2883b5b3315938fd5ccd68ae51816f2f818d1a577f189fab",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-dragon\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "0639c90b6184105eefdaaa5fd59901355201c594601750e8502cdc30c60aa916",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-dragon\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "348aedb8372358217205d2852dc6cc3384bcf7a27b63eae539c4acf3074a403a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-dragon\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  1415.3,
+  1500.0,
+  1527.8
+ ]
+}

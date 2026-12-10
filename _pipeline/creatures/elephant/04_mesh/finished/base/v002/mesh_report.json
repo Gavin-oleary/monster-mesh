@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "elephant",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "0fa4402725751d19f531ad1b58553a9a5d98d1feebd494f0677e279eba8bedec",
+  "tris": 376882,
+  "non_manifold_edges": 289858,
+  "boundary_edges": 289858,
+  "shells": 36446,
+  "largest_shell_faces": 2193
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002",
+  "slug": "elephant",
+  "measure": "length",
+  "target_cm": 550.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": -90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.013674938228854678
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 362917,
+  "bbox_cm": [
+   476.51,
+   550.0,
+   461.57
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 550.0,
+  "target_cm": 550.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\textures\\T_elephant_BC_raw.png",
+   "px": 4096,
+   "sha256": "c73f6496b2d91d8dbc55f97ac37c9b181b2dff3a8bc7c42576acb2220b9bca57"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\textures\\T_elephant_BC.png",
+   "px": 4096,
+   "sha256": "d8445689c704d0b663f830d103ddc1e62adcb58a7f7d4052cad51c13f57e9381"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\textures\\T_elephant_N.png",
+   "px": 4096,
+   "sha256": "8bd08799af2d3f9704c5a346591600dc57394a0c13ab6f613ea7325ba33ccd2b"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\textures\\T_elephant_ORM.png",
+   "px": 4096,
+   "sha256": "2a63382e80cc6055ac513224c2789bdb10c1a1b89db920f72af5a14d97fddcea"
+  }
+ },
+ "delight": {
+  "lum_up": 0.30403387546539307,
+  "lum_down": 0.06071636453270912,
+  "ratio_up_over_down": 5.007,
+  "bc_srgb_p02_p98": [
+   0.0,
+   137.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4217376708984375,
+    "lum_down": 0.04894465208053589,
+    "ratio_up_over_down": 8.617,
+    "bc_srgb_p02_p98": [
+     0.0,
+     142.8
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.4221,
+    -2.1482,
+    -0.9766,
+    -1.4525,
+    -1.5631,
+    0.6829,
+    -2.147,
+    -1.9055,
+    -1.2543,
+    -1.2785,
+    -0.6978,
+    0.2205,
+    -1.1136,
+    -1.2417,
+    -1.0094,
+    -0.8358,
+    -0.5932,
+    -0.1114,
+    -0.6434,
+    -0.5745,
+    -0.891,
+    -0.9284,
+    -0.4802,
+    -0.0599,
+    -0.6279,
+    -0.0817,
+    -0.7685,
+    -0.6088,
+    -0.2063,
+    -0.0626,
+    -0.2477,
+    0.1234,
+    -0.2958,
+    -0.2717,
+    0.0633,
+    0.0631,
+    -0.7333,
+    0.0977,
+    -0.5086,
+    -0.3146,
+    0.1464,
+    0.1804,
+    -1.1667,
+    -0.7284,
+    -0.7697,
+    0.0048,
+    0.2754,
+    0.2956,
+    -1.0211,
+    -0.8663,
+    -0.8531,
+    -0.2433,
+    0.509,
+    0.4659,
+    -1.2991,
+    -1.0099,
+    -0.1604,
+    0.3723,
+    0.5102,
+    0.6768,
+    -1.0149,
+    -1.3165,
+    0.348,
+    0.6293,
+    0.2446,
+    0.7738,
+    0.1396,
+    0.0,
+    0.0,
+    0.067,
+    0.3746,
+    0.8425
+   ],
+   "shade_p05_p95": [
+    0.285,
+    2.168
+   ],
+   "after": {
+    "lum_up": 0.30403387546539307,
+    "lum_down": 0.06071636453270912,
+    "ratio_up_over_down": 5.007,
+    "bc_srgb_p02_p98": [
+     0.0,
+     137.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     122.4,
+     100.6,
+     81.2
+    ],
+    "before_mean_srgb": [
+     52.2,
+     42.7,
+     27.9
+    ],
+    "spread_gain": [
+     0.718,
+     0.761,
+     0.871
+    ],
+    "after": {
+     "lum_up": 0.5077444314956665,
+     "lum_down": 0.32366132736206055,
+     "ratio_up_over_down": 1.569,
+     "bc_srgb_p02_p98": [
+      70.9,
+      174.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\SM_elephant.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\SM_elephant.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.26,
+  "orient_scale": 4.64,
+  "remesh_decimate": 8.19,
+  "uv": 0.84,
+  "bake_emit": 17.37,
+  "bake_normal": 4.74,
+  "bake_objnormal": 5.1,
+  "bake_ao": 6.19,
+  "delight_check": 7.67,
+  "export": 1.63,
+  "renders": 3.01
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

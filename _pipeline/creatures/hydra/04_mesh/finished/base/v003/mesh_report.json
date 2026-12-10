@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "hydra",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "sha256": "1bfc6fc3516f62a618f3b6d8622d71fff6fea86bbc945eb522c4502df7f1394a",
+  "tris": 399719,
+  "non_manifold_edges": 205555,
+  "boundary_edges": 205555,
+  "shells": 19178,
+  "largest_shell_faces": 3143
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003",
+  "slug": "hydra",
+  "measure": "length",
+  "target_cm": 610.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+  "voxel_m": 0.02237434094132365
+ },
+ "finished": {
+  "tris": 499998,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 375866,
+  "bbox_cm": [
+   899.79,
+   610.0,
+   558.56
+  ],
+  "origin_z_min_cm": -0.028,
+  "measure": "length",
+  "measured_cm": 610.0,
+  "target_cm": 610.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\textures\\T_hydra_BC_raw.png",
+   "px": 4096,
+   "sha256": "75c2d7c8bf28d3d97d98baf342f6813ee6007c2c8c40bcea95e0aa7095df6b12"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\textures\\T_hydra_BC.png",
+   "px": 4096,
+   "sha256": "1b6a34bfb89cdb085b5928eb17ab187939c4c055bd4d7417f14c52437866295b"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\textures\\T_hydra_N.png",
+   "px": 4096,
+   "sha256": "da81508b363365ad733f526a0bf4f9c1634e88dd15118d3c1a5929e7bd36df25"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\textures\\T_hydra_ORM.png",
+   "px": 4096,
+   "sha256": "42f50f5a333c8a30fce0e47fc92b40aa38fcdf99a5cc00327f0e00b17f93a3e2"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4219427704811096,
+  "lum_down": 0.06008569523692131,
+  "ratio_up_over_down": 7.022,
+  "bc_srgb_p02_p98": [
+   0.0,
+   168.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.43716686964035034,
+    "lum_down": 0.053880877792835236,
+    "ratio_up_over_down": 8.114,
+    "bc_srgb_p02_p98": [
+     0.0,
+     168.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.8268,
+    -1.0495,
+    -0.0838,
+    -0.0241,
+    -0.0114,
+    0.1143,
+    -0.5634,
+    -0.8085,
+    -0.0469,
+    0.0535,
+    0.0903,
+    0.3089,
+    -0.2538,
+    -0.7461,
+    0.0079,
+    0.2009,
+    0.2229,
+    0.3747,
+    -0.0216,
+    -0.5003,
+    -0.2029,
+    0.1712,
+    0.3051,
+    0.2838,
+    0.0773,
+    -0.4692,
+    -0.3496,
+    0.0893,
+    0.3136,
+    0.2476,
+    0.1772,
+    -0.3031,
+    -0.2059,
+    0.05,
+    0.3293,
+    0.2793,
+    0.2324,
+    -0.1326,
+    -0.0526,
+    0.1019,
+    0.3137,
+    0.2653,
+    0.2429,
+    -0.0845,
+    0.0203,
+    0.0594,
+    0.2499,
+    0.1907,
+    0.2479,
+    -0.0921,
+    -0.0231,
+    0.0987,
+    0.0959,
+    0.1388,
+    0.2883,
+    -0.0828,
+    -0.0949,
+    0.0164,
+    0.0719,
+    0.1064,
+    0.2523,
+    -0.1089,
+    -0.0955,
+    -0.034,
+    0.0061,
+    0.0062,
+    0.1117,
+    -0.1472,
+    -0.1948,
+    -0.1136,
+    -0.0883,
+    -0.0148
+   ],
+   "shade_p05_p95": [
+    0.446,
+    1.362
+   ],
+   "after": {
+    "lum_up": 0.4219427704811096,
+    "lum_down": 0.06008569523692131,
+    "ratio_up_over_down": 7.022,
+    "bc_srgb_p02_p98": [
+     0.0,
+     168.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+    "ref_mean_srgb": [
+     152.8,
+     132.6,
+     89.0
+    ],
+    "before_mean_srgb": [
+     42.5,
+     38.4,
+     24.6
+    ],
+    "spread_gain": [
+     0.715,
+     0.7,
+     0.776
+    ],
+    "after": {
+     "lum_up": 0.7157858610153198,
+     "lum_down": 0.45997169613838196,
+     "ratio_up_over_down": 1.556,
+     "bc_srgb_p02_p98": [
+      106.7,
+      223.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\SM_hydra.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\SM_hydra.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.11,
+  "orient_scale": 4.82,
+  "remesh_decimate": 7.61,
+  "uv": 0.73,
+  "bake_emit": 17.47,
+  "bake_normal": 4.51,
+  "bake_objnormal": 5.43,
+  "bake_ao": 5.86,
+  "delight_check": 7.6,
+  "export": 1.21,
+  "renders": 0.75
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

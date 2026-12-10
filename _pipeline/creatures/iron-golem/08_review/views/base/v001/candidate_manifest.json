@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "iron-golem",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\iron-golem\\04_mesh\\finished\\base\\v001\\SM_iron-golem.glb",
+  "sha256": "4930ac89546a0f45c2d78676f5be4aec0f2606ed531da1f300f12de258bbb527"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\iron-golem\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "42ea178366ee7a7b30afc5df6f8dd490025813805a0df692fa433978c5427da7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\iron-golem\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "e1e69d08fc5935ec2c8f73494d9e016775f8bd88a5aa4460a59ecdf0f8a00883",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\iron-golem\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "0a350208ee5682dd6f932eb611c8a5cdb5b4132a7fed5054e8d9db19519717d9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\iron-golem\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "161f857bf1d27cc8881ef1a1e26d09dd2ba2a1ddbadf37cda1aa1bab9baac643",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\iron-golem\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "1902e69e56378c5775cdef818c54d4d63f26cfc88f38230472600dd8415f15a1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\iron-golem\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "bbf1fb2d0c70892e3f0d2e5f7465c88aafa2b8d5f54d23c431c5287397d4b405",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\iron-golem\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  284.1,
+  310.2,
+  366.0
+ ]
+}

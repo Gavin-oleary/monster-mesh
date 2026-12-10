@@ -1,0 +1,191 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Purple Worm",
+ "slug": "purple-worm",
+ "index_id": "purple-worm-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Purple Worm",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/321",
+   "statblock_sha256": "7bf42aa596f4a0e13c4c57881ee6bc0f6c9d835d2d6a46bf0d349728c8dcc21b",
+   "size": [
+    "G"
+   ],
+   "type": "monstrosity",
+   "cr": "15",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Purple Worm",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/360",
+   "statblock_sha256": "c995a24b73c2d9f2ba9723e85cd0de1090a91423fd80017bfa3022bf82723549",
+   "size": [
+    "G"
+   ],
+   "type": "monstrosity",
+   "cr": "15",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Purple_worm",
+   "kind": "fr_wiki",
+   "title": "Purple worm",
+   "url": "https://forgottenrealms.fandom.com/wiki/Purple_worm",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Purple Worm",
+   "present": true,
+   "chars": 1650,
+   "images": [
+    "bestiary/MM/Purple Worm.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Purple Worm",
+   "present": true,
+   "chars": 430,
+   "images": [
+    "bestiary/XMM/Purple Worm.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "purple-worm.lore.01",
+   "category": "appearance",
+   "text": "Enormous worm armoured in dark purple chitin plates; a toothed maw at one end and a venomous stinger at the other.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Purple_worm",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "purple-worm.lore.02",
+   "category": "appearance",
+   "text": "Moves by compressing and stretching its segmented body; bursts out of the ground to attack.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Purple_worm",
+    "locator": "Description + Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 5th edition",
+     "MTG"
+    ]
+   }
+  },
+  {
+   "id": "purple-worm.lore.03",
+   "category": "scale",
+   "text": "80-150 ft long and 5-9 ft thick; in a fight it coils into a mass about 20 ft (610 cm) wide, the coiled pose modelled here.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Purple_worm",
+    "locator": "Description + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "purple-worm.lore.04",
+   "category": "behaviour",
+   "text": "Animal intelligence; homes in on loud noise underground; swallows prey whole and stings with its tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Purple_worm",
+    "locator": "Behavior + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "MTG"
+    ]
+   }
+  },
+  {
+   "id": "purple-worm.lore.05",
+   "category": "habitat",
+   "text": "Burrows through rock, carving many of the Underdark's tunnels.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Purple_worm",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Purple_worm"
+  ],
+  "scale": [
+   "wiki-Purple_worm"
+  ],
+  "behaviour": [
+   "wiki-Purple_worm"
+  ],
+  "habitat": [
+   "wiki-Purple_worm"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

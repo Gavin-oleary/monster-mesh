@@ -1,0 +1,54 @@
+{
+  "name": "w02_bronze-dragon_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 1500,
+    "measure": "length",
+    "upright": "none"
+  },
+  "faces": 381445,
+  "vertices": 327578,
+  "extents": [
+    1.0,
+    0.7774,
+    0.7057
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 183.6,
+    "refine_s": 211.1,
+    "retexture_s": 133.7
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 1500.0,
+    "measure": "length",
+    "pivot": "base",
+    "domain": null,
+    "class": "gargantuan",
+    "scale_from_raw": 15.00015,
+    "raw_extents": [
+      1.0,
+      0.7774,
+      0.7057
+    ],
+    "final_cm": {
+      "width_x": 1500.0,
+      "height_y": 1166.1,
+      "depth_z": 1058.6
+    }
+  }
+}

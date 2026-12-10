@@ -1,0 +1,194 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Adult Green Dragon",
+ "slug": "green-dragon",
+ "index_id": "green-dragon-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Adult Green Dragon",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/11",
+   "statblock_sha256": "1d2387d7256d9af7c099693bf99319047237d4d57954602cec181d6c2e7a617e",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "15",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Adult Green Dragon",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/11",
+   "statblock_sha256": "a559c286a430a8708d9229f1a469da25aecf62a7eae851c7b2de3a27252802f6",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "15",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Green_dragon",
+   "kind": "fr_wiki",
+   "title": "Green dragon",
+   "url": "https://forgottenrealms.fandom.com/wiki/Green_dragon",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Adult Green Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Adult Green Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "green-dragon.lore.01",
+   "category": "appearance",
+   "text": "A large wavy crest runs from the nose along the whole length of the body and can fold flat.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Green_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5",
+     "Draconomicon: The Book of Dragons",
+     "Monstrous Manual",
+     "Volo's Guide to the Dalelands"
+    ]
+   }
+  },
+  {
+   "id": "green-dragon.lore.02",
+   "category": "appearance",
+   "text": "Long neck and tail on a compact body; long, slender forked tongue; flexible scales.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Green_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5",
+     "Draconomicon: The Book of Dragons",
+     "Monstrous Manual",
+     "Volo's Guide to the Dalelands"
+    ]
+   }
+  },
+  {
+   "id": "green-dragon.lore.03",
+   "category": "scale",
+   "text": "Huge adult; modelled at about 39 ft (1200 cm) nose to tail (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Green_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5",
+     "Draconomicon: The Book of Dragons",
+     "Monstrous Manual",
+     "Volo's Guide to the Dalelands"
+    ]
+   }
+  },
+  {
+   "id": "green-dragon.lore.04",
+   "category": "behaviour",
+   "text": "Deceitful schemer; breathes poison gas and attacks with bite, claws and tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Adult Green Dragon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "green-dragon.lore.05",
+   "category": "habitat",
+   "text": "Old forests.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Adult Green Dragon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Green_dragon"
+  ],
+  "scale": [
+   "wiki-Green_dragon"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

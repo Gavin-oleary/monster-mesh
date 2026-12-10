@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "flameskull",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\04_mesh\\finished\\base\\v004\\SM_flameskull.glb",
+  "sha256": "f57924d5ed5495a05220ce336e26b3e8d35c205b506185eabaf97afe4f515c52"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v004\\front.png",
+   "sha256": "9078c4c70db3f6232028bfd96f7db3247123d7ee563935b3fa20fb47d8d1ba44",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v004\\side_left.png",
+   "sha256": "dd83c5ef94c958dcf843e482190e932697e8b1ac7f40faae46ead289aca87826",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v004\\back.png",
+   "sha256": "965507e647a3a1d81f021faa5db27655a28292b2994f20a9b0916705bd57c4c1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v004\\three_quarter_front.png",
+   "sha256": "ddf458875ba87537e33248a679d4b09d95ecff35911d5f2ad3d7d25b10836941",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v004\\head_front.png",
+   "sha256": "b76a7d834e8bcd0835f3e815c822fe379fa280af495476a766566b2df2dbbec1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v004\\head_side.png",
+   "sha256": "dfec5d565052fc0583b493693bf40a407ff6e1a40d9c43536f96a789ecc89ac7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v004\\top.png",
+   "sha256": "adfd3d4e0875f38d5474906b47b74dd7e32ec97062a36ac4ae36e358be02550c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\08_review\\views\\base\\v004\\scale_check.png",
+ "bbox_cm": [
+  30.5,
+  30.0,
+  25.4
+ ]
+}

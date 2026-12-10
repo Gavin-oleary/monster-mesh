@@ -1,0 +1,1 @@
+powershell -NoProfile -ExecutionPolicy Bypass -File Z:\creatures-monsters\_pipeline\tools\finish_wave.ps1 -Wave w05 -Ver v001 -Only hezrou,iron-golem -Job spark_pixal_a1 -Yaw 0 > Z:\creatures-monsters\_pipeline\_batches\w05\finish_v001b.out 2>&1

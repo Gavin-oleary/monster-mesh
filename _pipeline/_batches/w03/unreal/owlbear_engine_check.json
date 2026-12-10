@@ -1,0 +1,41 @@
+{
+ "slug": "owlbear",
+ "asset": "Owlbear",
+ "bounds_cm": [
+  201.36,
+  246.21,
+  216.8
+ ],
+ "render_bounds_after_nanite_cm": [
+  201.36,
+  246.21,
+  216.8
+ ],
+ "expect_cm": {
+  "axis": "length",
+  "value": 244
+ },
+ "measured_cm": 246.21,
+ "height_error_pct": 0.9,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 100.7,
+  "half_height": 108.4,
+  "extra_capsules": [],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  62.42,
+  -31.93,
+  62.63
+ ],
+ "forward_ok": null,
+ "forward_note": "set by ue_lineup.py from the spawned actor (head bone ahead of the actor along +X)",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)"
+}

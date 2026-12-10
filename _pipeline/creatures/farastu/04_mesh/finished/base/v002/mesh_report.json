@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "farastu",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "876184534007369f77d8b0458e2c4e41ee0bd6229e1cfa584b54909cc2fc1040",
+  "tris": 382173,
+  "non_manifold_edges": 161075,
+  "boundary_edges": 161075,
+  "shells": 10275,
+  "largest_shell_faces": 2775
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002",
+  "slug": "farastu",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004550441909068168
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 250472,
+  "bbox_cm": [
+   122.91,
+   117.21,
+   182.99
+  ],
+  "origin_z_min_cm": 0.007,
+  "measure": "height",
+  "measured_cm": 182.99,
+  "target_cm": 183.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\textures\\T_farastu_BC_raw.png",
+   "px": 4096,
+   "sha256": "04af665f541aeaeb3bd1cea1453a877b1acf5a4bae59131cbc3eb2ffe126c093"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\textures\\T_farastu_BC.png",
+   "px": 4096,
+   "sha256": "73b7798d00bfc7b9d4bac01ed69b8ac57c92553edfd3a2dca4fcd6e80a5540fe"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\textures\\T_farastu_N.png",
+   "px": 4096,
+   "sha256": "f8391c6b68c17f1c3124992ba613eb12d65835c0406416005a9e2e0a2129bd7b"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\textures\\T_farastu_ORM.png",
+   "px": 4096,
+   "sha256": "5c3291af43efc974c901a1b0f0898e60d52c883840631672b15a8fb9a44a18a7"
+  }
+ },
+ "delight": {
+  "lum_up": 0.24716231226921082,
+  "lum_down": 0.03440923988819122,
+  "ratio_up_over_down": 7.183,
+  "bc_srgb_p02_p98": [
+   0.0,
+   144.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.24209193885326385,
+    "lum_down": 0.031006036326289177,
+    "ratio_up_over_down": 7.808,
+    "bc_srgb_p02_p98": [
+     0.0,
+     145.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.0728,
+    -0.6247,
+    -0.1733,
+    0.1056,
+    -0.3509,
+    0.1179,
+    -0.0824,
+    -0.8642,
+    -0.3077,
+    -0.0895,
+    -0.0506,
+    -0.0899,
+    0.034,
+    -0.5777,
+    -0.3119,
+    -0.1571,
+    0.0281,
+    -0.099,
+    0.023,
+    -0.2742,
+    -0.2873,
+    -0.1099,
+    0.0149,
+    -0.1347,
+    0.037,
+    -0.0396,
+    -0.2806,
+    -0.2265,
+    0.0283,
+    -0.0602,
+    0.0568,
+    0.0402,
+    -0.2523,
+    -0.2578,
+    -0.0393,
+    0.0497,
+    0.0236,
+    -0.1205,
+    -0.0966,
+    -0.3089,
+    0.0843,
+    0.1069,
+    -0.0063,
+    -0.427,
+    -0.0657,
+    -0.1632,
+    0.0101,
+    0.1721,
+    -0.0369,
+    -0.1949,
+    0.0045,
+    -0.0223,
+    0.1038,
+    0.1292,
+    -0.0373,
+    0.0405,
+    -0.0457,
+    -0.0335,
+    0.1531,
+    0.0231,
+    0.0383,
+    -0.0706,
+    -0.2678,
+    -0.1015,
+    0.2331,
+    -0.033,
+    0.1032,
+    -0.4826,
+    -0.5918,
+    -0.3575,
+    0.5592,
+    0.3555
+   ],
+   "shade_p05_p95": [
+    0.75,
+    1.188
+   ],
+   "after": {
+    "lum_up": 0.24716231226921082,
+    "lum_down": 0.03440923988819122,
+    "ratio_up_over_down": 7.183,
+    "bc_srgb_p02_p98": [
+     0.0,
+     144.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     94.3,
+     82.9,
+     79.1
+    ],
+    "before_mean_srgb": [
+     28.3,
+     24.9,
+     22.1
+    ],
+    "spread_gain": [
+     1.243,
+     1.17,
+     1.183
+    ],
+    "after": {
+     "lum_up": 0.5068802237510681,
+     "lum_down": 0.2554660737514496,
+     "ratio_up_over_down": 1.984,
+     "bc_srgb_p02_p98": [
+      54.8,
+      222.2
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\SM_farastu.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\SM_farastu.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.1,
+  "orient_scale": 4.03,
+  "remesh_decimate": 7.22,
+  "uv": 0.44,
+  "bake_emit": 20.4,
+  "bake_normal": 5.02,
+  "bake_objnormal": 6.08,
+  "bake_ao": 6.32,
+  "delight_check": 7.61,
+  "export": 1.47,
+  "renders": 0.91
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "hydroloth",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\04_mesh\\finished\\base\\v002\\SM_hydroloth.glb",
+  "sha256": "20ef209380c411a68a412b5a7092af7f54ef85a21c0bfb94d7cf5cce9f764e38"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "b26164e1e4baf94204b711825e06399e459d4b68a578ca7c7aaab70b74fe470a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "62dfcb91dda1e9f1352b18c33188c7ecbd89f0fbf2ed789deaa3fe3754a6f6c1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "8a54e488a621450084c92e8e14f571330e3cfa2ebbd57dbf6655fd6be5296af1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "47fd420fa33eb93aefb8ed2fb8c71b72dc1947b904c92ea5181ff8549e6d2ce8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "80cd0174167728e6cf8b4a0f213ce6eb19d7072e6ce2794274d5976bd432d536",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "c165d1016c8b558b7016e77a8ab47a1bf560d163720885614ca0351169c9eeb6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydroloth\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  158.1,
+  170.1,
+  152.1
+ ]
+}

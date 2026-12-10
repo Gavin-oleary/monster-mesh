@@ -1,0 +1,244 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "displacer-beast",
+ "index_id": "displacer-beast-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Displacer Beast",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/107",
+    "statblock_sha256": "7a621ebd5cf8209231ca5c8554483e58e56d542534b4e1dbb981a421cdc9dfc6",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/126",
+    "statblock_sha256": "0893630d844f2ea03c54f8c497a025cb4cd3efd05485b1b495ea2d297c2f4023",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "L",
+  "cr": "3"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 274,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "displacer-beast.lore.03",
+     "source_id": "wiki-Displacer_beast",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "displacer-beast.lore.01",
+    "text": "Sleek, sometimes gaunt, six-legged panther with blue-black fur and two shoulder tentacles ending in spiky pads.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "displacer-beast.lore.01",
+     "source_id": "5et-fluff-MM",
+     "locator": "intro"
+    }
+   },
+   {
+    "id": "displacer-beast.lore.02",
+    "text": "Emerald-green eyes that glow with malice, even after death.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "displacer-beast.lore.02",
+     "source_id": "wiki-Displacer_beast",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "fur",
+    "shading": "masked"
+   },
+   {
+    "part": "tentacle_pads",
+    "surface": "horn",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   },
+   {
+    "part": "teeth_claws",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Displacer beast",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.displacer_beast.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_tentacle",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tentacle",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_rend",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rend",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "displacer-beast.lore.04",
+    "text": "Bends light so it appears 1-3 ft from where it really is.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "displacer-beast.lore.04",
+     "source_id": "wiki-Displacer_beast",
+     "locator": "Abilities"
+    }
+   },
+   {
+    "id": "displacer-beast.lore.05",
+    "text": "Kills for sport as well as food; hunts alone or in prides that set ambushes.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "displacer-beast.lore.05",
+     "source_id": "5et-fluff-MM",
+     "locator": "Love of the Kill"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "displacer-beast.lore.json",
+  "source_sha256": "6250fd34d8be0b66ba7972ee3922316a0256a8dbfbb0f709d6092c938a50f29c",
+  "fact_ids": [
+   "displacer-beast.lore.01",
+   "displacer-beast.lore.02",
+   "displacer-beast.lore.03",
+   "displacer-beast.lore.04",
+   "displacer-beast.lore.05",
+   "displacer-beast.lore.06",
+   "displacer-beast.lore.07",
+   "displacer-beast.lore.08"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

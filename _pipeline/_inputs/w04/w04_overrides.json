@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 4 provisional overrides (Claude, 2026-12-09); facts from _lore_interim/w04",
+ "notes": {
+  "ettercap": "Hunched spider-humanoid: biped_monster, height 183 cm.",
+  "hydra": "Four-legged body with many necks: quadruped family for now (heads ride on the neck chain); length 610 cm incl. tail.",
+  "winter-wolf": "Quadruped, length 244 cm.",
+  "worg": "Quadruped, length 213 cm nose-to-tail (provisional from 5 ft body).",
+  "yeti": "Upright ape-bear: biped_monster, height 244 cm."
+ },
+ "creatures": {
+  "ettercap": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 183,
+     "fact_id": "ettercap.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Ettercap",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "claws_fangs",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "hydra": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 610,
+     "fact_id": "hydra.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Hydra",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "winter-wolf": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 244,
+     "fact_id": "winter-wolf.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Winter wolf",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "worg": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 213,
+     "fact_id": "worg.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Worg",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "yeti": {
+   "family": "biped_monster",
+   "stance": "upright_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 244,
+     "fact_id": "yeti.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Yeti",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "default_lit"
+    },
+    {
+     "part": "face_hands",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  }
+ }
+}

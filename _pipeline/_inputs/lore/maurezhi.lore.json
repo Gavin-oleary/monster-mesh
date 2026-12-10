@@ -1,0 +1,164 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Maurezhi",
+ "slug": "maurezhi",
+ "index_id": "maurezhi-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Maurezhi",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/150",
+   "statblock_sha256": "2d8a050792dc085358510d69d24f2a3dfee33ea971b847198113856ab5e73adb",
+   "size": [
+    "M"
+   ],
+   "type": "fiend",
+   "cr": "7",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Maurezhi",
+   "source": "MTF",
+   "file": "bestiary_mtf.json",
+   "file_sha256": "b1d44119cfc35c0a488a7e76c68aca86c3361745a30345ebc096e7dce5df411f",
+   "pointer": "/monster/76",
+   "statblock_sha256": "6b14c68632b09270a98c0f5763873bce34848fbd708dd94a8fb24e1c748c8ad6",
+   "size": [
+    "M"
+   ],
+   "type": "fiend",
+   "cr": "7",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Maurezhi",
+   "kind": "fr_wiki",
+   "title": "Maurezhi",
+   "url": "https://forgottenrealms.fandom.com/wiki/Maurezhi",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "maurezhi.lore.01",
+   "category": "appearance",
+   "text": "Ghoul-like demon with an emaciated, hunched form and pale grey leathery skin.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Maurezhi",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "City of the Spider Queen",
+     "Monstrous Compendium Planescape Appendix II"
+    ]
+   }
+  },
+  {
+   "id": "maurezhi.lore.02",
+   "category": "behaviour",
+   "text": "Erratic devourer that steals the forms of those it eats.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Maurezhi",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "City of the Spider Queen",
+     "Monstrous Compendium Planescape Appendix II"
+    ]
+   }
+  },
+  {
+   "id": "maurezhi.lore.03",
+   "category": "scale",
+   "text": "Medium fiend; modelled about 6 ft (183 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Maurezhi",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "maurezhi.lore.04",
+   "category": "combat",
+   "text": "Paralysing claws and bite.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Maurezhi",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "City of the Spider Queen",
+     "Monstrous Compendium Planescape Appendix II"
+    ]
+   }
+  },
+  {
+   "id": "maurezhi.lore.05",
+   "category": "habitat",
+   "text": "The Abyss.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Maurezhi",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "City of the Spider Queen",
+     "Monstrous Compendium Planescape Appendix II"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Maurezhi"
+  ],
+  "scale": [
+   "wiki-Maurezhi"
+  ],
+  "behaviour": [
+   "wiki-Maurezhi"
+  ],
+  "habitat": [
+   "wiki-Maurezhi"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

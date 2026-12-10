@@ -1,0 +1,170 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Retriever",
+ "slug": "retriever",
+ "index_id": "retriever-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Retriever",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/186",
+   "statblock_sha256": "63c6984b521c2bea78baf42519c41402538a27a8df8041e387b998cc989430ef",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "14",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Retriever",
+   "source": "MTF",
+   "file": "bestiary_mtf.json",
+   "file_sha256": "b1d44119cfc35c0a488a7e76c68aca86c3361745a30345ebc096e7dce5df411f",
+   "pointer": "/monster/98",
+   "statblock_sha256": "918e0c1205e4908b91fae472a782affdf2c026a4af2a41fd0d259fcb74d68c2b",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "14",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Retriever",
+   "kind": "fr_wiki",
+   "title": "Retriever",
+   "url": "https://forgottenrealms.fandom.com/wiki/Retriever",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "retriever.lore.01",
+   "category": "appearance",
+   "text": "Giant spider-like construct with four blade-tipped forelegs, four walking legs and six eyes peering from its carapace.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Retriever",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix II",
+     "Monster Manual 3.5",
+     "Fiend Folio 1st edition",
+     "Mordenkainen's Tome of Foes"
+    ]
+   }
+  },
+  {
+   "id": "retriever.lore.02",
+   "category": "behaviour",
+   "text": "Near-mindless hunter built to fetch its quarry for its drow masters.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Retriever",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 2 4th edition",
+     "Monstrous Compendium Planescape Appendix II"
+    ]
+   }
+  },
+  {
+   "id": "retriever.lore.03",
+   "category": "scale",
+   "text": "Large construct; modelled about 16 ft (500 cm) leg span (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Retriever",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "retriever.lore.04",
+   "category": "combat",
+   "text": "Foreleg blades and eye beams.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Retriever",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix II",
+     "Monster Manual 3.5",
+     "Fiend Folio 1st edition",
+     "Mordenkainen's Tome of Foes"
+    ]
+   }
+  },
+  {
+   "id": "retriever.lore.05",
+   "category": "habitat",
+   "text": "The Abyss and the Underdark.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Retriever",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix II",
+     "Monster Manual 3.5",
+     "Fiend Folio 1st edition",
+     "Mordenkainen's Tome of Foes"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Retriever"
+  ],
+  "scale": [
+   "wiki-Retriever"
+  ],
+  "behaviour": [
+   "wiki-Retriever"
+  ],
+  "habitat": [
+   "wiki-Retriever"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

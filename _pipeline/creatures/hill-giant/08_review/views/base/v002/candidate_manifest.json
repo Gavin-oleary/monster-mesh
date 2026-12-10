@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "hill-giant",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\SM_hill-giant.glb",
+  "sha256": "7a10334a0bd1a09f182648788740c4729004cccf824fb895835dc8a008cc2cbd"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "bbf89112506d2e3a80ac2a089517e4d1f260e634bd3c9eb9c41c8deb766f3230",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "86e1d2f9d9401a23f32087aaeca33e7103bd39fe2c7cf2767ed827e021632e41",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "46c179ab3ba27556d07afaf75072bbce96f39fcd0d19a6858460ae69c8a77c45",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "bfcbbca1d435383b12645ad9759aee5f69e426bc1569ea322f5090a81f0e5d41",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "dd87f5717bba99542e90e39525edfa7fd325f15a60dcc97bd739954980691d92",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "17b8be4d84ea94b8f92ca7e77d1a02657fb57220ab42641115301bdb085fb49c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  314.0,
+  399.7,
+  488.0
+ ]
+}

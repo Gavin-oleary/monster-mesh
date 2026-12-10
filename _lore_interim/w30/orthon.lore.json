@@ -1,0 +1,165 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Orthon",
+ "slug": "orthon",
+ "index_id": "orthon-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Orthon",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/179",
+   "statblock_sha256": "507c05e7d35ee59e523e467654cb78521e67997ca389d17ef668b544acc5bd3c",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Orthon",
+   "source": "MTF",
+   "file": "bestiary_mtf.json",
+   "file_sha256": "b1d44119cfc35c0a488a7e76c68aca86c3361745a30345ebc096e7dce5df411f",
+   "pointer": "/monster/95",
+   "statblock_sha256": "7700808431974dc5f14f108e5cc1a6f3fa025e0d55c77109269ddd76f5a9a330",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Orthon",
+   "kind": "fr_wiki",
+   "title": "Orthon",
+   "url": "https://forgottenrealms.fandom.com/wiki/Orthon",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "orthon.lore.01",
+   "category": "appearance",
+   "text": "Hulking humanoid devil with stone-like skin, metal plates bolted into its flesh and rotten tusks.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Orthon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Monster Manual 3 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "orthon.lore.02",
+   "category": "behaviour",
+   "text": "Lives for battle and the thrill of the hunt; loyal to its archduke.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Orthon",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Mordenkainen's Tome of Foes",
+     "Monster Manual 3 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "orthon.lore.03",
+   "category": "scale",
+   "text": "Large fiend; modelled about 9 ft (274 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Orthon",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "orthon.lore.04",
+   "category": "combat",
+   "text": "Infernal dagger and a brass crossbow.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Orthon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Monster Manual 3 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "orthon.lore.05",
+   "category": "habitat",
+   "text": "The Nine Hells.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Orthon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Monster Manual 3 4th edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Orthon"
+  ],
+  "scale": [
+   "wiki-Orthon"
+  ],
+  "behaviour": [
+   "wiki-Orthon"
+  ],
+  "habitat": [
+   "wiki-Orthon"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

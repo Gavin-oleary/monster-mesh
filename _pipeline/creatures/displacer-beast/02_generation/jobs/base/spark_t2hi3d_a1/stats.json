@@ -1,0 +1,54 @@
+{
+  "name": "w02_displacer-beast_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 305,
+    "measure": "length",
+    "upright": "none"
+  },
+  "faces": 374069,
+  "vertices": 266364,
+  "extents": [
+    0.5105,
+    0.547,
+    1.0
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 67.9,
+    "refine_s": 97.4,
+    "retexture_s": 73.1
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 305.0,
+    "measure": "length",
+    "pivot": "base",
+    "domain": null,
+    "class": "large",
+    "scale_from_raw": 3.050031,
+    "raw_extents": [
+      0.5105,
+      0.547,
+      1.0
+    ],
+    "final_cm": {
+      "width_x": 155.7,
+      "height_y": 166.8,
+      "depth_z": 305.0
+    }
+  }
+}

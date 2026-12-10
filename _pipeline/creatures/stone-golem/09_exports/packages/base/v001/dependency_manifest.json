@@ -1,0 +1,142 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "StoneGolem",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\SKM_StoneGolem.fbx",
+   "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8"
+  },
+  {
+   "role": "texture",
+   "name": "T_stone-golem_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\textures\\T_stone-golem_BC.png",
+   "sha256": "0e5202cecbd7802cb93f1c3b79abf2ebd9a04e757284fe04bf8e7b7fcfebacd0"
+  },
+  {
+   "role": "texture",
+   "name": "T_stone-golem_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\textures\\T_stone-golem_N.png",
+   "sha256": "0a62dfd7c03642636d099f1ca7efca2f0b379dd3a53cab5b9104dfdd1820f34d"
+  },
+  {
+   "role": "texture",
+   "name": "T_stone-golem_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\textures\\T_stone-golem_ORM.png",
+   "sha256": "d70412c5553a88f51378f7c6982717629525068829bac1ab88f3860c22e2ea9f"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_StoneGolem_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_StoneGolem_move_walk",
+   "frames": 25,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_slam",
+   "take": "AS_StoneGolem_attack_slam",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 17
+    }
+   ],
+   "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_slow",
+   "take": "AS_StoneGolem_attack_slow",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_force_bolt",
+   "take": "AS_StoneGolem_attack_force_bolt",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_StoneGolem_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_StoneGolem_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "cast",
+   "take": "AS_StoneGolem_cast",
+   "frames": 46,
+   "loop": false,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "33476a87b2b43353bb6445b4c560ed3086033f5febe5eaf77d4d9a05bbb7c31e"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\SKM_StoneGolem.blend",
+   "sha256": "d2e9ffe7d53c1ea91fdd11e7fdf64e6e2523c513d3614d03eee63020cd103ef5"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\SKM_StoneGolem.glb",
+   "sha256": "7ba7dad3d4790d0eda8d9e494f4955570e26251055efb3552f02918cf44d5957"
+  }
+ },
+ "all_hashed": true
+}

@@ -1,0 +1,1264 @@
+{
+  "schema_version": 2,
+  "character": "winter-wolf",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T02:13:28.837315+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5158,
+            "sha256": "55060ac50ee3703ee3c624cab3d81feeb294ba03ca5cf21c634ebd1788502145"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "18d56ec4a22f88d11d7ef4254cb9c4541a42043c2e8e4b29ec19a3d200d82c4f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T02:13:28.844057+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "a119b9d6f2ad24699f7913c91c6d562667bdcc31a0be91cd3512768047b40e38",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T02:13:28.850537+00:00",
+          "fingerprint": "a119b9d6f2ad24699f7913c91c6d562667bdcc31a0be91cd3512768047b40e38",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a119b9d6f2ad24699f7913c91c6d562667bdcc31a0be91cd3512768047b40e38"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T02:13:28.867469+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5158,
+            "sha256": "55060ac50ee3703ee3c624cab3d81feeb294ba03ca5cf21c634ebd1788502145"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1772,
+            "sha256": "e78bcfdcc5067d8b7742dc117a552c4228206fc2562e59f84c57b39f7ce60719"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 5218,
+            "sha256": "f6ee702864eca39ad776a67120dae0ce89a25127d68222808cda67522bc697ca"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "a119b9d6f2ad24699f7913c91c6d562667bdcc31a0be91cd3512768047b40e38"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T02:13:28.883602+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e96dd3ed317c7e5dc98dde097364aeab86e0aad20dec652e9d3492084fdc40e9",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T02:13:28.900787+00:00",
+          "fingerprint": "e96dd3ed317c7e5dc98dde097364aeab86e0aad20dec652e9d3492084fdc40e9",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e96dd3ed317c7e5dc98dde097364aeab86e0aad20dec652e9d3492084fdc40e9"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:04.100555+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 549,
+            "sha256": "a6c2ccf60e938f4dffff82b474db8a7d6aebfb147c0f05eabc8a301baa3fea68"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "e96dd3ed317c7e5dc98dde097364aeab86e0aad20dec652e9d3492084fdc40e9"
+          }
+        },
+        "notes": "Wave-4 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T04:17:04.123169+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "b8611eee8aa37e2a7ee7601a2fda286247a47723709ac4fe5bf98279e920e53e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+          "at": "2026-12-09T04:17:04.195114+00:00",
+          "fingerprint": "b8611eee8aa37e2a7ee7601a2fda286247a47723709ac4fe5bf98279e920e53e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b8611eee8aa37e2a7ee7601a2fda286247a47723709ac4fe5bf98279e920e53e"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:04.273589+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\candidate_manifest.json",
+            "bytes": 3266,
+            "sha256": "fdacb883cb7db0137b4ddbe18fba4d1dd975ffa812e4a25c23dddb1485e42699"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\SM_winter-wolf.glb",
+            "bytes": 39479028,
+            "sha256": "7df9e2dca00b2a1919c9b4f63cdcfe471fba404b12eb43fb01ad2f94e72dd762"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\front.png",
+            "bytes": 847410,
+            "sha256": "1f2d128208196ff36de9911ffc7326d779f0f0b7c96610e312375e1b2fa12030"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\side_left.png",
+            "bytes": 992109,
+            "sha256": "a1032680178787a7fa2ad7f226643b5bd527836bf933ea3ab737799b883de093"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\back.png",
+            "bytes": 897454,
+            "sha256": "965b684d760c8518cb4f129f0002aabc8b1a77607e378c8957de35caa39967aa"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\three_quarter_front.png",
+            "bytes": 905364,
+            "sha256": "2583af86eed8b3022657a6bbff0138197b28e949f021587b854386d1284d24e6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\head_front.png",
+            "bytes": 1208097,
+            "sha256": "8798b35bcd0b8a1c2d3f62d1fdb7510df3ecf8bba4b50ff9fe16de4f7d8fbd0d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\head_side.png",
+            "bytes": 877177,
+            "sha256": "06d2dbb82e7ec4a83648d6ad621a252fa2688c4d409ce3279313cb35c42775da"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\top.png",
+            "bytes": 878401,
+            "sha256": "b927e2bc4c83752ec3a4f39d86003bf492d9340681b3058b17b2aa142b9198a2"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "b8611eee8aa37e2a7ee7601a2fda286247a47723709ac4fe5bf98279e920e53e"
+          }
+        },
+        "notes": "3D-first gap-fill views v001",
+        "validation": {
+          "at": "2026-12-09T04:17:04.344978+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2d0f6a0b7255af12b4ef1ae04b5ae206d2d5a18fb87c427816be288961ef73e5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:17:04.438227+00:00",
+          "fingerprint": "2d0f6a0b7255af12b4ef1ae04b5ae206d2d5a18fb87c427816be288961ef73e5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2d0f6a0b7255af12b4ef1ae04b5ae206d2d5a18fb87c427816be288961ef73e5"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:04.566454+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3583,
+            "sha256": "bc45a2d52e21300e92342c068f520a5d4276c5fb859a2e025d8545d53b41f4e6"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5393,
+            "sha256": "12de38a25ece6f88074292cdd7010048041b65f1ebdd45ac7e4e5c92ec2eaacc"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\SM_winter-wolf.glb",
+            "bytes": 39479028,
+            "sha256": "7df9e2dca00b2a1919c9b4f63cdcfe471fba404b12eb43fb01ad2f94e72dd762"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\front.png",
+            "bytes": 847410,
+            "sha256": "1f2d128208196ff36de9911ffc7326d779f0f0b7c96610e312375e1b2fa12030"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\side_left.png",
+            "bytes": 992109,
+            "sha256": "a1032680178787a7fa2ad7f226643b5bd527836bf933ea3ab737799b883de093"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\back.png",
+            "bytes": 897454,
+            "sha256": "965b684d760c8518cb4f129f0002aabc8b1a77607e378c8957de35caa39967aa"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\three_quarter_front.png",
+            "bytes": 905364,
+            "sha256": "2583af86eed8b3022657a6bbff0138197b28e949f021587b854386d1284d24e6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\head_front.png",
+            "bytes": 1208097,
+            "sha256": "8798b35bcd0b8a1c2d3f62d1fdb7510df3ecf8bba4b50ff9fe16de4f7d8fbd0d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\head_side.png",
+            "bytes": 877177,
+            "sha256": "06d2dbb82e7ec4a83648d6ad621a252fa2688c4d409ce3279313cb35c42775da"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\views\\base\\v001\\top.png",
+            "bytes": 878401,
+            "sha256": "b927e2bc4c83752ec3a4f39d86003bf492d9340681b3058b17b2aa142b9198a2"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "2d0f6a0b7255af12b4ef1ae04b5ae206d2d5a18fb87c427816be288961ef73e5"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T04:17:04.690027+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "92a8781b4701b21dd49319999abe0210a804c7cd19df168206492849d23a11f9",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+          "at": "2026-12-09T04:17:04.891777+00:00",
+          "fingerprint": "92a8781b4701b21dd49319999abe0210a804c7cd19df168206492849d23a11f9",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "92a8781b4701b21dd49319999abe0210a804c7cd19df168206492849d23a11f9"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:05.025284+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 83,
+            "sha256": "68b7e2dcedcedabda1e5946770e7c56e561564ffc6308052050145f85585864f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "92a8781b4701b21dd49319999abe0210a804c7cd19df168206492849d23a11f9"
+          }
+        },
+        "notes": "MM 5e art; route G",
+        "validation": {
+          "at": "2026-12-09T04:17:05.162845+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "450eee3aba39d3fcb2a65e04cf41761606b8cc87d8d1c6b469555b56f7520889",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:17:05.416954+00:00",
+          "fingerprint": "450eee3aba39d3fcb2a65e04cf41761606b8cc87d8d1c6b469555b56f7520889",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "450eee3aba39d3fcb2a65e04cf41761606b8cc87d8d1c6b469555b56f7520889"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:05.651402+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 416,
+            "sha256": "e29db5f4a7da4281d6f136ee48e748f4f99313a768156cdc97c0722c73d736de"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 51445476,
+            "sha256": "bc2e0f26f62f871ece6bd57dd388e3ff26013b2a3e76d10a8b0c8b1b38ace8ce"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 51445476,
+            "sha256": "bc2e0f26f62f871ece6bd57dd388e3ff26013b2a3e76d10a8b0c8b1b38ace8ce"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "450eee3aba39d3fcb2a65e04cf41761606b8cc87d8d1c6b469555b56f7520889"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 0, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T04:17:05.847935+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "09e10ca848efbdb1e4914b24caf38e42c183a21050226d2a0e21b02a039b5724",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:17:06.191426+00:00",
+          "fingerprint": "09e10ca848efbdb1e4914b24caf38e42c183a21050226d2a0e21b02a039b5724",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "09e10ca848efbdb1e4914b24caf38e42c183a21050226d2a0e21b02a039b5724"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:17:06.511999+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\SM_winter-wolf.glb",
+            "bytes": 39479028,
+            "sha256": "7df9e2dca00b2a1919c9b4f63cdcfe471fba404b12eb43fb01ad2f94e72dd762"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\SM_winter-wolf.blend",
+            "bytes": 48268537,
+            "sha256": "4fdc0dfcd406b12f4c5957d1e2124ac0547ff3fa5a5211278aacfc7653b3a0b9"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\mesh_report.json",
+            "bytes": 6011,
+            "sha256": "742dc1ee8e797e0f11589fce5d4b9a5dedb8b8fa1c9f63a33a33389eaa10a02f"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\textures\\T_winter-wolf_BC.png",
+            "bytes": 7793020,
+            "sha256": "3a4231d50088b52fa98cffe467e23529601688318b588a93a07782d30489791e"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\08_review\\base\\w04\\w04_looks_for_review.jpg",
+            "bytes": 536571,
+            "sha256": "331d6746f5f3d4a1cc81b5764a11081964dfce345517fea8aeed627c8c242a2d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 51445476,
+            "sha256": "bc2e0f26f62f871ece6bd57dd388e3ff26013b2a3e76d10a8b0c8b1b38ace8ce"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\textures\\T_winter-wolf_BC_raw.png",
+            "bytes": 9424502,
+            "sha256": "4860d6ad3182775d37d2e1f39108c5c520fb675222157952cd813c61cd752f14"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\textures\\T_winter-wolf_BC.png",
+            "bytes": 7793020,
+            "sha256": "3a4231d50088b52fa98cffe467e23529601688318b588a93a07782d30489791e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\textures\\T_winter-wolf_N.png",
+            "bytes": 12459176,
+            "sha256": "26cfa16de965a6a3e9e95543edbb2b418fa6f6c6ee0c34541386c0e0384aa93f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\textures\\T_winter-wolf_ORM.png",
+            "bytes": 6891907,
+            "sha256": "3d4853baa01e683db38c3f8fe56b21bbbbc2ca6e0d413cb23553937fd064cbdf"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "09e10ca848efbdb1e4914b24caf38e42c183a21050226d2a0e21b02a039b5724"
+          }
+        },
+        "notes": "finished v001",
+        "validation": {
+          "at": "2026-12-09T04:17:06.829482+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=11.32 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 198.6] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "62950be569bdc43a613b8f42fa6ae29fcdb6f91c7581ae5a6ef25c9dc866c5a2",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+          "at": "2026-12-09T04:17:07.879343+00:00",
+          "fingerprint": "62950be569bdc43a613b8f42fa6ae29fcdb6f91c7581ae5a6ef25c9dc866c5a2",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "62950be569bdc43a613b8f42fa6ae29fcdb6f91c7581ae5a6ef25c9dc866c5a2"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:04:35.649066+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\SKM_WinterWolf.blend",
+            "bytes": 43979282,
+            "sha256": "289598db352bceda1c3d641b72fb5dca3799e0112537e5cbe02947d09125e222"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 702,
+            "sha256": "c805e08c2291862fd237eb7dbbd51757eee85f523e381c46ce34c443cde3761b"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "c724fa7b5cc4b407265a917ed0dba75e5fee5bef4321a306c5eefab5cfc51bd4"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 290729,
+            "sha256": "08209260ab82d35773f254eace003bd942dabaaea5cbe2c64d71a60f38497edc"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "62950be569bdc43a613b8f42fa6ae29fcdb6f91c7581ae5a6ef25c9dc866c5a2"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:04:36.020093+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "416652e37fcc8e280cf4a194288063c8fb70ba0dc4ee7b9fa4a27b3a2d02e6e1",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:04:36.715540+00:00",
+          "fingerprint": "416652e37fcc8e280cf4a194288063c8fb70ba0dc4ee7b9fa4a27b3a2d02e6e1",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "416652e37fcc8e280cf4a194288063c8fb70ba0dc4ee7b9fa4a27b3a2d02e6e1"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:04:37.195149+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 6350,
+            "sha256": "630e1509ec47ae7ee182aa2bad4c025c98e1c23fc5957a449b4b56bdeef373ec"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\SKM_WinterWolf.blend",
+            "bytes": 43979282,
+            "sha256": "289598db352bceda1c3d641b72fb5dca3799e0112537e5cbe02947d09125e222"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\review\\WinterWolf_motion_proof.mp4",
+            "bytes": 783086,
+            "sha256": "1f4acc9a25903c834c14f911f974cfacf99aa887dbbc9fec2a42c18ddb51c386"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\SKM_WinterWolf.glb",
+            "bytes": 45080996,
+            "sha256": "ba90bafc45f8b778f75e7a4fc258e3b88d52ed13bbed0517ff526cff8dd16c87"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\studio_unirig_a1\\winter-wolf_rig_unirig.glb",
+            "bytes": 44999316,
+            "sha256": "aa7706a65fb532648e10ad7e368181d9fd32086e39fcc8d79ead1cd1eece8258"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "416652e37fcc8e280cf4a194288063c8fb70ba0dc4ee7b9fa4a27b3a2d02e6e1"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T05:04:37.650881+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ff429135043c142e906f2a86180bee0ddb9824ef074b9d824854f3fb07807034",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:20:22.722084+00:00",
+          "fingerprint": "ff429135043c142e906f2a86180bee0ddb9824ef074b9d824854f3fb07807034",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ff429135043c142e906f2a86180bee0ddb9824ef074b9d824854f3fb07807034"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:20:23.302772+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\SKM_WinterWolf.fbx",
+            "bytes": 31904060,
+            "sha256": "f58c162045bedb684c196bd47f7d2e74b253e4314145b0a4da0772e5b9d0efaa"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 3713,
+            "sha256": "0d66779c836820998026c2e689db94ecdc681c4d9af5554ba7b857875fa87850"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 565,
+            "sha256": "6eab847c06774bb50f846e352c3dbfea0516f61b5f83aacfb13308883b925f81"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\SKM_WinterWolf.fbx",
+            "bytes": 31904060,
+            "sha256": "f58c162045bedb684c196bd47f7d2e74b253e4314145b0a4da0772e5b9d0efaa"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\textures\\T_winter-wolf_BC.png",
+            "bytes": 7793020,
+            "sha256": "3a4231d50088b52fa98cffe467e23529601688318b588a93a07782d30489791e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\textures\\T_winter-wolf_N.png",
+            "bytes": 12459176,
+            "sha256": "26cfa16de965a6a3e9e95543edbb2b418fa6f6c6ee0c34541386c0e0384aa93f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\packages\\base\\v001\\textures\\T_winter-wolf_ORM.png",
+            "bytes": 6891907,
+            "sha256": "3d4853baa01e683db38c3f8fe56b21bbbbc2ca6e0d413cb23553937fd064cbdf"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 6350,
+            "sha256": "630e1509ec47ae7ee182aa2bad4c025c98e1c23fc5957a449b4b56bdeef373ec"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\SKM_WinterWolf.blend",
+            "bytes": 43979282,
+            "sha256": "289598db352bceda1c3d641b72fb5dca3799e0112537e5cbe02947d09125e222"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\07_rig\\base\\motion_proof_v001\\SKM_WinterWolf.glb",
+            "bytes": 45080996,
+            "sha256": "ba90bafc45f8b778f75e7a4fc258e3b88d52ed13bbed0517ff526cff8dd16c87"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "ff429135043c142e906f2a86180bee0ddb9824ef074b9d824854f3fb07807034"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-10T03:20:23.881701+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e14f724ea8a54b819b9eb681caeaa8e996554f84454e3b662104d16e7ed51fc6",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:20:24.895568+00:00",
+          "fingerprint": "e14f724ea8a54b819b9eb681caeaa8e996554f84454e3b662104d16e7ed51fc6",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e14f724ea8a54b819b9eb681caeaa8e996554f84454e3b662104d16e7ed51fc6"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:20:25.483246+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\unreal\\base\\v001\\winter-wolf_import_report.json",
+            "bytes": 2027,
+            "sha256": "d143c94e3f0583e6a3a762b6c2658a2c9ded4b9fd1464fe66b7ae8dbe8bc9b9f"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\unreal\\base\\v001\\winter-wolf_engine_check.json",
+            "bytes": 1468,
+            "sha256": "e26375ae85389da545edb294ab0085f1dcb6aef26f0e1f9ef0026d5e53a5e521"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\unreal\\base\\v001\\winter-wolf.png",
+            "bytes": 2257724,
+            "sha256": "64ecc0c400e78c4a267340be3fc4231507aa70eb40ab32c3f8c44896ec68fb37"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "e14f724ea8a54b819b9eb681caeaa8e996554f84454e3b662104d16e7ed51fc6"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/WinterWolf); lineup lineup_v003",
+        "validation": {
+          "at": "2026-12-10T03:20:26.066434+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "7e0cd0c1aecbc58f083d6c3c26314987ca3a3e3a22684607f14c0a2d7f6e17df",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:20:27.258961+00:00",
+          "fingerprint": "7e0cd0c1aecbc58f083d6c3c26314987ca3a3e3a22684607f14c0a2d7f6e17df",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "7e0cd0c1aecbc58f083d6c3c26314987ca3a3e3a22684607f14c0a2d7f6e17df"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T03:21:39.367812+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6409,
+            "sha256": "7b8bd1ffa97e2852eb3046db3cfe1a77d8b72985a4c53113fd45535c38203b26"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "7e0cd0c1aecbc58f083d6c3c26314987ca3a3e3a22684607f14c0a2d7f6e17df"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-10T03:21:39.948009+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "f4b0e41629f501eaa70dfb33802a498807d1784b6e1dcd3db5e7ab51eb63bf80",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "f4b0e41629f501eaa70dfb33802a498807d1784b6e1dcd3db5e7ab51eb63bf80"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T02:13:28.829143+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T02:13:28.837344+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T02:13:28.844064+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T02:13:28.850543+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T02:13:28.867503+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T02:13:28.883608+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T02:13:28.900796+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:04.100588+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:04.123177+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:04.132258+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:04.142773+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:04.153619+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:04.195127+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:17:04.273635+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:04.344988+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:04.438243+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:04.566497+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:04.690036+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:04.891788+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:17:05.025318+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:05.162856+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:05.416965+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:05.651454+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:05.847945+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:17:06.191437+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:17:06.512051+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:17:06.829491+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=11.32 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 198.6] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:17:06.954056+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:07.079224+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:07.204955+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:07.336445+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:17:07.879355+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T05:04:35.649122+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:04:36.020106+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:04:36.715557+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:04:37.195215+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:04:37.650891+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:21.745523+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:21.838046+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:21.926430+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:22.722084+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:20:23.302772+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:23.881701+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:24.895568+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:20:25.483246+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:26.066434+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:20:26.078582+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:26.087251+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:26.099420+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:27.258961+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:21:39.367812+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:21:39.948009+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "b8611eee8aa37e2a7ee7601a2fda286247a47723709ac4fe5bf98279e920e53e",
+      "version": 1,
+      "at": "2026-12-09T04:17:04.132252+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "b8611eee8aa37e2a7ee7601a2fda286247a47723709ac4fe5bf98279e920e53e",
+      "version": 1,
+      "at": "2026-12-09T04:17:04.142766+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "b8611eee8aa37e2a7ee7601a2fda286247a47723709ac4fe5bf98279e920e53e",
+      "version": 1,
+      "at": "2026-12-09T04:17:04.153611+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "62950be569bdc43a613b8f42fa6ae29fcdb6f91c7581ae5a6ef25c9dc866c5a2",
+      "version": 1,
+      "at": "2026-12-09T04:17:06.954043+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "62950be569bdc43a613b8f42fa6ae29fcdb6f91c7581ae5a6ef25c9dc866c5a2",
+      "version": 1,
+      "at": "2026-12-09T04:17:07.079212+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "62950be569bdc43a613b8f42fa6ae29fcdb6f91c7581ae5a6ef25c9dc866c5a2",
+      "version": 1,
+      "at": "2026-12-09T04:17:07.204943+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:50Z: chose 'Approve all six' on 'Approve the wave 4 looks (umber hulk, ettercap, hydra, winter wolf, worg, yeti)?' (review sheet _batches/w04/w04_looks_for_review.jpg)",
+      "fingerprint": "62950be569bdc43a613b8f42fa6ae29fcdb6f91c7581ae5a6ef25c9dc866c5a2",
+      "version": 1,
+      "at": "2026-12-09T04:17:07.336423+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "ff429135043c142e906f2a86180bee0ddb9824ef074b9d824854f3fb07807034",
+      "version": 1,
+      "at": "2026-12-10T03:20:21.745523+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "ff429135043c142e906f2a86180bee0ddb9824ef074b9d824854f3fb07807034",
+      "version": 1,
+      "at": "2026-12-10T03:20:21.838046+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "ff429135043c142e906f2a86180bee0ddb9824ef074b9d824854f3fb07807034",
+      "version": 1,
+      "at": "2026-12-10T03:20:21.926430+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "7e0cd0c1aecbc58f083d6c3c26314987ca3a3e3a22684607f14c0a2d7f6e17df",
+      "version": 1,
+      "at": "2026-12-10T03:20:26.078582+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "7e0cd0c1aecbc58f083d6c3c26314987ca3a3e3a22684607f14c0a2d7f6e17df",
+      "version": 1,
+      "at": "2026-12-10T03:20:26.087251+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "7e0cd0c1aecbc58f083d6c3c26314987ca3a3e3a22684607f14c0a2d7f6e17df",
+      "version": 1,
+      "at": "2026-12-10T03:20:26.099420+00:00"
+    }
+  ]
+}

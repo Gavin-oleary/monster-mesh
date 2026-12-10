@@ -1,0 +1,226 @@
+{
+ "format": "asot.creature_lane_package",
+ "schema_version": "0.1.0",
+ "created": "2026-12-10T03:21:41+00:00",
+ "slug": "umber-hulk",
+ "variant": "base",
+ "name": "Umber Hulk",
+ "bible": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\00_brief\\bible\\base\\v002\\creature.json",
+ "asset_keys": [
+  {
+   "asset_key": "creature.umber_hulk.base",
+   "actor_class": "/Game/ASOT/Creatures/UmberHulk/BP_UmberHulk.BP_UmberHulk_C",
+   "content_root": "/Game/ASOT/Creatures/UmberHulk",
+   "shared_dependencies": [
+    "/Game/ASOT/Creatures/_Shared/M_CreatureMaster",
+    "/Game/ASOT/Creatures/_Shared/AN_Hit"
+   ],
+   "assets": {
+    "SKM": "/Game/ASOT/Creatures/UmberHulk/SKM_UmberHulk",
+    "SK": "/Game/ASOT/Creatures/UmberHulk/SK_UmberHulk",
+    "PHYS": "/Game/ASOT/Creatures/UmberHulk/PHYS_UmberHulk",
+    "ABP": "/Game/ASOT/Creatures/UmberHulk/ABP_UmberHulk",
+    "BP": "/Game/ASOT/Creatures/UmberHulk/BP_UmberHulk",
+    "MI": "/Game/ASOT/Creatures/UmberHulk/Materials/MI_UmberHulk",
+    "T_BC": "/Game/ASOT/Creatures/UmberHulk/Textures/T_UmberHulk_BC",
+    "T_N": "/Game/ASOT/Creatures/UmberHulk/Textures/T_UmberHulk_N",
+    "T_ORM": "/Game/ASOT/Creatures/UmberHulk/Textures/T_UmberHulk_ORM"
+   },
+   "source_project": "X:\\UE_Projects\\ASOT_YP_Rebuild"
+  }
+ ],
+ "statblock_binding": {
+  "primary": {
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/399",
+   "statblock_sha256": "1691445cd183ceaf152fb38ebc59d9f3f58a1a3ff72ccf4fe71144ec647d9ec1",
+   "role": "primary",
+   "file_sha_ok": true,
+   "statblock_sha_recomputed": "1691445cd183ceaf152fb38ebc59d9f3f58a1a3ff72ccf4fe71144ec647d9ec1",
+   "statblock_sha_ok": true,
+   "name_in_file": "Umber Hulk",
+   "speed": {
+    "walk": 30,
+    "burrow": 20
+   }
+  },
+  "all_pins": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/399",
+    "statblock_sha256": "1691445cd183ceaf152fb38ebc59d9f3f58a1a3ff72ccf4fe71144ec647d9ec1",
+    "role": "primary",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "1691445cd183ceaf152fb38ebc59d9f3f58a1a3ff72ccf4fe71144ec647d9ec1",
+    "statblock_sha_ok": true,
+    "name_in_file": "Umber Hulk",
+    "speed": {
+     "walk": 30,
+     "burrow": 20
+    }
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/448",
+    "statblock_sha256": "20a4fd2933824865eed6b007cb92fb9733abc76dba583984fed5caa571550f73",
+    "role": "reprint",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "20a4fd2933824865eed6b007cb92fb9733abc76dba583984fed5caa571550f73",
+    "statblock_sha_ok": true,
+    "name_in_file": "Umber Hulk",
+    "speed": {
+     "walk": 30,
+     "burrow": 20
+    }
+   }
+  ],
+  "note": "pin = file sha256 + JSON pointer + canonical entry sha256 (draft_bible.canon_sha)"
+ },
+ "statblock_pins_ok": true,
+ "catalog_entry": {
+  "asset_key": "creature.umber_hulk.base",
+  "actor_class": "/Game/ASOT/Creatures/UmberHulk/BP_UmberHulk.BP_UmberHulk_C",
+  "note": "for the scene UASOTAssemblyCatalog; the Yawning Portal catalog list is hard-coded in ASOTDmGameMode.cpp, so the integration owner adds it"
+ },
+ "layout_example": {
+  "id": "umber-hulk_01",
+  "asset_key": "creature.umber_hulk.base",
+  "translation_cm": [
+   0,
+   0,
+   0
+  ],
+  "quaternion": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ],
+  "entity": {
+   "id": "cc:instance:waterdeep-1482:umber_hulk_01",
+   "campaign_id": "waterdeep-1482"
+  }
+ },
+ "body_contract": {
+  "units": "cm",
+  "up": "Z",
+  "forward": "+X",
+  "forward_ok": true,
+  "root_bone": "root",
+  "origin": "ground",
+  "query_collision": true,
+  "simulate_physics": false,
+  "capsule_cm": {
+   "radius": 131.0,
+   "half_height": 131.0,
+   "extra_capsules": [],
+   "collision": "QueryOnly, Pawn profile"
+  },
+  "size_error_pct": 1.15,
+  "render_path": "nanite_skinned",
+  "nanite_ok": true,
+  "crowd_gpu_ms_24_copies": null,
+  "root_motion": "from montages; idle has none",
+  "hit_notify": "_Shared/AN_Hit on attack clips",
+  "clips": [
+   {
+    "id": "idle",
+    "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_idle",
+    "length_s": 2.0,
+    "root_motion": false,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_walk",
+    "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_move_walk",
+    "length_s": 0.767,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_burrow",
+    "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_move_burrow",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "attack_claw",
+    "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_attack_claw",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_mandibles",
+    "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_attack_mandibles",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_rend",
+    "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_attack_rend",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_confusing_gaze",
+    "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_attack_confusing_gaze",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_hit_react",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "death",
+    "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_death",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   }
+  ]
+ },
+ "movement": {
+  "statblock_walk_ft": 30,
+  "statblock_walk_cm_per_round": 914.4,
+  "note": "ASOT reads walk speed from the statblock; the move clip is not yet matched to it (MP-4 warning)"
+ },
+ "approvals": {
+  "look_canon": "approved",
+  "mesh_finish": "approved",
+  "rig": "approved",
+  "motion_proof": "approved",
+  "export": "approved",
+  "unreal_stage": "approved"
+ },
+ "provenance": {
+  "pipeline": "CREATURE_BIBLE_FIRST_V1",
+  "mesh_route": "G",
+  "licence_basis": "ASOT is private and non-commercial (Gavin, D1 2026-12-05)",
+  "lore": "provisional_lore (D6 stopgap)"
+ },
+ "migration": {
+  "how": "Migrate /Game/ASOT/Creatures/UmberHulk (and _Shared) from the staging project into ASOT_Unreal via the Dnd-Engine lane; this package does not write the live project.",
+  "owner": "integration owner (D19, not named yet)"
+ },
+ "known_issues": []
+}

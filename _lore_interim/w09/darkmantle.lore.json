@@ -1,0 +1,196 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Darkmantle",
+ "slug": "darkmantle",
+ "index_id": "darkmantle-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Darkmantle",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/97",
+   "statblock_sha256": "dd9eb687f164214578461d99b4b79c5b76c9bbf6564edaea3dd9ce8a193adf03",
+   "size": [
+    "S"
+   ],
+   "type": "monstrosity",
+   "cr": "1/2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Darkmantle",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/114",
+   "statblock_sha256": "eb24a3b53d00b18d5fdf034c1d14edfe6d539496264dd049926aa66aeb2f5276",
+   "size": [
+    "S"
+   ],
+   "type": "aberration",
+   "cr": "1/2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Darkmantle",
+   "kind": "fr_wiki",
+   "title": "Darkmantle",
+   "url": "https://forgottenrealms.fandom.com/wiki/Darkmantle",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Darkmantle",
+   "present": true,
+   "chars": 721,
+   "images": [
+    "bestiary/MM/Darkmantle.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Darkmantle",
+   "present": true,
+   "chars": 779,
+   "images": [
+    "bestiary/XMM/Darkmantle.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "darkmantle.lore.01",
+   "category": "appearance",
+   "text": "Squid- or octopus-like, with limestone-coloured skin and a web of skin between the tentacles.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Darkmantle",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/275/Creature Codex: The Ecology of the Darkmantle",
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "Drow of the Underdark"
+    ]
+   }
+  },
+  {
+   "id": "darkmantle.lore.02",
+   "category": "appearance",
+   "text": "Stony dorsal shell; toothed tentacles round a lamprey-like mouth; hangs like a stalactite.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Darkmantle",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/275/Creature Codex: The Ecology of the Darkmantle",
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "Drow of the Underdark"
+    ]
+   }
+  },
+  {
+   "id": "darkmantle.lore.03",
+   "category": "scale",
+   "text": "Small creature; modelled at about 3 ft (91 cm) tall when hanging (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Darkmantle",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "darkmantle.lore.04",
+   "category": "behaviour",
+   "text": "Drops from the ceiling onto prey, wraps it and creates magical darkness.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Darkmantle",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "darkmantle.lore.05",
+   "category": "habitat",
+   "text": "Cave ceilings of the Underdark.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Darkmantle",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/275/Creature Codex: The Ecology of the Darkmantle",
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "Drow of the Underdark"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Darkmantle"
+  ],
+  "scale": [
+   "wiki-Darkmantle"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "wiki-Darkmantle"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

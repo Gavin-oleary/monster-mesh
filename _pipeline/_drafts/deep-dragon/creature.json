@@ -1,0 +1,283 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "deep-dragon",
+ "index_id": "deep-dragon-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Adult Deep Dragon",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "FRAiF",
+    "file": "bestiary_fraif.json",
+    "file_sha256": "214621d18af7796e29d2d9079da529db603d700bd80f3db5e5d2f89409e784d5",
+    "pointer": "/monster/0",
+    "statblock_sha256": "9ab67dc250ae5a2281c51dd0eb06720aaf12c2703b61a3e1560ab98f7b865e5b",
+    "role": "primary"
+   },
+   {
+    "source": "FTD",
+    "file": "bestiary_ftd.json",
+    "file_sha256": "877328097b8914af9cd5aecd7cd7a883c4365e2175be0742bdac4183e6324b73",
+    "pointer": "/monster/2",
+    "statblock_sha256": "5a3cd327c9e67c282cf8e32cabf9713b36e1e162926dea5909dc2993788c38f8",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "dragon",
+  "size_category": "H",
+  "cr": "11"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 900,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "deep-dragon.lore.03",
+     "source_id": "wiki-Deep_dragon",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 15,
+  "capsule_cm": {
+   "radius": 102.0,
+   "half_height": 340.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "deep-dragon.lore.01",
+    "text": "Slender, agile dragon with a snakelike body, narrow wings and thin limbs for crawling through Underdark tunnels.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "deep-dragon.lore.01",
+     "source_id": "wiki-Deep_dragon",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "deep-dragon.lore.02",
+    "text": "Smooth scales, amethyst in light and nearly black in the dark; older dragons grow fungus around head and neck.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "deep-dragon.lore.02",
+     "source_id": "wiki-Deep_dragon",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Deep dragon",
+   "default": true,
+   "statblocks": [
+    "FRAiF",
+    "FTD"
+   ],
+   "asset_key": "creature.deep_dragon.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "burrow": 30,
+   "fly": 80,
+   "swim": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_burrow",
+    "category": "move",
+    "mode": "burrow",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_rend",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rend",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_nightmare_breath",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Nightmare Breath",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_spore_salvo",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Spore Salvo",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tail",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tail",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_commanding_spores",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Commanding Spores",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "deep-dragon.lore.04",
+    "text": "Patient, cunning and selfish; prefers to manipulate and bargain rather than risk a fight.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "deep-dragon.lore.04",
+     "source_id": "wiki-Deep_dragon",
+     "locator": "Personality"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "deep-dragon.lore.json",
+  "source_sha256": "c1df7da1344b8679326d60e93b8432e73550dc22e0dee08f33645ed765ca7010",
+  "fact_ids": [
+   "deep-dragon.lore.01",
+   "deep-dragon.lore.02",
+   "deep-dragon.lore.03",
+   "deep-dragon.lore.04",
+   "deep-dragon.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "winged_quadruped",
+  "route": "G",
+  "budget_class": "H",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

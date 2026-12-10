@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "bulette",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v002\\SM_bulette.glb",
+  "sha256": "3f51b6e687fc120a42431a3679105bf915f9a526fc95d47abfec7cf1f342200e"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "2bc326939e7cf2c560e9b0097af75daf4dc9a705de23377c1b8338d00c70a95d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "2d08eafa1ffa9c5948abcc30aa59cad210b41153a6cb207ff19eb0aa958ec579",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "cbf6e3044cfa45daaca6ac1782cace99d56b36ac9efc6e7d6cb4d88518a5b94a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "674209c1d13b460d04f4f9a17e6163b41bc706e46e14aa95bc88b1e0ba19301d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "31b946740ec910e315629ef6d3d000ee6c5e80c8d4774c3bfd10b48e581f6bfa",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "d639c1b966352d1035813b3b6b720ade79739117ac3f411cad277954123c7474",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "9a72fe03231ebb03cf75612de93b423bd7ecfedee4479c31325754a297b32573",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  644.4,
+  366.0,
+  337.6
+ ]
+}

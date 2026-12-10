@@ -1,0 +1,200 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Nalfeshnee",
+ "slug": "nalfeshnee",
+ "index_id": "nalfeshnee-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Nalfeshnee",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/285",
+   "statblock_sha256": "a4c0180ec365fb6ff03822bf931709ad434f22cfb63092710d8b3221da4177a5",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Nalfeshnee",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/317",
+   "statblock_sha256": "82bb09a6d39d822ef446ac5bbfc049b3710cd6ca315b9ab03a6ffbe58d33f882",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Nalfeshnee",
+   "kind": "fr_wiki",
+   "title": "Nalfeshnee",
+   "url": "https://forgottenrealms.fandom.com/wiki/Nalfeshnee",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Nalfeshnee",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Nalfeshnee",
+   "present": true,
+   "chars": 1107,
+   "images": [
+    "bestiary/XMM/Nalfeshnee.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "nalfeshnee.lore.01",
+   "category": "appearance",
+   "text": "Corpulent bipedal demon mixing boar and ape features, with tusks and glowing red eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Nalfeshnee",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Monster Manual 3 4th edition",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "nalfeshnee.lore.02",
+   "category": "appearance",
+   "text": "Tiny feathered wings, far too small for its body, that still let it fly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Nalfeshnee",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Monster Manual 3 4th edition",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "nalfeshnee.lore.03",
+   "category": "scale",
+   "text": "At least 10 ft and usually over 20 ft (610 cm) tall, about 8,000 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Nalfeshnee",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Monster Manual 3 4th edition",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "nalfeshnee.lore.04",
+   "category": "behaviour",
+   "text": "Waddles rather than walks; bites and claws; uses a horror nimbus and teleports.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Nalfeshnee",
+    "locator": "Description + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Monster Manual 3 4th edition",
+     "Monstrous Compendium Planescape Appendix",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "nalfeshnee.lore.05",
+   "category": "habitat",
+   "text": "The Abyss, where it judges and sorts souls.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Nalfeshnee",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Nalfeshnee"
+  ],
+  "scale": [
+   "wiki-Nalfeshnee"
+  ],
+  "behaviour": [
+   "wiki-Nalfeshnee"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

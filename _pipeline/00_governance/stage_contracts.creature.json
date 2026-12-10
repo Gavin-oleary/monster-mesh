@@ -1,0 +1,51 @@
+{
+ "format": "asot.creature_stage_contracts",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "workflow_revision": "CREATURE_BIBLE_FIRST_V1",
+ "extends": {
+  "contract": "Z:\\characters\\production\\character_pipeline\\00_governance\\stage_contracts.json",
+  "workflow_revision": "SCULPT_FIRST_WRAP_V4",
+  "runner": "Z:\\characters\\production\\tools\\character_pipeline\\pipeline.py",
+  "how": "Same state file, versioning, fingerprints, approval and stale rules. tools/creature_pipeline.py loads this file into the runner's STAGES table; the character runner is not edited.",
+  "kept_rules": [
+   "every stage version is immutable; a re-run is a new version folder vNNN",
+   "approvals bind to the exact artifact fingerprint; a changed input marks every dependant stale",
+   "a stage can only be recorded when all of its required stages are approved",
+   "rig and export need an explicit execution authorization, not just upstream approval",
+   "failed attempts are kept, never overwritten",
+   "paid jobs (Rodin) need a per-job spend authorization"
+  ],
+  "dropped_from_characters": ["detail_source", "base_select", "base_fit", "uv_lock", "render_views", "detail_transfer", "components"],
+  "why_dropped": "Character stages wrap a registered sculpt onto a fixed human base. Creatures are generated or kitbashed per route, so those steps fold into mesh_source and mesh_finish."
+ },
+ "package_root": "Z:\\creatures-monsters\\_pipeline\\creatures\\<slug>",
+ "stages": {
+  "intake":       {"requires": [], "folder": "00_brief/intake", "gate": "validation", "outputs": ["creature_stub", "statblock_pins"]},
+  "bible_draft":  {"requires": ["intake"], "folder": "00_brief/bible", "gate": "validation", "outputs": ["creature_json", "bible_md", "lore_snapshot"]},
+  "look_canon":   {"requires": ["bible_draft"], "folder": "01_references/canon", "gate": "gavin", "outputs": ["canon_manifest", "comparison_sheet", "view_plan"]},
+  "ref_gapfill":  {"requires": ["look_canon"], "folder": "01_references/candidates", "gate": "validation", "outputs": ["candidate_manifest", "contact_sheet"]},
+  "references":   {"requires": ["ref_gapfill"], "folder": "01_references/approved", "gate": "gavin", "outputs": ["reference_manifest", "creature_json", "contact_sheet"]},
+  "route_select": {"requires": ["references"], "folder": "02_generation/route", "gate": "validation", "outputs": ["route_record"]},
+  "mesh_source":  {"requires": ["route_select"], "folder": "02_generation/jobs", "gate": "validation", "outputs": ["job_records", "candidate_meshes", "contact_sheet"]},
+  "mesh_finish":  {"requires": ["mesh_source"], "folder": "04_mesh/finished", "gate": "gavin", "outputs": ["finished_glb", "finished_blend", "mesh_report", "texture_set", "comparison_sheet"]},
+  "rig":          {"requires": ["mesh_finish"], "folder": "07_rig/proofs", "gate": "validation", "outputs": ["rigged_blend", "skeleton_map", "deformation_report", "deformation_sheet"]},
+  "motion_proof": {"requires": ["rig"], "folder": "07_rig/motion", "gate": "gavin", "outputs": ["clip_manifest", "clips_blend", "review_video"]},
+  "export":       {"requires": ["motion_proof"], "folder": "09_exports/packages", "gate": "validation", "outputs": ["export_file", "dependency_manifest", "roundtrip_report"]},
+  "unreal_stage": {"requires": ["export"], "folder": "09_exports/unreal", "gate": "gavin", "outputs": ["import_report", "engine_check", "engine_screenshots"]},
+  "asot_handoff": {"requires": ["unreal_stage"], "folder": "09_exports/handoff", "gate": "integration_owner", "outputs": ["lane_package"]}
+ },
+ "variant_scope": {
+  "per_species": ["intake", "bible_draft", "look_canon"],
+  "per_variant": ["ref_gapfill", "references", "route_select", "mesh_source", "mesh_finish", "rig", "motion_proof", "export", "unreal_stage", "asot_handoff"],
+  "note": "State is kept per variant (00_brief/state/<variant>.json) exactly as characters do. Species-level stages are recorded once on the 'base' variant; other variants list it as an approved upstream through variant_of. Material-only and scale-only variants skip mesh_source/mesh_finish/rig/motion_proof and reuse the base variant's approved outputs (see VARIANTS.md)."
+ },
+ "explicit_execution_stages": ["rig", "export"],
+ "review_aspects": {
+  "look_canon": ["edition_choice", "silhouette", "palette"],
+  "mesh_finish": ["silhouette_match", "surface_detail", "material_read", "scale"],
+  "motion_proof": ["locomotion", "attacks", "reactions"],
+  "unreal_stage": ["scale_vs_player", "lighting", "collision"]
+ },
+ "qa_criteria": "qa_criteria.json"
+}

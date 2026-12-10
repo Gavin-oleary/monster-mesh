@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "umber-hulk",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\04_mesh\\finished\\base\\v003\\SM_umber-hulk.glb",
+  "sha256": "10167d37daa65d033d1099142f3b93cb3f6d8596b224928d6e5fd20ed54ccf8e"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\front.png",
+   "sha256": "328daf4a2b237dbb1b9282b93049bd98e432b91ca73906867dc66b283ef3c715",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\side_left.png",
+   "sha256": "3ee10309e3f06c2c5050c4c263c64264e22825e63a104f2bc70c21382e0c1338",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\back.png",
+   "sha256": "326d27040fccb18e4dbe3569923a67975318d40c470d7c1ae3991392e9a1f906",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\three_quarter_front.png",
+   "sha256": "c77652c7f3de6d56610c03fcf4fb69412a73ee7a270324b1bcf60954f4ab9ea9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\head_front.png",
+   "sha256": "9aa96151876f52dfda958c323800ae4e8f2be1040858ea2bfd8ee369b2af5a22",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\head_side.png",
+   "sha256": "3b295adbcec83721f687b86a1b1c2bde781be1dd5a201ae747d515e73de62423",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\umber-hulk\\08_review\\views\\base\\v003\\scale_check.png",
+ "bbox_cm": [
+  284.7,
+  262.2,
+  259.0
+ ]
+}

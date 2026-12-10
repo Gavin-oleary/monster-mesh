@@ -1,0 +1,127 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Xorn",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\09_exports\\packages\\base\\v001\\SKM_Xorn.fbx",
+   "sha256": "fda8e764f6ffab2397c2841644f9762e09edd869ac2a5ccdc07a4e186c855318"
+  },
+  {
+   "role": "texture",
+   "name": "T_xorn_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\09_exports\\packages\\base\\v001\\textures\\T_xorn_BC.png",
+   "sha256": "750dcc03c53436d9e30738afd590b3ae5ab9c05c38221f92d4d499e8f1dc1745"
+  },
+  {
+   "role": "texture",
+   "name": "T_xorn_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\09_exports\\packages\\base\\v001\\textures\\T_xorn_N.png",
+   "sha256": "a463e502936feeca0491f90e93c876f4d4173d9c04efabd8420fae8b79cff3d6"
+  },
+  {
+   "role": "texture",
+   "name": "T_xorn_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\09_exports\\packages\\base\\v001\\textures\\T_xorn_ORM.png",
+   "sha256": "b204059fd9c3bf52bc546285640c0469c30939db5869fda37763b6a139568838"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Xorn_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "fda8e764f6ffab2397c2841644f9762e09edd869ac2a5ccdc07a4e186c855318",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Xorn_move_walk",
+   "frames": 17,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "fda8e764f6ffab2397c2841644f9762e09edd869ac2a5ccdc07a4e186c855318",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_burrow",
+   "take": "AS_Xorn_move_burrow",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "fda8e764f6ffab2397c2841644f9762e09edd869ac2a5ccdc07a4e186c855318",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_Xorn_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "fda8e764f6ffab2397c2841644f9762e09edd869ac2a5ccdc07a4e186c855318",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_claw",
+   "take": "AS_Xorn_attack_claw",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "fda8e764f6ffab2397c2841644f9762e09edd869ac2a5ccdc07a4e186c855318",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Xorn_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "fda8e764f6ffab2397c2841644f9762e09edd869ac2a5ccdc07a4e186c855318",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Xorn_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "fda8e764f6ffab2397c2841644f9762e09edd869ac2a5ccdc07a4e186c855318",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "8231aabff2a905aa5fe3ea2ece4253d8d11eb3cc5013fabce401a23e39ed925a"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\07_rig\\base\\motion_proof_v001\\SKM_Xorn.blend",
+   "sha256": "9ca5968e3b4fd8d2fe0900082e48510840919079a6b8f1646103d14a15a48f55"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\07_rig\\base\\motion_proof_v001\\SKM_Xorn.glb",
+   "sha256": "0084ecd4e2fab6c5d7b98c8c734b42d7830d27219c89487fe199d500fbb71d40"
+  }
+ },
+ "all_hashed": true
+}

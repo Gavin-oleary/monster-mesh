@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "atropal",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\SM_atropal.glb",
+  "sha256": "c553df586212fafa1dd7fdf694c65b64ea8654a3d0b804ad6de2a629c6e8253d"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "df8b975a92cf71468da7a899ecfcf311ec2553fbc47260dcd01a723734f932e8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "e0ad794923285ac2a63eb36c00abb65399c49fc8fc76ce577395db063eea56eb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "6ce563d8e0ee437d31a539c2a347312ced4ca900872a77fa16247e083b23174e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "495ffd0f4fc5c4d816fd73f7b1650889c0d62e6c0ca70908de25f3f718721671",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "15e4b99d92492c86385686d3c4ba80e01c5d5f6d351c9cb30618d481c8d59144",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "8fae6fe8aab7cac3175dbf618d2c71786a3dbc6fc51cf4a1d49c66a577de865b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "d4971fa7c2f8e6b601d6189ec5b428ad91369719e79f87e109813fec251864fa",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  587.8,
+  366.0,
+  521.3
+ ]
+}

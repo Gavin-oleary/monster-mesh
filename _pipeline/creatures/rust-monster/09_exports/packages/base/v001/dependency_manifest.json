@@ -1,0 +1,117 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "RustMonster",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\SKM_RustMonster.fbx",
+   "sha256": "74f2bdbd5c594cc02e1a5361fa3d3c1aa9c46956b0cc12f131bceb60d712d6b2"
+  },
+  {
+   "role": "texture",
+   "name": "T_rust-monster_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\textures\\T_rust-monster_BC.png",
+   "sha256": "c9618c10148525a5cc55bd527799cfb823322fda52e5f0369a1e2e96b2fbed0b"
+  },
+  {
+   "role": "texture",
+   "name": "T_rust-monster_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\textures\\T_rust-monster_N.png",
+   "sha256": "3401dcdcf6cc82553993a72572a2c17f58f728daa3c24093d19e6716d608b40b"
+  },
+  {
+   "role": "texture",
+   "name": "T_rust-monster_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\09_exports\\packages\\base\\v001\\textures\\T_rust-monster_ORM.png",
+   "sha256": "dc72f3e0c28076d0de31b1cc7e11d6f6572a309dbb23bd40e5ac20fb8893168f"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_RustMonster_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "74f2bdbd5c594cc02e1a5361fa3d3c1aa9c46956b0cc12f131bceb60d712d6b2",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_RustMonster_move_walk",
+   "frames": 16,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "74f2bdbd5c594cc02e1a5361fa3d3c1aa9c46956b0cc12f131bceb60d712d6b2",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_RustMonster_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "74f2bdbd5c594cc02e1a5361fa3d3c1aa9c46956b0cc12f131bceb60d712d6b2",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_antennae",
+   "take": "AS_RustMonster_attack_antennae",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "74f2bdbd5c594cc02e1a5361fa3d3c1aa9c46956b0cc12f131bceb60d712d6b2",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_RustMonster_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "74f2bdbd5c594cc02e1a5361fa3d3c1aa9c46956b0cc12f131bceb60d712d6b2",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_RustMonster_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "74f2bdbd5c594cc02e1a5361fa3d3c1aa9c46956b0cc12f131bceb60d712d6b2",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "89c9def303f9075d723e9a5ef5575d9f7209bdbba0e88658dfc175abc43f01de"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\SKM_RustMonster.blend",
+   "sha256": "191f6c28880ee377f2daeb647b8e2f263d530ed3f5e13beefb8eb4504fa138f1"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\07_rig\\base\\motion_proof_v001\\SKM_RustMonster.glb",
+   "sha256": "edb1977d1882ac1c5e1c1861e8c82931f62bc870852b2b8f860594a100ffdb5f"
+  }
+ },
+ "all_hashed": true
+}

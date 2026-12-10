@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "nightmare",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "765043cd66a295ab64cc7931634abd427e6b11d0f0937dca0ff42970262c9afb",
+  "tris": 369635,
+  "non_manifold_edges": 116725,
+  "boundary_edges": 116725,
+  "shells": 6023,
+  "largest_shell_faces": 8356
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001",
+  "slug": "nightmare",
+  "measure": "length",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0080778576164881
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 250932,
+  "bbox_cm": [
+   324.51,
+   244.0,
+   285.73
+  ],
+  "origin_z_min_cm": 0.001,
+  "measure": "length",
+  "measured_cm": 244.0,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\textures\\T_nightmare_BC_raw.png",
+   "px": 4096,
+   "sha256": "1c93ee61c384dd8cffaeeb68466571ab7f22f64a3149fab1457c5314c0af2250"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\textures\\T_nightmare_BC.png",
+   "px": 4096,
+   "sha256": "25cc0c0e0a717bb0f46c822cbaf6fdf0646410ff5fe0ab51acb9f8b8c1a2c473"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\textures\\T_nightmare_N.png",
+   "px": 4096,
+   "sha256": "68017cde585254421c5c3bd7c6546539e36f3f68a534b839204a4706c8a003bf"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\textures\\T_nightmare_ORM.png",
+   "px": 4096,
+   "sha256": "abae539b8e0c7d6b121c3f9db18de68a4da698c96dd0c3fc053b1df6ae70d480"
+  }
+ },
+ "delight": {
+  "lum_up": 0.21657462418079376,
+  "lum_down": 0.03327014669775963,
+  "ratio_up_over_down": 6.51,
+  "bc_srgb_p02_p98": [
+   0.0,
+   192.7
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.21443495154380798,
+    "lum_down": 0.029328808188438416,
+    "ratio_up_over_down": 7.311,
+    "bc_srgb_p02_p98": [
+     0.0,
+     192.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4108,
+    1.2991,
+    2.1814,
+    -0.0736,
+    -0.8569,
+    -0.6336,
+    -0.0787,
+    0.8537,
+    1.8162,
+    0.1481,
+    -0.2292,
+    -0.0672,
+    -0.0289,
+    1.2729,
+    1.6773,
+    0.0382,
+    0.2341,
+    0.0636,
+    -0.2023,
+    1.6441,
+    1.8926,
+    0.5387,
+    0.9254,
+    0.0602,
+    -0.2729,
+    1.7238,
+    1.6315,
+    0.8533,
+    0.8026,
+    -0.1318,
+    -0.5045,
+    2.3586,
+    1.8996,
+    0.2146,
+    0.5564,
+    0.0068,
+    -0.7015,
+    1.809,
+    1.8981,
+    0.6088,
+    0.6942,
+    0.1812,
+    -0.5348,
+    1.7653,
+    2.0098,
+    1.0972,
+    0.9255,
+    0.2589,
+    -0.4399,
+    2.2823,
+    2.4036,
+    1.1511,
+    0.9147,
+    0.03,
+    -0.6358,
+    3.0741,
+    2.6368,
+    1.6944,
+    0.8532,
+    0.088,
+    -0.7292,
+    3.0438,
+    1.7212,
+    1.0086,
+    0.2825,
+    0.3994,
+    -0.9346,
+    3.198,
+    2.6633,
+    1.3106,
+    0.097,
+    -0.4888
+   ],
+   "shade_p05_p95": [
+    0.482,
+    3.571
+   ],
+   "after": {
+    "lum_up": 0.21657462418079376,
+    "lum_down": 0.03327014669775963,
+    "ratio_up_over_down": 6.51,
+    "bc_srgb_p02_p98": [
+     0.0,
+     192.7
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     95.5,
+     77.3,
+     62.5
+    ],
+    "before_mean_srgb": [
+     33.9,
+     25.8,
+     18.6
+    ],
+    "spread_gain": [
+     1.182,
+     1.321,
+     0.841
+    ],
+    "after": {
+     "lum_up": 0.4322180449962616,
+     "lum_down": 0.21820850670337677,
+     "ratio_up_over_down": 1.981,
+     "bc_srgb_p02_p98": [
+      46.0,
+      230.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\SM_nightmare.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\SM_nightmare.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.07,
+  "orient_scale": 4.82,
+  "remesh_decimate": 11.09,
+  "uv": 0.6,
+  "bake_emit": 17.25,
+  "bake_normal": 4.49,
+  "bake_objnormal": 5.06,
+  "bake_ao": 5.6,
+  "delight_check": 7.72,
+  "export": 0.98,
+  "renders": 0.69
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

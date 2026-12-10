@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "farastu",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\04_mesh\\finished\\base\\v003\\SM_farastu.glb",
+  "sha256": "cdb5df9d52dac4a50adc983984b4ab210e7a81068cd07cc27aeb3650aedaf72c"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\08_review\\views\\base\\v003\\front.png",
+   "sha256": "504730b0227fbc529f601aced491bde5f34ca096d70578d56d8881172f98b7cd",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\08_review\\views\\base\\v003\\side_left.png",
+   "sha256": "806de1197373c8a280b279f64707b796a784c7dcc6256c2bc2dec6112e3b8248",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\08_review\\views\\base\\v003\\back.png",
+   "sha256": "52f01856870fea49277465263be0cc34db08d2d7935b0f323d24da1bcfa9f7f0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\08_review\\views\\base\\v003\\three_quarter_front.png",
+   "sha256": "b860f4e1cd13d431fcf7e123934935423c2bd4906d022b2bdc82cee11275cd5e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\08_review\\views\\base\\v003\\head_front.png",
+   "sha256": "fa179e29f6cf6e88feca3bea619ab0df52e6b284fafd16b583872477802ace36",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\08_review\\views\\base\\v003\\head_side.png",
+   "sha256": "e224d2a05759d26372c2b0c58c2ee944172e58803f6b2d4fab436ff399021408",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\farastu\\08_review\\views\\base\\v003\\scale_check.png",
+ "bbox_cm": [
+  122.9,
+  117.2,
+  183.0
+ ]
+}

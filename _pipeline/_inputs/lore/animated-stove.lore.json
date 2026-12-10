@@ -1,0 +1,226 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-06",
+ "creature": "Animated Stove",
+ "slug": "animated-stove",
+ "index_id": "animated-stove-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Animated Stove",
+   "source": "WDMM",
+   "file": "bestiary_wdmm.json",
+   "file_sha256": "f519ba22a0dd34d48025d5bc9d1d9a9d7c1be6034cf652787f264ab6ef10971f",
+   "pointer": "/monster/5",
+   "statblock_sha256": "eae78beac31f8b3092f3ae31786d6e1d02bb10fe863f3a92647d16f15b968aff",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": false,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_adventure",
+   "book": "Waterdeep: Dungeon of the Mad Mage (adventure text)",
+   "edition": "5e",
+   "file": "adventure-wdmm.json",
+   "id": "5et-adv-WDMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/adventure/adventure-wdmm.json",
+   "file_sha256": "b25d1aca0737fff25c8922e6a45c49c83bdb18b8f04009c32a5c567f7d9e3f83",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Waterdeep: Dungeon of the Mad Mage",
+   "edition": "5e",
+   "file": "fluff-bestiary-wdmm.json",
+   "id": "5et-fluff-WDMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-wdmm.json",
+   "file_sha256": "b78f49287eaffddbd0804147b028d611bf693a6ada855b30d4bae1b1b8f1ca4f",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Animated_object",
+   "kind": "fr_wiki",
+   "title": "Animated object",
+   "url": "https://forgottenrealms.fandom.com/wiki/Animated_object",
+   "revid": 1088528,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1088528",
+   "retrieved": "2026-12-06",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "WDMM",
+   "name": "Animated Stove",
+   "present": true,
+   "chars": 110,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "animated-stove.lore.01",
+   "category": "appearance",
+   "text": "An iron stove standing against the wall of a storeroom; when it wakes it tears free of its stovepipe and charges on clawed feet.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-adv-WDMM",
+    "locator": "Level 14: Arcturiadoom / 19a. Spell Component Storage",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/adventure/adventure-wdmm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "animated-stove.lore.02",
+   "category": "scale",
+   "text": "Large construct (pinned statblock and adventure text). No dimensions given; size must come from the category default or the art.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-adv-WDMM",
+    "locator": "Level 14 / 19a",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/adventure/adventure-wdmm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "animated-stove.lore.03",
+   "category": "behaviour",
+   "text": "Animated by an animate objects spell made permanent by wish; attacks intruders.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-WDMM",
+    "locator": "entry",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-wdmm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "animated-stove.lore.04",
+   "category": "behaviour",
+   "text": "Belches a 15 ft cone of fire (recharge); blindsight 30 ft, blind beyond. Walking speed 30 ft.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-adv-WDMM",
+    "locator": "Level 14 / 19a, Belch Fire",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/adventure/adventure-wdmm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "animated-stove.lore.05",
+   "category": "habitat",
+   "text": "Undermountain, Level 14 (Arcturiadoom), room 19a Spell Component Storage. Unique placed encounter, not a species.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-adv-WDMM",
+    "locator": "Level 14 / 19a",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/adventure/adventure-wdmm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "animated-stove.lore.06",
+   "category": "ecology",
+   "text": "As an animated object: needs no food, air or rest; only magic keeps it moving; immune to mind effects, poison and disease.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Animated_object",
+    "locator": "Abilities (type-level, 3.5e source)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1088528",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "animated-stove.lore.07",
+   "category": "behaviour",
+   "text": "Animated objects with legs walk or run, four or more legs move faster than humanoids; big ones trample or crush with their bulk.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Animated_object",
+    "locator": "Abilities + Combat (type-level, 3.5e source)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1088528",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "animated-stove.lore.08",
+   "category": "variants",
+   "text": "Related animated objects in the Realms: animated armour, animated furniture, flying swords, rugs of smothering. Gond is said to animate furniture to speak to followers.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Animated_object",
+    "locator": "Lead + Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1088528",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5",
+     "web enhancement/Deity Do's and Don'ts",
+     "dragon/417/Eye on the Realms: The Sword of Spells",
+     "organized play/LC/Light in the Lover's Eye"
+    ]
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "no species page",
+   "claims": [
+    {
+     "text": "No Forgotten Realms wiki page exists for an animated stove (API: missingtitle; search finds nothing). Type-level lore from the Animated object page is used instead.",
+     "source_id": "wiki-Animated_object"
+    }
+   ],
+   "resolution": {
+    "status": "unresolved",
+    "decision": "note only"
+   }
+  }
+ ],
+ "coverage": {
+  "appearance": [
+   "5et-adv-WDMM"
+  ],
+  "scale": [
+   "5et-adv-WDMM"
+  ],
+  "behaviour": [
+   "5et-adv-WDMM",
+   "5et-fluff-WDMM",
+   "wiki-Animated_object"
+  ],
+  "habitat": [
+   "5et-adv-WDMM"
+  ],
+  "ecology": [
+   "wiki-Animated_object"
+  ],
+  "society": [],
+  "variants": [
+   "wiki-Animated_object"
+  ],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "society",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

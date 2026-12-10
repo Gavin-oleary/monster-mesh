@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "hill-giant",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "e4e9fc9caca7dfc71583e9580f63b586b0af739a1fe1d3101beb4a4ce7b703d2",
+  "tris": 394271,
+  "non_manifold_edges": 187797,
+  "boundary_edges": 187797,
+  "shells": 14197,
+  "largest_shell_faces": 4117
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002",
+  "slug": "hill-giant",
+  "measure": "height",
+  "target_cm": 488.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.012130697826752485
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 406938,
+  "bbox_cm": [
+   314.02,
+   399.65,
+   488.01
+  ],
+  "origin_z_min_cm": -0.017,
+  "measure": "height",
+  "measured_cm": 488.01,
+  "target_cm": 488.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\textures\\T_hill-giant_BC_raw.png",
+   "px": 4096,
+   "sha256": "951d014f5111d52e8484976602d43d0a8ad36f036dac347d7f2cffc368ee3b35"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\textures\\T_hill-giant_BC.png",
+   "px": 4096,
+   "sha256": "74bbab82af8b44a9e67e779d8e8c5aea98fc513e9de016da9d40414c0baeb303"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\textures\\T_hill-giant_N.png",
+   "px": 4096,
+   "sha256": "3cf72c42bdf6d8071611a6fec1d0180f47c41eb1c744fb75e9f0a90889142a12"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\textures\\T_hill-giant_ORM.png",
+   "px": 4096,
+   "sha256": "1559216f5fd04dfd050fb6fe704e0cf8d5be9992475d4c8f5a1c748798fd3565"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3714754581451416,
+  "lum_down": 0.050519779324531555,
+  "ratio_up_over_down": 7.353,
+  "bc_srgb_p02_p98": [
+   0.0,
+   155.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.40820762515068054,
+    "lum_down": 0.04685164988040924,
+    "ratio_up_over_down": 8.713,
+    "bc_srgb_p02_p98": [
+     0.0,
+     171.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.2184,
+    -1.0696,
+    -0.6429,
+    -0.3753,
+    -0.5869,
+    0.7035,
+    -0.1693,
+    -0.9996,
+    -0.5166,
+    -0.4433,
+    -0.5239,
+    -0.5384,
+    -0.0216,
+    -0.6304,
+    -0.396,
+    -0.3634,
+    -0.305,
+    -0.3021,
+    0.0104,
+    -0.3064,
+    -0.3393,
+    -0.3054,
+    -0.3099,
+    -0.1584,
+    0.0368,
+    -0.1199,
+    -0.3611,
+    -0.1222,
+    -0.1663,
+    -0.0398,
+    0.0581,
+    0.0037,
+    -0.0371,
+    -0.1168,
+    -0.1973,
+    0.0561,
+    -0.0077,
+    0.1159,
+    0.1317,
+    0.0618,
+    0.036,
+    0.172,
+    -0.0925,
+    0.1414,
+    0.1095,
+    0.0601,
+    0.1506,
+    0.3349,
+    -0.1831,
+    -0.1101,
+    -0.0365,
+    -0.0312,
+    0.0671,
+    0.4627,
+    -0.2459,
+    -0.1249,
+    0.2157,
+    0.0004,
+    0.2749,
+    0.5218,
+    -0.3845,
+    -0.1126,
+    0.4505,
+    0.7581,
+    0.4096,
+    0.4988,
+    0.1509,
+    -0.0926,
+    0.9956,
+    1.2548,
+    0.7744,
+    0.6037
+   ],
+   "shade_p05_p95": [
+    0.673,
+    1.829
+   ],
+   "after": {
+    "lum_up": 0.3714754581451416,
+    "lum_down": 0.050519779324531555,
+    "ratio_up_over_down": 7.353,
+    "bc_srgb_p02_p98": [
+     0.0,
+     155.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     112.0,
+     91.9,
+     77.0
+    ],
+    "before_mean_srgb": [
+     41.4,
+     34.9,
+     32.1
+    ],
+    "spread_gain": [
+     0.7,
+     0.7,
+     0.7
+    ],
+    "after": {
+     "lum_up": 0.5338301658630371,
+     "lum_down": 0.30915993452072144,
+     "ratio_up_over_down": 1.727,
+     "bc_srgb_p02_p98": [
+      69.8,
+      178.6
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\SM_hill-giant.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\SM_hill-giant.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\hill-giant\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.21,
+  "orient_scale": 6.87,
+  "remesh_decimate": 12.53,
+  "uv": 0.73,
+  "bake_emit": 18.07,
+  "bake_normal": 4.57,
+  "bake_objnormal": 5.33,
+  "bake_ao": 5.75,
+  "delight_check": 7.63,
+  "export": 1.24,
+  "renders": 0.71
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

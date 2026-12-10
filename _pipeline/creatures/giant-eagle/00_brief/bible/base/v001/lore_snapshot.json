@@ -1,0 +1,164 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Giant Eagle",
+ "slug": "giant-eagle",
+ "index_id": "giant-eagle-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Giant Eagle",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/165",
+   "statblock_sha256": "ce3ec8c0f3610fd208e3240ffee9fe356647588071129a44842a55a84f71c2f6",
+   "size": [
+    "L"
+   ],
+   "type": "beast",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Giant Eagle",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/179",
+   "statblock_sha256": "4cacafcecaab2d4e5dc60597a28ec15afa0710d0a3cdde7c893d286fccee85d1",
+   "size": [
+    "L"
+   ],
+   "type": "celestial",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Giant_eagle",
+   "kind": "fr_wiki",
+   "title": "Giant eagle",
+   "url": "https://forgottenrealms.fandom.com/wiki/Giant_eagle",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "giant-eagle.lore.01",
+   "category": "appearance",
+   "text": "Huge, keen-eyed bird of prey.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_eagle",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "giant-eagle.lore.02",
+   "category": "behaviour",
+   "text": "Intelligent and proud; speaks Auran, understands Common and expects respect.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_eagle",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/269/Animal Henchmen"
+    ]
+   }
+  },
+  {
+   "id": "giant-eagle.lore.03",
+   "category": "scale",
+   "text": "Large beast; modelled with about a 20 ft (610 cm) wingspan (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_eagle",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "giant-eagle.lore.04",
+   "category": "behaviour",
+   "text": "Sometimes allies with good creatures and serves as a mount.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_eagle",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "giant-eagle.lore.05",
+   "category": "habitat",
+   "text": "Mountain ranges across Faerun.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_eagle",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Silver Marches",
+     "Unapproachable East",
+     "Elves of Evermeet",
+     "Spellbound/Campaign Guide",
+     "Golden Voyages/Nada al-Hazan",
+     "Golden Voyages/Al-Sartan",
+     "Planes of Conflict/Liber Benevolentiae"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Giant_eagle"
+  ],
+  "scale": [
+   "wiki-Giant_eagle"
+  ],
+  "behaviour": [
+   "wiki-Giant_eagle"
+  ],
+  "habitat": [
+   "wiki-Giant_eagle"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "mule",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\SM_mule.glb",
+  "sha256": "ff5606d9dba856431bb1b0b873b8dec534157af44af5c3fac458a3c7b48c542f"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "5719bf97d6a972791599b2904a7f22ab383dbc6b45e68a7ba037d12dce96e688",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "3f79afa4bec89fee456ad1e275632a9315ec02cf40c11db4deb29149a2080202",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "e2134206b1c22a4ca9da45f65264efd75eb6cb588abc7f143329b7b780c1b537",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "4ee69f104128a92071fdf00f4f07b0ec2feacbf3a75a50845ab8068cfcaf1fa5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "be372d51eda329f300d3dd5c9047e9679371fdad25577b393d118caa209eeba1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "223511235e2fabd7cf16a4d99b23bd06562904ec1a5d16b930f3119c7ce5d15f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "4391c731b427b5f146ee10dd69a6b259fe8f4e90628fa369fcfc688245f53319",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  353.3,
+  200.1,
+  277.0
+ ]
+}

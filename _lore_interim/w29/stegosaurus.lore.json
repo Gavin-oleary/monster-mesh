@@ -1,0 +1,164 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Stegosaurus",
+ "slug": "stegosaurus",
+ "index_id": "stegosaurus-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Stegosaurus",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/210",
+   "statblock_sha256": "5f9bbfd9f670a8335e747325206b57e05e43e777558b49d02c2f88807aca5af8",
+   "size": [
+    "H"
+   ],
+   "type": "beast",
+   "cr": "4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Stegosaurus",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/108",
+   "statblock_sha256": "dc12ceb9f1426f8f6de5f1bf350760645cd97083224fb6b862418536e4ba26f2",
+   "size": [
+    "H"
+   ],
+   "type": "beast",
+   "cr": "4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Stegosaurus",
+   "kind": "fr_wiki",
+   "title": "Stegosaurus",
+   "url": "https://forgottenrealms.fandom.com/wiki/Stegosaurus",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "stegosaurus.lore.01",
+   "category": "appearance",
+   "text": "Huge plant-eating dinosaur with two rows of upright bony plates along its back and a spiked tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stegosaurus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Serpent Kingdoms",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "stegosaurus.lore.02",
+   "category": "behaviour",
+   "text": "Herbivore that defends itself when threatened.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stegosaurus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Serpent Kingdoms",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "stegosaurus.lore.03",
+   "category": "scale",
+   "text": "Huge beast; modelled about 20 ft (600 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stegosaurus",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "stegosaurus.lore.04",
+   "category": "combat",
+   "text": "Swings its spiked tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stegosaurus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Serpent Kingdoms",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "stegosaurus.lore.05",
+   "category": "habitat",
+   "text": "Jungles and lost worlds such as Chult.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stegosaurus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Serpent Kingdoms",
+     "Monstrous Manual"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Stegosaurus"
+  ],
+  "scale": [
+   "wiki-Stegosaurus"
+  ],
+  "behaviour": [
+   "wiki-Stegosaurus"
+  ],
+  "habitat": [
+   "wiki-Stegosaurus"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

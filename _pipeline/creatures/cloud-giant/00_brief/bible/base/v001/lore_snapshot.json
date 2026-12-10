@@ -1,0 +1,202 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Cloud Giant",
+ "slug": "cloud-giant",
+ "index_id": "cloud-giant-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Cloud Giant",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/84",
+   "statblock_sha256": "089a4ba76645e82e21bbd29617655a696d055c3eeecacab06991b0e75c7ea70f",
+   "size": [
+    "H"
+   ],
+   "type": "giant",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Cloud Giant",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/97",
+   "statblock_sha256": "99721caf004b5f42eb2ef424c6a08f4be8a51bd2725b1671d9c46756b2e9e43c",
+   "size": [
+    "H"
+   ],
+   "type": "giant",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-10",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Cloud_giant",
+   "kind": "fr_wiki",
+   "title": "Cloud giant",
+   "url": "https://forgottenrealms.fandom.com/wiki/Cloud_giant",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Cloud Giant",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Cloud Giant",
+   "present": true,
+   "chars": 1142,
+   "images": [
+    "bestiary/XMM/Cloud Giant.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "cloud-giant.lore.01",
+   "category": "appearance",
+   "text": "Handsome, well-defined features; skin from milky white to pale sky blue; silvery white or brass hair; iridescent blue eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Cloud_giant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One",
+     "Monstrous Manual",
+     "Monster Manual 5th edition",
+     "Giantcraft",
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "cloud-giant.lore.02",
+   "category": "appearance",
+   "text": "Dresses in fine cloth and jewellery rather than armour.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Cloud_giant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One",
+     "Monstrous Manual",
+     "Monster Manual 5th edition",
+     "Giantcraft",
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "cloud-giant.lore.03",
+   "category": "scale",
+   "text": "Huge giant; about 24 ft (732 cm) tall.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Cloud_giant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume One",
+     "Monstrous Manual",
+     "Monster Manual 5th edition",
+     "Giantcraft",
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "cloud-giant.lore.04",
+   "category": "behaviour",
+   "text": "Proud and wealthy; fights with a huge morningstar and hurls rocks.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Cloud Giant",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "cloud-giant.lore.05",
+   "category": "habitat",
+   "text": "Mountain peaks and castles in the clouds.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Cloud Giant",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Cloud_giant"
+  ],
+  "scale": [
+   "wiki-Cloud_giant"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

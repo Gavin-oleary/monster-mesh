@@ -1,0 +1,316 @@
+[
+ {
+  "slug": "ogre",
+  "asset": "Ogre",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/ogre/09_exports/packages/base/v001/SKM_Ogre.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/ogre/09_exports/packages/base/v001/textures/T_ogre_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/ogre/09_exports/packages/base/v001/textures/T_ogre_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/ogre/09_exports/packages/base/v001/textures/T_ogre_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "height",
+   "value": 305
+  },
+  "head_bone": "bone_5",
+  "forward_by_stride": true,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "attack_greatclub",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_javelin",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Ogre/SKM_Ogre"
+  ]
+ },
+ {
+  "slug": "troglodyte",
+  "asset": "Troglodyte",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/troglodyte/09_exports/packages/base/v001/SKM_Troglodyte.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/troglodyte/09_exports/packages/base/v001/textures/T_troglodyte_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/troglodyte/09_exports/packages/base/v001/textures/T_troglodyte_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/troglodyte/09_exports/packages/base/v001/textures/T_troglodyte_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "height",
+   "value": 168
+  },
+  "head_bone": "bone_6",
+  "forward_by_stride": true,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "move_climb",
+    "hit_s": null
+   },
+   {
+    "id": "attack_bite",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_claw",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_rend",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Troglodyte/SKM_Troglodyte"
+  ]
+ },
+ {
+  "slug": "xorn",
+  "asset": "Xorn",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/xorn/09_exports/packages/base/v001/SKM_Xorn.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/xorn/09_exports/packages/base/v001/textures/T_xorn_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/xorn/09_exports/packages/base/v001/textures/T_xorn_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/xorn/09_exports/packages/base/v001/textures/T_xorn_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "length",
+   "value": 152
+  },
+  "head_bone": "bone_5",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "move_burrow",
+    "hit_s": null
+   },
+   {
+    "id": "attack_bite",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_claw",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Xorn/SKM_Xorn"
+  ]
+ },
+ {
+  "slug": "mimic",
+  "asset": "Mimic",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/mimic/09_exports/packages/base/v001/SKM_Mimic.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/mimic/09_exports/packages/base/v001/textures/T_mimic_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/mimic/09_exports/packages/base/v001/textures/T_mimic_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/mimic/09_exports/packages/base/v001/textures/T_mimic_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "length",
+   "value": 152
+  },
+  "head_bone": "tongue_4",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "attack_pseudopod",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_bite",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Mimic/SKM_Mimic"
+  ]
+ },
+ {
+  "slug": "roper",
+  "asset": "Roper",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/roper/09_exports/packages/base/v001/SKM_Roper.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/roper/09_exports/packages/base/v001/textures/T_roper_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/roper/09_exports/packages/base/v001/textures/T_roper_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/roper/09_exports/packages/base/v001/textures/T_roper_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "height",
+   "value": 274
+  },
+  "head_bone": "bone_4",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "move_climb",
+    "hit_s": null
+   },
+   {
+    "id": "attack_bite",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_tendril",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_tentacle",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Roper/SKM_Roper"
+  ]
+ },
+ {
+  "slug": "behir",
+  "asset": "Behir",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/behir/09_exports/packages/base/v001/SKM_Behir.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/behir/09_exports/packages/base/v001/textures/T_behir_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/behir/09_exports/packages/base/v001/textures/T_behir_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/behir/09_exports/packages/base/v001/textures/T_behir_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "length",
+   "value": 780
+  },
+  "head_bone": "bone_3",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "move_climb",
+    "hit_s": null
+   },
+   {
+    "id": "attack_bite",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_constrict",
+    "hit_s": 0.533
+   },
+   {
+    "id": "attack_lightning_breath",
+    "hit_s": 0.533
+   },
+   {
+    "id": "attack_swallow",
+    "hit_s": 0.467
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Behir/SKM_Behir"
+  ]
+ }
+]

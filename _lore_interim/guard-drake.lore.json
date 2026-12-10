@@ -1,0 +1,317 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-06",
+ "creature": "Guard Drake",
+ "slug": "guard-drake",
+ "index_id": "guard-drake-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Guard Drake",
+   "source": "HotDQ",
+   "file": "bestiary_hotdq.json",
+   "file_sha256": "03da72224c9919505c35cd4c18bd1c1090ec036687006594077c425d29f56a29",
+   "pointer": "/monster/10",
+   "statblock_sha256": "3f4d5b32b80bd7fd8bd20fbc4a2dd0b7cddac1244365bdab03b06121aa01dc7d",
+   "size": [
+    "M"
+   ],
+   "type": "dragon",
+   "cr": "2",
+   "hasFluff": false,
+   "hasFluffImages": false,
+   "copy": false
+  },
+  {
+   "creature": "Guard Drake",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/124",
+   "statblock_sha256": "1c85f23a564c98c7ff95a8ea2ffe8df14c8d6640329f4f1f8e17b8426a57ad3a",
+   "size": [
+    "M"
+   ],
+   "type": "dragon",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Hoard of the Dragon Queen",
+   "edition": "5e",
+   "file": "fluff-bestiary-hotdq.json",
+   "id": "5et-fluff-HotDQ",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-hotdq.json",
+   "file_sha256": "273ab5dbae367732d7727f8d334f4e1f89545bc7648217115026252a605e9b3f",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Mordenkainen Presents: Monsters of the Multiverse",
+   "edition": "5e",
+   "file": "fluff-bestiary-mpmm.json",
+   "id": "5et-fluff-MPMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mpmm.json",
+   "file_sha256": "c95e2a7200998e95c138de008d4f942ac4e7b8e63fefa1063ab8d66bb969c867",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "statblock-pins",
+   "kind": "statblock_pin",
+   "file": "/mnt/project-files/phase0/pilot_statblock_pins.json",
+   "note": "Dnd-Engine 5etools bestiary snapshot 2025-11-12, pinned by sha256"
+  },
+  {
+   "id": "wiki-Guard_drake",
+   "kind": "fr_wiki",
+   "title": "Guard drake",
+   "url": "https://forgottenrealms.fandom.com/wiki/Guard_drake",
+   "revid": 1034018,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1034018",
+   "retrieved": "2026-12-06",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MPMM",
+   "name": "Guard Drake",
+   "present": true,
+   "chars": 1336,
+   "images": [
+    "bestiary/MPMM/Guard Drake.webp"
+   ]
+  },
+  {
+   "book": "HotDQ",
+   "name": "Guard Drake",
+   "present": false,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "guard-drake.lore.01",
+   "category": "appearance",
+   "text": "Looks like the chromatic dragon whose scales made it, but wingless, stunted, squat and muscular.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MPMM",
+    "locator": "entry",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mpmm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "guard-drake.lore.02",
+   "category": "appearance",
+   "text": "Skin and scale colour as the contributing dragon (black, blue, green, red, white).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Guard_drake",
+    "locator": "Infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1034018",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "guard-drake.lore.03",
+   "category": "scale",
+   "text": "Medium (5e statblocks). Hatches from a Small egg, about halfling-sized.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MPMM",
+    "locator": "entry",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mpmm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "guard-drake.lore.04",
+   "category": "behaviour",
+   "text": "Obedient and territorial watch beast; trained to guard-dog level of simple commands. Imprints on whoever feeds it first, with an aggressive but trusting bond.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MPMM",
+    "locator": "entry",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mpmm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "guard-drake.lore.05",
+   "category": "behaviour",
+   "text": "Fights mainly with bite and a strong tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Guard_drake",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1034018",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "guard-drake.lore.06",
+   "category": "ecology",
+   "text": "Created, not born: a days-long ritual with 10 lb of freely given chromatic dragon scales, fresh meat and an iron cauldron yields an egg that hatches within hours. Grows to full size in 2-3 weeks. Cannot reproduce; its scales cannot make more drakes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MPMM",
+    "locator": "entry",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mpmm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "guard-drake.lore.07",
+   "category": "ecology",
+   "text": "Understands Draconic but cannot speak; darkvision.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Guard_drake",
+    "locator": "Infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1034018",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "guard-drake.lore.08",
+   "category": "habitat",
+   "text": "Whatever terrain its source dragon favours; in practice kept by its makers as a guard beast.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Guard_drake",
+    "locator": "Infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1034018",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "guard-drake.lore.09",
+   "category": "society",
+   "text": "Bred by the Cult of Tiamat and other dragon-aligned arcane groups; the reformed Cult of the Dragon used them widely in the late 15th century DR.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Guard_drake",
+    "locator": "History",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1034018",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters",
+     "Hoard of the Dragon Queen",
+     "The Rise of Tiamat"
+    ]
+   }
+  },
+  {
+   "id": "guard-drake.lore.10",
+   "category": "variants",
+   "text": "Colour variants inherit a damage resistance: black acid, blue lightning, green poison, red fire, white cold.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Guard_drake",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1034018",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "size wording",
+   "claims": [
+    {
+     "text": "Pinned HotDQ and MPMM statblocks: Medium.",
+     "source_id": "statblock-pins"
+    },
+    {
+     "text": "Wiki lead calls them 'large reptiles' (descriptive, not size category).",
+     "source_id": "wiki-Guard_drake"
+    }
+   ],
+   "resolution": "unresolved (note only)"
+  },
+  {
+   "topic": "growth time",
+   "claims": [
+    {
+     "text": "Fully grown in two to three weeks.",
+     "source_id": "5et-fluff-MPMM"
+    },
+    {
+     "text": "Matures within three weeks.",
+     "source_id": "wiki-Guard_drake"
+    }
+   ],
+   "resolution": "unresolved (note only)"
+  },
+  {
+   "topic": "HotDQ edition",
+   "claims": [
+    {
+     "text": "Pinned HotDQ statblock has no fluff at all; lore comes from MPMM / Volo's Guide.",
+     "source_id": "5et-fluff-HotDQ"
+    }
+   ],
+   "resolution": "unresolved (note only)"
+  }
+ ],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MPMM",
+   "wiki-Guard_drake"
+  ],
+  "scale": [
+   "5et-fluff-MPMM"
+  ],
+  "behaviour": [
+   "5et-fluff-MPMM",
+   "wiki-Guard_drake"
+  ],
+  "habitat": [
+   "wiki-Guard_drake"
+  ],
+  "ecology": [
+   "5et-fluff-MPMM",
+   "wiki-Guard_drake"
+  ],
+  "society": [
+   "wiki-Guard_drake"
+  ],
+  "variants": [
+   "wiki-Guard_drake"
+  ],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

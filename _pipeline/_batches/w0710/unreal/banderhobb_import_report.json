@@ -1,0 +1,74 @@
+{
+ "slug": "banderhobb",
+ "asset": "Banderhobb",
+ "dest": "/Game/ASOT/Creatures/Banderhobb",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Banderhobb/SKM_Banderhobb",
+  "SK": "/Game/ASOT/Creatures/Banderhobb/SK_Banderhobb",
+  "PHYS": "/Game/ASOT/Creatures/Banderhobb/PHYS_Banderhobb",
+  "ABP": "/Game/ASOT/Creatures/Banderhobb/ABP_Banderhobb",
+  "BP": "/Game/ASOT/Creatures/Banderhobb/BP_Banderhobb",
+  "MI": "/Game/ASOT/Creatures/Banderhobb/Materials/MI_Banderhobb",
+  "T_BC": "/Game/ASOT/Creatures/Banderhobb/Textures/T_Banderhobb_BC",
+  "T_N": "/Game/ASOT/Creatures/Banderhobb/Textures/T_Banderhobb_N",
+  "T_ORM": "/Game/ASOT/Creatures/Banderhobb/Textures/T_Banderhobb_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Banderhobb/Materials/MI_Banderhobb.MI_Banderhobb"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Banderhobb/Animations/AS_Banderhobb_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Banderhobb/Animations/AS_Banderhobb_move_walk",
+   "length_s": 0.8,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/Banderhobb/Animations/AS_Banderhobb_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_tongue",
+   "asset": "/Game/ASOT/Creatures/Banderhobb/Animations/AS_Banderhobb_attack_tongue",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_swallow",
+   "asset": "/Game/ASOT/Creatures/Banderhobb/Animations/AS_Banderhobb_attack_swallow",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.467
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Banderhobb/Animations/AS_Banderhobb_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Banderhobb/Animations/AS_Banderhobb_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

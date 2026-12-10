@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "chitine",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "f8bf6ff84bc49998883fbd0b1d155ffe6d3cd694fe0d821ead0d7bc127b4d9d3",
+  "tris": 374614,
+  "non_manifold_edges": 361122,
+  "boundary_edges": 361120,
+  "shells": 47712,
+  "largest_shell_faces": 1610
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001",
+  "slug": "chitine",
+  "measure": "height",
+  "target_cm": 122.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004009199604840147
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 94862,
+  "bbox_cm": [
+   161.12,
+   88.58,
+   122.05
+  ],
+  "origin_z_min_cm": -0.015,
+  "measure": "height",
+  "measured_cm": 122.05,
+  "target_cm": 122.0,
+  "scale_error_pct": 0.04,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\textures\\T_chitine_BC_raw.png",
+   "px": 4096,
+   "sha256": "2e4988d4b9f8368cad7c66dbaf55a6ed706e59a9df776264099b6b9b873ba861"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\textures\\T_chitine_BC.png",
+   "px": 4096,
+   "sha256": "4f8afe03c4f58d0854af629eb26eb9cc65aab9559d705f2baadd8b298614b395"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\textures\\T_chitine_N.png",
+   "px": 4096,
+   "sha256": "8d1a3238b7c9cf165d8ae6cc32e44b4be907b799776e77ba1b6e6391874dde78"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\textures\\T_chitine_ORM.png",
+   "px": 4096,
+   "sha256": "19708a628f93c791e9b376eb64498ab9540de73af66faec5e77a47c16389b1bf"
+  }
+ },
+ "delight": {
+  "lum_up": 0.24724623560905457,
+  "lum_down": 0.03218454122543335,
+  "ratio_up_over_down": 7.682,
+  "bc_srgb_p02_p98": [
+   0.0,
+   121.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2678995728492737,
+    "lum_down": 0.031347163021564484,
+    "ratio_up_over_down": 8.546,
+    "bc_srgb_p02_p98": [
+     0.0,
+     149.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.776,
+    -0.9839,
+    -0.3025,
+    0.142,
+    0.7145,
+    1.2441,
+    -0.6626,
+    -1.0808,
+    -0.5195,
+    -0.0778,
+    0.1172,
+    0.4109,
+    -0.5541,
+    -1.0204,
+    -0.4001,
+    -0.0832,
+    -0.011,
+    0.254,
+    -0.4603,
+    -0.7666,
+    -0.3534,
+    -0.0466,
+    -0.0102,
+    0.2672,
+    -0.4948,
+    -0.4443,
+    -0.2676,
+    0.0566,
+    0.09,
+    0.2916,
+    -0.4565,
+    -0.225,
+    -0.1524,
+    0.0703,
+    0.1672,
+    0.2749,
+    -0.3869,
+    -0.3549,
+    -0.1854,
+    0.015,
+    0.1916,
+    0.2798,
+    -0.3856,
+    -0.3826,
+    -0.1614,
+    -0.0245,
+    0.1922,
+    0.2356,
+    -0.4821,
+    -0.5277,
+    -0.1849,
+    -0.0816,
+    0.1691,
+    0.2815,
+    -0.6638,
+    -0.5046,
+    -0.2542,
+    0.0373,
+    0.1584,
+    0.2935,
+    -0.7312,
+    -0.4667,
+    -0.2787,
+    0.0545,
+    0.189,
+    0.3907,
+    -0.8694,
+    -0.8937,
+    -0.0974,
+    0.7283,
+    1.3187,
+    0.5936
+   ],
+   "shade_p05_p95": [
+    0.46,
+    3.47
+   ],
+   "after": {
+    "lum_up": 0.24724623560905457,
+    "lum_down": 0.03218454122543335,
+    "ratio_up_over_down": 7.682,
+    "bc_srgb_p02_p98": [
+     0.0,
+     121.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     97.6,
+     96.1,
+     96.5
+    ],
+    "before_mean_srgb": [
+     20.9,
+     20.3,
+     19.8
+    ],
+    "spread_gain": [
+     1.6,
+     1.6,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.6283325552940369,
+     "lum_down": 0.29826316237449646,
+     "ratio_up_over_down": 2.107,
+     "bc_srgb_p02_p98": [
+      63.8,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\SM_chitine.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\SM_chitine.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.14,
+  "orient_scale": 3.9,
+  "remesh_decimate": 7.6,
+  "uv": 0.23,
+  "bake_emit": 17.69,
+  "bake_normal": 4.23,
+  "bake_objnormal": 5.34,
+  "bake_ao": 5.45,
+  "delight_check": 7.35,
+  "export": 1.17,
+  "renders": 0.82
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

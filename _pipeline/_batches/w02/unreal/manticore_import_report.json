@@ -1,0 +1,88 @@
+{
+ "slug": "manticore",
+ "asset": "Manticore",
+ "dest": "/Game/ASOT/Creatures/Manticore",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Manticore/SKM_Manticore",
+  "SK": "/Game/ASOT/Creatures/Manticore/SK_Manticore",
+  "PHYS": "/Game/ASOT/Creatures/Manticore/PHYS_Manticore",
+  "ABP": "/Game/ASOT/Creatures/Manticore/ABP_Manticore",
+  "BP": "/Game/ASOT/Creatures/Manticore/BP_Manticore",
+  "MI": "/Game/ASOT/Creatures/Manticore/Materials/MI_Manticore",
+  "T_BC": "/Game/ASOT/Creatures/Manticore/Textures/T_Manticore_BC",
+  "T_N": "/Game/ASOT/Creatures/Manticore/Textures/T_Manticore_N",
+  "T_ORM": "/Game/ASOT/Creatures/Manticore/Textures/T_Manticore_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Manticore/Materials/MI_Manticore.MI_Manticore"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Manticore/Animations/AS_Manticore_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Manticore/Animations/AS_Manticore_move_walk",
+   "length_s": 0.7,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_fly",
+   "asset": "/Game/ASOT/Creatures/Manticore/Animations/AS_Manticore_move_fly",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/Manticore/Animations/AS_Manticore_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_claw",
+   "asset": "/Game/ASOT/Creatures/Manticore/Animations/AS_Manticore_attack_claw",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_tail_spike",
+   "asset": "/Game/ASOT/Creatures/Manticore/Animations/AS_Manticore_attack_tail_spike",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_rend",
+   "asset": "/Game/ASOT/Creatures/Manticore/Animations/AS_Manticore_attack_rend",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Manticore/Animations/AS_Manticore_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Manticore/Animations/AS_Manticore_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

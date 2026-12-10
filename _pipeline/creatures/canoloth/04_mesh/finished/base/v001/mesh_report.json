@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "canoloth",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "eda5080a41e3eec6fcaafaeea2900025ddcba9d7c28a28f3f5bf1734280b912d",
+  "tris": 372804,
+  "non_manifold_edges": 154704,
+  "boundary_edges": 154704,
+  "shells": 9163,
+  "largest_shell_faces": 3018
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001",
+  "slug": "canoloth",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.008189390342712839
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 275846,
+  "bbox_cm": [
+   329.01,
+   300.01,
+   263.09
+  ],
+  "origin_z_min_cm": 0.044,
+  "measure": "length",
+  "measured_cm": 300.01,
+  "target_cm": 300.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\textures\\T_canoloth_BC_raw.png",
+   "px": 4096,
+   "sha256": "b90e77474194e0366461a1933392a881f767b47a332f3c30d248e00f08824341"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\textures\\T_canoloth_BC.png",
+   "px": 4096,
+   "sha256": "9df9d3156c4aaa11b3815a434a1d738eb6bcc5442c472c44fa14faaf471cdf0b"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\textures\\T_canoloth_N.png",
+   "px": 4096,
+   "sha256": "800fde23bed1ed04ffc05d293c93582b0b1bb6969574ae5ddbc0640fd39dd7bf"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\textures\\T_canoloth_ORM.png",
+   "px": 4096,
+   "sha256": "0606f7ef88d587ca8244cd5a6c3917aba014e2656f811e477cfdbdd8a92fabb0"
+  }
+ },
+ "delight": {
+  "lum_up": 0.17776554822921753,
+  "lum_down": 0.017934974282979965,
+  "ratio_up_over_down": 9.912,
+  "bc_srgb_p02_p98": [
+   0.0,
+   76.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.1827581524848938,
+    "lum_down": 0.01553269475698471,
+    "ratio_up_over_down": 11.766,
+    "bc_srgb_p02_p98": [
+     0.0,
+     79.3
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.0379,
+    -1.0198,
+    -0.7643,
+    -0.4067,
+    -0.0992,
+    0.245,
+    -0.0225,
+    -0.9609,
+    -0.644,
+    -0.2687,
+    0.0186,
+    0.2626,
+    -0.0074,
+    -0.9649,
+    -0.5034,
+    -0.1293,
+    0.1344,
+    0.2435,
+    -0.0068,
+    -0.842,
+    -0.5177,
+    -0.0761,
+    0.1155,
+    0.2465,
+    -0.0683,
+    -0.7786,
+    -0.5277,
+    0.0021,
+    0.1488,
+    0.2906,
+    -0.1488,
+    -0.6664,
+    -0.4068,
+    0.0833,
+    0.1577,
+    0.4205,
+    -0.1756,
+    -0.4726,
+    -0.1687,
+    0.0916,
+    0.1864,
+    0.4228,
+    -0.1977,
+    -0.4144,
+    -0.0171,
+    0.0845,
+    0.2513,
+    0.4494,
+    -0.3011,
+    -0.3489,
+    0.077,
+    0.1441,
+    0.3029,
+    0.537,
+    -0.3479,
+    -0.364,
+    -0.0293,
+    0.2195,
+    0.3183,
+    0.6181,
+    -0.4128,
+    -0.1226,
+    0.3441,
+    0.3441,
+    0.4908,
+    0.6296,
+    -0.4482,
+    0.291,
+    0.8138,
+    0.4852,
+    0.3653,
+    0.5981
+   ],
+   "shade_p05_p95": [
+    0.596,
+    1.819
+   ],
+   "after": {
+    "lum_up": 0.17776554822921753,
+    "lum_down": 0.017934974282979965,
+    "ratio_up_over_down": 9.912,
+    "bc_srgb_p02_p98": [
+     0.0,
+     76.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     117.5,
+     75.0,
+     87.0
+    ],
+    "before_mean_srgb": [
+     15.4,
+     11.8,
+     13.1
+    ],
+    "spread_gain": [
+     1.415,
+     1.586,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.5264191627502441,
+     "lum_down": 0.2834770083427429,
+     "ratio_up_over_down": 1.857,
+     "bc_srgb_p02_p98": [
+      65.3,
+      178.3
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\SM_canoloth.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\SM_canoloth.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\canoloth\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.44,
+  "orient_scale": 9.6,
+  "remesh_decimate": 22.53,
+  "uv": 0.47,
+  "bake_emit": 17.58,
+  "bake_normal": 4.27,
+  "bake_objnormal": 5.22,
+  "bake_ao": 6.06,
+  "delight_check": 7.39,
+  "export": 1.19,
+  "renders": 0.76
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

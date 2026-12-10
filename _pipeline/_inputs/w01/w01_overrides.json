@@ -1,0 +1,335 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 1 provisional overrides (Claude, 2026-12-07); facts from _lore_interim/w01",
+ "notes": {
+  "xorn": "Radial tripod: no family fits; many_legged with 3 legs + 3 arms (PD-11 new family needed). Tall as it is wide (5 ft), so length = height; quadruped stance requires length as primary.",
+  "mimic": "Chest form is the base mesh; reveal (lid hinge, teeth, tongue, pseudopods) keyed as rigid_object parts. Size default length (PD-05).",
+  "roper": "Tendril stalk: many_legged with six tendril chains and no walking legs; crawls on cilia (root motion only).",
+  "behir": "40 ft adult is long for a 15 ft space; body coils. Twelve legs on a serpentine spine.",
+  "brown-bear": "Route K: Fab bear is rigged and animated; check its scale against 274 cm."
+ },
+ "creatures": {
+  "ogre": {
+   "family": "biped_monster",
+   "stance": "upright_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 305,
+     "fact_id": "ogre.lore.05"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Common ogre",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "hair",
+     "surface": "fur",
+     "shading": "masked"
+    },
+    {
+     "part": "pelts",
+     "surface": "fur",
+     "shading": "default_lit"
+    },
+    {
+     "part": "necklace",
+     "surface": "bone",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "brown-bear": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "K",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 274,
+     "fact_id": "brown-bear.lore.02"
+    }
+   },
+   "canon_edition": "5e/5.5e (real-world brown bear)",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Brown bear",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "fur",
+     "shading": "masked"
+    },
+    {
+     "part": "claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    }
+   ],
+   "render_path": "classic_lod",
+   "render_path_reason": "Fur likely needs cards or groom; UE 5.8 skinned Nanite lacks grooms (PD-10). Kitbash source: Fab Animals_Warrior_Pack SK_Bear_Body",
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07",
+    "PD-10"
+   ]
+  },
+  "troglodyte": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 168,
+     "fact_id": "troglodyte.lore.04"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Troglodyte",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    },
+    {
+     "part": "claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "xorn": {
+   "family": "many_legged",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 152,
+     "fact_id": "xorn.lore.03"
+    },
+    "height": {
+     "cm": 152,
+     "fact_id": "xorn.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Xorn",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "stone",
+     "shading": "default_lit"
+    },
+    {
+     "part": "talons",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07",
+    "PD-11"
+   ]
+  },
+  "mimic": {
+   "family": "rigid_object",
+   "stance": "object",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 152,
+     "default": true
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Treasure-chest mimic",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "shell",
+     "surface": "wood",
+     "shading": "default_lit"
+    },
+    {
+     "part": "bands",
+     "surface": "metal",
+     "shading": "default_lit"
+    },
+    {
+     "part": "maw",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "tongue_pseudopods",
+     "surface": "other",
+     "shading": "subsurface"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07",
+    "PD-05"
+   ]
+  },
+  "roper": {
+   "family": "many_legged",
+   "stance": "object",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 274,
+     "fact_id": "roper.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Roper",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "stone",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eye",
+     "surface": "eye",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "tendrils",
+     "surface": "skin",
+     "shading": "subsurface"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07",
+    "PD-11"
+   ]
+  },
+  "behir": {
+   "family": "serpentine",
+   "stance": "serpentine",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 1219,
+     "fact_id": "behir.lore.03"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Behir",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    },
+    {
+     "part": "horns",
+     "surface": "horn",
+     "shading": "default_lit"
+    },
+    {
+     "part": "teeth_claws",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  }
+ }
+}

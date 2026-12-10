@@ -1,0 +1,54 @@
+{
+  "name": "w01_roper_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 274,
+    "measure": "height",
+    "upright": "none"
+  },
+  "faces": 396373,
+  "vertices": 334303,
+  "extents": [
+    0.8612,
+    0.8599,
+    1.0
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 121.5,
+    "refine_s": 154.9,
+    "retexture_s": 80.6
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 274.0,
+    "measure": "height",
+    "pivot": "base",
+    "domain": null,
+    "class": "large",
+    "scale_from_raw": 3.186309,
+    "raw_extents": [
+      0.8612,
+      0.8599,
+      1.0
+    ],
+    "final_cm": {
+      "width_x": 274.4,
+      "height_y": 274.0,
+      "depth_z": 318.6
+    }
+  }
+}

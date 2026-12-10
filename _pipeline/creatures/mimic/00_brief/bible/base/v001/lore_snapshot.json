@@ -1,0 +1,283 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-07",
+ "creature": "Mimic",
+ "slug": "mimic",
+ "index_id": "mimic-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Mimic",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/272",
+   "statblock_sha256": "466d2692a6deae079b9fe4b0692fe345d2c41a408193b18384376bb5421c2d39",
+   "size": [
+    "M"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Mimic",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/299",
+   "statblock_sha256": "54d19ccf2406f7a5801190a34b702c9beeade01d33aef6b4ea4d9b21223f2dcc",
+   "size": [
+    "M"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Mimic",
+   "kind": "fr_wiki",
+   "title": "Mimic",
+   "url": "https://forgottenrealms.fandom.com/wiki/Mimic",
+   "revid": 1097795,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1097795",
+   "retrieved": "2026-12-07",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Mimic",
+   "present": true,
+   "chars": 1401,
+   "images": [
+    "bestiary/MM/Mimic.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Mimic",
+   "present": true,
+   "chars": 1137,
+   "images": [
+    "bestiary/XMM/Mimic.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "mimic.lore.01",
+   "category": "appearance",
+   "text": "True form is a blob-like roaming stomach covered with eyes and teeth; natural skin is rough speckled grey like granite.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Mimic",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "mimic.lore.02",
+   "category": "appearance",
+   "text": "Copies objects of about its own size, matching wood, stone or metal texture and colour; in dungeons most often a chest or door.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Imitative Predators",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "mimic.lore.03",
+   "category": "appearance",
+   "text": "Wood-grain look comes from a brown pigment fluid pumped through surface capillaries, visible in wounds.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Mimic",
+    "locator": "Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1097795",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "game/Baldur's Gate III",
+     "dragon/75/Ecology of the Mimic"
+    ]
+   }
+  },
+  {
+   "id": "mimic.lore.04",
+   "category": "scale",
+   "text": "Keeps its volume when it changes shape, so its disguises are objects of roughly its own size.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Mimic",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1097795",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 5th edition",
+     "dragon/75/Ecology of the Mimic"
+    ]
+   }
+  },
+  {
+   "id": "mimic.lore.05",
+   "category": "behaviour",
+   "text": "Waits motionless until prey touches it, then sprouts pseudopods, glues the victim with adhesive and bites.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Imitative Predators",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "mimic.lore.06",
+   "category": "behaviour",
+   "text": "After a meal it usually moves on, changes form and waits again.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Mimic",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "mimic.lore.07",
+   "category": "ecology",
+   "text": "Solitary; one or two humanoids feed it for weeks; reproduces by splitting.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Mimic",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1097795",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "dragon/75/Ecology of the Mimic",
+     "web/Forging the Realms/Hulther's Mimics",
+     "Tasha's Cauldron of Everything",
+     "game/Neverwinter"
+    ]
+   }
+  },
+  {
+   "id": "mimic.lore.08",
+   "category": "habitat",
+   "text": "Underdark and urban.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Habitat",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "mimic.lore.09",
+   "category": "society",
+   "text": "A rare clever few speak Common or Undercommon and trade safe passage for food.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Cunning Hunters",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "mimic.lore.10",
+   "category": "variants",
+   "text": "Killer mimics (bigger, dumber), common mimics (smaller, can talk), book mimics, colony mimics, frost mimics.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Mimic",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1097795",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "dragon/75/Ecology of the Mimic",
+     "web/Forging the Realms/Hulther's Mimics",
+     "Tasha's Cauldron of Everything",
+     "game/Neverwinter"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM",
+   "wiki-Mimic"
+  ],
+  "scale": [
+   "wiki-Mimic"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM"
+  ],
+  "habitat": [
+   "5et-fluff-XMM"
+  ],
+  "ecology": [
+   "wiki-Mimic"
+  ],
+  "society": [
+   "5et-fluff-MM"
+  ],
+  "variants": [
+   "wiki-Mimic"
+  ],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "uses",
+  "history"
+ ],
+ "notes": [
+  "Disguise forms (chest, door, ...) are a gameplay state of one creature, not D5 edition variants. Build the chest form as the base mesh with a reveal (teeth, tongue, pseudopods)."
+ ]
+}

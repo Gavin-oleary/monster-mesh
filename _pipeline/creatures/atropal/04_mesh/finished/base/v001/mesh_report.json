@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "atropal",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "c9e228d568c8f33ec1e051d50e0ed7b41b4d26ba96cb67555493782ee8fa4f34",
+  "tris": 386534,
+  "non_manifold_edges": 185908,
+  "boundary_edges": 185908,
+  "shells": 15406,
+  "largest_shell_faces": 3476
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001",
+  "slug": "atropal",
+  "measure": "length",
+  "target_cm": 366.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.014612348593227542
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 400679,
+  "bbox_cm": [
+   587.81,
+   365.97,
+   521.34
+  ],
+  "origin_z_min_cm": -0.009,
+  "measure": "length",
+  "measured_cm": 365.97,
+  "target_cm": 366.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\textures\\T_atropal_BC_raw.png",
+   "px": 4096,
+   "sha256": "7f2fbada685f05a14bfec153557e19e413b3a2e9306d8a9e4fb874589986b790"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\textures\\T_atropal_BC.png",
+   "px": 4096,
+   "sha256": "11ae2ba437a26f543ef3b6ec0b01172c7dc522f5957e11cf14562d6f3f6ce5c9"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\textures\\T_atropal_N.png",
+   "px": 4096,
+   "sha256": "cf82b2c91dd7255817af5bd90c8bb58248b1c5b643b06ee74b02267675414800"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\textures\\T_atropal_ORM.png",
+   "px": 4096,
+   "sha256": "a2c0d7e85795b9a5c1a72eb6588476615ab6e712de82ff150f25b2261e5c0da1"
+  }
+ },
+ "delight": {
+  "lum_up": 0.34361547231674194,
+  "lum_down": 0.04713579639792442,
+  "ratio_up_over_down": 7.29,
+  "bc_srgb_p02_p98": [
+   0.0,
+   131.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3528379797935486,
+    "lum_down": 0.04200948774814606,
+    "ratio_up_over_down": 8.399,
+    "bc_srgb_p02_p98": [
+     0.0,
+     127.7
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4936,
+    -0.2918,
+    -0.1582,
+    -0.2396,
+    -0.139,
+    0.0492,
+    -0.4752,
+    -0.3438,
+    -0.0982,
+    -0.066,
+    -0.045,
+    0.0755,
+    -0.2332,
+    -0.1964,
+    -0.2081,
+    -0.0659,
+    -0.0046,
+    0.0631,
+    0.0018,
+    -0.0154,
+    -0.1953,
+    -0.0411,
+    0.0856,
+    0.0489,
+    0.0494,
+    0.0697,
+    -0.1481,
+    -0.0023,
+    0.1436,
+    0.0618,
+    0.1083,
+    0.0926,
+    -0.1231,
+    0.0715,
+    0.1952,
+    0.1054,
+    0.0966,
+    0.1138,
+    -0.0715,
+    0.0477,
+    0.1821,
+    0.1861,
+    0.072,
+    0.0351,
+    -0.0285,
+    0.0499,
+    0.1637,
+    0.1901,
+    0.0314,
+    -0.0684,
+    0.0922,
+    0.1564,
+    0.1904,
+    0.223,
+    -0.0682,
+    -0.1252,
+    0.1951,
+    0.1906,
+    0.195,
+    0.1442,
+    -0.1085,
+    -0.0082,
+    0.233,
+    0.1735,
+    0.1899,
+    0.0976,
+    -0.2273,
+    0.1028,
+    0.1854,
+    0.0537,
+    0.1948,
+    0.0807
+   ],
+   "shade_p05_p95": [
+    0.622,
+    1.215
+   ],
+   "after": {
+    "lum_up": 0.34361547231674194,
+    "lum_down": 0.04713579639792442,
+    "ratio_up_over_down": 7.29,
+    "bc_srgb_p02_p98": [
+     0.0,
+     131.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     103.4,
+     106.8,
+     114.0
+    ],
+    "before_mean_srgb": [
+     33.8,
+     33.9,
+     35.2
+    ],
+    "spread_gain": [
+     0.811,
+     0.798,
+     0.735
+    ],
+    "after": {
+     "lum_up": 0.5855448246002197,
+     "lum_down": 0.349481463432312,
+     "ratio_up_over_down": 1.675,
+     "bc_srgb_p02_p98": [
+      79.6,
+      183.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\SM_atropal.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\SM_atropal.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\atropal\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.06,
+  "orient_scale": 5.29,
+  "remesh_decimate": 9.58,
+  "uv": 0.69,
+  "bake_emit": 17.2,
+  "bake_normal": 4.6,
+  "bake_objnormal": 5.29,
+  "bake_ao": 5.56,
+  "delight_check": 7.49,
+  "export": 1.27,
+  "renders": 0.72
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

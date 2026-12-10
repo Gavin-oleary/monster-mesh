@@ -1,0 +1,101 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "owlbear",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\SM_owlbear.glb",
+  "sha256": "51d3240eebbdb1b0671d2e38c0d6d90465a07092dd61b9c551b5d712b99d9c4b"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "3c4c3324d7cbe63ff45e6abaace684efb8ee66b34175bfd6fb49ceee7ba4a877",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "1d46901e612c6cb78ea0d9f7363cd0afa05cda09ec5652cdb3ff488369b67dc0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "1145cf34f739b093b31b79cd2a580b04c288d489158cd5267de947d2655fb9d9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "7fd096d2079c57dfa96aa9d76a022fde8279822b954711a605fb0dc35aa72464",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "d5ed6baa5ac9baf4a010648739c8ae6cd6198140563a6c74f22c068b8eac8ab7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "d120606135d4132669f233fccc4342537edd794a2a0b1811e60aacbaa04938a6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "0c3b2cc603f9be138feb9c60b2b952a53023aa93a675e3336af222075b2d0fb2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  197.9,
+  244.0,
+  210.1
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

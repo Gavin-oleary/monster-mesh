@@ -1,0 +1,164 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Bodak",
+ "slug": "bodak",
+ "index_id": "bodak-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Bodak",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/29",
+   "statblock_sha256": "f95fcd831e6d2686e8a3d2c60f6100afe0821058e3d72b4bebfed41ba131e8bc",
+   "size": [
+    "M"
+   ],
+   "type": "undead",
+   "cr": "6",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Bodak",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/15",
+   "statblock_sha256": "c11ef6f357530d078b88aab035093033fa289dfe3b57661c85655ef0b0053754",
+   "size": [
+    "M"
+   ],
+   "type": "undead",
+   "cr": "6",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Bodak",
+   "kind": "fr_wiki",
+   "title": "Bodak",
+   "url": "https://forgottenrealms.fandom.com/wiki/Bodak",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "bodak.lore.01",
+   "category": "appearance",
+   "text": "Hairless, deathly pale or grey humanoid with a face twisted in mad horror and empty milky oval eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bodak",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual II 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "bodak.lore.02",
+   "category": "behaviour",
+   "text": "Undead remnant of a worshipper of evil, given over to destruction.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bodak",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual II 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "bodak.lore.03",
+   "category": "scale",
+   "text": "Medium undead; modelled about 6 ft (183 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bodak",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "bodak.lore.04",
+   "category": "combat",
+   "text": "Its death gaze withers living creatures.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bodak",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual II 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "bodak.lore.05",
+   "category": "habitat",
+   "text": "The Abyss and places of great evil.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bodak",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual II 1st edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Bodak"
+  ],
+  "scale": [
+   "wiki-Bodak"
+  ],
+  "behaviour": [
+   "wiki-Bodak"
+  ],
+  "habitat": [
+   "wiki-Bodak"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

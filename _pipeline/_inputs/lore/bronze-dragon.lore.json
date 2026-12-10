@@ -1,0 +1,266 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-08",
+ "creature": "Adult Bronze Dragon",
+ "slug": "bronze-dragon",
+ "index_id": "bronze-dragon-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Adult Bronze Dragon",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/8",
+   "statblock_sha256": "823bd7619df768a8d53b2d05635fbf86b87ea31a0fdae12fcf2ff70cfcd1d425",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "15",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Adult Bronze Dragon",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/8",
+   "statblock_sha256": "c2638d183b875c4190b5013628b7224b8fb23255c707dc93f85fd080c471156f",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "15",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Bronze_dragon",
+   "kind": "fr_wiki",
+   "title": "Bronze dragon",
+   "url": "https://forgottenrealms.fandom.com/wiki/Bronze_dragon",
+   "revid": 1112570,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1112570",
+   "retrieved": "2026-12-08",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Adult Bronze Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Adult Bronze Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "bronze-dragon.lore.01",
+   "category": "appearance",
+   "text": "Reflective bronze scales; wings often tipped with green; a large frill runs down the upper neck.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bronze_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112570",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: The Book of Dragons",
+     "Volo's Guide to the Dalelands"
+    ]
+   }
+  },
+  {
+   "id": "bronze-dragon.lore.02",
+   "category": "appearance",
+   "text": "Ribbed, fluted head crest with curving horns, spines on jaw and chin; webbed feet and smooth scales for swimming.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Bronze Dragon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "bronze-dragon.lore.03",
+   "category": "appearance",
+   "text": "Pupils fade with age until the eyes look like glowing green orbs; wyrmlings are yellow tinged green.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Bronze Dragon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "bronze-dragon.lore.04",
+   "category": "scale",
+   "text": "Adult is Huge in 5e (Ancient is Gargantuan). No length is given in the sources; ASOT uses a provisional 1,500 cm nose-to-tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bronze_dragon",
+    "locator": "infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112570",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition (revised)",
+     "Monster Manual 5th edition",
+     "Fizban's Treasury of Dragons",
+     "Draconomicon: Metallic Dragons",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Draconomicon: The Book of Dragons"
+    ]
+   }
+  },
+  {
+   "id": "bronze-dragon.lore.05",
+   "category": "behaviour",
+   "text": "Breathes a line of lightning or a repulsion cone; can change shape into animals or humanoids.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bronze_dragon",
+    "locator": "Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112570",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: The Book of Dragons",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "bronze-dragon.lore.06",
+   "category": "behaviour",
+   "text": "Opposes tyranny and joins armies fighting for a just cause; often helps humans in disguise.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "War Machines",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "bronze-dragon.lore.07",
+   "category": "habitat",
+   "text": "Coastal caves with underwater entrances; may rebuild a wrecked ship inside the lair as a vault or nest.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "A Bronze Dragon's Lair",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "bronze-dragon.lore.08",
+   "category": "ecology",
+   "text": "Eats fish and aquatic plants; swallows stones and coins as gizzard stones.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bronze_dragon",
+    "locator": "Diet",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112570",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/134/The Ecology of the Red Dragon"
+    ]
+   }
+  },
+  {
+   "id": "bronze-dragon.lore.09",
+   "category": "society",
+   "text": "The most social dragons; mate for life and often swim and play in groups.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bronze_dragon",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112570",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: The Book of Dragons"
+    ]
+   }
+  },
+  {
+   "id": "bronze-dragon.lore.10",
+   "category": "history",
+   "text": "Ansur, an adult bronze, slumbered beneath Wyrm's Rock in Baldur's Gate.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Bronze_dragon",
+    "locator": "Notable Bronze Dragons",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112570",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Dungeons & Dragons Starter Set (2022)/Dragons of Stormwreck Isle",
+     "Waterdeep: Dragon Heist"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Bronze_dragon"
+  ],
+  "scale": [
+   "wiki-Bronze_dragon"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "wiki-Bronze_dragon"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [
+   "wiki-Bronze_dragon"
+  ],
+  "society": [
+   "wiki-Bronze_dragon"
+  ],
+  "variants": [],
+  "uses": [],
+  "history": [
+   "wiki-Bronze_dragon"
+  ]
+ },
+ "gaps": [
+  "variants",
+  "uses"
+ ],
+ "notes": []
+}

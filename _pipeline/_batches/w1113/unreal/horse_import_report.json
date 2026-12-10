@@ -1,0 +1,60 @@
+{
+ "slug": "horse",
+ "asset": "Horse",
+ "dest": "/Game/ASOT/Creatures/Horse",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Horse/SKM_Horse",
+  "SK": "/Game/ASOT/Creatures/Horse/SK_Horse",
+  "PHYS": "/Game/ASOT/Creatures/Horse/PHYS_Horse",
+  "ABP": "/Game/ASOT/Creatures/Horse/ABP_Horse",
+  "BP": "/Game/ASOT/Creatures/Horse/BP_Horse",
+  "MI": "/Game/ASOT/Creatures/Horse/Materials/MI_Horse",
+  "T_BC": "/Game/ASOT/Creatures/Horse/Textures/T_Horse_BC",
+  "T_N": "/Game/ASOT/Creatures/Horse/Textures/T_Horse_N",
+  "T_ORM": "/Game/ASOT/Creatures/Horse/Textures/T_Horse_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Horse/Materials/MI_Horse.MI_Horse"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Horse/Animations/AS_Horse_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Horse/Animations/AS_Horse_move_walk",
+   "length_s": 0.5,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_hooves",
+   "asset": "/Game/ASOT/Creatures/Horse/Animations/AS_Horse_attack_hooves",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Horse/Animations/AS_Horse_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Horse/Animations/AS_Horse_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

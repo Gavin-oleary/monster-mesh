@@ -1,0 +1,529 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-06",
+ "creature": "Troll",
+ "slug": "troll",
+ "index_id": "troll-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Troll",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/395",
+   "statblock_sha256": "950df15e08299b7ac454f90550fc28b463f6da8732f92214d1813b1dcad01713",
+   "size": [
+    "L"
+   ],
+   "type": "giant",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Troll",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/443",
+   "statblock_sha256": "c6d1a0f7a14c882ecd37aacff00414036e154d71075ee163401e1ad28cba6163",
+   "size": [
+    "L"
+   ],
+   "type": "giant",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-06",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "statblock-pins",
+   "kind": "statblock_pin",
+   "file": "/mnt/project-files/phase0/pilot_statblock_pins.json",
+   "note": "Dnd-Engine 5etools bestiary snapshot 2025-11-12, pinned by sha256"
+  },
+  {
+   "id": "wiki-Troll",
+   "kind": "fr_wiki",
+   "title": "Troll",
+   "url": "https://forgottenrealms.fandom.com/wiki/Troll",
+   "revid": 1110891,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+   "retrieved": "2026-12-06",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Troll",
+   "present": true,
+   "chars": 1255,
+   "images": [
+    "bestiary/MM/Troll.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Troll",
+   "present": true,
+   "chars": 730,
+   "images": [
+    "bestiary/XMM/Troll.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "troll.lore.01",
+   "category": "appearance",
+   "text": "Gangly giant with long ungainly legs, a deceptively thin body and long arms ending in large claws; walks with a severe hunch so the backs of the hands drag on the ground, and the arms hang still when it runs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual 4th edition",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.02",
+   "category": "appearance",
+   "text": "Thick rubbery hide in mossy green, putrid grey, or mottled grey-green; messy hair-like growth on the skull, black or iron/steel grey.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Infobox + Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Powers & Pantheons",
+     "Monster Manual 3rd edition",
+     "dragon/301/Malignant Growth: The Ecology of the Troll"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.03",
+   "category": "appearance",
+   "text": "Misshapen brute; 5.5e framing is a 'loathsome, regenerating lurker'.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Troll",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "troll.lore.04",
+   "category": "scale",
+   "text": "Typical adult about 9 ft (274 cm) tall, about 500 lb (227 kg); some grow larger ('fell trolls' in the size sense). Females are typically larger and stronger than males.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Infobox + Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Powers & Pantheons",
+     "Monster Manual 3rd edition",
+     "dragon/301/Malignant Growth: The Ecology of the Troll"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.05",
+   "category": "behaviour",
+   "text": "Regenerates from wounds and regrows severed limbs, even the head; severed limbs keep moving and attacking. Only fire or acid stops the regeneration.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Troll",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "troll.lore.06",
+   "category": "behaviour",
+   "text": "Can reattach severed parts; enraged trolls single out whoever is using fire or acid on them.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Regeneration",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "troll.lore.07",
+   "category": "behaviour",
+   "text": "Fights by flailing wildly with clawed hands plus a fierce bite, seldom uses weapons, sometimes throws large stones before closing in; no fear of death.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "Monster Manual 3rd edition",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.08",
+   "category": "behaviour",
+   "text": "Surprisingly agile and a skilled climber despite the awkward build.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual 4th edition",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.09",
+   "category": "behaviour",
+   "text": "Creeps out to prey on smaller creatures and drags captives back to its lair; seeks revenge on those who felled it if it recovers.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Troll",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "troll.lore.10",
+   "category": "ecology",
+   "text": "Eats anything it can catch; voracious appetite drives it to strip an area and move on.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "troll.lore.11",
+   "category": "ecology",
+   "text": "Senses are unbalanced: poor hearing and light sensitivity, but a superior sense of smell. Has darkvision.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Biology + Infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 5th edition",
+     "Feathered Dragon",
+     "Swords of Eveningstar/Hardcover 2006",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Powers & Pantheons",
+     "Monster Manual 3rd edition",
+     "dragon/301/Malignant Growth: The Ecology of the Troll"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.12",
+   "category": "ecology",
+   "text": "Troll blood is a valuable green viscous liquid (about 400 gp per troll) used for poisons, antidotes and healing potions. Mating trolls give off a foul 'mate-rut' odour.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Biology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 5th edition",
+     "Feathered Dragon",
+     "Swords of Eveningstar/Hardcover 2006"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.13",
+   "category": "habitat",
+   "text": "Arctic, forest, hill, mountain, swamp, Underdark.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Habitat",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "troll.lore.14",
+   "category": "habitat",
+   "text": "Found almost anywhere in Faerun, most often dense forests and underground including the Underdark; lairs usually in caves near small settlements and roads. Realms place names: Troll Mountains (Amn), Trollcrag Mountains (the Vast), Trollbark Forest, Evermoors.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Lead + Society/Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Powers & Pantheons",
+     "Monster Manual 3rd edition",
+     "dragon/301/Malignant Growth: The Ecology of the Troll",
+     "The City of Ravens Bluff",
+     "web/More of the Underdark and the Vast",
+     "Monster Manual III",
+     "game/Blood & Magic",
+     "dragon/299/The Dragon's Bestiary"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.15",
+   "category": "society",
+   "text": "No real society; serves as a hard-to-control mercenary for orcs, ogres, ettins, hags and giants, paid in food and treasure.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "troll.lore.16",
+   "category": "society",
+   "text": "Usually hunts alone; small groups sometimes ambush prey or raid villages. Hags and hill giants hire them for disgusting meals.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Troll",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "troll.lore.17",
+   "category": "society",
+   "text": "Non-migratory clans of 3-12, dens led by a shamanistic matriarch; clans trace descent to a 'great mother', a daughter of Vaprak. Speaks Giant (Jotun) and Trollspeak.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Society, Lairs, Languages",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monstrous Manual",
+     "Monster Manual 4th edition",
+     "dragon/301/Malignant Growth: The Ecology of the Troll",
+     "Monster Manual 3rd edition",
+     "Forgotten Realms Campaign Setting 2nd edition (revised)/A Grand Tour of the Realms"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.18",
+   "category": "variants",
+   "text": "Regeneration makes trolls prone to mutation ('troll freaks'): a decapitated troll may regrow two heads; one that eats a fey may gain fey traits.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Troll Freaks",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "troll.lore.19",
+   "category": "variants",
+   "text": "Realms sub-species: fell (two-headed), fire, ice, cave, snow, forest ('muskwart'), mountain, scrag/water, tree, bladerager (Zhentilar steel grafts), rot, spirit.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Sub-Species",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/199/The Dragon's Bestiary: Those terrible trolls",
+     "Monster Manual III",
+     "Monstrous Compendium Volume One",
+     "Homeland/MMP (1990)",
+     "Monstrous Manual",
+     "Monster Manual 3rd edition",
+     "dragon/299/The Dragon's Bestiary",
+     "Monster Manual V",
+     "Monster Manual 2 4th edition",
+     "Mordenkainen's Tome of Foes"
+    ]
+   }
+  },
+  {
+   "id": "troll.lore.20",
+   "category": "history",
+   "text": "Origin uncertain: troll legend says daughters of Vaprak; Durlag's tablet hints at magical experiments on dwarves and giants. Called Spawn of Vaprak or the Undying Ones.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Troll",
+    "locator": "Lead + History",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110891",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Powers & Pantheons",
+     "Monster Manual 3rd edition",
+     "dragon/301/Malignant Growth: The Ecology of the Troll",
+     "Monster Mythology",
+     "adventurers league/Durlag's Tomb"
+    ]
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "solitary vs clan",
+   "claims": [
+    {
+     "text": "Usually hunts alone, small groups occasionally (5.5e).",
+     "source_id": "5et-fluff-XMM"
+    },
+    {
+     "text": "Travels in non-migratory clans of 3-12 with a matriarch (older editions, Dragon #301).",
+     "source_id": "wiki-Troll"
+    }
+   ],
+   "resolution": "unresolved (note only)"
+  },
+  {
+   "topic": "habitat emphasis",
+   "claims": [
+    {
+     "text": "XMM habitat list includes arctic and swamp; wiki infobox climate 'cold', terrain 'mountains'.",
+     "source_id": "5et-fluff-XMM"
+    },
+    {
+     "text": "Wiki body text says most often dense forests and underground.",
+     "source_id": "wiki-Troll"
+    }
+   ],
+   "resolution": "unresolved (note only)"
+  },
+  {
+   "topic": "creature type across editions",
+   "claims": [
+    {
+     "text": "Giant in the pinned 5e/5.5e statblocks (and 3e).",
+     "source_id": "statblock-pins"
+    },
+    {
+     "text": "Humanoid (natural) in 4e per wiki infobox; wiki notes no confirmed relation to true giants.",
+     "source_id": "wiki-Troll"
+    }
+   ],
+   "resolution": "unresolved (note only)"
+  }
+ ],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-XMM",
+   "wiki-Troll"
+  ],
+  "scale": [
+   "wiki-Troll"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM",
+   "wiki-Troll"
+  ],
+  "habitat": [
+   "5et-fluff-XMM",
+   "wiki-Troll"
+  ],
+  "ecology": [
+   "5et-fluff-MM",
+   "wiki-Troll"
+  ],
+  "society": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM",
+   "wiki-Troll"
+  ],
+  "variants": [
+   "5et-fluff-MM",
+   "wiki-Troll"
+  ],
+  "uses": [],
+  "history": [
+   "wiki-Troll"
+  ]
+ },
+ "gaps": [
+  "uses"
+ ],
+ "notes": []
+}

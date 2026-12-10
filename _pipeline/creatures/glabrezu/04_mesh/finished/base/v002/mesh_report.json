@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "glabrezu",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "e029ef3fe9b6efd079e656ff8dc8a094d20da458d3b6704b44c0e325d8670343",
+  "tris": 398281,
+  "non_manifold_edges": 140017,
+  "boundary_edges": 140016,
+  "shells": 7046,
+  "largest_shell_faces": 9827
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002",
+  "slug": "glabrezu",
+  "measure": "height",
+  "target_cm": 457.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.016207607785859782
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 249188,
+  "bbox_cm": [
+   651.72,
+   492.62,
+   457.03
+  ],
+  "origin_z_min_cm": -0.004,
+  "measure": "height",
+  "measured_cm": 457.03,
+  "target_cm": 457.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\textures\\T_glabrezu_BC_raw.png",
+   "px": 4096,
+   "sha256": "823e44b64f6bb12107fe10c002972f8a6493619ae1e810f7fb7cdf007f8695a9"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\textures\\T_glabrezu_BC.png",
+   "px": 4096,
+   "sha256": "bcd3ba2751136424de5c84f4f66daa170e862d86963ce3d707663e05f82f3ac6"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\textures\\T_glabrezu_N.png",
+   "px": 4096,
+   "sha256": "fbdf903d51324253e8825914ca0894f431a0efb8ad629c0035e7eccfb2b9722f"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\textures\\T_glabrezu_ORM.png",
+   "px": 4096,
+   "sha256": "a9a1d908b6fb222b23d4be5b4c12cbe3c4fbce5004aa4bd9e8105260aebf64f4"
+  }
+ },
+ "delight": {
+  "lum_up": 0.30929726362228394,
+  "lum_down": 0.047479335218667984,
+  "ratio_up_over_down": 6.514,
+  "bc_srgb_p02_p98": [
+   0.0,
+   164.7
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.34845760464668274,
+    "lum_down": 0.04890340194106102,
+    "ratio_up_over_down": 7.125,
+    "bc_srgb_p02_p98": [
+     0.0,
+     202.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4927,
+    -1.1504,
+    -0.8897,
+    -0.3312,
+    -0.0743,
+    1.8115,
+    -0.2386,
+    -0.9665,
+    -0.8483,
+    -0.5369,
+    -0.328,
+    0.3883,
+    -0.0438,
+    -0.9255,
+    -0.7698,
+    -0.5233,
+    -0.2714,
+    0.1753,
+    -0.0096,
+    -0.8725,
+    -0.7211,
+    -0.4693,
+    -0.2126,
+    0.1586,
+    -0.003,
+    -0.7826,
+    -0.6878,
+    -0.2999,
+    -0.0628,
+    0.0918,
+    -0.0394,
+    -0.5407,
+    -0.5153,
+    -0.2377,
+    -0.0774,
+    0.025,
+    -0.0892,
+    -0.3546,
+    -0.2682,
+    -0.2099,
+    0.0291,
+    0.1201,
+    -0.0724,
+    -0.0732,
+    -0.1935,
+    -0.1718,
+    0.0773,
+    0.1563,
+    -0.1909,
+    -0.0422,
+    0.0133,
+    -0.0813,
+    0.0247,
+    0.0844,
+    -0.2183,
+    0.135,
+    0.0021,
+    -0.0966,
+    -0.0428,
+    0.0066,
+    -0.3195,
+    0.2027,
+    -0.0275,
+    -0.0899,
+    -0.1255,
+    -0.0398,
+    -0.4137,
+    1.152,
+    1.4028,
+    1.4287,
+    1.2611,
+    0.3229
+   ],
+   "shade_p05_p95": [
+    0.463,
+    4.0
+   ],
+   "after": {
+    "lum_up": 0.30929726362228394,
+    "lum_down": 0.047479335218667984,
+    "ratio_up_over_down": 6.514,
+    "bc_srgb_p02_p98": [
+     0.0,
+     164.7
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     105.4,
+     81.0,
+     71.3
+    ],
+    "before_mean_srgb": [
+     39.5,
+     26.0,
+     24.0
+    ],
+    "spread_gain": [
+     0.7,
+     1.026,
+     1.084
+    ],
+    "after": {
+     "lum_up": 0.5179501175880432,
+     "lum_down": 0.27428916096687317,
+     "ratio_up_over_down": 1.888,
+     "bc_srgb_p02_p98": [
+      58.7,
+      215.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\SM_glabrezu.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\SM_glabrezu.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\glabrezu\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.2,
+  "orient_scale": 4.25,
+  "remesh_decimate": 8.09,
+  "uv": 0.46,
+  "bake_emit": 16.79,
+  "bake_normal": 4.34,
+  "bake_objnormal": 4.94,
+  "bake_ao": 5.47,
+  "delight_check": 7.54,
+  "export": 1.1,
+  "renders": 0.68
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

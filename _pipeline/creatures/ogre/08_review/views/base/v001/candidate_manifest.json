@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "ogre",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\04_mesh\\finished\\base\\v001\\SM_ogre.glb",
+  "sha256": "5f0e01cbc7263c30848d8861449052b0a1f6fe102f1c3a6db744bc1b64ad3f1d"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "a6164fb9e5c7bd24398915f4f05f18f4edebf3e1068f1c3730850ae5876a5f0e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "4db72e04e3126dcd7233ca87d8a40785b42cea2a849c6a22465319c9c7e548be",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "9b26d7b681a4b876191b266d6e6ea4614623014931f5e8744d34e91899e54799",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "a1e8f6e90ab59177edc7bba268c735fb65cad6c63ab1b7fa4890aee2c8d928fa",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "1aa9f72de2e99e711fdc1853398c5945b02c6dc7886a2f62d9777a7bd8c2ec0f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "ce3a1c55afd640718399b5e07149d0e0f391128c636cc96ed722becad6de33c9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  191.3,
+  336.2,
+  305.0
+ ]
+}

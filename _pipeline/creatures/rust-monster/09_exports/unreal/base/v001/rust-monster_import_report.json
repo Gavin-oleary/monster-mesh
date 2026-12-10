@@ -1,0 +1,67 @@
+{
+ "slug": "rust-monster",
+ "asset": "RustMonster",
+ "dest": "/Game/ASOT/Creatures/RustMonster",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/RustMonster/SKM_RustMonster",
+  "SK": "/Game/ASOT/Creatures/RustMonster/SK_RustMonster",
+  "PHYS": "/Game/ASOT/Creatures/RustMonster/PHYS_RustMonster",
+  "ABP": "/Game/ASOT/Creatures/RustMonster/ABP_RustMonster",
+  "BP": "/Game/ASOT/Creatures/RustMonster/BP_RustMonster",
+  "MI": "/Game/ASOT/Creatures/RustMonster/Materials/MI_RustMonster",
+  "T_BC": "/Game/ASOT/Creatures/RustMonster/Textures/T_RustMonster_BC",
+  "T_N": "/Game/ASOT/Creatures/RustMonster/Textures/T_RustMonster_N",
+  "T_ORM": "/Game/ASOT/Creatures/RustMonster/Textures/T_RustMonster_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/RustMonster/Materials/MI_RustMonster.MI_RustMonster"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_move_walk",
+   "length_s": 0.5,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_antennae",
+   "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_attack_antennae",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/RustMonster/Animations/AS_RustMonster_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

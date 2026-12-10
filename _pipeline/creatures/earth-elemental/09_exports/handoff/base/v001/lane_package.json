@@ -1,0 +1,212 @@
+{
+ "format": "asot.creature_lane_package",
+ "schema_version": "0.1.0",
+ "created": "2026-12-09T04:57:39+00:00",
+ "slug": "earth-elemental",
+ "variant": "base",
+ "name": "Earth Elemental",
+ "bible": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\00_brief\\bible\\base\\v002\\creature.json",
+ "asset_keys": [
+  {
+   "asset_key": "creature.earth_elemental.base",
+   "actor_class": "/Game/ASOT/Creatures/EarthElemental/BP_EarthElemental.BP_EarthElemental_C",
+   "content_root": "/Game/ASOT/Creatures/EarthElemental",
+   "shared_dependencies": [
+    "/Game/ASOT/Creatures/_Shared/M_CreatureMaster",
+    "/Game/ASOT/Creatures/_Shared/AN_Hit"
+   ],
+   "assets": {
+    "SKM": "/Game/ASOT/Creatures/EarthElemental/SKM_EarthElemental",
+    "SK": "/Game/ASOT/Creatures/EarthElemental/SK_EarthElemental",
+    "PHYS": "/Game/ASOT/Creatures/EarthElemental/PHYS_EarthElemental",
+    "ABP": "/Game/ASOT/Creatures/EarthElemental/ABP_EarthElemental",
+    "BP": "/Game/ASOT/Creatures/EarthElemental/BP_EarthElemental",
+    "MI": "/Game/ASOT/Creatures/EarthElemental/Materials/MI_EarthElemental",
+    "T_BC": "/Game/ASOT/Creatures/EarthElemental/Textures/T_EarthElemental_BC",
+    "T_N": "/Game/ASOT/Creatures/EarthElemental/Textures/T_EarthElemental_N",
+    "T_ORM": "/Game/ASOT/Creatures/EarthElemental/Textures/T_EarthElemental_ORM"
+   },
+   "source_project": "X:\\UE_Projects\\ASOT_YP_Rebuild"
+  }
+ ],
+ "statblock_binding": {
+  "primary": {
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/124",
+   "statblock_sha256": "d6c029e790f35124216ffc57d75295b9fd7d4774b819650d29d25f7d16d670fa",
+   "role": "primary",
+   "file_sha_ok": true,
+   "statblock_sha_recomputed": "d6c029e790f35124216ffc57d75295b9fd7d4774b819650d29d25f7d16d670fa",
+   "statblock_sha_ok": true,
+   "name_in_file": "Earth Elemental",
+   "speed": {
+    "walk": 30,
+    "burrow": 30
+   }
+  },
+  "all_pins": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/124",
+    "statblock_sha256": "d6c029e790f35124216ffc57d75295b9fd7d4774b819650d29d25f7d16d670fa",
+    "role": "primary",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "d6c029e790f35124216ffc57d75295b9fd7d4774b819650d29d25f7d16d670fa",
+    "statblock_sha_ok": true,
+    "name_in_file": "Earth Elemental",
+    "speed": {
+     "walk": 30,
+     "burrow": 30
+    }
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/138",
+    "statblock_sha256": "a193f92d92c80899d8ac2a10b9e0f79ee9837bbe03baaacd48f1ea2f510e42cc",
+    "role": "reprint",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "a193f92d92c80899d8ac2a10b9e0f79ee9837bbe03baaacd48f1ea2f510e42cc",
+    "statblock_sha_ok": true,
+    "name_in_file": "Earth Elemental",
+    "speed": {
+     "walk": 30,
+     "burrow": 30
+    }
+   }
+  ],
+  "note": "pin = file sha256 + JSON pointer + canonical entry sha256 (draft_bible.canon_sha)"
+ },
+ "statblock_pins_ok": true,
+ "catalog_entry": {
+  "asset_key": "creature.earth_elemental.base",
+  "actor_class": "/Game/ASOT/Creatures/EarthElemental/BP_EarthElemental.BP_EarthElemental_C",
+  "note": "for the scene UASOTAssemblyCatalog; the Yawning Portal catalog list is hard-coded in ASOTDmGameMode.cpp, so the integration owner adds it"
+ },
+ "layout_example": {
+  "id": "earth-elemental_01",
+  "asset_key": "creature.earth_elemental.base",
+  "translation_cm": [
+   0,
+   0,
+   0
+  ],
+  "quaternion": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ],
+  "entity": {
+   "id": "cc:instance:waterdeep-1482:earth_elemental_01",
+   "campaign_id": "waterdeep-1482"
+  }
+ },
+ "body_contract": {
+  "units": "cm",
+  "up": "Z",
+  "forward": "+X",
+  "forward_ok": true,
+  "root_bone": "root",
+  "origin": "ground",
+  "query_collision": true,
+  "simulate_physics": false,
+  "capsule_cm": {
+   "radius": 149.5,
+   "half_height": 183.0,
+   "extra_capsules": [],
+   "collision": "QueryOnly, Pawn profile"
+  },
+  "size_error_pct": 0.01,
+  "render_path": "nanite_skinned",
+  "nanite_ok": true,
+  "crowd_gpu_ms_24_copies": null,
+  "root_motion": "from montages; idle has none",
+  "hit_notify": "_Shared/AN_Hit on attack clips",
+  "clips": [
+   {
+    "id": "idle",
+    "asset": "/Game/ASOT/Creatures/EarthElemental/Animations/AS_EarthElemental_idle",
+    "length_s": 2.0,
+    "root_motion": false,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_walk",
+    "asset": "/Game/ASOT/Creatures/EarthElemental/Animations/AS_EarthElemental_move_walk",
+    "length_s": 1.067,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_burrow",
+    "asset": "/Game/ASOT/Creatures/EarthElemental/Animations/AS_EarthElemental_move_burrow",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "attack_slam",
+    "asset": "/Game/ASOT/Creatures/EarthElemental/Animations/AS_EarthElemental_attack_slam",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.533
+   },
+   {
+    "id": "attack_rock_launch",
+    "asset": "/Game/ASOT/Creatures/EarthElemental/Animations/AS_EarthElemental_attack_rock_launch",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "asset": "/Game/ASOT/Creatures/EarthElemental/Animations/AS_EarthElemental_hit_react",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "death",
+    "asset": "/Game/ASOT/Creatures/EarthElemental/Animations/AS_EarthElemental_death",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   }
+  ]
+ },
+ "movement": {
+  "statblock_walk_ft": 30,
+  "statblock_walk_cm_per_round": 914.4,
+  "note": "ASOT reads walk speed from the statblock; the move clip is not yet matched to it (MP-4 warning)"
+ },
+ "approvals": {
+  "look_canon": "approved",
+  "mesh_finish": "approved",
+  "rig": "approved",
+  "motion_proof": "approved",
+  "export": "approved",
+  "unreal_stage": "approved"
+ },
+ "provenance": {
+  "pipeline": "CREATURE_BIBLE_FIRST_V1",
+  "mesh_route": "G",
+  "licence_basis": "ASOT is private and non-commercial (Gavin, D1 2026-12-05)",
+  "lore": "provisional_lore (D6 stopgap)"
+ },
+ "migration": {
+  "how": "Migrate /Game/ASOT/Creatures/EarthElemental (and _Shared) from the staging project into ASOT_Unreal via the Dnd-Engine lane; this package does not write the live project.",
+  "owner": "integration owner (D19, not named yet)"
+ },
+ "known_issues": []
+}

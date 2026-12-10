@@ -1,0 +1,142 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Yeti",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\SKM_Yeti.fbx",
+   "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30"
+  },
+  {
+   "role": "texture",
+   "name": "T_yeti_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\textures\\T_yeti_BC.png",
+   "sha256": "ac37e0ad673a5ca43d6c871ed327ba881c1c41cb5f873aa1af6a3a4dc098c087"
+  },
+  {
+   "role": "texture",
+   "name": "T_yeti_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\textures\\T_yeti_N.png",
+   "sha256": "6975418533180c04167cfae46a00533915933729b7d6eb0670b813760df9b8c7"
+  },
+  {
+   "role": "texture",
+   "name": "T_yeti_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\09_exports\\packages\\base\\v001\\textures\\T_yeti_ORM.png",
+   "sha256": "42ad97b98b730f49383ce0b09e3429baf1f542b8a590d398cb206f526d163eda"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Yeti_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Yeti_move_walk",
+   "frames": 17,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_climb",
+   "take": "AS_Yeti_move_climb",
+   "frames": 49,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_claw",
+   "take": "AS_Yeti_attack_claw",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_chilling_gaze",
+   "take": "AS_Yeti_attack_chilling_gaze",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_ice_throw",
+   "take": "AS_Yeti_attack_ice_throw",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Yeti_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Yeti_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "9558a89ba8da71a1fdca654b80e6d69f12c3cbbf238a4216daefc5c2b860fc30",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "789a4908c2b0ef9a80c5efa31ab7185b61abfdfaf1a500314c97dadd96f7c68e"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\SKM_Yeti.blend",
+   "sha256": "12cccd817cb3cfdab5af09672d18112b7d1a154bf068662ef21a2a3c3b92c03d"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeti\\07_rig\\base\\motion_proof_v001\\SKM_Yeti.glb",
+   "sha256": "ec86eddf71d7912f2148b2eaf90c3e6a30e1dbfea1e10f7d8d160ff398dd531b"
+  }
+ },
+ "all_hashed": true
+}

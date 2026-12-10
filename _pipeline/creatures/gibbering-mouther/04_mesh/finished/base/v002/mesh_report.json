@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "gibbering-mouther",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "1e9b82ef83b468a731f4a9c1b96e5807c2af24279656e764aa6645c48c36fa0c",
+  "tris": 397336,
+  "non_manifold_edges": 236312,
+  "boundary_edges": 236312,
+  "shells": 22873,
+  "largest_shell_faces": 3561
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002",
+  "slug": "gibbering-mouther",
+  "measure": "height",
+  "target_cm": 150.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.003730145573632397
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 260562,
+  "bbox_cm": [
+   126.17,
+   99.3,
+   150.01
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "height",
+  "measured_cm": 150.01,
+  "target_cm": 150.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\textures\\T_gibbering-mouther_BC_raw.png",
+   "px": 4096,
+   "sha256": "add5a35433f1fde9bb789fb25ee984424fc43655ba6bc8860e0e480026dae32d"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\textures\\T_gibbering-mouther_BC.png",
+   "px": 4096,
+   "sha256": "a7af5c2c683787149ffd28479c59612de1dee31cdf74e43fc02dbea05fff4b0d"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\textures\\T_gibbering-mouther_N.png",
+   "px": 4096,
+   "sha256": "9bc7b1c1a5291049615584daf42a8ef750e5d1344ee0288f8cb1ce48eef27d46"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\textures\\T_gibbering-mouther_ORM.png",
+   "px": 4096,
+   "sha256": "36daa3288f46b854a2addba00cdf4b5e917ca7fb6c91bea06afc4fe212a04224"
+  }
+ },
+ "delight": {
+  "lum_up": 0.32191359996795654,
+  "lum_down": 0.03036978282034397,
+  "ratio_up_over_down": 10.6,
+  "bc_srgb_p02_p98": [
+   0.0,
+   185.2
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3391386866569519,
+    "lum_down": 0.026420043781399727,
+    "ratio_up_over_down": 12.836,
+    "bc_srgb_p02_p98": [
+     0.0,
+     187.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4244,
+    -0.21,
+    -0.1985,
+    -0.2215,
+    -0.0027,
+    -0.3897,
+    -0.2993,
+    -0.2837,
+    -0.2887,
+    -0.1603,
+    -0.0137,
+    -0.391,
+    -0.011,
+    -0.3353,
+    -0.5321,
+    -0.1451,
+    -0.1414,
+    -0.388,
+    0.1666,
+    -0.3224,
+    -0.5642,
+    -0.121,
+    -0.0263,
+    -0.5084,
+    0.2371,
+    -0.2891,
+    -0.356,
+    0.0664,
+    0.302,
+    -0.3103,
+    0.3538,
+    -0.2025,
+    -0.1487,
+    0.2579,
+    0.212,
+    -0.0572,
+    0.342,
+    -0.1739,
+    -0.0291,
+    0.29,
+    0.2218,
+    0.0578,
+    0.1428,
+    -0.3506,
+    0.1547,
+    0.2923,
+    0.2208,
+    0.0279,
+    -0.2026,
+    -0.3832,
+    0.3094,
+    0.2981,
+    0.1354,
+    0.0736,
+    -0.2639,
+    0.0429,
+    0.2858,
+    0.3829,
+    0.125,
+    0.1388,
+    -0.0965,
+    -0.0024,
+    0.2023,
+    0.2821,
+    0.3089,
+    0.2779,
+    -0.1876,
+    0.0644,
+    0.0929,
+    0.2634,
+    0.283,
+    0.5991
+   ],
+   "shade_p05_p95": [
+    0.654,
+    1.424
+   ],
+   "after": {
+    "lum_up": 0.32191359996795654,
+    "lum_down": 0.03036978282034397,
+    "ratio_up_over_down": 10.6,
+    "bc_srgb_p02_p98": [
+     0.0,
+     185.2
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     111.4,
+     56.1,
+     50.8
+    ],
+    "before_mean_srgb": [
+     36.7,
+     24.7,
+     24.1
+    ],
+    "spread_gain": [
+     1.113,
+     0.961,
+     0.917
+    ],
+    "after": {
+     "lum_up": 0.47130733728408813,
+     "lum_down": 0.18707166612148285,
+     "ratio_up_over_down": 2.519,
+     "bc_srgb_p02_p98": [
+      40.3,
+      215.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\SM_gibbering-mouther.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\SM_gibbering-mouther.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\gibbering-mouther\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.1,
+  "orient_scale": 5.83,
+  "remesh_decimate": 11.61,
+  "uv": 0.44,
+  "bake_emit": 18.25,
+  "bake_normal": 4.73,
+  "bake_objnormal": 5.78,
+  "bake_ao": 6.23,
+  "delight_check": 7.96,
+  "export": 1.09,
+  "renders": 0.75
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,206 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Hill Giant",
+ "slug": "hill-giant",
+ "index_id": "hill-giant-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Hill Giant",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/221",
+   "statblock_sha256": "52ff842e4389716d3a4609462338ea6eb407b8884a1441bef13f95d8dd68fb3c",
+   "size": [
+    "H"
+   ],
+   "type": "giant",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Hill Giant",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/243",
+   "statblock_sha256": "12ac4d041ebd69977221c60b33e3a8302177ea7c05765e3dfc5f132dcf6c79d8",
+   "size": [
+    "H"
+   ],
+   "type": "giant",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Hill_giant",
+   "kind": "fr_wiki",
+   "title": "Hill giant",
+   "url": "https://forgottenrealms.fandom.com/wiki/Hill_giant",
+   "revid": 1112280,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1112280",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Hill Giant",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Hill Giant",
+   "present": true,
+   "chars": 1106,
+   "images": [
+    "bestiary/XMM/Hill Giant.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "hill-giant.lore.01",
+   "category": "appearance",
+   "text": "Ruddy brown to tanned skin, brown to black hair, eyes with red rims; crude hides and furs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hill_giant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112280",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Giantcraft",
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Storm King's Thunder",
+     "Monster Manual 5th edition",
+     "dragon/236/Children of the Night"
+    ]
+   }
+  },
+  {
+   "id": "hill-giant.lore.02",
+   "category": "appearance",
+   "text": "Basically humanoid but pot-bellied and slouching; carries a club or tree trunk.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Hill Giant",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "hill-giant.lore.03",
+   "category": "scale",
+   "text": "Stands about 16 ft (488 cm), males up to about 17 ft; weighs around 4,500 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hill_giant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112280",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Giantcraft",
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Storm King's Thunder",
+     "Monster Manual 5th edition",
+     "dragon/236/Children of the Night"
+    ]
+   }
+  },
+  {
+   "id": "hill-giant.lore.04",
+   "category": "behaviour",
+   "text": "Throws boulders from high ground, then wades in with a club; clumsy but strong.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hill_giant",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112280",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Giantcraft",
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "Volo's Guide to Monsters",
+     "Monster Manual 1st edition",
+     "Monster Manual 4th edition",
+     "Monster Vault",
+     "Storm King's Thunder"
+    ]
+   }
+  },
+  {
+   "id": "hill-giant.lore.05",
+   "category": "society",
+   "text": "Selfish, gluttonous bullies whose whole culture centres on food; forage, hunt and raid.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hill_giant",
+    "locator": "Behavior + Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1112280",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Hill_giant"
+  ],
+  "scale": [
+   "wiki-Hill_giant"
+  ],
+  "behaviour": [
+   "wiki-Hill_giant"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [
+   "wiki-Hill_giant"
+  ],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

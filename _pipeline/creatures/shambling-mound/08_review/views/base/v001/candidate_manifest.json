@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "shambling-mound",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\SM_shambling-mound.glb",
+  "sha256": "0d2450058e9f5e7df2859b99108de6f84640199d9e2984532554ba4be1d5bffc"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "623d6b53b89f670c2d0be1e1654d407d697fca56836167644bdb31ae47ea21e2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "dc0c437f9ce3db1a25652ab7187c245dce7899d3dea29a6db6fe34b1f9f8caab",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "5ea1214fed1a5ef3be8f12bfee4ea1781f957635b53505c81fad23f19cc4b6b6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "17a6dfc68c59e87c4a529d0a831a67cf0323a97d907ad57621ac2fc2cdff5074",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "c1ad4fc7057b3bf6417ca86effdeb4fc4a024a23eef2efc5d27c9cfb7ce63c4d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "32fa2a20c7ed52902e3e5d00ab7bb669a5cc997b256983d0f0d97203288e10b3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  282.3,
+  166.6,
+  244.0
+ ]
+}

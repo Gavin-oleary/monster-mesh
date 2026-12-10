@@ -1,0 +1,21 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 15 provisional overrides (Claude, 2026-12-10); facts from _lore_interim/w15",
+ "notes": {
+  "treant": "Walking tree, 549 cm.",
+  "cockatrice": "Small bat-winged chicken-lizard, 91 cm long.",
+  "dretch": "Squat demon, 122 cm.",
+  "imp": "Tiny winged devil, 61 cm.",
+  "mane": "Bloated lesser demon, 91 cm.",
+  "glabrezu": "Four-armed pincer demon, 457 cm."
+ },
+ "creatures": {
+  "treant": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 549, "fact_id": "treant.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Treant", "default": true}], "materials": [{"part": "body", "surface": "wood", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "cockatrice": {"family": "winged_quadruped", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 91, "fact_id": "cockatrice.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Cockatrice", "default": true}], "materials": [{"part": "body", "surface": "feathers", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "dretch": {"family": "biped_monster", "stance": "hunched_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 122, "fact_id": "dretch.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Dretch", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "imp": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 61, "fact_id": "imp.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Imp", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "mane": {"family": "biped_monster", "stance": "hunched_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 91, "fact_id": "mane.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Manes", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "glabrezu": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 457, "fact_id": "glabrezu.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Glabrezu", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]}
+ }
+}

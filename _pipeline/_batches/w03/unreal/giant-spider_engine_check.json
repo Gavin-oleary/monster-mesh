@@ -1,0 +1,52 @@
+{
+ "slug": "giant-spider",
+ "asset": "GiantSpider",
+ "bounds_cm": [
+  309.75,
+  299.99,
+  168.32
+ ],
+ "render_bounds_after_nanite_cm": [
+  314.66,
+  313.1,
+  174.78
+ ],
+ "expect_cm": {
+  "axis": "length",
+  "value": 300
+ },
+ "measured_cm": 309.75,
+ "height_error_pct": 3.25,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 84.2,
+  "half_height": 84.2,
+  "extra_capsules": [
+   {
+    "name": "Body_0",
+    "x_cm": -63.7,
+    "y_cm": 2.2
+   },
+   {
+    "name": "Body_1",
+    "x_cm": 67.9,
+    "y_cm": 2.2
+   }
+  ],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  -36.9,
+  107.08,
+  125.9
+ ],
+ "forward_ok": null,
+ "forward_note": "set by ue_lineup.py from the spawned actor (head bone ahead of the actor along +X)",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)"
+}

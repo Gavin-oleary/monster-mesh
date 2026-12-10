@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "winter-wolf",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "bc2e0f26f62f871ece6bd57dd388e3ff26013b2a3e76d10a8b0c8b1b38ace8ce",
+  "tris": 398692,
+  "non_manifold_edges": 473306,
+  "boundary_edges": 473304,
+  "shells": 75150,
+  "largest_shell_faces": 1010
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001",
+  "slug": "winter-wolf",
+  "measure": "length",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006072952665267271
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 281933,
+  "bbox_cm": [
+   188.14,
+   244.02,
+   226.81
+  ],
+  "origin_z_min_cm": -0.01,
+  "measure": "length",
+  "measured_cm": 244.02,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\textures\\T_winter-wolf_BC_raw.png",
+   "px": 4096,
+   "sha256": "4860d6ad3182775d37d2e1f39108c5c520fb675222157952cd813c61cd752f14"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\textures\\T_winter-wolf_BC.png",
+   "px": 4096,
+   "sha256": "3a4231d50088b52fa98cffe467e23529601688318b588a93a07782d30489791e"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\textures\\T_winter-wolf_N.png",
+   "px": 4096,
+   "sha256": "26cfa16de965a6a3e9e95543edbb2b418fa6f6c6ee0c34541386c0e0384aa93f"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\textures\\T_winter-wolf_ORM.png",
+   "px": 4096,
+   "sha256": "3d4853baa01e683db38c3f8fe56b21bbbbc2ca6e0d413cb23553937fd064cbdf"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4368197023868561,
+  "lum_down": 0.03858770802617073,
+  "ratio_up_over_down": 11.32,
+  "bc_srgb_p02_p98": [
+   0.0,
+   198.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5474342107772827,
+    "lum_down": 0.033494364470243454,
+    "ratio_up_over_down": 16.344,
+    "bc_srgb_p02_p98": [
+     0.0,
+     203.3
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.3192,
+    -0.5829,
+    -0.0855,
+    0.413,
+    0.9181,
+    1.3822,
+    -0.8711,
+    -0.7118,
+    -0.1994,
+    0.2963,
+    0.5731,
+    1.0266,
+    -0.3252,
+    -0.6823,
+    -0.217,
+    0.1912,
+    0.404,
+    0.7897,
+    -0.0761,
+    -0.4451,
+    -0.267,
+    0.2199,
+    0.3693,
+    0.6777,
+    -0.2242,
+    -0.3054,
+    -0.2695,
+    0.235,
+    0.2934,
+    0.5253,
+    -0.1525,
+    -0.095,
+    -0.1222,
+    0.1735,
+    0.1897,
+    0.421,
+    -0.0378,
+    0.1168,
+    0.1584,
+    0.2416,
+    0.1723,
+    0.2792,
+    0.0834,
+    0.2821,
+    0.3869,
+    0.3317,
+    0.3667,
+    0.2883,
+    0.0968,
+    0.667,
+    0.6725,
+    0.4923,
+    0.4691,
+    0.4439,
+    0.0671,
+    0.8998,
+    0.801,
+    0.6453,
+    0.5617,
+    0.6966,
+    -0.0081,
+    1.0159,
+    0.8491,
+    0.8207,
+    0.7324,
+    0.9463,
+    0.0934,
+    1.1974,
+    1.2159,
+    1.1069,
+    0.8441,
+    0.9256
+   ],
+   "shade_p05_p95": [
+    0.267,
+    2.523
+   ],
+   "after": {
+    "lum_up": 0.4368197023868561,
+    "lum_down": 0.03858770802617073,
+    "ratio_up_over_down": 11.32,
+    "bc_srgb_p02_p98": [
+     0.0,
+     198.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     142.5,
+     157.4,
+     160.9
+    ],
+    "before_mean_srgb": [
+     23.7,
+     26.3,
+     27.8
+    ],
+    "spread_gain": [
+     0.977,
+     0.881,
+     0.89
+    ],
+    "after": {
+     "lum_up": 0.8587482571601868,
+     "lum_down": 0.540854811668396,
+     "ratio_up_over_down": 1.588,
+     "bc_srgb_p02_p98": [
+      131.2,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\SM_winter-wolf.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\SM_winter-wolf.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\winter-wolf\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.48,
+  "orient_scale": 13.16,
+  "remesh_decimate": 30.45,
+  "uv": 0.54,
+  "bake_emit": 19.84,
+  "bake_normal": 4.28,
+  "bake_objnormal": 5.72,
+  "bake_ao": 5.93,
+  "delight_check": 7.14,
+  "export": 1.24,
+  "renders": 0.79
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "nalfeshnee",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v002\\SM_nalfeshnee.glb",
+  "sha256": "eece964d895a5ad4463ad21ec6801f4481042a6449f9bf105784a9c83491c238"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "d96abcadc0e89f649462a2cf30e832b661b03d5f30be62c66c92e77883320e88",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "3d1f6617a70dfccdad817393dd91cb443cd2ef13971efc705964ed52c946d440",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "d2b18fce3a096e1db29d22988ee21e7098b5b33a67448e4fb500c31f48ad929c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "c710fd4aa2234c46f37946ac5c76022f919d624862457dab6bbe2fd9cb18c4ce",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "d45c2fd95000b8b44bfc0ad6707b4877f7bcd9c6f481502f8d6f9ed9a1e7f1ff",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "65dcecf0194f399d7f634dc243d1c82b5409204790696bfca9f0440c0a1c7f32",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  504.8,
+  464.1,
+  610.0
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "draegloth",
+ "index_id": "draegloth-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Draegloth",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MPMM",
+    "file": "bestiary_mpmm.json",
+    "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+    "pointer": "/monster/69",
+    "statblock_sha256": "0c6d2ded3b4dda18e9485d47c1bedc003d4bf49e4644d1d1035cd9a0935861df",
+    "role": "primary"
+   },
+   {
+    "source": "VGM",
+    "file": "bestiary_vgm.json",
+    "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+    "pointer": "/monster/44",
+    "statblock_sha256": "1c6892ab52db79ad74c7194fbbdfb13a2bd1cc91584115b028d4ff0543e4ad24",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "fiend",
+  "size_category": "L",
+  "cr": "7"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 244,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "draegloth.lore.03",
+     "source_id": "wiki-Draegloth",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "hunched_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 122.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "draegloth.lore.01",
+    "text": "Four-armed demon-drow hybrid with a dog-like face, black skin under fine white fur, and a pale mane.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "draegloth.lore.01",
+     "source_id": "wiki-Draegloth",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "draegloth.lore.02",
+    "text": "Two large clawed arms and two smaller elf-like arms.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "draegloth.lore.02",
+     "source_id": "wiki-Draegloth",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "fur",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Draegloth",
+   "default": true,
+   "statblocks": [
+    "MPMM",
+    "VGM"
+   ],
+   "asset_key": "creature.draegloth.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claws",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claws",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "draegloth.lore.04",
+    "text": "Born of drow priestesses and demons; serves its mother's house.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "draegloth.lore.04",
+     "source_id": "wiki-Draegloth",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "draegloth.lore.json",
+  "source_sha256": "9f7343b523fbb1b22e480dd64c395ba7cab14f8050c9d33454e7874602145183",
+  "fact_ids": [
+   "draegloth.lore.01",
+   "draegloth.lore.02",
+   "draegloth.lore.03",
+   "draegloth.lore.04",
+   "draegloth.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

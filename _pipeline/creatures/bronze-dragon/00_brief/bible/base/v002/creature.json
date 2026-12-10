@@ -1,0 +1,353 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "bronze-dragon",
+ "index_id": "bronze-dragon-creature",
+ "bible_version": 2,
+ "identity": {
+  "name": "Adult Bronze Dragon",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/8",
+    "statblock_sha256": "823bd7619df768a8d53b2d05635fbf86b87ea31a0fdae12fcf2ff70cfcd1d425",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/8",
+    "statblock_sha256": "c2638d183b875c4190b5013628b7224b8fb23255c707dc93f85fd080c471156f",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "dragon",
+  "size_category": "H",
+  "cr": "15"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 1500,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "bronze-dragon.lore.04",
+     "source_id": "wiki-Bronze_dragon",
+     "locator": "infobox"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 15,
+  "capsule_cm": {
+   "radius": 102.0,
+   "half_height": 340.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "bronze-dragon.lore.01",
+    "text": "Reflective bronze scales; wings often tipped with green; a large frill runs down the upper neck.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "bronze-dragon.lore.01",
+     "source_id": "wiki-Bronze_dragon",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "bronze-dragon.lore.02",
+    "text": "Ribbed, fluted head crest with curving horns, spines on jaw and chin; webbed feet and smooth scales for swimming.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "bronze-dragon.lore.02",
+     "source_id": "5et-fluff-MM",
+     "locator": "Bronze Dragon"
+    }
+   },
+   {
+    "id": "bronze-dragon.lore.03",
+    "text": "Pupils fade with age until the eyes look like glowing green orbs; wyrmlings are yellow tinged green.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "bronze-dragon.lore.03",
+     "source_id": "5et-fluff-MM",
+     "locator": "Bronze Dragon"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   },
+   {
+    "part": "wing_membrane",
+    "surface": "skin",
+    "shading": "subsurface"
+   },
+   {
+    "part": "horns_frill",
+    "surface": "horn",
+    "shading": "default_lit"
+   },
+   {
+    "part": "teeth_claws",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Adult bronze dragon",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.bronze_dragon.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "fly": 80,
+   "swim": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tail",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tail",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_frightful_presence",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Frightful Presence",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_breath_weapons",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Breath Weapons",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_wing_attack",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Wing Attack (Costs 2 Actions)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_rend",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rend",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_lightning_breath",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Lightning Breath",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_repulsion_breath",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Repulsion Breath",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_thunderclap",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Thunderclap",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "bronze-dragon.lore.05",
+    "text": "Breathes a line of lightning or a repulsion cone; can change shape into animals or humanoids.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "bronze-dragon.lore.05",
+     "source_id": "wiki-Bronze_dragon",
+     "locator": "Abilities"
+    }
+   },
+   {
+    "id": "bronze-dragon.lore.06",
+    "text": "Opposes tyranny and joins armies fighting for a just cause; often helps humans in disguise.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "bronze-dragon.lore.06",
+     "source_id": "5et-fluff-MM",
+     "locator": "War Machines"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "bronze-dragon.lore.json",
+  "source_sha256": "866f358b977f4f29db3b053c5be8956e9e4c7a7d87b97b5ac3faf738fd1bd945",
+  "fact_ids": [
+   "bronze-dragon.lore.01",
+   "bronze-dragon.lore.02",
+   "bronze-dragon.lore.03",
+   "bronze-dragon.lore.04",
+   "bronze-dragon.lore.05",
+   "bronze-dragon.lore.06",
+   "bronze-dragon.lore.07",
+   "bronze-dragon.lore.08",
+   "bronze-dragon.lore.09",
+   "bronze-dragon.lore.10"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\01_references\\approved\\base\\v001\\reference_manifest.json",
+  "approved_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "winged_quadruped",
+  "route": "G",
+  "budget_class": "H",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07",
+  "PD-05"
+ ]
+}

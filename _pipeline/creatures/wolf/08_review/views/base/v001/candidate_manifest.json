@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "wolf",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\SM_wolf.glb",
+  "sha256": "aac9e094f594f7833525e2f4562a70bc91c8e32282aa2f4364533a51dec66479"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "4e145ce64d2603a073222e6ad2ba91b635e70c8d3156e4c4bcaa3ee4e6ad4a9a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "f92b64ad09c563add87391f5778a42f66581a512ba6d7404c0835660b70bb8e9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "4de0907ba373da0622b43cf2183b1ccc345b45bd98870c2f7465f72ddbedfe0d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "a2c0bddebf237632d33c9ff418d973f027f88fd6aadb0823dad199fe8db7f806",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "e9270e41ac3da596491865ed91dacc0543175cc6f6a1cd1654fcc80336214847",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "67a16496dc1e07bdf6a337469c4e2479b42d52e686fb4f3d08fc3e624276c130",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "1c7e67227873793fc30c3ed48212d8a1959edb264b466a95513a0ebd619126cc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  115.2,
+  152.0,
+  139.3
+ ]
+}

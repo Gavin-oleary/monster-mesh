@@ -1,0 +1,204 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Stirge",
+ "slug": "stirge",
+ "index_id": "stirge-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Stirge",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/371",
+   "statblock_sha256": "38e91c48d42bba3f8c463f07e9f7a5bc4f3c82d25912a274e8b54ccd395eb20b",
+   "size": [
+    "T"
+   ],
+   "type": "beast",
+   "cr": "1/8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Stirge",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/417",
+   "statblock_sha256": "95673b88835a30181c1ada04d82c7662a24d34ca2ffb551c6b1939b981237e90",
+   "size": [
+    "T"
+   ],
+   "type": "monstrosity",
+   "cr": "1/8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Stirge",
+   "kind": "fr_wiki",
+   "title": "Stirge",
+   "url": "https://forgottenrealms.fandom.com/wiki/Stirge",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Stirge",
+   "present": true,
+   "chars": 727,
+   "images": [
+    "bestiary/MM/Stirge.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Stirge",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "stirge.lore.01",
+   "category": "appearance",
+   "text": "Cross between a bat and a giant mosquito: furry rust-red body, membranous wings, long needle proboscis.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stirge",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "dragon/239/Ecology of the Stirge",
+     "Monster Manual 3.5",
+     "dragon/83/Ecology of the Stirge",
+     "Monstrous Manual",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "stirge.lore.02",
+   "category": "appearance",
+   "text": "Four eight-jointed legs ending in pincers; yellowish eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stirge",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "dragon/239/Ecology of the Stirge",
+     "Monster Manual 3.5",
+     "dragon/83/Ecology of the Stirge",
+     "Monstrous Manual",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "stirge.lore.03",
+   "category": "scale",
+   "text": "Body about 1 ft long with a 2 ft (61 cm) wingspan.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stirge",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "dragon/239/Ecology of the Stirge",
+     "Monster Manual 3.5",
+     "dragon/83/Ecology of the Stirge",
+     "Monstrous Manual",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "stirge.lore.04",
+   "category": "behaviour",
+   "text": "Flies in flocks, latches on with its legs and drains blood until sated.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Stirge",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 4th edition",
+     "The Magehound/MMP"
+    ]
+   }
+  },
+  {
+   "id": "stirge.lore.05",
+   "category": "habitat",
+   "text": "Caves, ruins and swamps; roosts in dark places.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Stirge",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Stirge"
+  ],
+  "scale": [
+   "wiki-Stirge"
+  ],
+  "behaviour": [
+   "wiki-Stirge"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

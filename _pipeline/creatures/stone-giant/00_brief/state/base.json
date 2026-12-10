@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "character": "stone-giant",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:26:54.909457+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5906,
+            "sha256": "43bb92baea35c23456736406bca754636f3750499325983545d57fe383d2466d"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "275399173283933db7275ea59dcb35ee171b443a6fdc8bf5e54b95b444a8041f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-10T03:26:54.915541+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "6f422727625ee8ed6221d136dbf39bd6bfe84c3ab6e5159b20fec578c60400c7",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:26:54.921816+00:00",
+          "fingerprint": "6f422727625ee8ed6221d136dbf39bd6bfe84c3ab6e5159b20fec578c60400c7",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "6f422727625ee8ed6221d136dbf39bd6bfe84c3ab6e5159b20fec578c60400c7"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:26:54.940512+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5906,
+            "sha256": "43bb92baea35c23456736406bca754636f3750499325983545d57fe383d2466d"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2047,
+            "sha256": "15c101a27ebb4cbae3da33a8a7a3df6e182b9d6790a35ac07fab2112bb9b8e60"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 5480,
+            "sha256": "de01bc20cdb519f2b20a3ff8135f55dd77459172f53080d08b1fdac6cfe72ebc"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "6f422727625ee8ed6221d136dbf39bd6bfe84c3ab6e5159b20fec578c60400c7"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-10T03:26:54.957347+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "5e870c0df6126144fc13cd0a722f072e26bd46bc62bd26c2ce8e50c93c62ad67",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:26:54.978107+00:00",
+          "fingerprint": "5e870c0df6126144fc13cd0a722f072e26bd46bc62bd26c2ce8e50c93c62ad67",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "5e870c0df6126144fc13cd0a722f072e26bd46bc62bd26c2ce8e50c93c62ad67"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-10T03:26:54.900895+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-10T03:26:54.909457+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:26:54.915541+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:26:54.921816+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:26:54.940512+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:26:54.957347+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:26:54.978107+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "flail-snail",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "dab0df7d6482c7864814eeb36d97d26c3aa028a4f5607ef51620b05ea210e594",
+  "tris": 379194,
+  "non_manifold_edges": 174006,
+  "boundary_edges": 174005,
+  "shells": 12829,
+  "largest_shell_faces": 4118
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002",
+  "slug": "flail-snail",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.009142039515260552
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 261523,
+  "bbox_cm": [
+   277.08,
+   299.97,
+   367.62
+  ],
+  "origin_z_min_cm": -0.049,
+  "measure": "length",
+  "measured_cm": 299.97,
+  "target_cm": 300.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\textures\\T_flail-snail_BC_raw.png",
+   "px": 4096,
+   "sha256": "b7864f9d9c9fd83fe3e5326bcf41da791eac199ab80554331bfc4c913bf1d809"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\textures\\T_flail-snail_BC.png",
+   "px": 4096,
+   "sha256": "c4999970caf781a27d39c73955b364da01c8f3b6a68b8419b6e5050da2533087"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\textures\\T_flail-snail_N.png",
+   "px": 4096,
+   "sha256": "04bf266ff13247a1ac59839b6195f7ac4e953322c76a0b901f1aefde852f9632"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\textures\\T_flail-snail_ORM.png",
+   "px": 4096,
+   "sha256": "5502ca89aed8cbbd31b024d07bce89b8ddf04d8ddcc46cc592fbd4e10573ab30"
+  }
+ },
+ "delight": {
+  "lum_up": 0.47454047203063965,
+  "lum_down": 0.07016276568174362,
+  "ratio_up_over_down": 6.763,
+  "bc_srgb_p02_p98": [
+   0.0,
+   210.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5755243301391602,
+    "lum_down": 0.06811133027076721,
+    "ratio_up_over_down": 8.45,
+    "bc_srgb_p02_p98": [
+     0.0,
+     215.3
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.0715,
+    -0.6963,
+    -0.1888,
+    0.0304,
+    0.4575,
+    -0.1812,
+    -0.125,
+    -0.838,
+    -0.0696,
+    0.1187,
+    0.0031,
+    -0.3449,
+    0.2087,
+    -0.5929,
+    -0.0279,
+    0.042,
+    -0.2815,
+    -0.3643,
+    0.1782,
+    -0.209,
+    -0.1808,
+    -0.1839,
+    -0.285,
+    -0.5138,
+    0.1604,
+    -0.0847,
+    -0.2257,
+    -0.2731,
+    -0.1645,
+    -0.4146,
+    0.0001,
+    -0.317,
+    -0.2338,
+    -0.16,
+    0.0301,
+    -0.2269,
+    -0.1345,
+    -0.5323,
+    -0.3173,
+    -0.2421,
+    0.0631,
+    -0.0143,
+    -0.2891,
+    -1.055,
+    0.0079,
+    0.0084,
+    0.1662,
+    0.2057,
+    -0.4045,
+    -1.9095,
+    0.2515,
+    0.162,
+    0.2216,
+    0.3851,
+    -0.3646,
+    -1.0697,
+    -0.0301,
+    0.1282,
+    0.4054,
+    0.6157,
+    -0.2498,
+    0.9387,
+    0.1159,
+    0.3573,
+    0.5695,
+    0.7404,
+    -0.1401,
+    1.0593,
+    0.5278,
+    0.371,
+    0.7215,
+    0.9654
+   ],
+   "shade_p05_p95": [
+    0.598,
+    2.058
+   ],
+   "after": {
+    "lum_up": 0.47454047203063965,
+    "lum_down": 0.07016276568174362,
+    "ratio_up_over_down": 6.763,
+    "bc_srgb_p02_p98": [
+     0.0,
+     210.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     143.4,
+     119.2,
+     101.2
+    ],
+    "before_mean_srgb": [
+     61.8,
+     48.5,
+     45.1
+    ],
+    "spread_gain": [
+     0.707,
+     0.757,
+     0.997
+    ],
+    "after": {
+     "lum_up": 0.6873561143875122,
+     "lum_down": 0.3823590874671936,
+     "ratio_up_over_down": 1.798,
+     "bc_srgb_p02_p98": [
+      84.3,
+      236.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\SM_flail-snail.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\SM_flail-snail.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\flail-snail\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.16,
+  "orient_scale": 5.59,
+  "remesh_decimate": 11.38,
+  "uv": 0.46,
+  "bake_emit": 16.71,
+  "bake_normal": 4.44,
+  "bake_objnormal": 5.16,
+  "bake_ao": 6.11,
+  "delight_check": 7.73,
+  "export": 1.12,
+  "renders": 0.67
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

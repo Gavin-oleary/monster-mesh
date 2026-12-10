@@ -1,0 +1,190 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "giant-sea-horse",
+ "index_id": "giant-sea-horse-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Giant Sea Horse",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/177",
+    "statblock_sha256": "f9e3245ec982b20a19d1a9ac82bdec2349b3ec609c3cbf3cd7f6a9deedd016ec",
+    "role": "primary"
+   }
+  ],
+  "creature_type": "beast",
+  "size_category": "L",
+  "cr": "1/2"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 300,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-sea-horse.lore.03",
+     "source_id": "wiki-Giant_sea_horse",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "serpentine",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "giant-sea-horse.lore.01",
+    "text": "Large, flamboyantly coloured sea horse with a long body and curled tail.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-sea-horse.lore.01",
+     "source_id": "wiki-Giant_sea_horse",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Giant sea horse",
+   "default": true,
+   "statblocks": [
+    "MM"
+   ],
+   "asset_key": "creature.giant_sea_horse.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 0,
+   "swim": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_ram",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Ram",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "giant-sea-horse.lore.02",
+    "text": "Shy herbivore that avoids surface dwellers; favoured mount of sea elves and tritons.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-sea-horse.lore.02",
+     "source_id": "wiki-Giant_sea_horse",
+     "locator": "Behavior"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "giant-sea-horse.lore.json",
+  "source_sha256": "b50f8b44c2e921ceadf6f1fd54560e8d1d89768897161c0517d3661461374950",
+  "fact_ids": [
+   "giant-sea-horse.lore.01",
+   "giant-sea-horse.lore.02",
+   "giant-sea-horse.lore.03",
+   "giant-sea-horse.lore.04",
+   "giant-sea-horse.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "serpentine",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

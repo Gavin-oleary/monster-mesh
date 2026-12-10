@@ -1,0 +1,173 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Adult Deep Dragon",
+ "slug": "deep-dragon",
+ "index_id": "deep-dragon-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Adult Deep Dragon",
+   "source": "FRAiF",
+   "file": "bestiary_fraif.json",
+   "file_sha256": "214621d18af7796e29d2d9079da529db603d700bd80f3db5e5d2f89409e784d5",
+   "pointer": "/monster/0",
+   "statblock_sha256": "9ab67dc250ae5a2281c51dd0eb06720aaf12c2703b61a3e1560ab98f7b865e5b",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "11",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Adult Deep Dragon",
+   "source": "FTD",
+   "file": "bestiary_ftd.json",
+   "file_sha256": "877328097b8914af9cd5aecd7cd7a883c4365e2175be0742bdac4183e6324b73",
+   "pointer": "/monster/2",
+   "statblock_sha256": "5a3cd327c9e67c282cf8e32cabf9713b36e1e162926dea5909dc2993788c38f8",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "11",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Deep_dragon",
+   "kind": "fr_wiki",
+   "title": "Deep dragon",
+   "url": "https://forgottenrealms.fandom.com/wiki/Deep_dragon",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "deep-dragon.lore.01",
+   "category": "appearance",
+   "text": "Slender, agile dragon with a snakelike body, narrow wings and thin limbs for crawling through Underdark tunnels.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deep_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: Chromatic Dragons",
+     "Monsters of Faerûn",
+     "Fizban's Treasury of Dragons",
+     "Volo's Guide to the Dalelands"
+    ]
+   }
+  },
+  {
+   "id": "deep-dragon.lore.02",
+   "category": "appearance",
+   "text": "Smooth scales, amethyst in light and nearly black in the dark; older dragons grow fungus around head and neck.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deep_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: Chromatic Dragons",
+     "Monsters of Faerûn",
+     "Fizban's Treasury of Dragons",
+     "Volo's Guide to the Dalelands"
+    ]
+   }
+  },
+  {
+   "id": "deep-dragon.lore.03",
+   "category": "scale",
+   "text": "Large dragon (adult); modelled about 30 ft (900 cm) long nose to tail (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deep_dragon",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "deep-dragon.lore.04",
+   "category": "behaviour",
+   "text": "Patient, cunning and selfish; prefers to manipulate and bargain rather than risk a fight.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deep_dragon",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fizban's Treasury of Dragons",
+     "Monsters of Faerûn",
+     "Drow of the Underdark",
+     "Monstrous Compendium Forgotten Realms Appendix (MC11)",
+     "Menzoberranzan/The City"
+    ]
+   }
+  },
+  {
+   "id": "deep-dragon.lore.05",
+   "category": "habitat",
+   "text": "The Underdark.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deep_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: Chromatic Dragons",
+     "Monsters of Faerûn",
+     "Fizban's Treasury of Dragons",
+     "Volo's Guide to the Dalelands"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Deep_dragon"
+  ],
+  "scale": [
+   "wiki-Deep_dragon"
+  ],
+  "behaviour": [
+   "wiki-Deep_dragon"
+  ],
+  "habitat": [
+   "wiki-Deep_dragon"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

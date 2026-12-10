@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "stone-giant",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "20b3f20d7958286652e5d664fe4649de409425b29b358c84d0d1428e7a6e04cf",
+  "tris": 386043,
+  "non_manifold_edges": 328839,
+  "boundary_edges": 328838,
+  "shells": 40058,
+  "largest_shell_faces": 1004
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002",
+  "slug": "stone-giant",
+  "measure": "height",
+  "target_cm": 549.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.013645316148613397
+ },
+ "finished": {
+  "tris": 499998,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 369755,
+  "bbox_cm": [
+   246.77,
+   372.48,
+   548.99
+  ],
+  "origin_z_min_cm": 0.007,
+  "measure": "height",
+  "measured_cm": 548.99,
+  "target_cm": 549.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\textures\\T_stone-giant_BC_raw.png",
+   "px": 4096,
+   "sha256": "459a66e6ad9f556e180d9fd6a2a3b81b628171cb7b79b26d554686dbf07b1251"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\textures\\T_stone-giant_BC.png",
+   "px": 4096,
+   "sha256": "3bb5930969c84c0a177a2cafa5ac19dbaac2bfe28138511c496dbadd8637e097"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\textures\\T_stone-giant_N.png",
+   "px": 4096,
+   "sha256": "6a8531e857fb882674b69f850de0245eb71dbf34ce0892d5d429cd2d52c2b5f8"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\textures\\T_stone-giant_ORM.png",
+   "px": 4096,
+   "sha256": "2af0dc71d4692ea299f59809b6091ca50808bc4211060c7e60bad15792090769"
+  }
+ },
+ "delight": {
+  "lum_up": 0.27031129598617554,
+  "lum_down": 0.025306738913059235,
+  "ratio_up_over_down": 10.681,
+  "bc_srgb_p02_p98": [
+   0.0,
+   137.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.26089900732040405,
+    "lum_down": 0.02062256447970867,
+    "ratio_up_over_down": 12.651,
+    "bc_srgb_p02_p98": [
+     0.0,
+     139.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.5058,
+    -0.8231,
+    -0.6316,
+    -0.471,
+    -0.4003,
+    -0.3078,
+    -0.4212,
+    -0.7131,
+    -0.1367,
+    -0.07,
+    0.0241,
+    0.1265,
+    -0.233,
+    -0.5089,
+    -0.2676,
+    -0.164,
+    0.1237,
+    0.2196,
+    -0.0302,
+    -0.1943,
+    -0.2631,
+    0.0614,
+    0.2273,
+    0.2187,
+    0.052,
+    0.1459,
+    -0.1726,
+    0.0881,
+    0.2543,
+    0.3432,
+    0.0198,
+    0.1465,
+    -0.1546,
+    0.1229,
+    0.2222,
+    0.5015,
+    -0.0421,
+    0.1642,
+    -0.1126,
+    0.154,
+    0.243,
+    0.5833,
+    0.0048,
+    0.0538,
+    -0.0558,
+    0.1523,
+    0.1333,
+    0.6626,
+    0.0105,
+    -0.0213,
+    0.0096,
+    0.181,
+    0.2025,
+    0.6585,
+    -0.0518,
+    -0.097,
+    0.162,
+    0.2301,
+    0.0892,
+    0.3068,
+    -0.1136,
+    0.0315,
+    0.2078,
+    0.1556,
+    0.2729,
+    0.2009,
+    -0.4123,
+    -0.3702,
+    -0.0033,
+    0.4379,
+    0.4277,
+    0.1751
+   ],
+   "shade_p05_p95": [
+    0.603,
+    1.792
+   ],
+   "after": {
+    "lum_up": 0.27031129598617554,
+    "lum_down": 0.025306738913059235,
+    "ratio_up_over_down": 10.681,
+    "bc_srgb_p02_p98": [
+     0.0,
+     137.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     93.8,
+     93.4,
+     89.8
+    ],
+    "before_mean_srgb": [
+     18.4,
+     20.4,
+     22.2
+    ],
+    "spread_gain": [
+     1.556,
+     1.418,
+     1.342
+    ],
+    "after": {
+     "lum_up": 0.6276366114616394,
+     "lum_down": 0.28634387254714966,
+     "ratio_up_over_down": 2.192,
+     "bc_srgb_p02_p98": [
+      64.4,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\SM_stone-giant.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\SM_stone-giant.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-giant\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.25,
+  "orient_scale": 5.56,
+  "remesh_decimate": 8.32,
+  "uv": 0.73,
+  "bake_emit": 18.46,
+  "bake_normal": 4.42,
+  "bake_objnormal": 5.85,
+  "bake_ao": 6.15,
+  "delight_check": 7.16,
+  "export": 1.52,
+  "renders": 2.4
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

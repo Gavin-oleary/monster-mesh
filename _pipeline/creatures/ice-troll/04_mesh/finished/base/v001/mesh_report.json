@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "ice-troll",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "af361c19929499721ad82383aa995eacb1fb30a25743def0123a7c6c33eb6e78",
+  "tris": 376691,
+  "non_manifold_edges": 225911,
+  "boundary_edges": 225910,
+  "shells": 23416,
+  "largest_shell_faces": 2018
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001",
+  "slug": "ice-troll",
+  "measure": "height",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.00729481056024749
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 251891,
+  "bbox_cm": [
+   237.03,
+   219.8,
+   243.97
+  ],
+  "origin_z_min_cm": -0.004,
+  "measure": "height",
+  "measured_cm": 243.97,
+  "target_cm": 244.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\textures\\T_ice-troll_BC_raw.png",
+   "px": 4096,
+   "sha256": "257adac1fd888175ca956ef070a1886e847d74a96b7a03c1354c34b8702f4d74"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\textures\\T_ice-troll_BC.png",
+   "px": 4096,
+   "sha256": "8c32b3d12c41809467279b87bd20b3825bd7e628f30bba5cf6cea07ebd6e6ac3"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\textures\\T_ice-troll_N.png",
+   "px": 4096,
+   "sha256": "a7163bf13b4389e2f4532f58230fbccabc468138d01628ecef728cdf19e0cb81"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\textures\\T_ice-troll_ORM.png",
+   "px": 4096,
+   "sha256": "54f01d7364044ba72f1a0bb968f216f044c2ffc0a158032434908b63a8f0c306"
+  }
+ },
+ "delight": {
+  "lum_up": 0.21976083517074585,
+  "lum_down": 0.02195902355015278,
+  "ratio_up_over_down": 10.008,
+  "bc_srgb_p02_p98": [
+   0.0,
+   87.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.23472820222377777,
+    "lum_down": 0.019395116716623306,
+    "ratio_up_over_down": 12.102,
+    "bc_srgb_p02_p98": [
+     0.0,
+     88.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.1216,
+    -0.6628,
+    -0.294,
+    -0.1705,
+    -0.1061,
+    -0.2571,
+    -0.1308,
+    -0.6873,
+    -0.3392,
+    -0.1559,
+    -0.0378,
+    -0.0896,
+    -0.0737,
+    -0.7031,
+    -0.4098,
+    -0.1457,
+    -0.0056,
+    0.0698,
+    -0.0019,
+    -0.5607,
+    -0.4903,
+    -0.1548,
+    0.0575,
+    0.1551,
+    0.0159,
+    -0.4097,
+    -0.4684,
+    -0.1896,
+    0.0462,
+    0.2047,
+    0.0296,
+    -0.3059,
+    -0.4076,
+    -0.1808,
+    0.0354,
+    0.2369,
+    0.0155,
+    -0.1335,
+    -0.294,
+    -0.1653,
+    0.1148,
+    0.3399,
+    0.0774,
+    0.0533,
+    -0.2385,
+    -0.1385,
+    0.14,
+    0.3901,
+    0.0694,
+    0.0358,
+    -0.1962,
+    -0.0866,
+    0.1703,
+    0.4336,
+    0.0235,
+    0.0716,
+    -0.1189,
+    -0.0003,
+    0.2582,
+    0.4765,
+    -0.0059,
+    0.203,
+    -0.0707,
+    -0.0311,
+    0.2577,
+    0.4362,
+    -0.0187,
+    0.2432,
+    -0.0848,
+    0.0122,
+    0.261,
+    0.5209
+   ],
+   "shade_p05_p95": [
+    0.664,
+    1.543
+   ],
+   "after": {
+    "lum_up": 0.21976083517074585,
+    "lum_down": 0.02195902355015278,
+    "ratio_up_over_down": 10.008,
+    "bc_srgb_p02_p98": [
+     0.0,
+     87.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     83.1,
+     69.1,
+     82.4
+    ],
+    "before_mean_srgb": [
+     18.5,
+     15.6,
+     19.8
+    ],
+    "spread_gain": [
+     0.925,
+     1.493,
+     1.217
+    ],
+    "after": {
+     "lum_up": 0.49283114075660706,
+     "lum_down": 0.22910937666893005,
+     "ratio_up_over_down": 2.151,
+     "bc_srgb_p02_p98": [
+      51.0,
+      168.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\SM_ice-troll.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\SM_ice-troll.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\ice-troll\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.05,
+  "orient_scale": 4.83,
+  "remesh_decimate": 8.99,
+  "uv": 0.46,
+  "bake_emit": 17.0,
+  "bake_normal": 4.37,
+  "bake_objnormal": 5.54,
+  "bake_ao": 5.49,
+  "delight_check": 7.56,
+  "export": 0.98,
+  "renders": 0.77
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

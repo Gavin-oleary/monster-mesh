@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "grick",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grick\\04_mesh\\finished\\base\\v004\\SM_grick.glb",
+  "sha256": "f4bfda00d0a186f990344d5961aea664d19c21afb0e8152149462354052fd823"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grick\\08_review\\views\\base\\v004\\front.png",
+   "sha256": "be63e1f4e744acee041eea93013fa0d2cde3d2a927214e7491663ba8aa0c2dcd",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grick\\08_review\\views\\base\\v004\\side_left.png",
+   "sha256": "04e80647264498d5ab3c4f4b15d997061c705ea1f3775ab1c76143e85ce45900",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grick\\08_review\\views\\base\\v004\\back.png",
+   "sha256": "a25183970d27b2b22720d04ccec6b9ba517c881503675a48659b1a0a962d58b5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grick\\08_review\\views\\base\\v004\\three_quarter_front.png",
+   "sha256": "a129777e9ffe5adb86a9822e30fee57d908dbf2d6969b5e018de18f9369296e3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grick\\08_review\\views\\base\\v004\\head_front.png",
+   "sha256": "9bd9f36fe0df1bf8f3110c830f71fe7233ceeebab82f036bf461e5619f0d513b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grick\\08_review\\views\\base\\v004\\head_side.png",
+   "sha256": "2d939d0e035976e8e79d48b01ea81f7297f7aac232afaa2d1fc5987bdfae8fee",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\grick\\08_review\\views\\base\\v004\\top.png",
+   "sha256": "2fa5394806385fc24ce86a2e24cdce7521eeb7e647d546203b34bedf718b1778",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\grick\\08_review\\views\\base\\v004\\scale_check.png",
+ "bbox_cm": [
+  191.0,
+  244.0,
+  228.6
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "cockatrice",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cockatrice\\04_mesh\\finished\\base\\v001\\SM_cockatrice.glb",
+  "sha256": "5f5781db5217b6bb402fabcb59e78bd199110f22d9f4de67cfe1fb27daeedd41"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cockatrice\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "26c4290d18dee1d81aa5ed02e210594f3543de33df6c97ae7d2cdda82c120845",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cockatrice\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "04ccbbe081c277371a35220e6d74b6668d86df32041b88448f7dec28129355b3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cockatrice\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "09dc1f095402ccfb7dd6edb246b5d6cff8698a74f1a8451a42b726211d9b88c8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cockatrice\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "38591b52a5a3527c740a30413388e63e90c45c14b01da4f3324b9702226fc3f1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cockatrice\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "9e6bfed800fd5b860b5e20290a74c790dc8f11b270ff4a47af60e7dfb322968b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cockatrice\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "4800eb2f7920c70fb0f5fd5b9efe7003b180d8529a0f2ad3c1c885eba2ae0f66",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cockatrice\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "7375493eadbdc7826b59b360ec3440cfda3c8ec2b98c4962f91665bde54c41ad",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\cockatrice\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  140.5,
+  91.0,
+  116.8
+ ]
+}

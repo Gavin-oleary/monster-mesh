@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "wolf",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "d77cb5a5a8d40bdf2e8b881d70ca8adc4b44961b9ed6f214e300cf8698f79f3c",
+  "tris": 393292,
+  "non_manifold_edges": 324382,
+  "boundary_edges": 324380,
+  "shells": 50721,
+  "largest_shell_faces": 1343
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001",
+  "slug": "wolf",
+  "measure": "length",
+  "target_cm": 152.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0037789091868816412
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 266434,
+  "bbox_cm": [
+   115.19,
+   152.0,
+   139.28
+  ],
+  "origin_z_min_cm": -0.004,
+  "measure": "length",
+  "measured_cm": 152.0,
+  "target_cm": 152.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\textures\\T_wolf_BC_raw.png",
+   "px": 4096,
+   "sha256": "dfb01278a9ace1907f1036f9dd993a1f4013d965ad15e80ba201070ae6a42822"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\textures\\T_wolf_BC.png",
+   "px": 4096,
+   "sha256": "c27b30fb48e2fe8030a57b13ff2ab31478f152287c278a989e9aeaecec868d38"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\textures\\T_wolf_N.png",
+   "px": 4096,
+   "sha256": "8eaa4d75e0c5b339825d33dc33663691ab9d05e434d34e22cf69bc206f64eb22"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\textures\\T_wolf_ORM.png",
+   "px": 4096,
+   "sha256": "81105cf064c8a5f60706538dac4273bb0bae3e8c2dbeff208a6bf65c61cb732b"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4896247088909149,
+  "lum_down": 0.05842020362615585,
+  "ratio_up_over_down": 8.381,
+  "bc_srgb_p02_p98": [
+   0.0,
+   196.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5070412158966064,
+    "lum_down": 0.051833730190992355,
+    "ratio_up_over_down": 9.782,
+    "bc_srgb_p02_p98": [
+     0.0,
+     196.8
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.008,
+    -0.607,
+    0.187,
+    0.4916,
+    0.5481,
+    -0.2081,
+    -0.9126,
+    -0.914,
+    -0.0825,
+    0.4188,
+    0.5616,
+    0.3766,
+    -0.4641,
+    -0.8794,
+    -0.181,
+    0.4002,
+    0.5449,
+    0.4607,
+    -0.2198,
+    -0.288,
+    -0.1126,
+    0.3591,
+    0.5096,
+    0.523,
+    -0.1615,
+    0.0436,
+    -0.1083,
+    0.2816,
+    0.4176,
+    0.4956,
+    -0.0442,
+    0.1458,
+    0.0423,
+    0.1313,
+    0.3503,
+    0.472,
+    0.0335,
+    0.1636,
+    0.2264,
+    0.153,
+    0.2843,
+    0.3856,
+    0.0616,
+    0.1264,
+    0.2712,
+    0.2487,
+    0.2121,
+    0.2482,
+    0.124,
+    0.1169,
+    0.2777,
+    0.3897,
+    0.2031,
+    0.1637,
+    0.1053,
+    0.154,
+    0.4755,
+    0.3356,
+    0.0904,
+    -0.0929,
+    0.132,
+    -0.1731,
+    0.4977,
+    0.4593,
+    0.1463,
+    -0.1423,
+    0.2643,
+    -0.39,
+    0.7345,
+    0.8223,
+    0.3387,
+    -0.346
+   ],
+   "shade_p05_p95": [
+    0.401,
+    1.665
+   ],
+   "after": {
+    "lum_up": 0.4896247088909149,
+    "lum_down": 0.05842020362615585,
+    "ratio_up_over_down": 8.381,
+    "bc_srgb_p02_p98": [
+     0.0,
+     196.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     148.7,
+     132.8,
+     121.8
+    ],
+    "before_mean_srgb": [
+     46.3,
+     43.7,
+     41.9
+    ],
+    "spread_gain": [
+     0.7,
+     0.709,
+     0.716
+    ],
+    "after": {
+     "lum_up": 0.7526327967643738,
+     "lum_down": 0.4479389190673828,
+     "ratio_up_over_down": 1.68,
+     "bc_srgb_p02_p98": [
+      104.1,
+      239.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\SM_wolf.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\SM_wolf.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\wolf\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.53,
+  "orient_scale": 9.47,
+  "remesh_decimate": 20.44,
+  "uv": 0.48,
+  "bake_emit": 17.18,
+  "bake_normal": 4.24,
+  "bake_objnormal": 5.23,
+  "bake_ao": 5.56,
+  "delight_check": 7.74,
+  "export": 1.14,
+  "renders": 0.82
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

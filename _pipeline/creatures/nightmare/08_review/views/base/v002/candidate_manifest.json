@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "nightmare",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\04_mesh\\finished\\base\\v002\\SM_nightmare.glb",
+  "sha256": "342aa186c8ccea9189544cafa36d3178539caff13d93c80c1fa8c127af3db01d"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "24f9c33b00a6d86afbe521d8b5554a29b2704fedc5cac2684550c366d71b1899",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "e3808a2731751ea39b24f26810a92cc2e6631fa0e66a673c5311f0b54d2fe35e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "83a9b37d5fec61dfce109960ecee6b3ce9320e252c4621f00c91a5a88b4fa97d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "acf2b333769e2ec33e537005f8be532ae70e4b36acdde729aecd373ad0f525fe",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "86ddc3cff3941729c0d8566fe7aeb120e7ef9fc2c9ee5e7cd206a662410b1b85",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "a894ca70a224fd71efa5ce6d2f48eebf01b8ee22dc4d461e63b862fbd7ceb6b2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "d28e6e3b03979a8bfb0d596bae6851fd57a3299db47f1d59176e0883d33d6b2a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\nightmare\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  183.5,
+  244.0,
+  214.8
+ ]
+}

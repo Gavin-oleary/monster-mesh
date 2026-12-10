@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "hydra",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\04_mesh\\finished\\base\\v002\\SM_hydra.glb",
+  "sha256": "d29366ec60449c6767080d8434da810faee430834f32f64e1a7fdf3414851c3e"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "7a51a06150bbe7f4b05b44a54134b26d65f7b3b2d62ee132110b037ca5588055",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "8b373db64745ec1cb103b1a0479ea4426e6476dcbe00f1794079d10ec198d30c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "85f305e24bfee2bb30f084dcf717ab0590ca141e514c1e25221daac8c9f06821",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "0cf164234a3d2956160ae5fad8993b309e0d36d9b474b14ac907462bebf7da94",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "ec8add8fbdf0d41eeec691f197f0e29e5bac7fcd6f2e92e2fd2fe6dfa993188d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "3c727f1de71f5adb16cd9bca1a90915804132c6a89434c3b937b8182d52b818c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "f0e9fe019ce05126e1c621dd2c7345a2eb647de354bf6e8f5d23774f254c1090",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\hydra\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  783.1,
+  610.0,
+  444.3
+ ]
+}

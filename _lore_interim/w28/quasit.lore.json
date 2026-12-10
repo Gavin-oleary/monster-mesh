@@ -1,0 +1,164 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Quasit",
+ "slug": "quasit",
+ "index_id": "quasit-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Quasit",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/326",
+   "statblock_sha256": "0835c32344367a03db7c517f9291aadfc8533f5a61bf64f4f9c97b5ed05de820",
+   "size": [
+    "T"
+   ],
+   "type": "fiend",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Quasit",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/363",
+   "statblock_sha256": "f984fd1fb2627feb8afd84ffd37115e37471ba67f0a8cc23b0d16ddf8bf2171f",
+   "size": [
+    "T"
+   ],
+   "type": "fiend",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Quasit",
+   "kind": "fr_wiki",
+   "title": "Quasit",
+   "url": "https://forgottenrealms.fandom.com/wiki/Quasit",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "quasit.lore.01",
+   "category": "appearance",
+   "text": "Tiny humanoid demon with warty green skin, spiky horns, a barbed tail and long clawed fingers and toes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Quasit",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "quasit.lore.02",
+   "category": "behaviour",
+   "text": "Often serves as a familiar.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Quasit",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "quasit.lore.03",
+   "category": "scale",
+   "text": "Tiny fiend; modelled about 2 ft (61 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Quasit",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "quasit.lore.04",
+   "category": "combat",
+   "text": "Poisonous claws; can turn invisible and change shape.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Quasit",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "quasit.lore.05",
+   "category": "habitat",
+   "text": "The Abyss.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Quasit",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Quasit"
+  ],
+  "scale": [
+   "wiki-Quasit"
+  ],
+  "behaviour": [
+   "wiki-Quasit"
+  ],
+  "habitat": [
+   "wiki-Quasit"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

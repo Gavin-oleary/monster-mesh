@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "duodrone",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\04_mesh\\finished\\base\\v001\\SM_duodrone.glb",
+  "sha256": "2165b453fc928008a4543f8e484c152357c4064e44941c3406a9805586dcad03"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "de2ce784edf33500e2ce957c9c699e135ba56855871e1fff6b4905c3ada998d9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "b782749bd49fbcc4ef2af97da3b79bdd98210effa83cf60fb1fccc94ee4ca456",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "1984cffca7c397ab4a3497169445666994fc22af8399d7b30b10ccd170b4b99b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "cfe4f6eed4de472604e54505ae3b49729e8f80aae16783def1b955a6049751ef",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "9901617ea73fb431d9f6c689ab64d010cdb16feaca7b4357b1e3ab6b85506091",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "bb05bfa3c12cbb6a87fa7af954235cc74517336591bf76971d4f562cdb528df1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\duodrone\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  130.3,
+  52.3,
+  122.0
+ ]
+}

@@ -1,0 +1,1876 @@
+{
+  "schema_version": 2,
+  "character": "griffon",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-06T04:48:16.051580+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 7470,
+            "sha256": "70088f636df8bbe80a27d79ea22fa209c34d31bf867718c32e6aadc28cb256d4"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "28b7508dc2138fc97d34cd07ac430cecee341991041bbeb03170c7005243f0e0"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-06T04:48:16.058105+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "50d094225cb031e2b9f797607808d3e1208ecc2cbac137cb9829cd8cdaae99aa",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-06T04:48:16.064213+00:00",
+          "fingerprint": "50d094225cb031e2b9f797607808d3e1208ecc2cbac137cb9829cd8cdaae99aa",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "50d094225cb031e2b9f797607808d3e1208ecc2cbac137cb9829cd8cdaae99aa"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-06T04:48:16.079962+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 7470,
+            "sha256": "70088f636df8bbe80a27d79ea22fa209c34d31bf867718c32e6aadc28cb256d4"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2520,
+            "sha256": "1465f28ee33b63ca8193ee300b1a6d61522d62dbbe92ce69b82856c8efb57ff4"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 13878,
+            "sha256": "ecbea4784fc62c87556b3dcf5b69409b21fd21d7205011351a2887b5c022504a"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "50d094225cb031e2b9f797607808d3e1208ecc2cbac137cb9829cd8cdaae99aa"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-06T04:48:16.095536+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c66447d3bafbe2f1ee8dbb3ac29862e630576bd77de61a668b2f9605dda3a856",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-06T04:48:16.114384+00:00",
+          "fingerprint": "c66447d3bafbe2f1ee8dbb3ac29862e630576bd77de61a668b2f9605dda3a856",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c66447d3bafbe2f1ee8dbb3ac29862e630576bd77de61a668b2f9605dda3a856"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:18.430753+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 543,
+            "sha256": "0bef9f7cc5ba0a2680189415519007a44a63eb135023a23f30233aa3e69f3f4b"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\08_review\\base\\pilot\\griffon_base_v003.jpg",
+            "bytes": 196755,
+            "sha256": "71d97d535c3e54c2336a04fd5590573391bf9a9633efbafdec671b9adbfdc755"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "c66447d3bafbe2f1ee8dbb3ac29862e630576bd77de61a668b2f9605dda3a856"
+          }
+        },
+        "notes": "Pilot look approved by Gavin from contact sheets",
+        "validation": {
+          "at": "2026-12-07T20:37:18.451702+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "a261af41f7c26539d1cd0876dd9a9d6327e8390bdcc2bedff1764a4bca7847ac",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:18.509067+00:00",
+          "fingerprint": "a261af41f7c26539d1cd0876dd9a9d6327e8390bdcc2bedff1764a4bca7847ac",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a261af41f7c26539d1cd0876dd9a9d6327e8390bdcc2bedff1764a4bca7847ac"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:18.612524+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\candidate_manifest.json",
+            "bytes": 3293,
+            "sha256": "1a9d0848c1425cdc7065dd850f5671cfebf229fa3b7922aee3fa5195aa5e20e7"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\08_review\\base\\pilot\\griffon_base_v003.jpg",
+            "bytes": 196755,
+            "sha256": "71d97d535c3e54c2336a04fd5590573391bf9a9633efbafdec671b9adbfdc755"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v002\\SM_Griffon.glb",
+            "bytes": 51741956,
+            "sha256": "9cb6a0999c975242bfe30651e933a333fd98968e47249cac728265cd1e8befd1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\front.png",
+            "bytes": 1081892,
+            "sha256": "f122aff11c71acd5eb16ffe260be056654df9f96f6d43ba4f004b2b8bd96c11b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\side_left.png",
+            "bytes": 1623574,
+            "sha256": "4436a604c8a0967993ba77758954f62d0be4dfa3edaaf7d28e40b79e2fb7988b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\back.png",
+            "bytes": 1072855,
+            "sha256": "08e6c25021ff60fde45f87341094f31bbd1e433b02e8e80e2592e1464ffa0a26"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\three_quarter_front.png",
+            "bytes": 1311809,
+            "sha256": "fbfa1619d0771f22dea0d22a2781faa680f2f9dc922be7e98ad5b02839dcf29d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\head_front.png",
+            "bytes": 2182538,
+            "sha256": "f88135c009d7cfb213d607e3d5ae8bc3a543ee973061e8cf2cad5df3ad88ca6f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\head_side.png",
+            "bytes": 2251320,
+            "sha256": "435136f6f0a6187866acef575799e2dc5a6476c23d6dd28454b55001606d505f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\top.png",
+            "bytes": 1375259,
+            "sha256": "f5e8850218ba9fdec93bee485b7c436d74f8274699e0bfe5a4a1b664ac42f7e5"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "a261af41f7c26539d1cd0876dd9a9d6327e8390bdcc2bedff1764a4bca7847ac"
+          }
+        },
+        "notes": "3D-first gap-fill views v001",
+        "validation": {
+          "at": "2026-12-07T20:37:18.695329+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "bdb0445e50fcffbe621c996b20ad3d2f7e789b0c1fe36630e6fcc1d5d66a5e44",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:18.795569+00:00",
+          "fingerprint": "bdb0445e50fcffbe621c996b20ad3d2f7e789b0c1fe36630e6fcc1d5d66a5e44",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "bdb0445e50fcffbe621c996b20ad3d2f7e789b0c1fe36630e6fcc1d5d66a5e44"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:18.940924+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3610,
+            "sha256": "3ca0e2fcfd16d848aa5f02fe1514f953209575b5b78c298188650b85c7db5846"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 7701,
+            "sha256": "7df707389025580504349d3354d58abbe9337a8f84541633d1e543b93c24c6f9"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\08_review\\base\\pilot\\griffon_base_v003.jpg",
+            "bytes": 196755,
+            "sha256": "71d97d535c3e54c2336a04fd5590573391bf9a9633efbafdec671b9adbfdc755"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v002\\SM_Griffon.glb",
+            "bytes": 51741956,
+            "sha256": "9cb6a0999c975242bfe30651e933a333fd98968e47249cac728265cd1e8befd1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\front.png",
+            "bytes": 1081892,
+            "sha256": "f122aff11c71acd5eb16ffe260be056654df9f96f6d43ba4f004b2b8bd96c11b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\side_left.png",
+            "bytes": 1623574,
+            "sha256": "4436a604c8a0967993ba77758954f62d0be4dfa3edaaf7d28e40b79e2fb7988b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\back.png",
+            "bytes": 1072855,
+            "sha256": "08e6c25021ff60fde45f87341094f31bbd1e433b02e8e80e2592e1464ffa0a26"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\three_quarter_front.png",
+            "bytes": 1311809,
+            "sha256": "fbfa1619d0771f22dea0d22a2781faa680f2f9dc922be7e98ad5b02839dcf29d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\head_front.png",
+            "bytes": 2182538,
+            "sha256": "f88135c009d7cfb213d607e3d5ae8bc3a543ee973061e8cf2cad5df3ad88ca6f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\head_side.png",
+            "bytes": 2251320,
+            "sha256": "435136f6f0a6187866acef575799e2dc5a6476c23d6dd28454b55001606d505f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\01_references\\candidates\\base\\v001\\top.png",
+            "bytes": 1375259,
+            "sha256": "f5e8850218ba9fdec93bee485b7c436d74f8274699e0bfe5a4a1b664ac42f7e5"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "bdb0445e50fcffbe621c996b20ad3d2f7e789b0c1fe36630e6fcc1d5d66a5e44"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-07T20:37:19.083847+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "51a5c82e0d10c457155c854b31bd7ee8f39de7b9e14f77109db635f378a2ecf4",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:19.303375+00:00",
+          "fingerprint": "51a5c82e0d10c457155c854b31bd7ee8f39de7b9e14f77109db635f378a2ecf4",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "51a5c82e0d10c457155c854b31bd7ee8f39de7b9e14f77109db635f378a2ecf4"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:19.450082+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 148,
+            "sha256": "4208155aaaff29f7a6fc6943ce135eb58e8cd01447c3aed496fa5a4efd8cd43a"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "51a5c82e0d10c457155c854b31bd7ee8f39de7b9e14f77109db635f378a2ecf4"
+          }
+        },
+        "notes": "Art-only winged quadruped; generation route G; classic-LOD budget per bible (PD-10)",
+        "validation": {
+          "at": "2026-12-07T20:37:19.617492+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "cce8608ca6ea679d9bf15ef3adc97ff7dfebf00dffa21fdd86631774319a9fe7",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:19.905340+00:00",
+          "fingerprint": "cce8608ca6ea679d9bf15ef3adc97ff7dfebf00dffa21fdd86631774319a9fe7",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "cce8608ca6ea679d9bf15ef3adc97ff7dfebf00dffa21fdd86631774319a9fe7"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:20.165452+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 480,
+            "sha256": "b47bd61340e697b0237456fe17a2b9daba562c87e72f4b4051305f7630f9b2c8"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\02_generation\\jobs\\base\\studio_a2\\griffon_studio_dense_master_a2.glb",
+            "bytes": 58815308,
+            "sha256": "ecc5f4fc863b02e154dbb17d66c9e7a7ef7b8359bf35175acbc30de35eedd4a2"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\08_review\\base\\pilot\\griffon_base_v003.jpg",
+            "bytes": 196755,
+            "sha256": "71d97d535c3e54c2336a04fd5590573391bf9a9633efbafdec671b9adbfdc755"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\02_generation\\jobs\\base\\studio_a2\\griffon_studio_dense_master_a2.glb",
+            "bytes": 58815308,
+            "sha256": "ecc5f4fc863b02e154dbb17d66c9e7a7ef7b8359bf35175acbc30de35eedd4a2"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "cce8608ca6ea679d9bf15ef3adc97ff7dfebf00dffa21fdd86631774319a9fe7"
+          }
+        },
+        "notes": "TRELLIS Studio dense_master (ACOLYTE), reference keyed (rock plinth removed)",
+        "validation": {
+          "at": "2026-12-07T20:37:20.386056+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d1edccfe0c2ed16f3ac8cceaae6a0815dd57f90e8aa29c04e0ceebf4b519b6f4",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:20.784856+00:00",
+          "fingerprint": "d1edccfe0c2ed16f3ac8cceaae6a0815dd57f90e8aa29c04e0ceebf4b519b6f4",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d1edccfe0c2ed16f3ac8cceaae6a0815dd57f90e8aa29c04e0ceebf4b519b6f4"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:21.129491+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\SM_Griffon.glb",
+            "bytes": 36956860,
+            "sha256": "a27547d1d0e1e0f7017865c1e110da4e2898c55c886af8b36bb39adb071930d2"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\SM_Griffon.blend",
+            "bytes": 16298595,
+            "sha256": "ba290783b1169b05c037c07a67757b4866582072a47284faaf05f2c42b3a0867"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\mesh_report.json",
+            "bytes": 5309,
+            "sha256": "b9bef2c467267e834c7a12e7ab040f729bff759e046d4a394396db888fd82b28"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\textures\\T_Griffon_BC.png",
+            "bytes": 10575032,
+            "sha256": "34d3ef7cf87be20bc64be34babb7e2d8f823b73cff17b62d32cb24e3ec294af3"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\08_review\\base\\pilot\\griffon_base_v003.jpg",
+            "bytes": 196755,
+            "sha256": "71d97d535c3e54c2336a04fd5590573391bf9a9633efbafdec671b9adbfdc755"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\02_generation\\jobs\\base\\studio_a2\\griffon_studio_dense_master_a2.glb",
+            "bytes": 58815308,
+            "sha256": "ecc5f4fc863b02e154dbb17d66c9e7a7ef7b8359bf35175acbc30de35eedd4a2"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\textures\\T_Griffon_BC_raw.png",
+            "bytes": 11929831,
+            "sha256": "e9d94b6e35bd82fbb55e8bfb30ffb366b1279dfb964ebc1efff5339457a3018d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\textures\\T_Griffon_BC.png",
+            "bytes": 10575032,
+            "sha256": "34d3ef7cf87be20bc64be34babb7e2d8f823b73cff17b62d32cb24e3ec294af3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\textures\\T_Griffon_N.png",
+            "bytes": 11026100,
+            "sha256": "0319635c39afc96eb61fc7815b61e020a2c45f89af91eacbc693b5f6e78f380e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\textures\\T_Griffon_ORM.png",
+            "bytes": 13451481,
+            "sha256": "578473213a4931605a1ce95dd1ef1f3f0f9ba1c5a2b2aefbb65a74a0fef36d14"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "d1edccfe0c2ed16f3ac8cceaae6a0815dd57f90e8aa29c04e0ceebf4b519b6f4"
+          }
+        },
+        "notes": "finished v003",
+        "validation": {
+          "at": "2026-12-07T20:37:21.469833+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=1.612 between [0.67, 1.5]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:22.546441+00:00",
+          "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:14:04.734212+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v002\\SKM_Griffon.blend",
+            "bytes": 38326463,
+            "sha256": "b60f401842a81e2215af6c01a96be1043db3ab8f2b714e3fff7bf797e4a95368"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v002\\skeleton_map.json",
+            "bytes": 1664,
+            "sha256": "4453378a5ec5d0f1b7b53ac0ac7a57e74a62762e05bd16c1940fb760321b2169"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v002\\deformation_report.json",
+            "bytes": 202,
+            "sha256": "00c3118123224b189876014fa1516db1f9bbff13e3a985b13f59d32bcec6f349"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v002\\deformation_sheet.jpg",
+            "bytes": 279585,
+            "sha256": "0b8639f5d208a3bd623272d30d439ebbf8ea82ecec6fff68652649b4aad573bc"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-07T21:14:05.109878+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "26b9e3c0607ac81ee3f50b60c789ebf5d35e6a7828b04c39c11210405cd9e313",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:14:05.852548+00:00",
+          "fingerprint": "26b9e3c0607ac81ee3f50b60c789ebf5d35e6a7828b04c39c11210405cd9e313",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "26b9e3c0607ac81ee3f50b60c789ebf5d35e6a7828b04c39c11210405cd9e313"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T21:37:48.325007+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\SKM_Griffon.blend",
+            "bytes": 38417210,
+            "sha256": "c4a750426c4b0f4f307aabdd45cd3b0c50fc0876c35bb6c1e6f19489db4cf35c"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\skeleton_map.json",
+            "bytes": 1037,
+            "sha256": "43078760f539b272e897659dadb6e5be7dde653e45ef2724cd4622dcb441bde0"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\deformation_report.json",
+            "bytes": 202,
+            "sha256": "c0f4dfe85532f78be67e4c834572cc3f471fa84102b7f80490ce086cd0e9e322"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\deformation_sheet.jpg",
+            "bytes": 277123,
+            "sha256": "65de87a9d36ff2eac73a371001c2ee08e4e4f39a1295d7ae2f2c7beac77a4514"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437"
+          }
+        },
+        "notes": "SkinTokens (ACOLYTE WSL) rig + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-07T21:37:48.705128+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "5b470d0fa05397841dee0c1628e61e4b57fa5877293df0b249e76a7373eefb97",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:37:49.423788+00:00",
+          "fingerprint": "5b470d0fa05397841dee0c1628e61e4b57fa5877293df0b249e76a7373eefb97",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "5b470d0fa05397841dee0c1628e61e4b57fa5877293df0b249e76a7373eefb97"
+      },
+      {
+        "version": 3,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:33.326236+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\SKM_Griffon.blend",
+            "bytes": 38406685,
+            "sha256": "82cf822b09b94d6dc79719656fa48164d5e0ebd77711d32eba48aa340c989d5b"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\skeleton_map.json",
+            "bytes": 1037,
+            "sha256": "43078760f539b272e897659dadb6e5be7dde653e45ef2724cd4622dcb441bde0"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\deformation_report.json",
+            "bytes": 202,
+            "sha256": "c0f4dfe85532f78be67e4c834572cc3f471fa84102b7f80490ce086cd0e9e322"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\deformation_sheet.jpg",
+            "bytes": 277132,
+            "sha256": "4e7e1aca0615f9b2243f0a96e99b9a924fe3b3b22b2de2d5c5b4cf530aca19ff"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-07T23:49:33.738305+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "083b78301bb1fa03496fc669c8997f33d421672f6311cce365b8fc47a8969530",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:49:34.548272+00:00",
+          "fingerprint": "083b78301bb1fa03496fc669c8997f33d421672f6311cce365b8fc47a8969530",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "083b78301bb1fa03496fc669c8997f33d421672f6311cce365b8fc47a8969530"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-07T21:14:06.304657+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v002\\clip_manifest.json",
+            "bytes": 7552,
+            "sha256": "0547279da5e02390fb64bcbf4afa0092cbc638e9a8658fed14a27b0a4670b28f"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v002\\SKM_Griffon.blend",
+            "bytes": 38326463,
+            "sha256": "b60f401842a81e2215af6c01a96be1043db3ab8f2b714e3fff7bf797e4a95368"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v002\\review\\Griffon_motion_proof.mp4",
+            "bytes": 682435,
+            "sha256": "aa9810673b455c4e579c1316f270f66b72dc6c7ada53464a5824cd55157f23c5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v002\\SKM_Griffon.glb",
+            "bytes": 38173332,
+            "sha256": "86bc4ef7564a7204712ce1788cd263826713b69168f7d6edfc292bd8af6709f1"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\studio_unirig_a1\\griffon_rig_unirig.glb",
+            "bytes": 37978888,
+            "sha256": "79bf73b304133e9e5ba64d1c3513c66ca00903e78fa8119054260aea18870244"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "26b9e3c0607ac81ee3f50b60c789ebf5d35e6a7828b04c39c11210405cd9e313"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T21:14:06.768962+00:00",
+          "errors": [],
+          "warnings": [
+            "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+          ],
+          "fingerprint": "768161412ab446901184d5347e2d3859d091e751e10fe3ae5953e4f5d9289a0b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "768161412ab446901184d5347e2d3859d091e751e10fe3ae5953e4f5d9289a0b"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T21:37:49.894753+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\clip_manifest.json",
+            "bytes": 7659,
+            "sha256": "a8ab281b68c2b5b9f577bee8414baf0bc3546dcdd77b602f2523c92b2b7b804c"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\SKM_Griffon.blend",
+            "bytes": 38417210,
+            "sha256": "c4a750426c4b0f4f307aabdd45cd3b0c50fc0876c35bb6c1e6f19489db4cf35c"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\review\\Griffon_motion_proof.mp4",
+            "bytes": 672315,
+            "sha256": "516acf69ea7416671dde4d053afdbebeb876052a7a7a5fb34581ba4af5372f30"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\SKM_Griffon.glb",
+            "bytes": 38170540,
+            "sha256": "9615f82b08e6c8a1634d5bdae5ffd2c5433204ef788d6597df79c99e81136de4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\skintokens_a1\\griffon_v003_skintokens.glb",
+            "bytes": 37978716,
+            "sha256": "0f3f742c2949294cc9ca018087a7eee6a5a0fbee63f28742c107ee504008cba6"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 2,
+            "fingerprint": "5b470d0fa05397841dee0c1628e61e4b57fa5877293df0b249e76a7373eefb97"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T21:37:50.343396+00:00",
+          "errors": [],
+          "warnings": [
+            "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+          ],
+          "fingerprint": "91d906e5b2df14b293ebcc11a0eb90501663b02182cb6c676f9ac69663f924e8",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+          "at": "2026-12-07T21:41:36.774486+00:00",
+          "fingerprint": "91d906e5b2df14b293ebcc11a0eb90501663b02182cb6c676f9ac69663f924e8",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "91d906e5b2df14b293ebcc11a0eb90501663b02182cb6c676f9ac69663f924e8"
+      },
+      {
+        "version": 3,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:35.061432+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\clip_manifest.json",
+            "bytes": 7870,
+            "sha256": "d96f4ec09ca0ed0c9046bcc1459e6cb60d33578a0138d9055060328990546c8e"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\SKM_Griffon.blend",
+            "bytes": 38406685,
+            "sha256": "82cf822b09b94d6dc79719656fa48164d5e0ebd77711d32eba48aa340c989d5b"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\review\\Griffon_motion_proof.mp4",
+            "bytes": 652318,
+            "sha256": "f005767eea3b1f8fb2c00a5c55858198b864481162fa7f86b6d7c33a661d3565"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\SKM_Griffon.glb",
+            "bytes": 38167260,
+            "sha256": "d7f901899a5e4bfe33eaea268e3db6f356edc77f500ab03addab44f7ac6af414"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\skintokens_a1\\griffon_v003_skintokens.glb",
+            "bytes": 37978716,
+            "sha256": "0f3f742c2949294cc9ca018087a7eee6a5a0fbee63f28742c107ee504008cba6"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 3,
+            "fingerprint": "083b78301bb1fa03496fc669c8997f33d421672f6311cce365b8fc47a8969530"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T23:49:35.557493+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "1e3eba3aad4efe7b559f6994a5be4d143f026844e9ad5ec40122de46760e603d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+          "at": "2026-12-07T23:49:44.517660+00:00",
+          "fingerprint": "1e3eba3aad4efe7b559f6994a5be4d143f026844e9ad5ec40122de46760e603d",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "1e3eba3aad4efe7b559f6994a5be4d143f026844e9ad5ec40122de46760e603d"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:43:09.965820+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v001\\SKM_Griffon.fbx",
+            "bytes": 8358828,
+            "sha256": "91f2ef6df87624b4e8cbdc3d2eb4b78b0184d09749be38343eb90b1438827cf4"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 4219,
+            "sha256": "694ab6fa1142e8f9908e09b0f1d94ab03bc335f34c6d7d3399800f5b6d6e7336"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 552,
+            "sha256": "1f923d6b969679b10f5ec7773f70991edc132fa9613aa51898ef44b1beba204d"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v001\\SKM_Griffon.fbx",
+            "bytes": 8358828,
+            "sha256": "91f2ef6df87624b4e8cbdc3d2eb4b78b0184d09749be38343eb90b1438827cf4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v001\\textures\\T_Griffon_BC.png",
+            "bytes": 10575032,
+            "sha256": "34d3ef7cf87be20bc64be34babb7e2d8f823b73cff17b62d32cb24e3ec294af3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v001\\textures\\T_Griffon_N.png",
+            "bytes": 11026100,
+            "sha256": "0319635c39afc96eb61fc7815b61e020a2c45f89af91eacbc693b5f6e78f380e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v001\\textures\\T_Griffon_ORM.png",
+            "bytes": 13451481,
+            "sha256": "578473213a4931605a1ce95dd1ef1f3f0f9ba1c5a2b2aefbb65a74a0fef36d14"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\clip_manifest.json",
+            "bytes": 7659,
+            "sha256": "a8ab281b68c2b5b9f577bee8414baf0bc3546dcdd77b602f2523c92b2b7b804c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\SKM_Griffon.blend",
+            "bytes": 38417210,
+            "sha256": "c4a750426c4b0f4f307aabdd45cd3b0c50fc0876c35bb6c1e6f19489db4cf35c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_st_v001\\SKM_Griffon.glb",
+            "bytes": 38170540,
+            "sha256": "9615f82b08e6c8a1634d5bdae5ffd2c5433204ef788d6597df79c99e81136de4"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 2,
+            "fingerprint": "91d906e5b2df14b293ebcc11a0eb90501663b02182cb6c676f9ac69663f924e8"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-07T21:43:10.504233+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "9bd1d268b12ecb14f160a566fee54151fe314f0fa816c56e33814d95ea7a1e48",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:43:11.503392+00:00",
+          "fingerprint": "9bd1d268b12ecb14f160a566fee54151fe314f0fa816c56e33814d95ea7a1e48",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "9bd1d268b12ecb14f160a566fee54151fe314f0fa816c56e33814d95ea7a1e48"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:52.906968+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\SKM_Griffon.fbx",
+            "bytes": 8312524,
+            "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\dependency_manifest.json",
+            "bytes": 4210,
+            "sha256": "5016037befc1cf1d603e2aa43d955c9085597ecfe4cac613321016421f122f41"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\roundtrip_report.json",
+            "bytes": 552,
+            "sha256": "9888bc0bdd8e8987816f1f7f067111309f11a7456aaa0709266a8ab6c52b358c"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\SKM_Griffon.fbx",
+            "bytes": 8312524,
+            "sha256": "338cb30c56bf16d01a48b13e5187e12826db26c45e451f4b6f5af0fe6e6c78bd"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\textures\\T_Griffon_BC.png",
+            "bytes": 10575032,
+            "sha256": "34d3ef7cf87be20bc64be34babb7e2d8f823b73cff17b62d32cb24e3ec294af3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\textures\\T_Griffon_N.png",
+            "bytes": 11026100,
+            "sha256": "0319635c39afc96eb61fc7815b61e020a2c45f89af91eacbc693b5f6e78f380e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\packages\\base\\v003\\textures\\T_Griffon_ORM.png",
+            "bytes": 13451481,
+            "sha256": "578473213a4931605a1ce95dd1ef1f3f0f9ba1c5a2b2aefbb65a74a0fef36d14"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\clip_manifest.json",
+            "bytes": 7870,
+            "sha256": "d96f4ec09ca0ed0c9046bcc1459e6cb60d33578a0138d9055060328990546c8e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\SKM_Griffon.blend",
+            "bytes": 38406685,
+            "sha256": "82cf822b09b94d6dc79719656fa48164d5e0ebd77711d32eba48aa340c989d5b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\07_rig\\base\\motion_proof_v003\\SKM_Griffon.glb",
+            "bytes": 38167260,
+            "sha256": "d7f901899a5e4bfe33eaea268e3db6f356edc77f500ab03addab44f7ac6af414"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 3,
+            "fingerprint": "1e3eba3aad4efe7b559f6994a5be4d143f026844e9ad5ec40122de46760e603d"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-07T23:49:53.567466+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2f6f54681e427ef6621243488d4a590c2b80c547a1df5ce1c5e901b931abe758",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:49:54.690274+00:00",
+          "fingerprint": "2f6f54681e427ef6621243488d4a590c2b80c547a1df5ce1c5e901b931abe758",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2f6f54681e427ef6621243488d4a590c2b80c547a1df5ce1c5e901b931abe758"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T22:14:09.131875+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\unreal\\base\\v001\\griffon_import_report.json",
+            "bytes": 2271,
+            "sha256": "edc95d9cdbecc37d0321e4290de2e8d15590a525aa99715473e4289f28d71747"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\unreal\\base\\v001\\griffon_engine_check.json",
+            "bytes": 1091,
+            "sha256": "a70889cf125313b600444a930f11e7ccb2752adffbf67d37cc680c7e4a95dc42"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\unreal\\base\\v001\\griffon.png",
+            "bytes": 1412618,
+            "sha256": "a7271cdd7d56b4e81b98cff3ab02bbefca40e6f4ce0859b7e3a8c5db19df5c0e"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "9bd1d268b12ecb14f160a566fee54151fe314f0fa816c56e33814d95ea7a1e48"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/). Lineup level /Game/ASOT/Creatures/_Shared/L_CreatureLineup_lineup_v004",
+        "validation": {
+          "at": "2026-12-07T22:14:09.686298+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "4cf2b1dcb49d14df47d36915653c11e98f688d168b923a7c9c61fa9dff4978f6",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+          "at": "2026-12-07T22:15:27.481854+00:00",
+          "fingerprint": "4cf2b1dcb49d14df47d36915653c11e98f688d168b923a7c9c61fa9dff4978f6",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "4cf2b1dcb49d14df47d36915653c11e98f688d168b923a7c9c61fa9dff4978f6"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:50:02.735718+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\unreal\\base\\v002\\griffon_import_report.json",
+            "bytes": 2273,
+            "sha256": "627e7eb4b03fddd6e6e59952e0ea768d19b389da5cdba3b2a0a01c9372ecf127"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\unreal\\base\\v002\\griffon_engine_check.json",
+            "bytes": 1526,
+            "sha256": "299e4a3bb03d5138383860de44adf4c3dfb7649c15c3dd07716de063c07d7a82"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\unreal\\base\\v002\\griffon.png",
+            "bytes": 1413327,
+            "sha256": "1020e0a538bea62d4820ab849c9ce7627cc8dc030de1d0384829755b0a25dc97"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 2,
+            "fingerprint": "2f6f54681e427ef6621243488d4a590c2b80c547a1df5ce1c5e901b931abe758"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/). Lineup level /Game/ASOT/Creatures/_Shared/L_CreatureLineup_lineup_v005",
+        "validation": {
+          "at": "2026-12-07T23:50:03.364924+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "a997ea422326ca4ffb1f8eddd400fe6d0012e112299fc3f4815967fc81e0b7dd",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+          "at": "2026-12-07T23:50:10.127017+00:00",
+          "fingerprint": "a997ea422326ca4ffb1f8eddd400fe6d0012e112299fc3f4815967fc81e0b7dd",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a997ea422326ca4ffb1f8eddd400fe6d0012e112299fc3f4815967fc81e0b7dd"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-07T22:16:22.789679+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6685,
+            "sha256": "72881a145e0279c7c607d1cd8b44b39dc435a509450ce9da6fccb082133f59ae"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "4cf2b1dcb49d14df47d36915653c11e98f688d168b923a7c9c61fa9dff4978f6"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-07T22:16:23.348703+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "af753213dc1a7a14a9c0a0572f49d997260c3978dab86fec7ffe392e56fe0309",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "af753213dc1a7a14a9c0a0572f49d997260c3978dab86fec7ffe392e56fe0309"
+      },
+      {
+        "version": 2,
+        "status": "validated",
+        "created_at": "2026-12-07T23:50:16.234260+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\09_exports\\handoff\\base\\v002\\lane_package.json",
+            "bytes": 7075,
+            "sha256": "2b4c73c20bec180287500f1b519682f1c3bbb7f9707648ed5ec192d6c7ef142f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 2,
+            "fingerprint": "a997ea422326ca4ffb1f8eddd400fe6d0012e112299fc3f4815967fc81e0b7dd"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-07T23:50:16.871906+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "414ba6058e976d48923380fca87a6cc1d11d9325c2e08b84d8485f98d96caf8f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "414ba6058e976d48923380fca87a6cc1d11d9325c2e08b84d8485f98d96caf8f"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-06T04:48:16.043984+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-06T04:48:16.051605+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-06T04:48:16.058111+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-06T04:48:16.064219+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-06T04:48:16.079993+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-06T04:48:16.095544+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-06T04:48:16.114393+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:18.430798+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:18.451715+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:18.460424+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:18.469363+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:18.478110+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:18.509080+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T20:37:18.612574+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:18.695338+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:18.795578+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:18.940966+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:19.083857+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:19.303389+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T20:37:19.450115+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:19.617507+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:19.905355+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:20.165501+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:20.386066+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:20.784867+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:21.129564+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:21.469842+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=1.612 between [0.67, 1.5]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-07T20:37:21.619035+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:21.740761+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:21.860669+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:21.979075+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:22.546465+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T21:14:04.734252+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:14:05.109888+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:14:05.852559+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T21:14:06.304707+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:14:06.768972+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": [
+        "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:37:48.325052+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T21:37:48.705138+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:37:49.423800+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T21:37:49.894806+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T21:37:50.343405+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": [
+        "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:41:35.772357+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:35.849452+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:35.926692+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:36.774502+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T21:43:09.965869+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:43:10.504243+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T21:43:11.503403+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T22:14:09.131910+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T22:14:09.686311+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-07T22:15:26.310455+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:26.321038+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:26.331399+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:27.481864+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T22:16:22.789711+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T22:16:23.348712+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:33.326279+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 3
+    },
+    {
+      "time": "2026-12-07T23:49:33.738315+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-07T23:49:34.548284+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 3,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:49:35.061486+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 3
+    },
+    {
+      "time": "2026-12-07T23:49:35.557503+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:43.387299+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:43.473552+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:43.558943+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:44.517677+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 3,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T23:49:52.907024+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:49:53.567478+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:54.690288+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:50:02.735773+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:50:03.364933+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-07T23:50:08.849847+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:08.862278+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:08.874659+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:10.127028+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T23:50:16.234298+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:50:16.871919+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "a261af41f7c26539d1cd0876dd9a9d6327e8390bdcc2bedff1764a4bca7847ac",
+      "version": 1,
+      "at": "2026-12-07T20:37:18.460411+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "a261af41f7c26539d1cd0876dd9a9d6327e8390bdcc2bedff1764a4bca7847ac",
+      "version": 1,
+      "at": "2026-12-07T20:37:18.469353+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "a261af41f7c26539d1cd0876dd9a9d6327e8390bdcc2bedff1764a4bca7847ac",
+      "version": 1,
+      "at": "2026-12-07T20:37:18.478100+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437",
+      "version": 1,
+      "at": "2026-12-07T20:37:21.619014+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437",
+      "version": 1,
+      "at": "2026-12-07T20:37:21.740747+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437",
+      "version": 1,
+      "at": "2026-12-07T20:37:21.860656+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "f07733ed6dd447586fb5ed55a8b5bd181c97d73a5dcc6d2f26b6d647dea8d437",
+      "version": 1,
+      "at": "2026-12-07T20:37:21.979063+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "91d906e5b2df14b293ebcc11a0eb90501663b02182cb6c676f9ac69663f924e8",
+      "version": 2,
+      "at": "2026-12-07T21:41:35.772341+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "91d906e5b2df14b293ebcc11a0eb90501663b02182cb6c676f9ac69663f924e8",
+      "version": 2,
+      "at": "2026-12-07T21:41:35.849435+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "91d906e5b2df14b293ebcc11a0eb90501663b02182cb6c676f9ac69663f924e8",
+      "version": 2,
+      "at": "2026-12-07T21:41:35.926677+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "4cf2b1dcb49d14df47d36915653c11e98f688d168b923a7c9c61fa9dff4978f6",
+      "version": 1,
+      "at": "2026-12-07T22:15:26.310444+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "4cf2b1dcb49d14df47d36915653c11e98f688d168b923a7c9c61fa9dff4978f6",
+      "version": 1,
+      "at": "2026-12-07T22:15:26.321026+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "4cf2b1dcb49d14df47d36915653c11e98f688d168b923a7c9c61fa9dff4978f6",
+      "version": 1,
+      "at": "2026-12-07T22:15:26.331386+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "1e3eba3aad4efe7b559f6994a5be4d143f026844e9ad5ec40122de46760e603d",
+      "version": 3,
+      "at": "2026-12-07T23:49:43.387282+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "1e3eba3aad4efe7b559f6994a5be4d143f026844e9ad5ec40122de46760e603d",
+      "version": 3,
+      "at": "2026-12-07T23:49:43.473535+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "1e3eba3aad4efe7b559f6994a5be4d143f026844e9ad5ec40122de46760e603d",
+      "version": 3,
+      "at": "2026-12-07T23:49:43.558918+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "a997ea422326ca4ffb1f8eddd400fe6d0012e112299fc3f4815967fc81e0b7dd",
+      "version": 2,
+      "at": "2026-12-07T23:50:08.849825+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "a997ea422326ca4ffb1f8eddd400fe6d0012e112299fc3f4815967fc81e0b7dd",
+      "version": 2,
+      "at": "2026-12-07T23:50:08.862262+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "a997ea422326ca4ffb1f8eddd400fe6d0012e112299fc3f4815967fc81e0b7dd",
+      "version": 2,
+      "at": "2026-12-07T23:50:08.874613+00:00"
+    }
+  ]
+}

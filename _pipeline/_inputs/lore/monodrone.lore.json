@@ -1,0 +1,146 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Monodrone",
+ "slug": "monodrone",
+ "index_id": "monodrone-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Monodrone",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/277",
+   "statblock_sha256": "c6d0abcfbe5e669e1315a6abdd7c4eed0a23d1306534f299880c489bd37de0b5",
+   "size": [
+    "M"
+   ],
+   "type": "construct",
+   "cr": "1/8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Monodrone",
+   "kind": "fr_wiki",
+   "title": "Monodrone",
+   "url": "https://forgottenrealms.fandom.com/wiki/Monodrone",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "monodrone.lore.01",
+   "category": "appearance",
+   "text": "Simple spherical construct with one eye, two mechanical arms, two legs and small working wings.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Monodrone",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "web enhancement/The Modrons"
+    ]
+   }
+  },
+  {
+   "id": "monodrone.lore.02",
+   "category": "behaviour",
+   "text": "Barely intelligent; can do one task at a time and obeys the modron hierarchy absolutely.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Monodrone",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "monodrone.lore.03",
+   "category": "scale",
+   "text": "Medium construct; modelled about 3 ft (91 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Monodrone",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "monodrone.lore.04",
+   "category": "combat",
+   "text": "Competent with weapons such as a dagger or javelin.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Monodrone",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "monodrone.lore.05",
+   "category": "habitat",
+   "text": "Mechanus.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Monodrone",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "web enhancement/The Modrons"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Monodrone"
+  ],
+  "scale": [
+   "wiki-Monodrone"
+  ],
+  "behaviour": [
+   "wiki-Monodrone"
+  ],
+  "habitat": [
+   "wiki-Monodrone"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

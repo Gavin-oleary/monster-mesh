@@ -1,0 +1,160 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Giant Frog",
+ "slug": "giant-frog",
+ "index_id": "giant-frog-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Giant Frog",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/168",
+   "statblock_sha256": "60958a3519d3a9c7a980342b328ca8ec4367c768a4d1a7778fbea1d6be7527d9",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1/4",
+   "hasFluff": false,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Giant Frog",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/182",
+   "statblock_sha256": "8cec3ce60e39e84a9f97e50220767deabb30682b16d58a70bcb28ca9e8ad5b72",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1/4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Giant_frog",
+   "kind": "fr_wiki",
+   "title": "Giant frog",
+   "url": "https://forgottenrealms.fandom.com/wiki/Giant_frog",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "giant-frog.lore.01",
+   "category": "appearance",
+   "text": "Matches a normal frog in every way except its size.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_frog",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "giant-frog.lore.02",
+   "category": "combat",
+   "text": "Grabs prey with a long tongue and swallows it.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_frog",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "giant-frog.lore.03",
+   "category": "scale",
+   "text": "Medium beast; modelled about 4 ft (120 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_frog",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "giant-frog.lore.04",
+   "category": "behaviour",
+   "text": "Ambush hunter in water and marsh.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_frog",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "giant-frog.lore.05",
+   "category": "habitat",
+   "text": "Swamps, marshes and lakes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_frog",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Giant_frog"
+  ],
+  "scale": [
+   "wiki-Giant_frog"
+  ],
+  "behaviour": [
+   "wiki-Giant_frog"
+  ],
+  "habitat": [
+   "wiki-Giant_frog"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

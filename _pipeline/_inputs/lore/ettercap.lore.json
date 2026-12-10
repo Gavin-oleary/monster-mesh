@@ -1,0 +1,190 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Ettercap",
+ "slug": "ettercap",
+ "index_id": "ettercap-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Ettercap",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/130",
+   "statblock_sha256": "f8c3e95d776b561b911759654af379dfd4a0f483ea92e5f94489de2247047acd",
+   "size": [
+    "M"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Ettercap",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/147",
+   "statblock_sha256": "950a9e3e48445ac39aacc69f62f9b7685df213d785e78e9c8159c023454d7e18",
+   "size": [
+    "M"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Ettercap",
+   "kind": "fr_wiki",
+   "title": "Ettercap",
+   "url": "https://forgottenrealms.fandom.com/wiki/Ettercap",
+   "revid": 1090207,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1090207",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Ettercap",
+   "present": true,
+   "chars": 1556,
+   "images": [
+    "bestiary/MM/Ettercap.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Ettercap",
+   "present": true,
+   "chars": 1076,
+   "images": [
+    "bestiary/XMM/Ettercap.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "ettercap.lore.01",
+   "category": "appearance",
+   "text": "Hunched, grey-purple humanoid shape with a swollen pale underbelly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ettercap",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1090207",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Volume Two"
+    ]
+   }
+  },
+  {
+   "id": "ettercap.lore.02",
+   "category": "appearance",
+   "text": "Spider-like face with fangs and clustered eyes; hard black chitin claws in place of hands and feet.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ettercap",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1090207",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Volume Two"
+    ]
+   }
+  },
+  {
+   "id": "ettercap.lore.03",
+   "category": "scale",
+   "text": "An adult stands about 6 ft (183 cm) and weighs around 200 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ettercap",
+    "locator": "Description + infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1090207",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Volume Two",
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monstrous Manual",
+     "Fiend Folio 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "ettercap.lore.04",
+   "category": "behaviour",
+   "text": "Cowardly and vicious: prefers to trap foes in sticky webs it spins, then bites with a weakening venom.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ettercap",
+    "locator": "Personality + Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1090207",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume Two",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "ettercap.lore.05",
+   "category": "society",
+   "text": "Solitary; tends giant spiders like livestock or keeps them as loyal pets.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ettercap",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1090207",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Volume Two"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Ettercap"
+  ],
+  "scale": [
+   "wiki-Ettercap"
+  ],
+  "behaviour": [
+   "wiki-Ettercap"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [
+   "wiki-Ettercap"
+  ],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

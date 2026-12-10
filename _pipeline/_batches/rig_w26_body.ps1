@@ -1,0 +1,2 @@
+while(-not (Select-String -Path C:\AI\_claude\w01_rig_results.txt -Pattern '^DONE beholder-zombie' -Quiet)){ Start-Sleep 30 }
+& powershell -NoProfile -ExecutionPolicy Bypass -File C:\AI\_claude\w01_rig_one.ps1 -Ver w26 gauth gray-render flail-snail giant-lynx hippogriff intellect-devourer

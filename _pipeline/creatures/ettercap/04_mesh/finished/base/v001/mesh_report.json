@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "ettercap",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "fb5167e624f42eb1a31314b3c9e61192df7e62f89c9da4aa9e9c822f4454cfa2",
+  "tris": 373017,
+  "non_manifold_edges": 115303,
+  "boundary_edges": 115303,
+  "shells": 6530,
+  "largest_shell_faces": 6595
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001",
+  "slug": "ettercap",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004552078816920766
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 230120,
+  "bbox_cm": [
+   122.47,
+   121.67,
+   183.0
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "height",
+  "measured_cm": 183.0,
+  "target_cm": 183.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\textures\\T_ettercap_BC_raw.png",
+   "px": 4096,
+   "sha256": "1995be1a05a40f87845fd667062a7a40215b7c6c141cf2bbf298c7c7661d4fa8"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\textures\\T_ettercap_BC.png",
+   "px": 4096,
+   "sha256": "ecec81127db503031b5abbe70e9045434ccceeab1a36e63ec0f1ed5d85eec6e6"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\textures\\T_ettercap_N.png",
+   "px": 4096,
+   "sha256": "b6119c650a18193d3cab91fb54c589bb8037f02eea704e79a602d9aad31953d3"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\textures\\T_ettercap_ORM.png",
+   "px": 4096,
+   "sha256": "4b622544a1b1d4eac89885a8fb5982b43d1fdf95a5981bb2f1cb4209a6216a08"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2268894910812378,
+  "lum_down": 0.045224811881780624,
+  "ratio_up_over_down": 5.017,
+  "bc_srgb_p02_p98": [
+   0.0,
+   114.7
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.22921794652938843,
+    "lum_down": 0.04065133258700371,
+    "ratio_up_over_down": 5.639,
+    "bc_srgb_p02_p98": [
+     0.0,
+     117.8
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.5176,
+    -0.3045,
+    -0.1484,
+    -0.0065,
+    -0.0311,
+    -0.6851,
+    -1.1203,
+    -0.6113,
+    -0.3133,
+    -0.1948,
+    -0.1351,
+    -0.1631,
+    -0.2703,
+    -0.4479,
+    -0.4019,
+    -0.3332,
+    -0.1848,
+    -0.0,
+    -0.4266,
+    -0.3546,
+    -0.4106,
+    -0.343,
+    -0.1668,
+    0.041,
+    -0.1276,
+    -0.4541,
+    -0.363,
+    -0.0184,
+    -0.0372,
+    0.0902,
+    -0.1215,
+    -0.1814,
+    -0.0665,
+    0.1981,
+    0.1395,
+    0.1656,
+    0.2475,
+    0.4464,
+    0.4175,
+    0.3264,
+    0.0507,
+    -0.0433,
+    -0.8853,
+    -0.3032,
+    0.3891,
+    0.1276,
+    0.0517,
+    0.1584,
+    -0.8111,
+    -0.2817,
+    0.1084,
+    -0.1282,
+    -0.0359,
+    0.1815,
+    -0.7781,
+    -0.4147,
+    0.0606,
+    -0.2271,
+    -0.2159,
+    0.1688,
+    -0.57,
+    -0.2251,
+    -0.2415,
+    -0.3661,
+    -0.171,
+    0.1661,
+    -0.1802,
+    -0.0871,
+    -0.3555,
+    -0.3789,
+    -0.1484,
+    0.1436
+   ],
+   "shade_p05_p95": [
+    0.669,
+    1.219
+   ],
+   "after": {
+    "lum_up": 0.2268894910812378,
+    "lum_down": 0.045224811881780624,
+    "ratio_up_over_down": 5.017,
+    "bc_srgb_p02_p98": [
+     0.0,
+     114.7
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     96.2,
+     86.4,
+     98.3
+    ],
+    "before_mean_srgb": [
+     36.1,
+     31.6,
+     34.8
+    ],
+    "spread_gain": [
+     1.324,
+     1.6,
+     1.566
+    ],
+    "after": {
+     "lum_up": 0.4994523823261261,
+     "lum_down": 0.22208529710769653,
+     "ratio_up_over_down": 2.249,
+     "bc_srgb_p02_p98": [
+      39.0,
+      215.1
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\SM_ettercap.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\SM_ettercap.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.22,
+  "orient_scale": 3.62,
+  "remesh_decimate": 6.38,
+  "uv": 0.46,
+  "bake_emit": 15.96,
+  "bake_normal": 4.79,
+  "bake_objnormal": 5.26,
+  "bake_ao": 6.15,
+  "delight_check": 7.94,
+  "export": 1.35,
+  "renders": 0.8
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

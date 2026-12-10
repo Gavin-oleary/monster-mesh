@@ -1,0 +1,191 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Adult Gold Dragon",
+ "slug": "gold-dragon",
+ "index_id": "gold-dragon-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Adult Gold Dragon",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/10",
+   "statblock_sha256": "6541a13e76522db82111a3037d0d6f8c7de72781fdfd738d2da11306e1870746",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "17",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Adult Gold Dragon",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/10",
+   "statblock_sha256": "0ba4897296606ca427325c067af23650b35cc1a38cd520805bac641537156697",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "17",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Gold_dragon",
+   "kind": "fr_wiki",
+   "title": "Gold dragon",
+   "url": "https://forgottenrealms.fandom.com/wiki/Gold_dragon",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Adult Gold Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Adult Gold Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "gold-dragon.lore.01",
+   "category": "appearance",
+   "text": "Short face with long smooth horns sweeping back from nose and brow, neck frills, and four pairs of whisker-like barbels hanging from mouth and nostrils.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gold_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Draconomicon: The Book of Dragons",
+     "Draconomicon: Metallic Dragons",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "gold-dragon.lore.02",
+   "category": "appearance",
+   "text": "Broad sail-like wings run from the shoulders to the end of a very long tail; flight is a rippling, swimming motion.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gold_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Draconomicon: The Book of Dragons",
+     "Draconomicon: Metallic Dragons",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "gold-dragon.lore.03",
+   "category": "scale",
+   "text": "Huge adult; modelled at about 49 ft (1500 cm) nose to tail (provisional; the oldest reach 120 ft).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gold_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Draconomicon: The Book of Dragons",
+     "Draconomicon: Metallic Dragons",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "gold-dragon.lore.04",
+   "category": "behaviour",
+   "text": "Wise and just; breathes a cone of fire or weakening gas and attacks with bite, claws and tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Adult Gold Dragon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "gold-dragon.lore.05",
+   "category": "habitat",
+   "text": "Remote lairs near lakes, waterfalls and grasslands.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Adult Gold Dragon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Gold_dragon"
+  ],
+  "scale": [
+   "wiki-Gold_dragon"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

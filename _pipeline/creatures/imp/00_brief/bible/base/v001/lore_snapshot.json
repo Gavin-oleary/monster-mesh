@@ -1,0 +1,191 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Imp",
+ "slug": "imp",
+ "index_id": "imp-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Imp",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/234",
+   "statblock_sha256": "8aa2e72cabdcceeb0e489265049d207788e99c77f173ba04d1855755d4fb30af",
+   "size": [
+    "T"
+   ],
+   "type": "fiend",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Imp",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/257",
+   "statblock_sha256": "1c8d94bc281539c8344cc0a9d301374d4876e0c187eccea71f7405442db34239",
+   "size": [
+    "T"
+   ],
+   "type": "fiend",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-10",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Imp",
+   "kind": "fr_wiki",
+   "title": "Imp",
+   "url": "https://forgottenrealms.fandom.com/wiki/Imp",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Imp",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Imp",
+   "present": true,
+   "chars": 935,
+   "images": [
+    "bestiary/XMM/Imp.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "imp.lore.01",
+   "category": "appearance",
+   "text": "A tiny devil, usually dark red, with leathery bat wings and a prehensile tail ending in a stinger.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Imp",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Planescape Appendix",
+     "Fiend Folio 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "imp.lore.02",
+   "category": "appearance",
+   "text": "Small twisting white horns and white fangs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Imp",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Planescape Appendix",
+     "Fiend Folio 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "imp.lore.03",
+   "category": "scale",
+   "text": "Tiny fiend; modelled about 2 ft (61 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Imp",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "imp.lore.04",
+   "category": "behaviour",
+   "text": "Shapeshifts into animals; serves mortals as a familiar and spy.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Imp",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Compendium Planescape Appendix",
+     "Fiend Folio 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "imp.lore.05",
+   "category": "habitat",
+   "text": "The Nine Hells, or at a master's side.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Imp",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Imp"
+  ],
+  "scale": [
+   "wiki-Imp"
+  ],
+  "behaviour": [
+   "wiki-Imp"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

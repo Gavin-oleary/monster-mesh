@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "cloaker",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\04_mesh\\finished\\base\\v001\\SM_cloaker.glb",
+  "sha256": "51243041313460e8b8ce9a68f5d42a32ed851049b69911527444f791f951b45e"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "5ba983bcb6b126ac235134a3611e1f8fd09ee1273de77de6c7f91055b9ae5e0c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "c1ef79abee967febed63c4bdc7373d4c05ba46bbf3e5881b12211f1810143651",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "cf6d54f956d5f37be6740905e3dbc07a3597a1704365a89bd893ce6fd49c784c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "1c9670d2b23efa18ee8f6c45de45c9ee950a48a8525c92bb0656bea540e73711",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "bacb22d1cbb25934011c65a06992e49d1f337caf22fb78e47e84ab8155965dee",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "0bfd31ed52158df4ba70ec143cd603bfb17e2e9e71685cb70b3b4ba1276b2ec3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "22258d08a1e531e79d650e61b963a12cc652df70f4165028fae19f54405d7f68",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\cloaker\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  587.9,
+  244.0,
+  493.5
+ ]
+}

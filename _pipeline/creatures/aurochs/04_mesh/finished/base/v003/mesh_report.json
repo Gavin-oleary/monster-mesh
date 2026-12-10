@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "aurochs",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "e0099c60d184449f80a0445a780d87c25b80af25c714ff8c8f6cf13e45790693",
+  "tris": 392020,
+  "non_manifold_edges": 192304,
+  "boundary_edges": 192304,
+  "shells": 12214,
+  "largest_shell_faces": 3495
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003",
+  "slug": "aurochs",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.007461157592989099
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 230532,
+  "bbox_cm": [
+   157.34,
+   300.02,
+   202.43
+  ],
+  "origin_z_min_cm": -0.013,
+  "measure": "length",
+  "measured_cm": 300.02,
+  "target_cm": 300.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\textures\\T_aurochs_BC_raw.png",
+   "px": 4096,
+   "sha256": "29c947f5ea75a990211f4b17333ae9d57954294e10d11ca0dfedeefab56cdd36"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\textures\\T_aurochs_BC.png",
+   "px": 4096,
+   "sha256": "f7cb3e15cc77c0a5e926ab295f8ce5eff9c585f32c6633aa31d8822d3e93566a"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\textures\\T_aurochs_N.png",
+   "px": 4096,
+   "sha256": "eb639014ca1922310224a9f70deb35ece0d0934ccf41a295176db1f1084a732a"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\textures\\T_aurochs_ORM.png",
+   "px": 4096,
+   "sha256": "f6464cde6a26eabff442c76be99bbed88c804de0c1b5d3c9e3e279daa50059ad"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2173691689968109,
+  "lum_down": 0.03130700811743736,
+  "ratio_up_over_down": 6.943,
+  "bc_srgb_p02_p98": [
+   0.0,
+   86.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.27812445163726807,
+    "lum_down": 0.024807307869195938,
+    "ratio_up_over_down": 11.211,
+    "bc_srgb_p02_p98": [
+     0.0,
+     92.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.6864,
+    -1.3437,
+    -0.7175,
+    -0.402,
+    -0.2712,
+    -0.2807,
+    -1.3811,
+    -1.106,
+    -0.7517,
+    -0.4594,
+    -0.3517,
+    -0.1479,
+    -0.9263,
+    -0.8448,
+    -0.618,
+    -0.4955,
+    -0.3427,
+    -0.1633,
+    -0.6275,
+    -0.7333,
+    -0.4959,
+    -0.4267,
+    -0.2954,
+    -0.0655,
+    -0.4971,
+    -0.5632,
+    -0.4428,
+    -0.3336,
+    -0.1743,
+    0.0189,
+    -0.2076,
+    -0.3055,
+    -0.3171,
+    -0.2507,
+    -0.05,
+    0.1441,
+    -0.061,
+    -0.1395,
+    -0.1944,
+    -0.0403,
+    0.1319,
+    0.2929,
+    -0.0952,
+    -0.0572,
+    -0.0117,
+    0.0889,
+    0.2165,
+    0.4831,
+    -0.0843,
+    -0.0078,
+    0.0958,
+    0.1508,
+    0.3973,
+    0.7128,
+    -0.0481,
+    0.0415,
+    0.0739,
+    0.1593,
+    0.4533,
+    0.8855,
+    0.1398,
+    0.1033,
+    0.0557,
+    0.1037,
+    0.4346,
+    0.8685,
+    0.2413,
+    0.0994,
+    0.1282,
+    0.1655,
+    0.3288,
+    0.6563
+   ],
+   "shade_p05_p95": [
+    0.488,
+    2.383
+   ],
+   "after": {
+    "lum_up": 0.2173691689968109,
+    "lum_down": 0.03130700811743736,
+    "ratio_up_over_down": 6.943,
+    "bc_srgb_p02_p98": [
+     0.0,
+     86.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     93.5,
+     72.5,
+     62.8
+    ],
+    "before_mean_srgb": [
+     23.9,
+     20.6,
+     18.7
+    ],
+    "spread_gain": [
+     0.981,
+     1.059,
+     1.005
+    ],
+    "after": {
+     "lum_up": 0.43836045265197754,
+     "lum_down": 0.24547545611858368,
+     "ratio_up_over_down": 1.786,
+     "bc_srgb_p02_p98": [
+      54.3,
+      143.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\SM_aurochs.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\SM_aurochs.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\aurochs\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 3.13,
+  "remesh_decimate": 4.11,
+  "uv": 0.4,
+  "bake_emit": 16.63,
+  "bake_normal": 4.31,
+  "bake_objnormal": 5.1,
+  "bake_ao": 5.37,
+  "delight_check": 7.6,
+  "export": 1.06,
+  "renders": 0.67
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

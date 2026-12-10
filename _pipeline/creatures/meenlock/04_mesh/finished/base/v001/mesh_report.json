@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "meenlock",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "5a53ab4bd5400854157c1ffbc36ca05ec14158136d828e3952bf2e29f82438d4",
+  "tris": 383415,
+  "non_manifold_edges": 223575,
+  "boundary_edges": 223575,
+  "shells": 19737,
+  "largest_shell_faces": 1962
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001",
+  "slug": "meenlock",
+  "measure": "height",
+  "target_cm": 91.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0028594647508740794
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 96463,
+  "bbox_cm": [
+   114.81,
+   92.22,
+   91.04
+  ],
+  "origin_z_min_cm": -0.009,
+  "measure": "height",
+  "measured_cm": 91.04,
+  "target_cm": 91.0,
+  "scale_error_pct": 0.04,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\textures\\T_meenlock_BC_raw.png",
+   "px": 4096,
+   "sha256": "ee79da24b0ed6e65a289b6f850fab3141ef2a1bda29bd869acbf5193f8a7c520"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\textures\\T_meenlock_BC.png",
+   "px": 4096,
+   "sha256": "96f5286a34fe15b266394d076a95742af055f5b931d0ddceca12e18d13d306b1"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\textures\\T_meenlock_N.png",
+   "px": 4096,
+   "sha256": "c7bd5e25d570ec2a373524b211e230b1d2119b5cba102ebaf704daa0476f3ddf"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\textures\\T_meenlock_ORM.png",
+   "px": 4096,
+   "sha256": "4a8ef905c80db218896c8bea1c09b9d25fa4e5ba65944bfd2b58ade3334d15b9"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3327028751373291,
+  "lum_down": 0.03816850110888481,
+  "ratio_up_over_down": 8.717,
+  "bc_srgb_p02_p98": [
+   0.0,
+   141.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3388022184371948,
+    "lum_down": 0.03271973878145218,
+    "ratio_up_over_down": 10.355,
+    "bc_srgb_p02_p98": [
+     0.0,
+     144.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4065,
+    -1.0585,
+    -0.8324,
+    -0.5176,
+    -0.4605,
+    -0.3704,
+    -0.1963,
+    -1.0344,
+    -0.549,
+    -0.4894,
+    -0.3373,
+    -0.3239,
+    0.1487,
+    -0.8103,
+    -0.3985,
+    -0.3509,
+    -0.1769,
+    -0.1106,
+    0.3175,
+    -0.4574,
+    -0.4091,
+    -0.167,
+    -0.019,
+    0.0276,
+    0.3409,
+    -0.2818,
+    -0.3236,
+    -0.0106,
+    0.0946,
+    0.1858,
+    0.3441,
+    -0.1313,
+    -0.1469,
+    -0.0182,
+    0.1384,
+    0.3786,
+    0.3082,
+    -0.0109,
+    0.0198,
+    -0.0176,
+    0.2094,
+    0.4052,
+    0.1849,
+    0.0743,
+    0.1173,
+    0.1564,
+    0.2711,
+    0.4061,
+    0.0316,
+    0.1323,
+    0.1284,
+    0.2046,
+    0.2358,
+    0.3507,
+    -0.1364,
+    0.2414,
+    0.1017,
+    0.1948,
+    0.2747,
+    0.3241,
+    -0.2448,
+    0.1421,
+    0.1243,
+    0.1113,
+    0.2201,
+    0.2645,
+    -0.4584,
+    0.0497,
+    -0.0048,
+    0.1075,
+    0.0938,
+    0.1888
+   ],
+   "shade_p05_p95": [
+    0.596,
+    1.46
+   ],
+   "after": {
+    "lum_up": 0.3327028751373291,
+    "lum_down": 0.03816850110888481,
+    "ratio_up_over_down": 8.717,
+    "bc_srgb_p02_p98": [
+     0.0,
+     141.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     145.2,
+     118.9,
+     75.2
+    ],
+    "before_mean_srgb": [
+     31.5,
+     26.3,
+     20.0
+    ],
+    "spread_gain": [
+     1.175,
+     1.405,
+     1.431
+    ],
+    "after": {
+     "lum_up": 0.7591489553451538,
+     "lum_down": 0.38045734167099,
+     "ratio_up_over_down": 1.995,
+     "bc_srgb_p02_p98": [
+      85.0,
+      237.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\SM_meenlock.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\SM_meenlock.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\meenlock\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.06,
+  "orient_scale": 5.06,
+  "remesh_decimate": 10.77,
+  "uv": 0.17,
+  "bake_emit": 16.24,
+  "bake_normal": 4.17,
+  "bake_objnormal": 4.95,
+  "bake_ao": 5.34,
+  "delight_check": 7.43,
+  "export": 0.88,
+  "renders": 0.65
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

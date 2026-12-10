@@ -1,0 +1,71 @@
+{
+ "family": "winged_quadruped",
+ "roles": {
+  "leg_front_r": [
+   "clavicle_r",
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   "hand_toe_r"
+  ],
+  "leg_front_l": [
+   "clavicle_l",
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   "hand_toe_l"
+  ],
+  "leg_hind_r": [
+   "thigh_r",
+   "calf_r",
+   "foot_r",
+   "ball_r"
+  ],
+  "leg_hind_l": [
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "ball_l"
+  ],
+  "wing_l": [
+   "wing_clavicle_l",
+   "wing_upperarm_l",
+   "wing_lowerarm_l",
+   "wing_hand_l",
+   "wing_primary_02_l"
+  ],
+  "wing_r": [
+   "wing_clavicle_r",
+   "wing_upperarm_r",
+   "wing_lowerarm_r",
+   "wing_hand_r",
+   "wing_primary_04_r"
+  ],
+  "head": [
+   "neck_01",
+   "neck_02",
+   "head",
+   "jaw"
+  ],
+  "tail": [
+   "tail_01",
+   "tail_02",
+   "tail_03",
+   "tail_04"
+  ],
+  "spine": [
+   "pelvis",
+   "spine_01",
+   "spine_02",
+   "spine_03",
+   "spine_04"
+  ]
+ },
+ "family_bones_missing": [],
+ "root": {
+  "name": "root"
+ },
+ "rig_engine": "UniRig via TRELLIS Studio (creature mode)",
+ "added_wings": [],
+ "convention": "Blender: forward -Y, up +Z, creature left = +X; root bone at ground origin carries root motion"
+}

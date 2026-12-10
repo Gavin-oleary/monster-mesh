@@ -1,0 +1,303 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "black-dragon",
+ "index_id": "black-dragon-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Adult Black Dragon",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/4",
+    "statblock_sha256": "eaaffafd1cb613b5fd2e9cd53309bdaad279c063da02eb985ec6e26c276aca17",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/5",
+    "statblock_sha256": "216ec5c83bcff327e2331036b702c3632165250e268c55ea5cb74dd165145e9f",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "dragon",
+  "size_category": "H",
+  "cr": "14"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 1200,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "black-dragon.lore.03",
+     "source_id": "wiki-Black_dragon",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 15,
+  "capsule_cm": {
+   "radius": 102.0,
+   "half_height": 340.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "black-dragon.lore.01",
+    "text": "Slender, wiry chromatic dragon; horns grow from the sides of the head, curl round and point forward.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "black-dragon.lore.01",
+     "source_id": "wiki-Black_dragon",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "black-dragon.lore.02",
+    "text": "A large frill on the upper neck; skull-like face as the scales around the horns thin with age.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "black-dragon.lore.02",
+     "source_id": "wiki-Black_dragon",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   },
+   {
+    "part": "wings",
+    "surface": "skin",
+    "shading": "default_lit"
+   },
+   {
+    "part": "horns",
+    "surface": "horn",
+    "shading": "default_lit"
+   },
+   {
+    "part": "teeth_claws",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Adult black dragon",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.black_dragon.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "fly": 80,
+   "swim": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tail",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tail",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_frightful_presence",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Frightful Presence",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_acid_breath",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Acid Breath",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_wing_attack",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Wing Attack (Costs 2 Actions)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_rend",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rend",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_cloud_of_insects",
+    "category": "attack",
+    "status": "required",
+    "source_action": "legendary:Cloud of Insects",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "black-dragon.lore.04",
+    "text": "Cruel ambush hunter; breathes a line of acid, swims well and attacks with bite, claws and tail.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "black-dragon.lore.04",
+     "source_id": "5et-fluff-MM",
+     "locator": "Adult Black Dragon"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "black-dragon.lore.json",
+  "source_sha256": "b381cb0f9ecaebb7e457a5add4b0ebd309c7b5fa123bbc1b944de627b2ff19eb",
+  "fact_ids": [
+   "black-dragon.lore.01",
+   "black-dragon.lore.02",
+   "black-dragon.lore.03",
+   "black-dragon.lore.04",
+   "black-dragon.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "winged_quadruped",
+  "route": "G",
+  "budget_class": "H",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

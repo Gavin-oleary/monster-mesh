@@ -1,0 +1,207 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "NehThalggu",
+ "variant": "base",
+ "family": "many_legged",
+ "fps": 30,
+ "missing_required": [],
+ "root_motion_ok": true,
+ "worst_loop_error_cm": 0.0,
+ "worst_loop_error_deg": 0.0,
+ "attacks_have_hit_notify": true,
+ "worst_speed_error_pct": 3.12,
+ "speed_rule": "move clip root speed = statblock feet * 30.48 / 6 cm/s (ASOT FASOTNpcRaceWalkSpeed)",
+ "clips": [
+  {
+   "id": "idle",
+   "action": "NehThalggu_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "move_walk",
+   "action": "NehThalggu_move_walk",
+   "frames": 17,
+   "seconds": 0.517,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 2.03 m/s",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 1.9687,
+   "target_speed_m_s": 2.032,
+   "speed_error_pct": -3.12
+  },
+  {
+   "id": "attack_bite",
+   "action": "NehThalggu_attack_bite",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Bite",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_claw",
+   "action": "NehThalggu_attack_claw",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Claw",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_extract_brain",
+   "action": "NehThalggu_attack_extract_brain",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Extract Brain",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_mind_blast",
+   "action": "NehThalggu_attack_mind_blast",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Mind Blast",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "hit_react",
+   "action": "NehThalggu_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "death",
+   "action": "NehThalggu_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "cast",
+   "action": "NehThalggu_cast",
+   "frames": 46,
+   "seconds": 1.5,
+   "loop": false,
+   "root_motion": false,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  }
+ ],
+ "skipped": [],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\SKM_NehThalggu.glb",
+  "sha256": "d22ec0df12dd961f208ad8e896ac592811fc5352ca3c924fa78033125b2ea3ee"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\SKM_NehThalggu.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\NehThalggu_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_extract_brain_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_extract_brain_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_extract_brain_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_extract_brain_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_mind_blast_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_mind_blast_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_mind_blast_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\attack_mind_blast_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\death_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\cast_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\cast_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\cast_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\motion_proof_v001\\review\\cast_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\07_rig\\base\\studio_unirig_a1\\neh-thalggu_rig_unirig.glb",
+  "sha256": "81e2b8c61c712ebf89322238b118408f5546d48c9ab844291d94f26af9d0568a"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

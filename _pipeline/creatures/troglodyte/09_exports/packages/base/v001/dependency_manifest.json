@@ -1,0 +1,142 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Troglodyte",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\SKM_Troglodyte.fbx",
+   "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc"
+  },
+  {
+   "role": "texture",
+   "name": "T_troglodyte_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\textures\\T_troglodyte_BC.png",
+   "sha256": "29459871502ad77e601d0f060f6fb0386b9a7b1fc1328791569b7e7897ea5998"
+  },
+  {
+   "role": "texture",
+   "name": "T_troglodyte_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\textures\\T_troglodyte_N.png",
+   "sha256": "c24a64226099483740d5dd862a7b04cd6e273e699db9551dcb03f3fc981922bc"
+  },
+  {
+   "role": "texture",
+   "name": "T_troglodyte_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\09_exports\\packages\\base\\v001\\textures\\T_troglodyte_ORM.png",
+   "sha256": "7fab6248c1c8eb60ca8249a99910fba3498b867eb9ff0f0b87bb7a9766a4ef03"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Troglodyte_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Troglodyte_move_walk",
+   "frames": 16,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_climb",
+   "take": "AS_Troglodyte_move_climb",
+   "frames": 49,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_Troglodyte_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_claw",
+   "take": "AS_Troglodyte_attack_claw",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_rend",
+   "take": "AS_Troglodyte_attack_rend",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Troglodyte_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Troglodyte_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "71d5acf529a276628da772ad9070b3a64876b10cdbdfa12697a043ee32a770bc",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "e8e85987d3113041e6208cc398d8fa03d2ff3392fd3ba2a36b093c8d33ec148a"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\SKM_Troglodyte.blend",
+   "sha256": "f94852abb0a3908d2be613e5a0ce2de9259505037bcae6dfd2bb65443b9285f3"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troglodyte\\07_rig\\base\\motion_proof_v001\\SKM_Troglodyte.glb",
+   "sha256": "827c636e05b0f880c9cbef4cae1f0086a4cee384daa3961c6f41c26e469d9de6"
+  }
+ },
+ "all_hashed": true
+}

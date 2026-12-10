@@ -1,0 +1,54 @@
+{
+  "name": "w02_manticore_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 457,
+    "measure": "length",
+    "upright": "none"
+  },
+  "faces": 393033,
+  "vertices": 646258,
+  "extents": [
+    1.0,
+    0.6776,
+    0.8838
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 106.9,
+    "refine_s": 160.9,
+    "retexture_s": 91.5
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 457.0,
+    "measure": "length",
+    "pivot": "base",
+    "domain": null,
+    "class": "large",
+    "scale_from_raw": 4.570046,
+    "raw_extents": [
+      1.0,
+      0.6776,
+      0.8838
+    ],
+    "final_cm": {
+      "width_x": 457.0,
+      "height_y": 309.7,
+      "depth_z": 403.9
+    }
+  }
+}

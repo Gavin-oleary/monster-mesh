@@ -1,0 +1,169 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Froghemoth",
+ "slug": "froghemoth",
+ "index_id": "froghemoth-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Froghemoth",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/101",
+   "statblock_sha256": "2b0558555505ba2767d1522146cb58017ea8cf8b466a57ab4019fc01be5afa55",
+   "size": [
+    "H"
+   ],
+   "type": "monstrosity",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Froghemoth",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/53",
+   "statblock_sha256": "1f6be33988772c88130af4789b6d975485073dfcaf85610d2f0984122c295f7c",
+   "size": [
+    "H"
+   ],
+   "type": "monstrosity",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Froghemoth",
+   "kind": "fr_wiki",
+   "title": "Froghemoth",
+   "url": "https://forgottenrealms.fandom.com/wiki/Froghemoth",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "froghemoth.lore.01",
+   "category": "appearance",
+   "text": "Huge frog-like amphibian with four tentacles, a long tongue, and three eyes on a retractable stalk.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Froghemoth",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Annual Volume Two",
+     "Monster Manual II 1st edition",
+     "dungeon/128/Age of Worms: The Champion's Belt",
+     "Quests from the Infinite Staircase"
+    ]
+   }
+  },
+  {
+   "id": "froghemoth.lore.02",
+   "category": "appearance",
+   "text": "Yellow belly shading to light green sides and a mottled green back and tentacles.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Froghemoth",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Annual Volume Two",
+     "Monster Manual II 1st edition",
+     "dungeon/128/Age of Worms: The Champion's Belt",
+     "Quests from the Infinite Staircase"
+    ]
+   }
+  },
+  {
+   "id": "froghemoth.lore.03",
+   "category": "scale",
+   "text": "Huge monstrosity; modelled about 13 ft (400 cm) tall when standing (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Froghemoth",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "froghemoth.lore.04",
+   "category": "behaviour",
+   "text": "Bullywug tribes lure froghemoths to their dens and pay them tribute in food.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Froghemoth",
+    "locator": "Relations",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "froghemoth.lore.05",
+   "category": "habitat",
+   "text": "Swamps and marshes; young tadhemoths are fully aquatic.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Froghemoth",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Annual Volume Two",
+     "Monster Manual II 1st edition",
+     "dungeon/128/Age of Worms: The Champion's Belt",
+     "Quests from the Infinite Staircase"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Froghemoth"
+  ],
+  "scale": [
+   "wiki-Froghemoth"
+  ],
+  "behaviour": [
+   "wiki-Froghemoth"
+  ],
+  "habitat": [
+   "wiki-Froghemoth"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

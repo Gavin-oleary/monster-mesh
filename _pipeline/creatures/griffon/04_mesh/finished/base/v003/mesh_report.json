@@ -1,0 +1,206 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "Griffon",
+ "tool": "mesh_finish.py 0.2.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\02_generation\\jobs\\base\\studio_a2\\griffon_studio_dense_master_a2.glb",
+  "sha256": "ecc5f4fc863b02e154dbb17d66c9e7a7ef7b8359bf35175acbc30de35eedd4a2",
+  "tris": 1138408,
+  "non_manifold_edges": 688836,
+  "boundary_edges": 688836,
+  "shells": 62233,
+  "largest_shell_faces": 5138
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\02_generation\\jobs\\base\\studio_a2\\griffon_studio_dense_master_a2.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003",
+  "slug": "Griffon",
+  "measure": "length",
+  "target_cm": 244.0,
+  "tris": 50000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "voxel_m": 0.006075452073983321
+ },
+ "finished": {
+  "tris": 50000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 48551,
+  "bbox_cm": [
+   79.31,
+   244.0,
+   161.82
+  ],
+  "origin_z_min_cm": -0.003,
+  "measure": "length",
+  "measured_cm": 244.0,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\textures\\T_Griffon_BC_raw.png",
+   "px": 4096,
+   "sha256": "e9d94b6e35bd82fbb55e8bfb30ffb366b1279dfb964ebc1efff5339457a3018d"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\textures\\T_Griffon_BC.png",
+   "px": 4096,
+   "sha256": "34d3ef7cf87be20bc64be34babb7e2d8f823b73cff17b62d32cb24e3ec294af3"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\textures\\T_Griffon_N.png",
+   "px": 4096,
+   "sha256": "0319635c39afc96eb61fc7815b61e020a2c45f89af91eacbc693b5f6e78f380e"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\textures\\T_Griffon_ORM.png",
+   "px": 4096,
+   "sha256": "578473213a4931605a1ce95dd1ef1f3f0f9ba1c5a2b2aefbb65a74a0fef36d14"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2076704204082489,
+  "lum_down": 0.12883874773979187,
+  "ratio_up_over_down": 1.612,
+  "bc_srgb_p02_p98": [
+   30.0,
+   106.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.20091870427131653,
+    "lum_down": 0.022697722539305687,
+    "ratio_up_over_down": 8.852,
+    "bc_srgb_p02_p98": [
+     0.0,
+     112.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.0488,
+    -0.5665,
+    -0.6524,
+    -0.347,
+    -0.0527,
+    -0.1977,
+    -0.1879,
+    -0.5625,
+    -0.6568,
+    -0.4118,
+    -0.1131,
+    0.0559,
+    -0.2438,
+    -0.4465,
+    -0.5985,
+    -0.326,
+    -0.3227,
+    0.2816,
+    -0.1138,
+    -0.4119,
+    -0.4425,
+    -0.357,
+    -0.4954,
+    0.3002,
+    0.0515,
+    -0.2983,
+    -0.2285,
+    -0.2884,
+    -0.3653,
+    0.4076,
+    0.0708,
+    -0.4247,
+    -0.1752,
+    -0.0754,
+    -0.197,
+    0.3311,
+    0.0233,
+    -0.4302,
+    -0.0407,
+    0.2083,
+    -0.1203,
+    0.2949,
+    -0.0794,
+    -0.4965,
+    -0.1908,
+    0.4651,
+    0.0517,
+    0.3073,
+    -0.2014,
+    -0.4237,
+    -0.4251,
+    0.383,
+    0.2535,
+    0.3121,
+    -0.1888,
+    -0.4603,
+    -0.5287,
+    -0.0984,
+    0.5004,
+    0.4634,
+    -0.1046,
+    -0.339,
+    -0.5,
+    -0.2248,
+    0.3539,
+    0.4226,
+    -0.2557,
+    -0.1765,
+    -0.1281,
+    -0.0448,
+    0.1745,
+    0.7012
+   ],
+   "shade_p05_p95": [
+    0.609,
+    1.589
+   ],
+   "after": {
+    "lum_up": 0.2076704204082489,
+    "lum_down": 0.12883874773979187,
+    "ratio_up_over_down": 1.612,
+    "bc_srgb_p02_p98": [
+     30.0,
+     106.5
+    ]
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\SM_Griffon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\SM_Griffon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\griffon\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 4.05,
+  "orient_scale": 4.96,
+  "remesh_decimate": 7.41,
+  "uv": 0.18,
+  "bake_emit": 17.39,
+  "bake_normal": 4.12,
+  "bake_objnormal": 4.91,
+  "bake_ao": 5.13,
+  "delight_check": 5.78,
+  "export": 0.89,
+  "renders": 0.73
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

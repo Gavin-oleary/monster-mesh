@@ -1,0 +1,187 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-07",
+ "creature": "Brown Bear",
+ "slug": "brown-bear",
+ "index_id": "brown-bear-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Brown Bear",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/67",
+   "statblock_sha256": "b768d16699c813366e1acbdc7e80a3b4b389596940b250d11a4c084e743d91f0",
+   "size": [
+    "L"
+   ],
+   "type": "beast",
+   "cr": "1",
+   "hasFluff": false,
+   "hasFluffImages": false,
+   "copy": false
+  },
+  {
+   "creature": "Brown Bear",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/78",
+   "statblock_sha256": "1d2f8958f005b87c48ed6607cf5a431c22e01f12615efbdd858b2e729135e97b",
+   "size": [
+    "L"
+   ],
+   "type": "beast",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Brown_bear",
+   "kind": "fr_wiki",
+   "title": "Brown bear",
+   "url": "https://forgottenrealms.fandom.com/wiki/Brown_bear",
+   "revid": 1094993,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1094993",
+   "retrieved": "2026-12-07",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "XMM",
+   "name": "Brown Bear",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "brown-bear.lore.01",
+   "category": "appearance",
+   "text": "Large brown-furred bear; grizzlies are a bigger, more aggressive variety of the same animal.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Brown_bear",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094993",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "game/Neverwinter Nights: Darkness over Daggerford"
+    ]
+   }
+  },
+  {
+   "id": "brown-bear.lore.02",
+   "category": "scale",
+   "text": "About 9 ft (274 cm) and 1,800 lb (816 kg) on average; the wiki does not say whether 9 ft is body length or standing height.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Brown_bear",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094993",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "game/Neverwinter Nights: Darkness over Daggerford"
+    ]
+   }
+  },
+  {
+   "id": "brown-bear.lore.03",
+   "category": "behaviour",
+   "text": "Territorial and dangerous omnivore, more so when challenged.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Brown_bear",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094993",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "brown-bear.lore.04",
+   "category": "habitat",
+   "text": "Forests of the North, burrows and caves near the Delimbiyr, forests and coasts of Rashemen, the Dustwall Mountains.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Brown_bear",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094993",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "The Savage Frontier",
+     "game/Neverwinter Nights: Darkness over Daggerford",
+     "Spellbound/Rashemen Encounters Table",
+     "Desert of Desolation"
+    ]
+   }
+  },
+  {
+   "id": "brown-bear.lore.05",
+   "category": "uses",
+   "text": "5.5e animal stat block; can stand in for other large bears or fantastical beasts with cosmetic changes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Animals",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Brown_bear"
+  ],
+  "scale": [
+   "wiki-Brown_bear"
+  ],
+  "behaviour": [
+   "wiki-Brown_bear"
+  ],
+  "habitat": [
+   "wiki-Brown_bear"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [
+   "5et-fluff-XMM"
+  ],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "history"
+ ],
+ "notes": [
+  "No MM 2014 fluff for Brown Bear; the look is a real-world brown bear. Fab Animals_Warrior_Pack has a rigged, animated bear (route K)."
+ ]
+}

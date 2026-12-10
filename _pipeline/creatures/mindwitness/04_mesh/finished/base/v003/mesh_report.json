@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "mindwitness",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "5ea3dd2f6cae5eee8f73228a0cce81efa9d8bc8c7526838c964da30e8da9e817",
+  "tris": 370294,
+  "non_manifold_edges": 132874,
+  "boundary_edges": 132873,
+  "shells": 8328,
+  "largest_shell_faces": 7184
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003",
+  "slug": "mindwitness",
+  "measure": "length",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": -90.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.008723924283869314
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 219046,
+  "bbox_cm": [
+   350.91,
+   183.0,
+   236.49
+  ],
+  "origin_z_min_cm": -0.005,
+  "measure": "length",
+  "measured_cm": 183.0,
+  "target_cm": 183.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\textures\\T_mindwitness_BC_raw.png",
+   "px": 4096,
+   "sha256": "59f7477b34e4a015035a96ceec3d0d57788628170cfe364f10f363e64452c346"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\textures\\T_mindwitness_BC.png",
+   "px": 4096,
+   "sha256": "a156ea557a70df8c2c8e4161fd0e5787e142cf53c341eccb019a5fad706ac569"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\textures\\T_mindwitness_N.png",
+   "px": 4096,
+   "sha256": "85e3154f8ada0a8767133961ee0b5c2e16e387682465f9e0c1520c405f48da95"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\textures\\T_mindwitness_ORM.png",
+   "px": 4096,
+   "sha256": "3b22b1a4063c0b95cb176b1dc1baf63ec53c258db7ad8910eec95bb011556da3"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3885267972946167,
+  "lum_down": 0.08306934684515,
+  "ratio_up_over_down": 4.677,
+  "bc_srgb_p02_p98": [
+   0.0,
+   145.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.40285050868988037,
+    "lum_down": 0.07990895211696625,
+    "ratio_up_over_down": 5.041,
+    "bc_srgb_p02_p98": [
+     0.0,
+     143.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.2321,
+    -0.268,
+    -0.0519,
+    0.0241,
+    0.0698,
+    0.0177,
+    -0.8861,
+    -0.2903,
+    0.1096,
+    0.1524,
+    0.0846,
+    0.0593,
+    -0.5335,
+    -0.2813,
+    -0.1251,
+    -0.025,
+    -0.0192,
+    0.0366,
+    -0.2936,
+    -0.1711,
+    -0.1199,
+    -0.0259,
+    -0.0158,
+    0.0376,
+    -0.2558,
+    -0.0661,
+    -0.1092,
+    0.0075,
+    -0.0062,
+    0.0578,
+    -0.1901,
+    -0.0487,
+    -0.0558,
+    0.0151,
+    -0.021,
+    0.0896,
+    -0.1384,
+    -0.0506,
+    -0.0012,
+    0.0403,
+    0.036,
+    0.0891,
+    -0.0548,
+    -0.0449,
+    -0.0364,
+    0.0609,
+    0.0964,
+    0.0885,
+    0.0419,
+    0.0246,
+    0.0045,
+    0.0461,
+    0.0972,
+    0.0716,
+    0.0722,
+    -0.0099,
+    0.0098,
+    0.0375,
+    0.1168,
+    0.0694,
+    0.1196,
+    -0.0807,
+    0.0419,
+    0.0653,
+    0.1188,
+    0.1766,
+    0.1518,
+    0.0173,
+    0.0186,
+    0.0615,
+    0.0374,
+    0.124
+   ],
+   "shade_p05_p95": [
+    0.755,
+    1.164
+   ],
+   "after": {
+    "lum_up": 0.3885267972946167,
+    "lum_down": 0.08306934684515,
+    "ratio_up_over_down": 4.677,
+    "bc_srgb_p02_p98": [
+     0.0,
+     145.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     136.9,
+     81.3,
+     69.6
+    ],
+    "before_mean_srgb": [
+     81.2,
+     41.5,
+     39.0
+    ],
+    "spread_gain": [
+     0.7,
+     1.085,
+     1.257
+    ],
+    "after": {
+     "lum_up": 0.5465728640556335,
+     "lum_down": 0.2562410831451416,
+     "ratio_up_over_down": 2.133,
+     "bc_srgb_p02_p98": [
+      45.1,
+      190.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\SM_mindwitness.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\SM_mindwitness.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\mindwitness\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.06,
+  "orient_scale": 2.65,
+  "remesh_decimate": 3.5,
+  "uv": 0.37,
+  "bake_emit": 15.7,
+  "bake_normal": 4.45,
+  "bake_objnormal": 4.78,
+  "bake_ao": 5.77,
+  "delight_check": 7.85,
+  "export": 1.2,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

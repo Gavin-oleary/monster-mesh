@@ -1,0 +1,223 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "gibbering-mouther",
+ "index_id": "gibbering-mouther-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Gibbering Mouther",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/185",
+    "statblock_sha256": "c950f5844d9e205db3d94f63e0ba780df4ea62ea9a546d31174c6fe984b4eb37",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/200",
+    "statblock_sha256": "ff92e8886cf6fbfa4c544dcbfd98793e460f123eb98795abf318f120388c2067",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "aberration",
+  "size_category": "M",
+  "cr": "2"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 150,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "gibbering-mouther.lore.03",
+     "source_id": "wiki-Gibbering_mouther",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "amorphous",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 75.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "gibbering-mouther.lore.01",
+    "text": "Large blob made entirely of mouths and eyes; with them closed it looks like a lump of earth.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "gibbering-mouther.lore.01",
+     "source_id": "wiki-Gibbering_mouther",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "skin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Gibbering mouther",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.gibbering_mouther.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 20,
+   "swim": 20
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bites",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bites",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_blinding_spittle",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Blinding Spittle",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "gibbering-mouther.lore.02",
+    "text": "Babbles constantly, maddening those who hear it.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "gibbering-mouther.lore.02",
+     "source_id": "wiki-Gibbering_mouther",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "gibbering-mouther.lore.json",
+  "source_sha256": "bd0b7da33545a5279d97c0dbdfe2086f67f74bbd4c7e0459451acb6e3baa7e55",
+  "fact_ids": [
+   "gibbering-mouther.lore.01",
+   "gibbering-mouther.lore.02",
+   "gibbering-mouther.lore.03",
+   "gibbering-mouther.lore.04",
+   "gibbering-mouther.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

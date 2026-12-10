@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "shambling-mound",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "738bf403ef1e1a7be7643fb5c89d30b9ccb81e9c71eab028ebd0f0b7248ded1e",
+  "tris": 392705,
+  "non_manifold_edges": 268587,
+  "boundary_edges": 268586,
+  "shells": 25901,
+  "largest_shell_faces": 1027
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001",
+  "slug": "shambling-mound",
+  "measure": "height",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.00725493230658678
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 277016,
+  "bbox_cm": [
+   282.32,
+   166.56,
+   244.02
+  ],
+  "origin_z_min_cm": -0.021,
+  "measure": "height",
+  "measured_cm": 244.02,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\textures\\T_shambling-mound_BC_raw.png",
+   "px": 4096,
+   "sha256": "db0dc379b95dda1252c354ebc046bc8b439b840ee4c37cdb2976ad2e1a16911e"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\textures\\T_shambling-mound_BC.png",
+   "px": 4096,
+   "sha256": "286b0c7aae94e913248ed6f3e5810e13e93377db70b8eba04ea2d6d6993a5a90"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\textures\\T_shambling-mound_N.png",
+   "px": 4096,
+   "sha256": "122621f3da575d142284564392e3012931ffa03f977c98f64ebccbcc35b81432"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\textures\\T_shambling-mound_ORM.png",
+   "px": 4096,
+   "sha256": "8b980fefc48c183392a9a0917b1c53b388fd8cd31d9435333eb77d88ff2f46fd"
+  }
+ },
+ "delight": {
+  "lum_up": 0.27160605788230896,
+  "lum_down": 0.022708334028720856,
+  "ratio_up_over_down": 11.961,
+  "bc_srgb_p02_p98": [
+   0.0,
+   107.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3045317232608795,
+    "lum_down": 0.018945928663015366,
+    "ratio_up_over_down": 16.074,
+    "bc_srgb_p02_p98": [
+     0.0,
+     106.7
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.608,
+    -0.5484,
+    -0.2071,
+    -0.2281,
+    -0.0253,
+    0.0002,
+    -0.4697,
+    -0.519,
+    -0.1756,
+    0.0322,
+    0.0537,
+    0.0637,
+    -0.2907,
+    -0.4622,
+    -0.1719,
+    0.0716,
+    0.0921,
+    0.2402,
+    -0.1159,
+    -0.2677,
+    -0.1168,
+    0.1117,
+    0.1909,
+    0.2974,
+    -0.0897,
+    -0.1301,
+    0.0015,
+    0.1593,
+    0.2465,
+    0.4171,
+    -0.0322,
+    -0.0323,
+    0.122,
+    0.2183,
+    0.3061,
+    0.4305,
+    0.0089,
+    0.0657,
+    0.2576,
+    0.3452,
+    0.3751,
+    0.494,
+    0.038,
+    0.1403,
+    0.3542,
+    0.4429,
+    0.4633,
+    0.608,
+    0.0057,
+    0.2064,
+    0.3786,
+    0.4702,
+    0.5605,
+    0.6642,
+    -0.0415,
+    0.2349,
+    0.439,
+    0.5177,
+    0.6112,
+    0.7157,
+    -0.0809,
+    0.2926,
+    0.4986,
+    0.5697,
+    0.6942,
+    0.7536,
+    -0.1306,
+    0.3405,
+    0.4223,
+    0.5456,
+    0.6912,
+    0.8171
+   ],
+   "shade_p05_p95": [
+    0.578,
+    1.837
+   ],
+   "after": {
+    "lum_up": 0.27160605788230896,
+    "lum_down": 0.022708334028720856,
+    "ratio_up_over_down": 11.961,
+    "bc_srgb_p02_p98": [
+     0.0,
+     107.5
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     77.6,
+     96.1,
+     52.8
+    ],
+    "before_mean_srgb": [
+     11.4,
+     17.9,
+     7.5
+    ],
+    "spread_gain": [
+     1.6,
+     1.588,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.6747315526008606,
+     "lum_down": 0.28426942229270935,
+     "ratio_up_over_down": 2.374,
+     "bc_srgb_p02_p98": [
+      64.0,
+      215.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\SM_shambling-mound.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\SM_shambling-mound.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\shambling-mound\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.19,
+  "orient_scale": 9.56,
+  "remesh_decimate": 24.05,
+  "uv": 0.48,
+  "bake_emit": 18.7,
+  "bake_normal": 4.36,
+  "bake_objnormal": 5.6,
+  "bake_ao": 6.22,
+  "delight_check": 7.52,
+  "export": 1.34,
+  "renders": 0.74
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

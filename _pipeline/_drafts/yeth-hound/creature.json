@@ -1,0 +1,224 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "yeth-hound",
+ "index_id": "yeth-hound-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Yeth Hound",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MPMM",
+    "file": "bestiary_mpmm.json",
+    "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+    "pointer": "/monster/251",
+    "statblock_sha256": "42b39f71614fbaee249518301a53575e6372d49ca075a290a150f65d6c4bef48",
+    "role": "primary"
+   },
+   {
+    "source": "VGM",
+    "file": "bestiary_vgm.json",
+    "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+    "pointer": "/monster/135",
+    "statblock_sha256": "d4658664ca812c7fdd6b7ac59d7debe4a2908ea63d13f3bdd3e5015cff43456f",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "fey",
+  "size_category": "L",
+  "cr": "4"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 240,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "yeth-hound.lore.03",
+     "source_id": "wiki-Yeth_hound",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "yeth-hound.lore.01",
+    "text": "Large night-black greyhound with a strangely human-like face, red glowing eyes and short horn-like ears.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "yeth-hound.lore.01",
+     "source_id": "wiki-Yeth_hound",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "fur",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Yeth hound",
+   "default": true,
+   "statblocks": [
+    "MPMM",
+    "VGM"
+   ],
+   "asset_key": "creature.yeth_hound.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "fly": 40,
+   "hover": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_hover",
+    "category": "move",
+    "mode": "hover",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_baleful_baying",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Baleful Baying",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "yeth-hound.lore.02",
+    "text": "Obedient pack hunter that serves evil masters and fears sunlight.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "yeth-hound.lore.02",
+     "source_id": "wiki-Yeth_hound",
+     "locator": "Personality"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "yeth-hound.lore.json",
+  "source_sha256": "a5927f7b86a76bc3867417dacb9aa52962b55b9ea9dc402dee67d8ab851765bf",
+  "fact_ids": [
+   "yeth-hound.lore.01",
+   "yeth-hound.lore.02",
+   "yeth-hound.lore.03",
+   "yeth-hound.lore.04",
+   "yeth-hound.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "quadruped",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

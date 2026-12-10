@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "fire-giant",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "sha256": "50899bb26df572fcb402ff127cc99926483b6ebcd1eaa6cdb95fb1c3a0f6cde3",
+  "tris": 374877,
+  "non_manifold_edges": 331399,
+  "boundary_edges": 331399,
+  "shells": 44679,
+  "largest_shell_faces": 1934
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001",
+  "slug": "fire-giant",
+  "measure": "height",
+  "target_cm": 549.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.png",
+  "voxel_m": 0.01364750340753771
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 372187,
+  "bbox_cm": [
+   424.83,
+   433.55,
+   549.02
+  ],
+  "origin_z_min_cm": -0.009,
+  "measure": "height",
+  "measured_cm": 549.02,
+  "target_cm": 549.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\textures\\T_fire-giant_BC_raw.png",
+   "px": 4096,
+   "sha256": "d40be03ee0dcc61b28734f80c68b2db2d6238ee3a57b8753c3ac3fe2e0fbac0c"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\textures\\T_fire-giant_BC.png",
+   "px": 4096,
+   "sha256": "f42180a02e76af37b267f4006cca261d833ca0584a58e08cc1d65d4b621fe61a"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\textures\\T_fire-giant_N.png",
+   "px": 4096,
+   "sha256": "830c1ca98263bd89b3ce2fa727b88c7971d5156fb81cb552b9d698e73cca725b"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\textures\\T_fire-giant_ORM.png",
+   "px": 4096,
+   "sha256": "f145fe5b2ddc040a2d7eb42efa005da8b636f2244e497c07822e06dce11d75a4"
+  }
+ },
+ "delight": {
+  "lum_up": 0.14394675195217133,
+  "lum_down": 0.014371057972311974,
+  "ratio_up_over_down": 10.016,
+  "bc_srgb_p02_p98": [
+   0.0,
+   61.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.14780987799167633,
+    "lum_down": 0.011225579306483269,
+    "ratio_up_over_down": 13.167,
+    "bc_srgb_p02_p98": [
+     0.0,
+     64.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6418,
+    -0.5925,
+    -0.1817,
+    0.56,
+    0.7301,
+    1.6415,
+    -0.5126,
+    -0.5684,
+    -0.01,
+    0.1346,
+    -0.356,
+    0.102,
+    -0.4689,
+    -0.5912,
+    -0.1053,
+    -0.1509,
+    -0.3301,
+    -0.0941,
+    -0.4737,
+    -0.4953,
+    -0.1114,
+    -0.1935,
+    -0.179,
+    -0.0439,
+    -0.4751,
+    -0.4394,
+    -0.1384,
+    0.0132,
+    0.1422,
+    0.0986,
+    -0.4966,
+    -0.3126,
+    -0.1298,
+    -0.0635,
+    0.1936,
+    0.4435,
+    -0.4959,
+    -0.3228,
+    -0.0476,
+    -0.0139,
+    0.1727,
+    0.4431,
+    -0.4324,
+    -0.3453,
+    0.002,
+    0.0317,
+    0.1384,
+    0.604,
+    -0.4562,
+    -0.1105,
+    -0.0453,
+    0.0886,
+    0.1953,
+    0.4643,
+    -0.5793,
+    0.0226,
+    0.0766,
+    0.1314,
+    0.2118,
+    0.5478,
+    -0.5772,
+    -0.1615,
+    0.0493,
+    0.1987,
+    0.4642,
+    0.7974,
+    -0.4978,
+    -0.0677,
+    1.4894,
+    1.2171,
+    0.7645,
+    1.0276
+   ],
+   "shade_p05_p95": [
+    0.56,
+    2.794
+   ],
+   "after": {
+    "lum_up": 0.14394675195217133,
+    "lum_down": 0.014371057972311974,
+    "ratio_up_over_down": 10.016,
+    "bc_srgb_p02_p98": [
+     0.0,
+     61.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.png",
+    "ref_mean_srgb": [
+     80.1,
+     79.3,
+     77.5
+    ],
+    "before_mean_srgb": [
+     14.6,
+     9.3,
+     7.9
+    ],
+    "spread_gain": [
+     1.6,
+     1.6,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.47655078768730164,
+     "lum_down": 0.2695028781890869,
+     "ratio_up_over_down": 1.768,
+     "bc_srgb_p02_p98": [
+      62.9,
+      160.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\SM_fire-giant.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\SM_fire-giant.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.08,
+  "orient_scale": 5.23,
+  "remesh_decimate": 8.26,
+  "uv": 0.68,
+  "bake_emit": 18.59,
+  "bake_normal": 4.32,
+  "bake_objnormal": 5.46,
+  "bake_ao": 5.82,
+  "delight_check": 7.33,
+  "export": 1.75,
+  "renders": 2.58
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "monodrone",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "4f3b1d20dcc018d455ec285ca2b4b5d51e801ddcf7c8115560418dfb6995b3f3",
+  "tris": 386608,
+  "non_manifold_edges": 108478,
+  "boundary_edges": 108478,
+  "shells": 4183,
+  "largest_shell_faces": 3078
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002",
+  "slug": "monodrone",
+  "measure": "height",
+  "target_cm": 91.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.002261987465723918
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 240201,
+  "bbox_cm": [
+   49.34,
+   45.7,
+   91.0
+  ],
+  "origin_z_min_cm": -0.002,
+  "measure": "height",
+  "measured_cm": 91.0,
+  "target_cm": 91.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\textures\\T_monodrone_BC_raw.png",
+   "px": 4096,
+   "sha256": "55f53ea65c0efecf9db8ffa4ba3ceb0b4dee3eaf6a51f0cfee090a61247ddfd2"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\textures\\T_monodrone_BC.png",
+   "px": 4096,
+   "sha256": "671cdb49e46038287793fe539c285d522d2bfc91b79c5bfb805f18caf5d3ddb2"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\textures\\T_monodrone_N.png",
+   "px": 4096,
+   "sha256": "ba34a0a382f86f1050d3c258b7f02361711f6daa5cabab6a6ec29181f69b09fb"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\textures\\T_monodrone_ORM.png",
+   "px": 4096,
+   "sha256": "7180cff95b0e8221d3cc8f2611a8da3aa591f93f771b8642b1cbe4190ae2c6b3"
+  }
+ },
+ "delight": {
+  "lum_up": 0.401583731174469,
+  "lum_down": 0.06244451552629471,
+  "ratio_up_over_down": 6.431,
+  "bc_srgb_p02_p98": [
+   0.0,
+   189.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.42222243547439575,
+    "lum_down": 0.05661863833665848,
+    "ratio_up_over_down": 7.457,
+    "bc_srgb_p02_p98": [
+     0.0,
+     187.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6446,
+    -1.2537,
+    -0.281,
+    0.3748,
+    0.3364,
+    -0.1028,
+    -0.4834,
+    -1.2155,
+    -0.3035,
+    0.0161,
+    0.1023,
+    0.1217,
+    -0.2431,
+    -1.2519,
+    -0.4434,
+    0.019,
+    0.1676,
+    0.234,
+    -0.0195,
+    -0.8752,
+    -0.4724,
+    0.0234,
+    0.1371,
+    0.2433,
+    0.0705,
+    -0.5663,
+    -0.5065,
+    0.1648,
+    0.0882,
+    0.2513,
+    0.1091,
+    -0.4448,
+    -0.4523,
+    -0.2139,
+    -0.0677,
+    0.2135,
+    -0.071,
+    -0.0663,
+    -0.2625,
+    0.0002,
+    0.0831,
+    0.3647,
+    0.0849,
+    0.0557,
+    -0.0427,
+    0.0949,
+    0.1081,
+    0.2912,
+    0.0787,
+    -0.0336,
+    0.0428,
+    0.2025,
+    0.1156,
+    0.2116,
+    0.0357,
+    0.1614,
+    0.0596,
+    0.1911,
+    0.0367,
+    0.131,
+    0.0143,
+    0.1311,
+    0.1009,
+    0.1422,
+    0.0655,
+    0.1479,
+    0.2486,
+    0.3691,
+    0.3444,
+    0.258,
+    0.0493,
+    0.061
+   ],
+   "shade_p05_p95": [
+    0.525,
+    1.4
+   ],
+   "after": {
+    "lum_up": 0.401583731174469,
+    "lum_down": 0.06244451552629471,
+    "ratio_up_over_down": 6.431,
+    "bc_srgb_p02_p98": [
+     0.0,
+     189.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     182.3,
+     166.8,
+     133.2
+    ],
+    "before_mean_srgb": [
+     45.4,
+     41.4,
+     34.4
+    ],
+    "spread_gain": [
+     0.7,
+     0.709,
+     0.889
+    ],
+    "after": {
+     "lum_up": 0.8128677010536194,
+     "lum_down": 0.5808001756668091,
+     "ratio_up_over_down": 1.4,
+     "bc_srgb_p02_p98": [
+      137.7,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\SM_monodrone.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\SM_monodrone.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\monodrone\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.06,
+  "orient_scale": 3.16,
+  "remesh_decimate": 5.11,
+  "uv": 0.44,
+  "bake_emit": 16.76,
+  "bake_normal": 4.41,
+  "bake_objnormal": 5.2,
+  "bake_ao": 5.65,
+  "delight_check": 7.7,
+  "export": 1.03,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

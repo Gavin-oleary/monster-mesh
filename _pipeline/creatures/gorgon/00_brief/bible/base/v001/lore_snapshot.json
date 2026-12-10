@@ -1,0 +1,164 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Gorgon",
+ "slug": "gorgon",
+ "index_id": "gorgon-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Gorgon",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/199",
+   "statblock_sha256": "33a36767333ad65820e7346d243b079ba8ceb16aaee1c02927c27bd6eb9a3635",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Gorgon",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/219",
+   "statblock_sha256": "ebe79b05932e32089dc6a7a1bc466f715d2f87d3325b14dd7bce06bea3d39cfe",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Gorgon",
+   "kind": "fr_wiki",
+   "title": "Gorgon",
+   "url": "https://forgottenrealms.fandom.com/wiki/Gorgon",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "gorgon.lore.01",
+   "category": "appearance",
+   "text": "Large bull covered in dusky metallic scales.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gorgon",
+    "locator": "Intro",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "gorgon.lore.02",
+   "category": "behaviour",
+   "text": "Animal intelligence; attacks intruders on sight and cannot be domesticated.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gorgon",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Elminster's Ecologies/Cormanthor",
+     "dragon/97/Ecology of the Gorgon"
+    ]
+   }
+  },
+  {
+   "id": "gorgon.lore.03",
+   "category": "scale",
+   "text": "Large monstrosity; modelled about 10 ft (300 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gorgon",
+    "locator": "Intro (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "gorgon.lore.04",
+   "category": "combat",
+   "text": "Tramples or gores, or breathes a cone of green vapour that turns foes to stone.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gorgon",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Elminster's Ecologies/Cormanthor",
+     "dragon/97/Ecology of the Gorgon"
+    ]
+   }
+  },
+  {
+   "id": "gorgon.lore.05",
+   "category": "habitat",
+   "text": "Wild lands; cannot swim.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Gorgon",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Elminster's Ecologies/Cormanthor",
+     "dragon/97/Ecology of the Gorgon"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Gorgon"
+  ],
+  "scale": [
+   "wiki-Gorgon"
+  ],
+  "behaviour": [
+   "wiki-Gorgon"
+  ],
+  "habitat": [
+   "wiki-Gorgon"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

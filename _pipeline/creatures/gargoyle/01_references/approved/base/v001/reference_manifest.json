@@ -1,0 +1,91 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "gargoyle",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gargoyle\\04_mesh\\finished\\base\\v002\\SM_gargoyle.glb",
+  "sha256": "f3f4545198aac2ac996f2f7c194c0790539515068dce71b9d3be7071e64456c5"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gargoyle\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "9d21a87bafb1589e5db2a3f5863da45a2f47575daddf26bd2ffc55fda3ea294e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gargoyle\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "674c7158ba57e1cad813133a67ca59b6fcc8c0d36cdb0556b73dac0479dc6c9d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gargoyle\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "19980628869480e4a077fb408cf227a29f0942deba5f40de4e55b0b823d7694f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gargoyle\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "fc485ef9d3722aa7f632dcc6e2ba916ce0fbaedbe100a7eb16f0a22edfde4ed5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gargoyle\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "e342ec49a3d3cafff758d41701d09442d83e49dbf34eff929d07eccf72516e88",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gargoyle\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "00c844e1e2b04c563832e1484be3184b514ef77e7edaee54c356b2e8a688f878",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\gargoyle\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  166.7,
+  222.7,
+  183.0
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

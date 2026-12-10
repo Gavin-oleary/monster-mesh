@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "guard-drake",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v001\\SM_GuardDrake.glb",
+  "sha256": "4953042326cf730121214d5dcfdf90e51ccd669ceb574823727db5afe050ed03"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1536,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v001\\front.png",
+   "sha256": "0bb6cc5f4aff8f85180e19e9e1dc3872305a4f3e6a43f6b7cc70142f2b12428d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v001\\side_left.png",
+   "sha256": "facece3b127bab3f67c1cc7600b9ed63aad5c31d2c5d7ccdb8bd039fa6b54db3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v001\\back.png",
+   "sha256": "57272d8e821febccea2bfd0e110b8b313e2ac405ca8b47c16971256cc6d8b126",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v001\\three_quarter_front.png",
+   "sha256": "78d5d1fc504c68b4f9400d1e33b5ff0db59bd3a3988364c68d44ddc163172635",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v001\\head_front.png",
+   "sha256": "190bef8b97c7cbc6f0821676966d2ef2ac5f894e1411cbfd34a628211f057706",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v001\\head_side.png",
+   "sha256": "8e06ab5235b9c57800589f1aef0f0e067a44f1aad6ca656613d9893bd1a3133e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v001\\top.png",
+   "sha256": "0310d61bd27cda24e3b1baf4281b49e53ac8907672cae12757ef2c9c9641354f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\01_references\\candidates\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  58.6,
+  180.0,
+  65.0
+ ]
+}

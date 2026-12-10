@@ -1,0 +1,172 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Amnizu",
+ "slug": "amnizu",
+ "index_id": "amnizu-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Amnizu",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/7",
+   "statblock_sha256": "29938e25b4371669617be5d649b949429ad00972d4512f64f8e244ec3df7bed6",
+   "size": [
+    "M"
+   ],
+   "type": "fiend",
+   "cr": "18",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Amnizu",
+   "source": "MTF",
+   "file": "bestiary_mtf.json",
+   "file_sha256": "b1d44119cfc35c0a488a7e76c68aca86c3361745a30345ebc096e7dce5df411f",
+   "pointer": "/monster/6",
+   "statblock_sha256": "0ff4da5c2f696b2478b1e88db3a086c36fdc289a01984d6d138d01b1330ece42",
+   "size": [
+    "M"
+   ],
+   "type": "fiend",
+   "cr": "18",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Amnizu",
+   "kind": "fr_wiki",
+   "title": "Amnizu",
+   "url": "https://forgottenrealms.fandom.com/wiki/Amnizu",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "amnizu.lore.01",
+   "category": "appearance",
+   "text": "Green, gruesome devil with a squat body, stubby limbs and black, silver-trimmed leathery wings.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Amnizu",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Monstrous Compendium Planescape Appendix",
+     "Fiend Folio 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "amnizu.lore.02",
+   "category": "appearance",
+   "text": "Large elongated bald head with piggy eyes and a pug nose; the reference shows ornate robes and a staff.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Amnizu",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Monstrous Compendium Planescape Appendix",
+     "Fiend Folio 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "amnizu.lore.03",
+   "category": "scale",
+   "text": "Medium fiend; modelled about 6 ft (183 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Amnizu",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "amnizu.lore.04",
+   "category": "behaviour",
+   "text": "Ruthless, aloof devil officers who scheme constantly for advancement.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Amnizu",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Hordes of Dragonspear",
+     "Mordenkainen's Tome of Foes",
+     "Planes of Law/Baator",
+     "Faces of Evil: The Fiends"
+    ]
+   }
+  },
+  {
+   "id": "amnizu.lore.05",
+   "category": "habitat",
+   "text": "The Nine Hells, especially the layer of Stygia.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Amnizu",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Fiendish Codex II: Tyrants of the Nine Hells",
+     "Hordes of Dragonspear",
+     "Mordenkainen's Tome of Foes",
+     "Planes of Law/Baator",
+     "Faces of Evil: The Fiends"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Amnizu"
+  ],
+  "scale": [
+   "wiki-Amnizu"
+  ],
+  "behaviour": [
+   "wiki-Amnizu"
+  ],
+  "habitat": [
+   "wiki-Amnizu"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

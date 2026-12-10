@@ -1,0 +1,189 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Grick",
+ "slug": "grick",
+ "index_id": "grick-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Grick",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/207",
+   "statblock_sha256": "4fbef620f8f41dd2befc151df132e42d9a29d5d918c9a27f5ce24958f13266fa",
+   "size": [
+    "M"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Grick",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/228",
+   "statblock_sha256": "c75223407b3a55e4eaba8805e67778f0b81ab7ecf53f41d79531061e9bb7e67f",
+   "size": [
+    "M"
+   ],
+   "type": "aberration",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Grick",
+   "kind": "fr_wiki",
+   "title": "Grick",
+   "url": "https://forgottenrealms.fandom.com/wiki/Grick",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Grick",
+   "present": true,
+   "chars": 1459,
+   "images": [
+    "bestiary/MM/Grick.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Grick",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "grick.lore.01",
+   "category": "appearance",
+   "text": "Worm-like body with a snapping beak ringed by four barbed tentacles and two tiny eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Grick",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 4th edition",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "grick.lore.02",
+   "category": "appearance",
+   "text": "Rubbery dark skin (greens to blues) with a pale underbelly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Grick",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 4th edition",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "grick.lore.03",
+   "category": "scale",
+   "text": "Medium monstrosity; about 8 ft (244 cm) long including tentacles.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Grick",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 4th edition",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "grick.lore.04",
+   "category": "behaviour",
+   "text": "Always hungry ambusher; strikes with tentacles and beak.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Grick",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "Monster Manual 5th edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "grick.lore.05",
+   "category": "habitat",
+   "text": "Caves and rocky underground passages.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Grick",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 4th edition",
+     "Monster Manual 5th edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Grick"
+  ],
+  "scale": [
+   "wiki-Grick"
+  ],
+  "behaviour": [
+   "wiki-Grick"
+  ],
+  "habitat": [
+   "wiki-Grick"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

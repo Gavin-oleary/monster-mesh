@@ -1,0 +1,180 @@
+{
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v004\\lineup.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v004\\troll.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v004\\hook-horror.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v004\\griffon.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v004\\guard-drake.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v004\\animated-stove.png"
+ ],
+ "crowd": {
+  "troll": {
+   "frame_ms_empty": 9.16,
+   "frame_ms_24_copies": 8.92,
+   "delta_ms": -0.25,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151115).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151117).csv"
+   },
+   "gpu_ms_empty": 2.133,
+   "gpu_ms_24_copies": 2.47,
+   "gpu_delta_ms": 0.337,
+   "render_thread_delta_ms": 0.0,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming",
+    "GPU/NaniteReadback",
+    "GPU/FXSystemPreRender"
+   ]
+  },
+  "hook-horror": {
+   "frame_ms_empty": 9.02,
+   "frame_ms_24_copies": 8.85,
+   "delta_ms": -0.17,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151119).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151121).csv"
+   },
+   "gpu_ms_empty": 1.983,
+   "gpu_ms_24_copies": 2.32,
+   "gpu_delta_ms": 0.337,
+   "render_thread_delta_ms": 4.514,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPUSceneInstanceCount",
+    "GPUTime",
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming"
+   ]
+  },
+  "guard-drake": {
+   "frame_ms_empty": 9.08,
+   "frame_ms_24_copies": 9.03,
+   "delta_ms": -0.05,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151123).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151125).csv"
+   },
+   "gpu_ms_empty": 1.873,
+   "gpu_ms_24_copies": 2.14,
+   "gpu_delta_ms": 0.267,
+   "render_thread_delta_ms": -0.123,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPUSceneInstanceCount",
+    "GPUTime",
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming"
+   ]
+  },
+  "animated-stove": {
+   "frame_ms_empty": 9.01,
+   "frame_ms_24_copies": 9.06,
+   "delta_ms": 0.05,
+   "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ],
+   "csv": {
+    "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151127).csv",
+    "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151129).csv"
+   },
+   "gpu_ms_empty": 2.03,
+   "gpu_ms_24_copies": 2.168,
+   "gpu_delta_ms": 0.138,
+   "render_thread_delta_ms": 0.073,
+   "gpu_col": "GPUTime",
+   "gpu_cols_seen": [
+    "GPUSceneInstanceCount",
+    "GPUTime",
+    "GPU/RayTracingGeometry",
+    "GPU/DistanceFields",
+    "GPU/AllocateRendertargets",
+    "GPU/VisibilityCommands",
+    "GPU/UpdateLumenSceneBuffers",
+    "GPU/NaniteStreaming"
+   ]
+  }
+ },
+ "facing": {
+  "troll": {
+   "head_bone": "bone_5",
+   "head_minus_actor_cm": [
+    25.2,
+    48.7,
+    241.4
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": -90
+  },
+  "hook-horror": {
+   "head_bone": "bone_7",
+   "head_minus_actor_cm": [
+    62.4,
+    -20.8,
+    197.1
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": -90
+  },
+  "griffon": {
+   "head_bone": "bone_8",
+   "head_minus_actor_cm": [
+    103.7,
+    -18.6,
+    95.7
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": -90
+  },
+  "guard-drake": {
+   "head_bone": "bone_15",
+   "head_minus_actor_cm": [
+    67.8,
+    -0.4,
+    44.4
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": -90
+  },
+  "animated-stove": {
+   "head_bone": "door",
+   "head_minus_actor_cm": [
+    40.6,
+    28.1,
+    104.5
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": -90
+  }
+ }
+}

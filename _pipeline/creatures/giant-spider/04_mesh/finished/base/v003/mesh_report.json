@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "giant-spider",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "0593439fb931fed1436a3f5a51eff0c96c3217c40319da678b309b2aad7ba451",
+  "tris": 399661,
+  "non_manifold_edges": 137027,
+  "boundary_edges": 137027,
+  "shells": 7207,
+  "largest_shell_faces": 7138
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003",
+  "slug": "giant-spider",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0077018582849796855
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 210003,
+  "bbox_cm": [
+   309.75,
+   299.99,
+   168.32
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 299.99,
+  "target_cm": 300.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\textures\\T_giant-spider_BC_raw.png",
+   "px": 4096,
+   "sha256": "fe37b04792ebc255b999c56f97baea4ebfbaf8275bce3a785fa12159df2703ce"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\textures\\T_giant-spider_BC.png",
+   "px": 4096,
+   "sha256": "0bb15c763fdd2a3178cc92799b62f2fbaa5417864648237b38adadb8431df626"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\textures\\T_giant-spider_N.png",
+   "px": 4096,
+   "sha256": "0db6012713b1da7fe2bc8f6bf4126e3e92d88276edfb7f03f1688cd156790695"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\textures\\T_giant-spider_ORM.png",
+   "px": 4096,
+   "sha256": "345ddaedf6e007855b9232b4efd82c5d97e268d1019a97a1504591a4f33ce353"
+  }
+ },
+ "delight": {
+  "lum_up": 0.369332879781723,
+  "lum_down": 0.0786951556801796,
+  "ratio_up_over_down": 4.693,
+  "bc_srgb_p02_p98": [
+   0.0,
+   174.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5433966517448425,
+    "lum_down": 0.05229690298438072,
+    "ratio_up_over_down": 10.391,
+    "bc_srgb_p02_p98": [
+     0.0,
+     195.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.635,
+    -1.7649,
+    -1.3655,
+    -0.7648,
+    -1.1028,
+    -1.2438,
+    -2.7849,
+    -1.3146,
+    -0.7219,
+    -0.6195,
+    -0.812,
+    -0.8913,
+    -1.9842,
+    -1.0765,
+    -0.3822,
+    -0.3758,
+    -0.5009,
+    -0.7262,
+    -1.3079,
+    -0.7296,
+    -0.2235,
+    -0.0701,
+    -0.3926,
+    -0.4428,
+    -0.7658,
+    -0.3416,
+    -0.1596,
+    0.0292,
+    -0.3072,
+    -0.0033,
+    -0.2916,
+    -0.1812,
+    -0.031,
+    -0.0565,
+    -0.2621,
+    0.2827,
+    -0.0127,
+    -0.125,
+    -0.0133,
+    -0.0137,
+    0.022,
+    0.3011,
+    -0.1097,
+    -0.065,
+    -0.0003,
+    -0.0205,
+    0.0345,
+    0.4439,
+    0.2025,
+    0.0259,
+    0.1236,
+    0.0509,
+    0.235,
+    0.6083,
+    0.6412,
+    0.3506,
+    0.167,
+    0.1115,
+    0.6411,
+    0.7585,
+    0.5053,
+    0.3819,
+    0.3373,
+    0.3033,
+    0.7296,
+    1.0188,
+    0.3747,
+    0.3247,
+    0.5352,
+    0.4496,
+    0.543,
+    1.0916
+   ],
+   "shade_p05_p95": [
+    0.288,
+    2.979
+   ],
+   "after": {
+    "lum_up": 0.369332879781723,
+    "lum_down": 0.0786951556801796,
+    "ratio_up_over_down": 4.693,
+    "bc_srgb_p02_p98": [
+     0.0,
+     174.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     123.6,
+     80.9,
+     93.0
+    ],
+    "before_mean_srgb": [
+     61.5,
+     43.7,
+     45.3
+    ],
+    "spread_gain": [
+     0.753,
+     1.048,
+     0.878
+    ],
+    "after": {
+     "lum_up": 0.5322716236114502,
+     "lum_down": 0.2520054280757904,
+     "ratio_up_over_down": 2.112,
+     "bc_srgb_p02_p98": [
+      45.4,
+      212.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\SM_giant-spider.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\SM_giant-spider.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.32,
+  "orient_scale": 3.23,
+  "remesh_decimate": 4.4,
+  "uv": 0.57,
+  "bake_emit": 19.63,
+  "bake_normal": 4.7,
+  "bake_objnormal": 5.1,
+  "bake_ao": 5.18,
+  "delight_check": 7.87,
+  "export": 1.41,
+  "renders": 0.78
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

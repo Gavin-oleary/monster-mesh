@@ -1,0 +1,9 @@
+{
+ "slug": "troll",
+ "asset": "Troll",
+ "dest": "/Game/ASOT/Creatures/Troll",
+ "assets": {},
+ "notes": [],
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"Z:/creatures-monsters/_pipeline/tools/unreal/ue_stage.py\", line 95, in <module>\n    skm.set_editor_property('materials', [unreal.SkeletalMaterial(material_interface=mi, material_slot_name=sm.get_editor_property('material_slot_name'),\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"Z:/creatures-monsters/_pipeline/tools/unreal/ue_stage.py\", line 95, in <listcomp>\n    skm.set_editor_property('materials', [unreal.SkeletalMaterial(material_interface=mi, material_slot_name=sm.get_editor_property('material_slot_name'),\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: call() 'imported_material_slot_name' is an invalid keyword argument for this function\n"
+}

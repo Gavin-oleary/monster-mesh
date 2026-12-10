@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "osyluth",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "a8a69c4c73d77a1f3125d4c7ac6621a61d9bf891e3615b24669efc513d1d8dd1",
+  "tris": 376862,
+  "non_manifold_edges": 236296,
+  "boundary_edges": 236296,
+  "shells": 21408,
+  "largest_shell_faces": 1819
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001",
+  "slug": "osyluth",
+  "measure": "height",
+  "target_cm": 274.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.011103492443185932
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 225658,
+  "bbox_cm": [
+   444.28,
+   329.66,
+   273.98
+  ],
+  "origin_z_min_cm": 0.021,
+  "measure": "height",
+  "measured_cm": 273.98,
+  "target_cm": 274.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\textures\\T_osyluth_BC_raw.png",
+   "px": 4096,
+   "sha256": "f4143e2b5bddd1690929a2dad5a658e424788e54a833fc1c06036415b5853645"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\textures\\T_osyluth_BC.png",
+   "px": 4096,
+   "sha256": "9cbe55d5541e369be7864e352b4c5120e90c858a239847b3ad6eefb80cac495a"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\textures\\T_osyluth_N.png",
+   "px": 4096,
+   "sha256": "eef469cb57a6e43be463094011c013d3f46d6034ec43840dc3ae33ac4859f0a4"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\textures\\T_osyluth_ORM.png",
+   "px": 4096,
+   "sha256": "0967ed98157407ceb85eb7aee2923f6c61e172771ce065c8897263529a0d6be7"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4658624827861786,
+  "lum_down": 0.06750967353582382,
+  "ratio_up_over_down": 6.901,
+  "bc_srgb_p02_p98": [
+   0.0,
+   185.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5133075714111328,
+    "lum_down": 0.06262887269258499,
+    "ratio_up_over_down": 8.196,
+    "bc_srgb_p02_p98": [
+     0.0,
+     192.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6771,
+    -1.5041,
+    -0.5453,
+    -0.2155,
+    0.0304,
+    0.0848,
+    -0.7816,
+    -1.3824,
+    -0.4451,
+    0.1119,
+    0.265,
+    0.1915,
+    -0.4953,
+    -1.4351,
+    -0.474,
+    0.0381,
+    0.2431,
+    0.4033,
+    -0.1336,
+    -0.9698,
+    -0.554,
+    0.0044,
+    0.0871,
+    0.3746,
+    -0.1502,
+    -0.7807,
+    -0.5892,
+    -0.0787,
+    0.1112,
+    0.0641,
+    -0.1383,
+    -0.4666,
+    -0.4613,
+    -0.0927,
+    0.0907,
+    0.0831,
+    -0.1008,
+    -0.1992,
+    -0.2533,
+    -0.0627,
+    0.1563,
+    0.0744,
+    -0.0761,
+    -0.0818,
+    -0.0336,
+    0.0588,
+    0.2293,
+    0.1078,
+    -0.0615,
+    0.0231,
+    0.075,
+    0.1441,
+    0.3826,
+    0.2925,
+    -0.0736,
+    0.1372,
+    0.1945,
+    0.2483,
+    0.4076,
+    0.3486,
+    -0.1067,
+    0.1622,
+    0.082,
+    0.147,
+    0.3114,
+    0.3078,
+    -0.1394,
+    0.2069,
+    0.1264,
+    0.2063,
+    0.3311,
+    0.2696
+   ],
+   "shade_p05_p95": [
+    0.458,
+    1.497
+   ],
+   "after": {
+    "lum_up": 0.4658624827861786,
+    "lum_down": 0.06750967353582382,
+    "ratio_up_over_down": 6.901,
+    "bc_srgb_p02_p98": [
+     0.0,
+     185.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     176.0,
+     161.3,
+     154.8
+    ],
+    "before_mean_srgb": [
+     43.8,
+     39.7,
+     37.7
+    ],
+    "spread_gain": [
+     0.7,
+     0.854,
+     0.848
+    ],
+    "after": {
+     "lum_up": 0.8668797612190247,
+     "lum_down": 0.5603026747703552,
+     "ratio_up_over_down": 1.547,
+     "bc_srgb_p02_p98": [
+      130.9,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\SM_osyluth.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\SM_osyluth.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.2,
+  "orient_scale": 3.62,
+  "remesh_decimate": 6.14,
+  "uv": 0.61,
+  "bake_emit": 19.6,
+  "bake_normal": 4.58,
+  "bake_objnormal": 5.98,
+  "bake_ao": 6.45,
+  "delight_check": 7.66,
+  "export": 1.41,
+  "renders": 0.9
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

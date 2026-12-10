@@ -1,0 +1,88 @@
+{
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v003\\lineup.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v003\\troll.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v003\\hook-horror.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v003\\griffon.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v003\\guard-drake.png",
+  "Z:\\creatures-monsters\\_pipeline\\pilot_run\\unreal\\lineup_v003\\animated-stove.png"
+ ],
+ "crowd": {
+  "troll": {
+   "frame_ms_empty": 8.37,
+   "frame_ms_24_copies": 8.38,
+   "delta_ms": 0.02,
+   "method": "editor frame-time proxy, -RenderOffScreen, 1 sample window of 90 frames"
+  },
+  "hook-horror": {
+   "frame_ms_empty": 10.24,
+   "frame_ms_24_copies": 8.34,
+   "delta_ms": -1.9,
+   "method": "editor frame-time proxy, -RenderOffScreen, 1 sample window of 90 frames"
+  },
+  "guard-drake": {
+   "frame_ms_empty": 8.34,
+   "frame_ms_24_copies": 8.33,
+   "delta_ms": -0.0,
+   "method": "editor frame-time proxy, -RenderOffScreen, 1 sample window of 90 frames"
+  },
+  "animated-stove": {
+   "frame_ms_empty": 8.33,
+   "frame_ms_24_copies": 8.33,
+   "delta_ms": 0.01,
+   "method": "editor frame-time proxy, -RenderOffScreen, 1 sample window of 90 frames"
+  }
+ },
+ "facing": {
+  "troll": {
+   "head_bone": "bone_5",
+   "head_minus_actor_cm": [
+    -26.2,
+    -48.1,
+    241.4
+   ],
+   "forward_ok": false,
+   "mesh_yaw_deg": 90
+  },
+  "hook-horror": {
+   "head_bone": "bone_7",
+   "head_minus_actor_cm": [
+    -62.4,
+    20.8,
+    197.1
+   ],
+   "forward_ok": false,
+   "mesh_yaw_deg": 90
+  },
+  "griffon": {
+   "head_bone": "bone_8",
+   "head_minus_actor_cm": [
+    -103.7,
+    18.6,
+    95.7
+   ],
+   "forward_ok": false,
+   "mesh_yaw_deg": 90
+  },
+  "guard-drake": {
+   "head_bone": "bone_15",
+   "head_minus_actor_cm": [
+    -67.8,
+    0.4,
+    44.4
+   ],
+   "forward_ok": false,
+   "mesh_yaw_deg": 90
+  },
+  "animated-stove": {
+   "head_bone": "door",
+   "head_minus_actor_cm": [
+    -40.6,
+    -28.1,
+    104.5
+   ],
+   "forward_ok": false,
+   "mesh_yaw_deg": 90
+  }
+ }
+}

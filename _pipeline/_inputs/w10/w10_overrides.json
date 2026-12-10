@@ -1,0 +1,19 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 10 provisional overrides (Claude, 2026-12-09); facts from _lore_interim/w10",
+ "notes": {
+  "brass-dragon": "Adult, winged quadruped, length 1200 cm provisional.",
+  "gold-dragon": "Adult, winged quadruped, length 1500 cm provisional.",
+  "banderhobb": "Hunched toad-like biped 274 cm.",
+  "devourer": "Gaunt skeletal biped 244 cm; trapped figure in the rib cage is part of the mesh.",
+  "lemure": "Amorphous devil 152 cm; humanoid torso on a formless base."
+ },
+ "creatures": {
+  "brass-dragon": {"family": "winged_quadruped", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 1200, "fact_id": "brass-dragon.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Adult brass dragon", "default": true}], "materials": [{"part": "body", "surface": "scales", "shading": "default_lit"}, {"part": "wings", "surface": "skin", "shading": "default_lit"}, {"part": "horns", "surface": "horn", "shading": "default_lit"}, {"part": "teeth_claws", "surface": "teeth_claws", "shading": "default_lit"}, {"part": "eyes", "surface": "eye", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "gold-dragon": {"family": "winged_quadruped", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 1500, "fact_id": "gold-dragon.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Adult gold dragon", "default": true}], "materials": [{"part": "body", "surface": "scales", "shading": "default_lit"}, {"part": "wings", "surface": "skin", "shading": "default_lit"}, {"part": "horns", "surface": "horn", "shading": "default_lit"}, {"part": "teeth_claws", "surface": "teeth_claws", "shading": "default_lit"}, {"part": "eyes", "surface": "eye", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "banderhobb": {"family": "biped_monster", "stance": "hunched_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 274, "fact_id": "banderhobb.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Banderhobb", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "subsurface"}, {"part": "teeth_claws", "surface": "teeth_claws", "shading": "default_lit"}, {"part": "eyes", "surface": "eye", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "devourer": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 244, "fact_id": "devourer.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Devourer", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}, {"part": "bone", "surface": "bone", "shading": "default_lit"}, {"part": "teeth_claws", "surface": "teeth_claws", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "lemure": {"family": "biped_monster", "stance": "amorphous", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 152, "fact_id": "lemure.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Lemure", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "subsurface"}], "provisional": ["PD-03", "PD-04", "PD-07"]}
+ }
+}

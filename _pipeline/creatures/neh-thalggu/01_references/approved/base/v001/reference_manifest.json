@@ -1,0 +1,101 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "neh-thalggu",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\SM_neh-thalggu.glb",
+  "sha256": "72f4f5d0567cf5e244fff23601d68e52bf6dde18ae0d08dc5cb818f95b188cec"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "e640fafbb3ce7879c973f0724cf012b09845f996ab0b11c5a4b0d1d88eefc339",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "3ea87385b989ed6de3fe7e4f6e8e4504e63ff5dd816a9334530279388015019c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "09a743fa971cbc08db1747b5cc3632a7dde7f0c5a75acd21a2aeecf666376b0f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "4af8e5061e3dee56270087205758339f7e0340f1f05461f318475e62cc8f4f97",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "3027ec5d7ca193911e0ba89809d649f1b53678ccb35630717e55503789148b16",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "56f40791e127a5b4e915dbca306fe5799d6121120771ea230f61611ac300f32e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "18578fdbc8076df57c0e8c21a50aeddf9cd5eb4f3947e29bba9b4e23550051da",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  388.0,
+  300.0,
+  287.1
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

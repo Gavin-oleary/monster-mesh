@@ -1,0 +1,213 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "yuan-ti-broodguard",
+ "index_id": "yuan-ti-broodguard-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Yuan-ti Broodguard",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MPMM",
+    "file": "bestiary_mpmm.json",
+    "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+    "pointer": "/monster/254",
+    "statblock_sha256": "f4b2f4b7c575da4ccf6efb6a01f804312937627ffb4029a5cd3f8d4996c2d440",
+    "role": "primary"
+   },
+   {
+    "source": "VGM",
+    "file": "bestiary_vgm.json",
+    "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+    "pointer": "/monster/137",
+    "statblock_sha256": "0ddbd245dc38205d1479d518693b75c1ded7e6f811cf3e221a3a89b0438a64ca",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "M",
+  "cr": "2"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 183,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "yuan-ti-broodguard.lore.03",
+     "source_id": "wiki-Yuan-ti_broodguard",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "hunched_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 91.5
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "yuan-ti-broodguard.lore.01",
+    "text": "Emaciated scaled humanoid with no hair, small bloodshot eyes, a flicking forked tongue and black claws.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "yuan-ti-broodguard.lore.01",
+     "source_id": "wiki-Yuan-ti_broodguard",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Yuan-ti broodguard",
+   "default": true,
+   "statblocks": [
+    "MPMM",
+    "VGM"
+   ],
+   "asset_key": "creature.yuan_ti_broodguard.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claws",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claws",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "yuan-ti-broodguard.lore.02",
+    "text": "Mindless guardian created from a captive by yuan-ti ritual.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "yuan-ti-broodguard.lore.02",
+     "source_id": "wiki-Yuan-ti_broodguard",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "yuan-ti-broodguard.lore.json",
+  "source_sha256": "612d48602e58a707aad475d529ecc29d7d103094eeebb926568174bfec78fcf2",
+  "fact_ids": [
+   "yuan-ti-broodguard.lore.01",
+   "yuan-ti-broodguard.lore.02",
+   "yuan-ti-broodguard.lore.03",
+   "yuan-ti-broodguard.lore.04",
+   "yuan-ti-broodguard.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

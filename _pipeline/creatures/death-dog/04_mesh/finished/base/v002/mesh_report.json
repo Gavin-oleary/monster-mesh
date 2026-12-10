@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "death-dog",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "dc90be416fc804896dbc1ff2f81e2b3b61670002cc8210191fe3282cec11422a",
+  "tris": 378425,
+  "non_manifold_edges": 232163,
+  "boundary_edges": 232163,
+  "shells": 23555,
+  "largest_shell_faces": 2746
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002",
+  "slug": "death-dog",
+  "measure": "length",
+  "target_cm": 180.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.004478646521507518
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 262087,
+  "bbox_cm": [
+   132.17,
+   179.96,
+   96.1
+  ],
+  "origin_z_min_cm": 0.001,
+  "measure": "length",
+  "measured_cm": 179.96,
+  "target_cm": 180.0,
+  "scale_error_pct": -0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\textures\\T_death-dog_BC_raw.png",
+   "px": 4096,
+   "sha256": "58cf442a70d35d8f00fe33efb0b648260031b89c65100250802f6258e933a9ab"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\textures\\T_death-dog_BC.png",
+   "px": 4096,
+   "sha256": "14fbc9849bfd1c43eba8a28294be55558537e01210965d569cd40646eb1a3010"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\textures\\T_death-dog_N.png",
+   "px": 4096,
+   "sha256": "a04c7194e3e90837e855751461c717d3ff4103610198b311814f155e3190c3e3"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\textures\\T_death-dog_ORM.png",
+   "px": 4096,
+   "sha256": "7fee43a6d5126e2735c66385665ae051f9c14e71e251eed3b05a774c3a9ff0d9"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2663234770298004,
+  "lum_down": 0.03433549404144287,
+  "ratio_up_over_down": 7.757,
+  "bc_srgb_p02_p98": [
+   0.0,
+   103.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.27662941813468933,
+    "lum_down": 0.0317993126809597,
+    "ratio_up_over_down": 8.699,
+    "bc_srgb_p02_p98": [
+     0.0,
+     102.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.1807,
+    -1.1867,
+    -0.4682,
+    -0.0424,
+    -0.01,
+    0.0565,
+    -0.1556,
+    -0.8351,
+    -0.4004,
+    -0.0682,
+    0.049,
+    0.1051,
+    -0.1041,
+    -0.5372,
+    -0.1772,
+    -0.0552,
+    0.0266,
+    0.1491,
+    -0.0921,
+    -0.4472,
+    -0.2793,
+    -0.0685,
+    0.0258,
+    0.2044,
+    -0.0926,
+    -0.3486,
+    -0.3827,
+    -0.0548,
+    0.0233,
+    0.2617,
+    0.0174,
+    -0.2718,
+    -0.356,
+    -0.1108,
+    0.0524,
+    0.3106,
+    0.0604,
+    -0.1709,
+    -0.154,
+    -0.086,
+    0.0726,
+    0.3794,
+    0.1005,
+    -0.0559,
+    -0.0111,
+    -0.0826,
+    0.0259,
+    0.3122,
+    0.0875,
+    -0.087,
+    0.0014,
+    -0.0374,
+    -0.0363,
+    0.2852,
+    0.0631,
+    -0.0544,
+    -0.0449,
+    -0.0739,
+    -0.097,
+    0.3129,
+    0.0607,
+    -0.0221,
+    -0.1245,
+    -0.1017,
+    0.0222,
+    0.2015,
+    0.0342,
+    0.045,
+    -0.1141,
+    0.0857,
+    0.1417,
+    0.1814
+   ],
+   "shade_p05_p95": [
+    0.7,
+    1.366
+   ],
+   "after": {
+    "lum_up": 0.2663234770298004,
+    "lum_down": 0.03433549404144287,
+    "ratio_up_over_down": 7.757,
+    "bc_srgb_p02_p98": [
+     0.0,
+     103.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     67.8,
+     56.6,
+     54.3
+    ],
+    "before_mean_srgb": [
+     24.9,
+     21.9,
+     20.4
+    ],
+    "spread_gain": [
+     0.936,
+     0.927,
+     0.935
+    ],
+    "after": {
+     "lum_up": 0.3965589702129364,
+     "lum_down": 0.180913046002388,
+     "ratio_up_over_down": 2.192,
+     "bc_srgb_p02_p98": [
+      38.0,
+      134.1
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\SM_death-dog.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\SM_death-dog.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-dog\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.05,
+  "orient_scale": 5.79,
+  "remesh_decimate": 11.46,
+  "uv": 0.45,
+  "bake_emit": 16.85,
+  "bake_normal": 4.29,
+  "bake_objnormal": 5.2,
+  "bake_ao": 5.64,
+  "delight_check": 7.32,
+  "export": 0.93,
+  "renders": 0.65
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

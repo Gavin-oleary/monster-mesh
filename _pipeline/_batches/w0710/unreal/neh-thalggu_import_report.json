@@ -1,0 +1,88 @@
+{
+ "slug": "neh-thalggu",
+ "asset": "NehThalggu",
+ "dest": "/Game/ASOT/Creatures/NehThalggu",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/NehThalggu/SKM_NehThalggu",
+  "SK": "/Game/ASOT/Creatures/NehThalggu/SK_NehThalggu",
+  "PHYS": "/Game/ASOT/Creatures/NehThalggu/PHYS_NehThalggu",
+  "ABP": "/Game/ASOT/Creatures/NehThalggu/ABP_NehThalggu",
+  "BP": "/Game/ASOT/Creatures/NehThalggu/BP_NehThalggu",
+  "MI": "/Game/ASOT/Creatures/NehThalggu/Materials/MI_NehThalggu",
+  "T_BC": "/Game/ASOT/Creatures/NehThalggu/Textures/T_NehThalggu_BC",
+  "T_N": "/Game/ASOT/Creatures/NehThalggu/Textures/T_NehThalggu_N",
+  "T_ORM": "/Game/ASOT/Creatures/NehThalggu/Textures/T_NehThalggu_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/NehThalggu/Materials/MI_NehThalggu.MI_NehThalggu"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/NehThalggu/Animations/AS_NehThalggu_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/NehThalggu/Animations/AS_NehThalggu_move_walk",
+   "length_s": 0.533,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/NehThalggu/Animations/AS_NehThalggu_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_claw",
+   "asset": "/Game/ASOT/Creatures/NehThalggu/Animations/AS_NehThalggu_attack_claw",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_extract_brain",
+   "asset": "/Game/ASOT/Creatures/NehThalggu/Animations/AS_NehThalggu_attack_extract_brain",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_mind_blast",
+   "asset": "/Game/ASOT/Creatures/NehThalggu/Animations/AS_NehThalggu_attack_mind_blast",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/NehThalggu/Animations/AS_NehThalggu_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/NehThalggu/Animations/AS_NehThalggu_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "cast",
+   "asset": "/Game/ASOT/Creatures/NehThalggu/Animations/AS_NehThalggu_cast",
+   "length_s": 1.5,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

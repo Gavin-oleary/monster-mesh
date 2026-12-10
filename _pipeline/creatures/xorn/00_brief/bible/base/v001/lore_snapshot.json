@@ -1,0 +1,269 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-07",
+ "creature": "Xorn",
+ "slug": "xorn",
+ "index_id": "xorn-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Xorn",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/429",
+   "statblock_sha256": "fbcd7152d7bdc7779b2aa93334b4c2fcab1961b91ee94788051231c59d0616bd",
+   "size": [
+    "M"
+   ],
+   "type": "elemental",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Xorn",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/483",
+   "statblock_sha256": "bbd514b81f1f7a77d11df10c1ac7ad8bd73a62447d97e3360c230a1f51e5cd42",
+   "size": [
+    "M"
+   ],
+   "type": "elemental",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Xorn",
+   "kind": "fr_wiki",
+   "title": "Xorn",
+   "url": "https://forgottenrealms.fandom.com/wiki/Xorn",
+   "revid": 1039014,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1039014",
+   "retrieved": "2026-12-07",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Xorn",
+   "present": true,
+   "chars": 1033,
+   "images": [
+    "bestiary/MM/Xorn.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Xorn",
+   "present": true,
+   "chars": 1804,
+   "images": [
+    "bestiary/XMM/Xorn.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "xorn.lore.01",
+   "category": "appearance",
+   "text": "Three-way symmetrical body: three arms, three legs and three stone-lidded eyes around a wide pebbly body, with a large toothed mouth on top.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Xorn",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "xorn.lore.02",
+   "category": "appearance",
+   "text": "Arms end in sharp talons; the legs are short and stumpy; the body looks unusually heavy.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Xorn",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1039014",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "xorn.lore.03",
+   "category": "scale",
+   "text": "Young about 3 ft (91 cm) tall, typical about 5 ft (152 cm) tall and wide at 600 lb, the oldest up to 8 ft (244 cm) and 9,000 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Xorn",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1039014",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "xorn.lore.04",
+   "category": "behaviour",
+   "text": "Glides through earth and stone mouth first, leaving no tunnel; can erupt from the floor to attack and sink back when hurt.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Xorn",
+    "locator": "Abilities + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1039014",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "xorn.lore.05",
+   "category": "behaviour",
+   "text": "Swings all three arms at foes around it; against one foe it rears on two legs to add its bite.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Xorn",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1039014",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "xorn.lore.06",
+   "category": "behaviour",
+   "text": "Not hostile by default; bargains for gems, coins or magic metal, and may take them by force if starving.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Xorn",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "xorn.lore.07",
+   "category": "ecology",
+   "text": "Eats gems, crystals and precious metal and cannot digest meat; smells food through rock.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Xorn",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1039014",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "xorn.lore.08",
+   "category": "habitat",
+   "text": "Underdark and the Elemental Plane of Earth.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Habitat",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "xorn.lore.09",
+   "category": "society",
+   "text": "Peaceful nomadic clans on the Plane of Earth; favoured by Grumbar and some gnome gods.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Xorn",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1039014",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "xorn.lore.10",
+   "category": "variants",
+   "text": "Xaren: smaller, metallic-skinned variant that prefers enchanted metal.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Xorn",
+    "locator": "Variations",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1039014",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/93/Ay pronunseeAYshun gyd",
+     "Monstrous Manual"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-XMM",
+   "wiki-Xorn"
+  ],
+  "scale": [
+   "wiki-Xorn"
+  ],
+  "behaviour": [
+   "5et-fluff-XMM",
+   "wiki-Xorn"
+  ],
+  "habitat": [
+   "5et-fluff-XMM"
+  ],
+  "ecology": [
+   "wiki-Xorn"
+  ],
+  "society": [
+   "wiki-Xorn"
+  ],
+  "variants": [
+   "wiki-Xorn"
+  ],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

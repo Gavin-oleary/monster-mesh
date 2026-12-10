@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "bodak",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\04_mesh\\finished\\base\\v002\\SM_bodak.glb",
+  "sha256": "aa777d3157949ac2f42387e0e5116fa4e468fc65141e5f1fc3b62815ae9bd444"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "6f93e18938b57df7c441f6139e3f220a3bf970019bf60b1213635ad2c6da6d5e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "a430541877e41f1b2bf9453d16c82755ec2480f6dd0a6551cf1160d91e4337bb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "25ef8315fac24a447e34a3cbb6afd4607947fa21bfff2e48fe2baf9a8a0af0f1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "d7e99554181c637a9878797f2b40bb97ff9d360a851c522f8bad60572ba4c1af",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "787ff50911ff6d619fc85fc568c0cab1b33effae0d246c4361c404b435f35fff",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "943536e1530b9aa323c80ca4bb4295b9649f208e947c8d25e770c8daa76caa56",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\bodak\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  109.4,
+  110.4,
+  183.0
+ ]
+}

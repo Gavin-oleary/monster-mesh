@@ -1,0 +1,193 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Shambling Mound",
+ "slug": "shambling-mound",
+ "index_id": "shambling-mound-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Shambling Mound",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/355",
+   "statblock_sha256": "7644ddeba3370c15834aa009af950feb54714a55f8d4150b6b4f56da2791c240",
+   "size": [
+    "L"
+   ],
+   "type": "plant",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Shambling Mound",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/396",
+   "statblock_sha256": "071b58a170fc1f048846a92d4fd6108343cf16f67215e8bdce32b7be88cdcc4d",
+   "size": [
+    "L"
+   ],
+   "type": "plant",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-10",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Shambling_mound",
+   "kind": "fr_wiki",
+   "title": "Shambling mound",
+   "url": "https://forgottenrealms.fandom.com/wiki/Shambling_mound",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Shambling Mound",
+   "present": true,
+   "chars": 2849,
+   "images": [
+    "bestiary/MM/Shambling Mound.webp",
+    "bestiary/MM/Shambling Mound 2.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Shambling Mound",
+   "present": true,
+   "chars": 1224,
+   "images": [
+    "bestiary/XMM/Shambling Mound.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "shambling-mound.lore.01",
+   "category": "appearance",
+   "text": "A moving, roughly man-shaped heap of rotting vegetation.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Shambling_mound",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "shambling-mound.lore.02",
+   "category": "appearance",
+   "text": "Reference shows a hunched mass of leaves and vines with thick vine legs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Shambling Mound",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "shambling-mound.lore.03",
+   "category": "scale",
+   "text": "Large plant; modelled about 8 ft (244 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Shambling_mound",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "shambling-mound.lore.04",
+   "category": "behaviour",
+   "text": "Slow ambusher that engulfs prey; lightning makes it stronger.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Shambling Mound",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "shambling-mound.lore.05",
+   "category": "habitat",
+   "text": "Temperate marshes and swamps, sometimes sewers.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Shambling_mound",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "dragon/258/Voaraghamanthar, \"the Black Death\"",
+     "dragon/128/Welcome to Waterdeep",
+     "Cormyr: The Tearing of the Weave",
+     "The Shining South (1993)",
+     "Empires of the Shining Sea",
+     "Shining South",
+     "game/Neverwinter Nights 2: Storm of Zehir"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Shambling_mound"
+  ],
+  "scale": [
+   "wiki-Shambling_mound"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "wiki-Shambling_mound"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

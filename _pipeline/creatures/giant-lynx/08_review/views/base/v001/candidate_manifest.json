@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "giant-lynx",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\04_mesh\\finished\\base\\v001\\SM_giant-lynx.glb",
+  "sha256": "2554c88edb3d698750d8986592101971841b0952bfbb25f8aa3ee21bef84f1b9"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "a87acf32ee7aa711b16b91afe69e774387e57daa65b0f204a79586d9f9a32cfd",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "c2dab13277f7ab720d274cd21b6522dc7c2d99369cc0aa7f915c04f1dfa24031",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "52de925377e22277b3d56849804ae650b6e4e74a327dc01635a2ae46e33a11f1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "52e0408dd409ef2475104ffe16293a6e3c996abcda6324f93ae5167a76799558",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "93e20744aedb44a94fb6b1e991659342810f7a29fd3f452821f60fb15fdcd996",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "ab42061e949da2fc912fbd3a97e8cc313e28fc20282582d44f9866a8f756fe85",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "f150c32254ca8770cba068d6a802bc4950eae953c2e1abcde2ad3e0802ad6d26",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-lynx\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  293.5,
+  180.0,
+  153.5
+ ]
+}

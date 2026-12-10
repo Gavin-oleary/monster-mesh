@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "ettercap",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\04_mesh\\finished\\base\\v002\\SM_ettercap.glb",
+  "sha256": "65413cebb70177a7854ce27b2bbda41a78c7218e3c16250f3ef2aba444b034ac"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "bf66da2035afede9e3cd44958d8bb6d84a63348b486004672948c9568e6b2b8e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "1cf5b7e7b56290727ed8b2221af3996c23b430213ac57d8fe9f5527d8b7237ed",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "236396d58497c203a2bf6b3d530d31d4f43c552114672132ed4dbaad7323e7e0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "56d70467b51c958431540b52f5eafd0b3e9dcfe0721b7eecdce2a4800afe172f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "c8f98cc5660fbe63779d077bd9161b367b1ac51de41baecb8aeef2f9dc5c3b63",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "81a48fa1dbb9a04f5e1163ef5b21eaad75274631c1a0e9c497a52817d07cedd1",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  122.5,
+  121.7,
+  183.0
+ ]
+}

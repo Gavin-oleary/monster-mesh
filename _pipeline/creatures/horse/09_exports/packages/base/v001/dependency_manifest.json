@@ -1,0 +1,102 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Horse",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\09_exports\\packages\\base\\v001\\SKM_Horse.fbx",
+   "sha256": "a93e107878e86400d7bae04bd226c88344a1e9e43dbc8ec97cb9fa4c8d13b45f"
+  },
+  {
+   "role": "texture",
+   "name": "T_horse_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\09_exports\\packages\\base\\v001\\textures\\T_horse_BC.png",
+   "sha256": "c388f326d045c6f10871a6cb4a736f8ce2104cddde8a5c8358bd4a8378ef1499"
+  },
+  {
+   "role": "texture",
+   "name": "T_horse_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\09_exports\\packages\\base\\v001\\textures\\T_horse_N.png",
+   "sha256": "1a39dc9a2727aeaacea33754c4db9761fe2bd74cbc638015e4a4e419f26a1e56"
+  },
+  {
+   "role": "texture",
+   "name": "T_horse_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\09_exports\\packages\\base\\v001\\textures\\T_horse_ORM.png",
+   "sha256": "983016b413a5f8a3f4f010c84a8e0786fb05717c7f82334a87c5e5aa212b0dd5"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Horse_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "a93e107878e86400d7bae04bd226c88344a1e9e43dbc8ec97cb9fa4c8d13b45f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Horse_move_walk",
+   "frames": 16,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "a93e107878e86400d7bae04bd226c88344a1e9e43dbc8ec97cb9fa4c8d13b45f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_hooves",
+   "take": "AS_Horse_attack_hooves",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "a93e107878e86400d7bae04bd226c88344a1e9e43dbc8ec97cb9fa4c8d13b45f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Horse_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "a93e107878e86400d7bae04bd226c88344a1e9e43dbc8ec97cb9fa4c8d13b45f",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Horse_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "a93e107878e86400d7bae04bd226c88344a1e9e43dbc8ec97cb9fa4c8d13b45f",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "b03f6b761eae02a5923f77c2314cdf2a6596f27bbddf3f2a6178f189d7f0fea1"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\07_rig\\base\\motion_proof_v001\\SKM_Horse.blend",
+   "sha256": "29b199c89bff059ca643a9f646a5df845f307e89d3599b428f2a883de228d48f"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\horse\\07_rig\\base\\motion_proof_v001\\SKM_Horse.glb",
+   "sha256": "eebe4176e99013a719f2a09921c41c1fde3416d0dbd5960402e9b5bb41df5e9c"
+  }
+ },
+ "all_hashed": true
+}

@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "bulette",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "sha256": "4120c3f6469b479ccdd5a5291a5568c6b631504d0c8fcd687279e49b8b2e4fb7",
+  "tris": 386540,
+  "non_manifold_edges": 152024,
+  "boundary_edges": 152024,
+  "shells": 8262,
+  "largest_shell_faces": 28961
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001",
+  "slug": "bulette",
+  "measure": "length",
+  "target_cm": 366.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.png",
+  "voxel_m": 0.016611188828431645
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 180806,
+  "bbox_cm": [
+   667.09,
+   366.0,
+   227.42
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 366.0,
+  "target_cm": 366.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\textures\\T_bulette_BC_raw.png",
+   "px": 4096,
+   "sha256": "3fa70e02b5d115234ccd5a757a837fe71817894cc1ca933330667d8aae19640d"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\textures\\T_bulette_BC.png",
+   "px": 4096,
+   "sha256": "4eb88f2006845355a6098943720ac7b31b50084d0d4f8b18d24a94554f2c12ba"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\textures\\T_bulette_N.png",
+   "px": 4096,
+   "sha256": "704fcaa1a5753594c06e67c57f272a3d40aa79a5967f254cb5d0ef2e87df50d3"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\textures\\T_bulette_ORM.png",
+   "px": 4096,
+   "sha256": "526152b4c1523174ba8ce44b12ffea27096e8067ea5f6aac63d95a0e77d24555"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2900816798210144,
+  "lum_down": 0.12428737431764603,
+  "ratio_up_over_down": 2.334,
+  "bc_srgb_p02_p98": [
+   0.0,
+   137.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3003387451171875,
+    "lum_down": 0.12533725798130035,
+    "ratio_up_over_down": 2.396,
+    "bc_srgb_p02_p98": [
+     0.0,
+     144.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.2368,
+    -0.0889,
+    -0.0761,
+    -0.1186,
+    -0.0186,
+    0.2267,
+    -0.4188,
+    -0.3225,
+    -0.0616,
+    0.2917,
+    -0.1228,
+    -0.0855,
+    -0.853,
+    -0.5229,
+    -0.4797,
+    0.0539,
+    -0.4794,
+    0.1538,
+    -0.7851,
+    -0.4637,
+    -0.5818,
+    -0.2525,
+    -0.0945,
+    0.2635,
+    -0.6652,
+    -0.5098,
+    -0.628,
+    -0.4873,
+    -0.014,
+    0.2226,
+    -0.6151,
+    -0.6215,
+    -0.5843,
+    -0.4358,
+    -0.1819,
+    0.1675,
+    -0.5712,
+    -0.3548,
+    -0.2556,
+    -0.3286,
+    -0.1977,
+    0.2826,
+    -0.5999,
+    -0.4112,
+    -0.1862,
+    -0.3401,
+    -0.2519,
+    0.0101,
+    -0.5275,
+    -0.2729,
+    -0.064,
+    -0.1686,
+    -0.2133,
+    -0.1006,
+    -0.5079,
+    -0.1856,
+    -0.1846,
+    -0.0629,
+    -0.1963,
+    -0.1207,
+    -0.3704,
+    -0.2151,
+    -0.1292,
+    -0.1435,
+    -0.3052,
+    -0.1141,
+    0.536,
+    0.7494,
+    0.6175,
+    0.4556,
+    -0.1148,
+    -0.0073
+   ],
+   "shade_p05_p95": [
+    0.593,
+    1.854
+   ],
+   "after": {
+    "lum_up": 0.2900816798210144,
+    "lum_down": 0.12428737431764603,
+    "ratio_up_over_down": 2.334,
+    "bc_srgb_p02_p98": [
+     0.0,
+     137.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.png",
+    "ref_mean_srgb": [
+     123.2,
+     119.9,
+     108.5
+    ],
+    "before_mean_srgb": [
+     54.1,
+     50.0,
+     43.7
+    ],
+    "spread_gain": [
+     1.198,
+     1.331,
+     1.557
+    ],
+    "after": {
+     "lum_up": 0.5875819325447083,
+     "lum_down": 0.3723754584789276,
+     "ratio_up_over_down": 1.578,
+     "bc_srgb_p02_p98": [
+      53.5,
+      233.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\SM_bulette.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\SM_bulette.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\bulette\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.1,
+  "orient_scale": 2.13,
+  "remesh_decimate": 2.23,
+  "uv": 0.36,
+  "bake_emit": 16.03,
+  "bake_normal": 4.58,
+  "bake_objnormal": 4.77,
+  "bake_ao": 5.61,
+  "delight_check": 8.27,
+  "export": 1.22,
+  "renders": 0.62
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

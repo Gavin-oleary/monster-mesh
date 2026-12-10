@@ -1,0 +1,54 @@
+{
+  "name": "w01_xorn_t2hi3d_a1",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "pivot": "base",
+    "size_cm": 152,
+    "measure": "height",
+    "upright": "none"
+  },
+  "faces": 394144,
+  "vertices": 287709,
+  "extents": [
+    0.8052,
+    0.956,
+    1.0
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 104.9,
+    "refine_s": 216.7,
+    "retexture_s": 66.7
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 152.0,
+    "measure": "height",
+    "pivot": "base",
+    "domain": null,
+    "class": "medium",
+    "scale_from_raw": 1.589933,
+    "raw_extents": [
+      0.8052,
+      0.956,
+      1.0
+    ],
+    "final_cm": {
+      "width_x": 128.0,
+      "height_y": 152.0,
+      "depth_z": 159.0
+    }
+  }
+}

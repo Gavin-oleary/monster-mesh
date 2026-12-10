@@ -1,0 +1,240 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "stirge",
+ "index_id": "stirge-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Stirge",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/371",
+    "statblock_sha256": "38e91c48d42bba3f8c463f07e9f7a5bc4f3c82d25912a274e8b54ccd395eb20b",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/417",
+    "statblock_sha256": "95673b88835a30181c1ada04d82c7662a24d34ca2ffb551c6b1939b981237e90",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "beast",
+  "size_category": "T",
+  "cr": "1/8"
+ },
+ "scale": {
+  "primary_measure": "wingspan",
+  "measures": {
+   "wingspan": {
+    "cm": 61,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "stirge.lore.03",
+     "source_id": "wiki-Stirge",
+     "locator": "Description"
+    }
+   }
+  },
+  "stance": "flyer",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 2.5,
+  "capsule_cm": {
+   "radius": 17.0,
+   "half_height": 30.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "stirge.lore.01",
+    "text": "Cross between a bat and a giant mosquito: furry rust-red body, membranous wings, long needle proboscis.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "stirge.lore.01",
+     "source_id": "wiki-Stirge",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "stirge.lore.02",
+    "text": "Four eight-jointed legs ending in pincers; yellowish eyes.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "stirge.lore.02",
+     "source_id": "wiki-Stirge",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "fur",
+    "shading": "default_lit"
+   },
+   {
+    "part": "wings",
+    "surface": "skin",
+    "shading": "masked"
+   },
+   {
+    "part": "proboscis_legs",
+    "surface": "chitin",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Stirge",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.stirge.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 10,
+   "fly": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_blood_drain",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Blood Drain",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_proboscis",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Proboscis",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "stirge.lore.04",
+    "text": "Flies in flocks, latches on with its legs and drains blood until sated.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "stirge.lore.04",
+     "source_id": "wiki-Stirge",
+     "locator": "Behavior"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "stirge.lore.json",
+  "source_sha256": "be2a2f19062e461bf8cc0b67d74fd0c0a3e6dafda1ddaf3ce617d4e1bcf548d5",
+  "fact_ids": [
+   "stirge.lore.01",
+   "stirge.lore.02",
+   "stirge.lore.03",
+   "stirge.lore.04",
+   "stirge.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "hover",
+  "route": "G",
+  "budget_class": "T",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "format": "asot.creature_qa_criteria", "schema_version": "0.1.0", "status": "provisional",
+ "note": "Numbers are starting values (PD ids). Gavin's own rejection bar (audit Q12) is not in yet. 'error' blocks validation; 'warn' is shown on the review sheet but does not block. Ops: eq, le, ge, abs_le, between, in, truthy, len_ge.",
+ "budgets": {
+  "nanite_skinned": {"T": [100000, 2048], "S": [200000, 2048], "M": [300000, 4096], "L": [500000, 4096], "H": [800000, 4096], "G": [1000000, 4096]},
+  "classic_lod":    {"T": [8000, 1024],   "S": [15000, 2048],  "M": [30000, 2048],  "L": [50000, 4096],  "H": [80000, 4096],  "G": [120000, 4096]},
+  "units": "[max triangles (LOD0 for classic), texture px]"
+ },
+ "stages": {
+  "bible_draft": {"gate": "validation", "checks": [
+    {"id": "BD-1", "role": "creature_json", "special": "validate_bible", "severity": "error", "text": "creature.json passes asot.creature_bible 1.0.0 schema and cross-field rules"},
+    {"id": "BD-2", "role": "creature_json", "path": "lore/status", "op": "in", "value": ["provisional_lore", "kb_confirmed"], "severity": "error", "text": "lore status recorded"},
+    {"id": "BD-3", "role": "creature_json", "path": "appearance/features", "op": "len_ge", "value": 1, "severity": "error", "text": "at least one sourced appearance fact"}]},
+  "look_canon": {"gate": "gavin", "checks": [
+    {"id": "LC-1", "role": "canon_manifest", "path": "variants", "op": "len_ge", "value": 1, "severity": "error", "text": "every variant has at least one canon image with its edition"},
+    {"id": "LC-2", "role": "view_plan", "path": "required_views", "op": "len_ge", "value": 4, "severity": "error", "text": "view plan lists the views to fill"}],
+   "human": ["Edition choice and variant list are right", "Silhouette reads at game distance", "Palette and materials are agreed"]},
+  "ref_gapfill": {"gate": "validation", "checks": [
+    {"id": "RG-1", "role": "candidate_manifest", "path": "missing_views", "op": "len_le0", "severity": "error", "text": "every required view has at least one candidate per variant"},
+    {"id": "RG-2", "role": "candidate_manifest", "path": "min_long_side_px", "op": "ge", "value": 1024, "severity": "error", "text": "candidates at least 1024 px on the long side"},
+    {"id": "RG-3", "role": "candidate_manifest", "path": "all_have_provenance", "op": "eq", "value": true, "severity": "error", "text": "each candidate records tool, version, seed and input hashes"},
+    {"id": "RG-4", "role": "candidate_manifest", "path": "background", "op": "in", "value": ["alpha", "plain"], "severity": "warn", "text": "background removed or plain"}]},
+  "references": {"gate": "gavin", "checks": [
+    {"id": "RF-1", "role": "reference_manifest", "path": "missing_views", "op": "len_le0", "severity": "error", "text": "all required views approved for this variant"},
+    {"id": "RF-2", "role": "creature_json", "special": "bible_version_bumped", "severity": "error", "text": "bible version bumped with the approved views folded in"},
+    {"id": "RF-3", "role": "reference_manifest", "path": "all_have_licence_class", "op": "eq", "value": true, "severity": "error", "text": "every image has origin, edition, licence class and role"}],
+   "human": ["Views agree with each other (same creature from every side)", "No view contradicts the bible features"]},
+  "route_select": {"gate": "validation", "checks": [
+    {"id": "RS-1", "role": "route_record", "path": "route", "op": "in", "value": ["K", "G", "G_gapfill", "B", "S"], "severity": "error", "text": "route chosen"},
+    {"id": "RS-2", "role": "route_record", "path": "reason", "op": "truthy", "severity": "error", "text": "reason given"},
+    {"id": "RS-3", "role": "route_record", "path": "fab_base_verified", "op": "eq", "value": true, "severity": "error", "only_if": {"path": "route", "eq": "K"}, "text": "kitbash base rendered and checked, not a name match"}]},
+  "mesh_source": {"gate": "validation", "checks": [
+    {"id": "MS-1", "role": "job_records", "path": "all_have_repro", "op": "eq", "value": true, "severity": "error", "text": "each job records tool, image digest or version, seed, spec and input sha256"},
+    {"id": "MS-2", "role": "job_records", "path": "tools_run", "op": "len_ge", "value": 1, "severity": "error", "text": "at least one candidate (slice: Studio and Spark both)"},
+    {"id": "MS-3", "role": "job_records", "path": "attempt_folders_unique", "op": "eq", "value": true, "severity": "error", "text": "re-runs went to new attempt folders (nothing deleted)"}]},
+  "mesh_finish": {"gate": "gavin", "checks": [
+    {"id": "MF-1", "role": "mesh_report", "path": "finished/shells", "op": "eq", "value": 1, "severity": "error", "text": "one closed piece (attachments are separate variant meshes)"},
+    {"id": "MF-2", "role": "mesh_report", "path": "finished/non_manifold_edges", "op": "eq", "value": 0, "severity": "error", "text": "no non-manifold edges"},
+    {"id": "MF-3", "role": "mesh_report", "path": "finished/boundary_edges", "op": "eq", "value": 0, "severity": "error", "text": "no holes"},
+    {"id": "MF-4", "role": "mesh_report", "path": "finished/tris", "op": "le", "value": "@budget_tris", "severity": "error", "text": "triangles within the size-class budget"},
+    {"id": "MF-5", "role": "mesh_report", "path": "finished/scale_error_pct", "op": "abs_le", "value": "@tolerance_pct", "severity": "error", "text": "primary measure within tolerance of the bible (default 5%)"},
+    {"id": "MF-6", "role": "mesh_report", "path": "finished/origin_z_min_cm", "op": "abs_le", "value": 0.5, "severity": "error", "text": "origin on the ground (lowest point within 0.5 cm of Z=0)"},
+    {"id": "MF-7", "role": "mesh_report", "path": "finished/uv_layers", "op": "ge", "value": 1, "severity": "error", "text": "has UVs"},
+    {"id": "MF-8", "role": "mesh_report", "path": "textures/BC/px", "op": "ge", "value": "@budget_tex", "severity": "warn", "text": "texture set at the size-class resolution"},
+    {"id": "MF-9", "role": "mesh_report", "path": "delight/ratio_up_over_down", "op": "between", "value": [0.67, 1.5], "severity": "warn", "text": "no baked-in top lighting in base colour (PD-12)"},
+    {"id": "MF-10", "role": "mesh_report", "path": "delight/bc_srgb_p02_p98", "op": "between_pair", "value": [15, 245], "severity": "warn", "text": "base colour inside the PBR range (no pure black or white)"},
+    {"id": "MF-11", "role": "mesh_report", "path": "silhouette_iou_min", "op": "ge", "value": 0.85, "severity": "warn", "text": "silhouette matches the approved views (tool not built yet: PD-13)"}],
+   "human": ["Looks like the approved views from every side", "Surface detail survives (no melted or blobby areas)", "Materials read correctly (chitin vs claw vs eye)", "Scale feels right next to the 180 cm reference figure", "Facing: front of creature toward -Y in Blender"]},
+  "rig": {"gate": "validation", "checks": [
+    {"id": "RG-R1", "role": "skeleton_map", "path": "family_bones_missing", "op": "len_le0", "severity": "error", "text": "all required family bones present (SKELETON_ANIMATION_STANDARD.md)"},
+    {"id": "RG-R2", "role": "skeleton_map", "path": "root/name", "op": "eq", "value": "root", "severity": "error", "text": "top bone is 'root' at the origin with identity rotation"},
+    {"id": "RG-R3", "role": "deformation_report", "path": "unweighted_vertices", "op": "eq", "value": 0, "severity": "error", "text": "every vertex weighted"},
+    {"id": "RG-R4", "role": "deformation_report", "path": "max_influences", "op": "le", "value": 8, "severity": "error", "text": "at most 8 bone influences per vertex"},
+    {"id": "RG-R5", "role": "deformation_report", "path": "worst_volume_loss_pct", "op": "le", "value": 15, "severity": "warn", "text": "test poses lose no more than 15% local volume (candy-wrapper check)"}]},
+  "motion_proof": {"gate": "gavin", "checks": [
+    {"id": "MP-1", "role": "clip_manifest", "path": "missing_required", "op": "len_le0", "severity": "error", "text": "every required clip in the bible exists"},
+    {"id": "MP-2", "role": "clip_manifest", "path": "root_motion_ok", "op": "eq", "value": true, "severity": "error", "text": "root motion is on the root bone for every non-idle clip"},
+    {"id": "MP-3", "role": "clip_manifest", "path": "worst_loop_error_cm", "op": "le", "value": 1.0, "severity": "error", "text": "looping clips close within 1 cm / 2 degrees"},
+    {"id": "MP-4", "role": "clip_manifest", "path": "worst_speed_error_pct", "op": "abs_le", "value": 10, "severity": "warn", "text": "move clip speed within 10% of statblock speed (30 ft = 152 cm/s)"},
+    {"id": "MP-5", "role": "clip_manifest", "path": "attacks_have_hit_notify", "op": "eq", "value": true, "severity": "error", "text": "each attack has a Hit notify frame"}],
+   "human": ["Movement has weight for the creature's size", "Attacks read clearly and match the statblock action", "Hit react and death look right; death ends on the ground"]},
+  "export": {"gate": "validation", "checks": [
+    {"id": "EX-1", "role": "roundtrip_report", "path": "bone_count_match", "op": "eq", "value": true, "severity": "error", "text": "FBX re-import keeps bone count"},
+    {"id": "EX-2", "role": "roundtrip_report", "path": "vertex_count_match", "op": "eq", "value": true, "severity": "error", "text": "FBX re-import keeps vertex count"},
+    {"id": "EX-3", "role": "dependency_manifest", "path": "all_hashed", "op": "eq", "value": true, "severity": "error", "text": "every texture and clip listed with sha256"}]},
+  "unreal_stage": {"gate": "gavin", "checks": [
+    {"id": "UE-1", "role": "import_report", "path": "missing_assets", "op": "len_le0", "severity": "error", "text": "SKM_, SK_, PHYS_, ABP_, BP_, MI_, T_ present under /Game/ASOT/Creatures/<Slug>/"},
+    {"id": "UE-2", "role": "import_report", "path": "external_references", "op": "len_le0", "severity": "error", "text": "no references outside the creature folder or /Game/ASOT/Creatures/_Shared"},
+    {"id": "UE-3", "role": "engine_check", "path": "query_collision", "op": "eq", "value": true, "severity": "error", "text": "body has query collision and does not simulate physics (ASOT contract)"},
+    {"id": "UE-4", "role": "engine_check", "path": "height_error_pct", "op": "abs_le", "value": 5, "severity": "error", "text": "in-engine size matches the bible"},
+    {"id": "UE-5", "role": "engine_check", "path": "forward_ok", "op": "eq", "value": true, "severity": "error", "text": "actor forward is +X"},
+    {"id": "UE-6", "role": "engine_check", "path": "nanite_ok", "op": "eq", "value": true, "severity": "error", "only_if_bible": {"path": "production/render_path", "eq": "nanite_skinned"}, "text": "Nanite enabled, fallback mesh built"},
+    {"id": "UE-7", "role": "engine_check", "path": "crowd_gpu_ms", "op": "le", "value": 4.0, "severity": "warn", "text": "PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE"}],
+   "human": ["Size reads right next to the player", "Lit correctly under Lumen (no black or missing shadows)", "Collision matches the body"]},
+  "asot_handoff": {"gate": "integration_owner", "checks": [
+    {"id": "AH-1", "role": "lane_package", "path": "asset_keys", "op": "len_ge", "value": 1, "severity": "error", "text": "asset_key per variant"},
+    {"id": "AH-2", "role": "lane_package", "path": "statblock_pins_ok", "op": "eq", "value": true, "severity": "error", "text": "statblock pin + pointer + sha per variant"}]}
+ }
+}

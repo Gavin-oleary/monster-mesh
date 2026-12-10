@@ -1,0 +1,257 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "flameskull",
+ "index_id": "flameskull-creature",
+ "bible_version": 2,
+ "identity": {
+  "name": "Flameskull",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/142",
+    "statblock_sha256": "53afdd0665a11941eadb4cf2be2dd9684ea378eb3b533c6832b2fbe3c4b860e7",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/154",
+    "statblock_sha256": "c24b1e49c2fdbde46a680d9bdfbbec8a74631afa7c99ef4b6c3b80e9ab8c2e69",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "undead",
+  "size_category": "T",
+  "cr": "4"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 30,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "flameskull.lore.03",
+     "source_id": "wiki-Flameskull",
+     "locator": "infobox"
+    }
+   }
+  },
+  "stance": "hover",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 2.5,
+  "capsule_cm": {
+   "radius": 17.0,
+   "half_height": 30.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "flameskull.lore.01",
+    "text": "A floating human skull, jaw included, wreathed in blazing green flame; emerald lights in the eye sockets.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "flameskull.lore.01",
+     "source_id": "wiki-Flameskull",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "flameskull.lore.02",
+    "text": "Some are inscribed with runes; flame colour varies and flares when angry.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "flameskull.lore.02",
+     "source_id": "5et-fluff-XMM",
+     "locator": "Flameskull"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "skull",
+    "surface": "bone",
+    "shading": "default_lit"
+   },
+   {
+    "part": "flames",
+    "surface": "other",
+    "shading": "translucent"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Flameskull",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.flameskull.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 5,
+   "fly": 40,
+   "hover": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_hover",
+    "category": "move",
+    "mode": "hover",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_fire_ray",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Fire Ray",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "flameskull.lore.04",
+    "text": "Fires rays from its eye sockets and casts the spells it knew in life; laughs madly.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "flameskull.lore.04",
+     "source_id": "5et-fluff-MM",
+     "locator": "intro + Wreathed in Flame"
+    }
+   },
+   {
+    "id": "flameskull.lore.05",
+    "text": "Flies swiftly and silently; reforms after being shattered unless treated with holy water or dispel magic.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "flameskull.lore.05",
+     "source_id": "5et-fluff-MM",
+     "locator": "Eldritch Rejuvenation"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "flameskull.lore.json",
+  "source_sha256": "0f331dffb5f22007e267a506a19753d7d084f8d91dc6948f74b8dbd50c77b392",
+  "fact_ids": [
+   "flameskull.lore.01",
+   "flameskull.lore.02",
+   "flameskull.lore.03",
+   "flameskull.lore.04",
+   "flameskull.lore.05",
+   "flameskull.lore.06",
+   "flameskull.lore.07"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": "Z:\\creatures-monsters\\_pipeline\\creatures\\flameskull\\01_references\\approved\\base\\v001\\reference_manifest.json",
+  "approved_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "hover",
+  "route": "G",
+  "budget_class": "T",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "marut",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marut\\04_mesh\\finished\\base\\v001\\SM_marut.glb",
+  "sha256": "2ec23934543838bd8e8b5ae716265e9bc161bef33fd82c46558b1b2516611c68"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marut\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "d5e67e6092a9764fa0f7b6d770f9a0c102297b80ca2b5812f8947e9ad8265f65",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marut\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "637c3ff80052a52f117f648fa58e4702704f4fa2c2bfd3d3f9e51d7888e9e6df",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marut\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "376d338cfd44bb2c37f7c7bae62906acd01e17445676f7e88a2ecd50ee259cb4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marut\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "97e063cc03c0240316eea5e7d9a804eacd0d9a1402fdbd3e0f18509bebd07d9c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marut\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "3e4b2a2b1ab3ab0b12feae92de96acfd1f4288adf2d6cebcf526c3a6ad5a159e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\marut\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "568f2783d71053c02654ec2e5d1cf3ed3a0397a29ca5208bc42c809b76603d7d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\marut\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  233.1,
+  201.4,
+  300.0
+ ]
+}

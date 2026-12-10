@@ -1,0 +1,209 @@
+{
+ "format": "asot.creature_lane_package",
+ "schema_version": "0.1.0",
+ "created": "2026-12-07T22:16:19+00:00",
+ "slug": "troll",
+ "variant": "base",
+ "name": "Troll",
+ "bible": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\00_brief\\bible\\base\\v002\\creature.json",
+ "asset_keys": [
+  {
+   "asset_key": "creature.troll.base",
+   "actor_class": "/Game/ASOT/Creatures/Troll/BP_Troll.BP_Troll_C",
+   "content_root": "/Game/ASOT/Creatures/Troll",
+   "shared_dependencies": [
+    "/Game/ASOT/Creatures/_Shared/M_CreatureMaster",
+    "/Game/ASOT/Creatures/_Shared/AN_Hit"
+   ],
+   "assets": {
+    "SKM": "/Game/ASOT/Creatures/Troll/SKM_Troll",
+    "SK": "/Game/ASOT/Creatures/Troll/SK_Troll",
+    "PHYS": "/Game/ASOT/Creatures/Troll/PHYS_Troll",
+    "ABP": "/Game/ASOT/Creatures/Troll/ABP_Troll",
+    "BP": "/Game/ASOT/Creatures/Troll/BP_Troll",
+    "MI": "/Game/ASOT/Creatures/Troll/Materials/MI_Troll",
+    "T_BC": "/Game/ASOT/Creatures/Troll/Textures/T_Troll_BC",
+    "T_N": "/Game/ASOT/Creatures/Troll/Textures/T_Troll_N",
+    "T_ORM": "/Game/ASOT/Creatures/Troll/Textures/T_Troll_ORM"
+   },
+   "source_project": "X:\\UE_Projects\\ASOT_YP_Rebuild"
+  }
+ ],
+ "statblock_binding": {
+  "primary": {
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/395",
+   "statblock_sha256": "950df15e08299b7ac454f90550fc28b463f6da8732f92214d1813b1dcad01713",
+   "role": "primary",
+   "file_sha_ok": true,
+   "statblock_sha_recomputed": "950df15e08299b7ac454f90550fc28b463f6da8732f92214d1813b1dcad01713",
+   "statblock_sha_ok": true,
+   "name_in_file": "Troll",
+   "speed": {
+    "walk": 30
+   }
+  },
+  "all_pins": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/395",
+    "statblock_sha256": "950df15e08299b7ac454f90550fc28b463f6da8732f92214d1813b1dcad01713",
+    "role": "primary",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "950df15e08299b7ac454f90550fc28b463f6da8732f92214d1813b1dcad01713",
+    "statblock_sha_ok": true,
+    "name_in_file": "Troll",
+    "speed": {
+     "walk": 30
+    }
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/443",
+    "statblock_sha256": "c6d1a0f7a14c882ecd37aacff00414036e154d71075ee163401e1ad28cba6163",
+    "role": "reprint",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "c6d1a0f7a14c882ecd37aacff00414036e154d71075ee163401e1ad28cba6163",
+    "statblock_sha_ok": true,
+    "name_in_file": "Troll",
+    "speed": {
+     "walk": 30
+    }
+   }
+  ],
+  "note": "pin = file sha256 + JSON pointer + canonical entry sha256 (draft_bible.canon_sha)"
+ },
+ "statblock_pins_ok": true,
+ "catalog_entry": {
+  "asset_key": "creature.troll.base",
+  "actor_class": "/Game/ASOT/Creatures/Troll/BP_Troll.BP_Troll_C",
+  "note": "for the scene UASOTAssemblyCatalog; the Yawning Portal catalog list is hard-coded in ASOTDmGameMode.cpp, so the integration owner adds it"
+ },
+ "layout_example": {
+  "id": "troll_01",
+  "asset_key": "creature.troll.base",
+  "translation_cm": [
+   0,
+   0,
+   0
+  ],
+  "quaternion": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ],
+  "entity": {
+   "id": "cc:instance:waterdeep-1482:troll_01",
+   "campaign_id": "waterdeep-1482"
+  }
+ },
+ "body_contract": {
+  "units": "cm",
+  "up": "Z",
+  "forward": "+X",
+  "forward_ok": true,
+  "root_bone": "root",
+  "origin": "ground",
+  "query_collision": true,
+  "simulate_physics": false,
+  "capsule_cm": {
+   "radius": 89.7,
+   "half_height": 142.0
+  },
+  "size_error_pct": 3.61,
+  "render_path": "nanite_skinned",
+  "nanite_ok": true,
+  "crowd_gpu_ms_24_copies": 0.337,
+  "root_motion": "from montages; idle has none",
+  "hit_notify": "_Shared/AN_Hit on attack clips",
+  "clips": [
+   {
+    "id": "idle",
+    "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_idle",
+    "length_s": 2.0,
+    "root_motion": false,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_walk",
+    "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_move_walk",
+    "length_s": 1.2,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "attack_bite",
+    "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_attack_bite",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_claw",
+    "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_attack_claw",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_rend",
+    "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_attack_rend",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_hit_react",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "death",
+    "asset": "/Game/ASOT/Creatures/Troll/Animations/AS_Troll_death",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   }
+  ]
+ },
+ "movement": {
+  "statblock_walk_ft": 30,
+  "statblock_walk_cm_per_round": 914.4,
+  "note": "ASOT reads walk speed from the statblock; the move clip is not yet matched to it (MP-4 warning)"
+ },
+ "approvals": {
+  "look_canon": "approved",
+  "mesh_finish": "approved",
+  "rig": "approved",
+  "motion_proof": "approved",
+  "export": "approved",
+  "unreal_stage": "approved"
+ },
+ "provenance": {
+  "pipeline": "CREATURE_BIBLE_FIRST_V1",
+  "mesh_route": "K",
+  "licence_basis": "ASOT is private and non-commercial (Gavin, D1 2026-12-05)",
+  "lore": "provisional_lore (D6 stopgap)"
+ },
+ "migration": {
+  "how": "Migrate /Game/ASOT/Creatures/Troll (and _Shared) from the staging project into ASOT_Unreal via the Dnd-Engine lane; this package does not write the live project.",
+  "owner": "integration owner (D19, not named yet)"
+ },
+ "known_issues": [
+  "UE bounds 3.6% over bible height (bones past mesh)"
+ ]
+}

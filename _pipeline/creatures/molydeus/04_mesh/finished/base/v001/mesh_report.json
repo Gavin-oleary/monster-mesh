@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "molydeus",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "617dd2e9d4065a38a8e9137c719b17c6c16e7ee1ffd18cf9b4c3887032f4d762",
+  "tris": 377537,
+  "non_manifold_edges": 221173,
+  "boundary_edges": 221173,
+  "shells": 20550,
+  "largest_shell_faces": 1430
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001",
+  "slug": "molydeus",
+  "measure": "height",
+  "target_cm": 366.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.010097487468919229
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 392980,
+  "bbox_cm": [
+   320.57,
+   279.98,
+   365.99
+  ],
+  "origin_z_min_cm": 0.009,
+  "measure": "height",
+  "measured_cm": 365.99,
+  "target_cm": 366.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\textures\\T_molydeus_BC_raw.png",
+   "px": 4096,
+   "sha256": "c9d5ea11305356e04e89781ad375ab3406b1ad932b8a54cc1315e2932db91f95"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\textures\\T_molydeus_BC.png",
+   "px": 4096,
+   "sha256": "377ba7951ae9d268cfd5faf9fdbf45dc6b81fb8d15c12b02706b02dc50afca24"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\textures\\T_molydeus_N.png",
+   "px": 4096,
+   "sha256": "0211456eecc5304f797d4ad7515dbdbce2331719e8f79c1e79d7d706dde2834e"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\textures\\T_molydeus_ORM.png",
+   "px": 4096,
+   "sha256": "1fdc48b1849ffb477d1d18dbda9e8174f3a89bbdd64e51f5f164f04004f62268"
+  }
+ },
+ "delight": {
+  "lum_up": 0.25456634163856506,
+  "lum_down": 0.02821272239089012,
+  "ratio_up_over_down": 9.023,
+  "bc_srgb_p02_p98": [
+   0.0,
+   121.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.28767162561416626,
+    "lum_down": 0.02615092508494854,
+    "ratio_up_over_down": 11.0,
+    "bc_srgb_p02_p98": [
+     0.0,
+     125.3
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.086,
+    -0.5583,
+    -0.0817,
+    0.1084,
+    0.3213,
+    0.4262,
+    -0.1314,
+    -0.5478,
+    -0.3889,
+    -0.1705,
+    0.1037,
+    0.3993,
+    -0.2028,
+    -0.588,
+    -0.5271,
+    -0.2546,
+    -0.0538,
+    0.3715,
+    -0.1982,
+    -0.4761,
+    -0.4821,
+    -0.3187,
+    0.0051,
+    0.2213,
+    -0.157,
+    -0.3859,
+    -0.3801,
+    -0.2293,
+    -0.0314,
+    0.2241,
+    -0.163,
+    -0.171,
+    -0.2403,
+    -0.2578,
+    -0.0145,
+    0.1865,
+    -0.1697,
+    0.0677,
+    -0.0233,
+    -0.0877,
+    -0.0069,
+    0.1783,
+    -0.17,
+    0.2569,
+    0.1373,
+    0.0503,
+    0.0115,
+    0.2587,
+    -0.1731,
+    0.1277,
+    0.1665,
+    0.0701,
+    0.1184,
+    0.2427,
+    -0.1195,
+    0.0878,
+    0.2727,
+    0.1605,
+    0.2318,
+    0.4259,
+    -0.0204,
+    0.1351,
+    0.0117,
+    0.2351,
+    0.491,
+    0.8987,
+    0.1408,
+    0.0903,
+    -0.0067,
+    0.4562,
+    0.6614,
+    1.2904
+   ],
+   "shade_p05_p95": [
+    0.678,
+    1.578
+   ],
+   "after": {
+    "lum_up": 0.25456634163856506,
+    "lum_down": 0.02821272239089012,
+    "ratio_up_over_down": 9.023,
+    "bc_srgb_p02_p98": [
+     0.0,
+     121.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     96.0,
+     60.7,
+     46.1
+    ],
+    "before_mean_srgb": [
+     29.0,
+     18.9,
+     15.0
+    ],
+    "spread_gain": [
+     0.999,
+     1.472,
+     1.527
+    ],
+    "after": {
+     "lum_up": 0.4912029504776001,
+     "lum_down": 0.19290439784526825,
+     "ratio_up_over_down": 2.546,
+     "bc_srgb_p02_p98": [
+      39.9,
+      201.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\SM_molydeus.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\SM_molydeus.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.07,
+  "orient_scale": 5.42,
+  "remesh_decimate": 9.11,
+  "uv": 0.71,
+  "bake_emit": 18.26,
+  "bake_normal": 4.42,
+  "bake_objnormal": 5.27,
+  "bake_ao": 5.58,
+  "delight_check": 7.56,
+  "export": 1.31,
+  "renders": 0.77
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

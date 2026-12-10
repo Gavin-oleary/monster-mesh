@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "bronze-dragon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\04_mesh\\finished\\base\\v002\\SM_bronze-dragon.glb",
+  "sha256": "736c11a1764068c292490e121f3ab607b458451649436daa69d106b8e44a7ffc"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "e052a636693ec248f9b0edb076ffc32b4ecb8051e9b009f202e5f68a351a4def",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "a514af168356a043f55cae57534193607ed39b240fe841d4cdb24a7cb7c1aad9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "2177e128e075d9887f13fd8c6d0c310488260a251d10d41188462ab6066341d6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "3bdd4c7b77b6c9c4cf7b7a57a4e06006365344f83eb50edc47a124b1d4f9a5b9",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "49d6c0ead4d3f8148c53a44c69102e2957695f1253f32b9106aeeb811cf4e16c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "d1e06e7c3f6f312771040bf10d5ed4fd3ef9dce2ce1c299cd65db15474525dc5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "0fd368b6b86a86eb7db89e418c854cbac43f59cab2bef0b0ccfc9ffc71dd6bef",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\bronze-dragon\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  1388.2,
+  1500.0,
+  1496.9
+ ]
+}

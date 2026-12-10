@@ -1,0 +1,206 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "HookHorror_Bare",
+ "tool": "mesh_finish.py 0.2.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\02_generation\\jobs\\bare\\spark_pixal_a1\\model.glb",
+  "sha256": "b23c10c942179da709fa760f7509b5fbe59e414f8e6ebf42abcbb4dca808a705",
+  "tris": 396798,
+  "non_manifold_edges": 117020,
+  "boundary_edges": 117020,
+  "shells": 5483,
+  "largest_shell_faces": 9791
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\02_generation\\jobs\\bare\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011",
+  "slug": "HookHorror_Bare",
+  "measure": "height",
+  "target_cm": 274.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": -90.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "voxel_m": 0.008994797455941148
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 339606,
+  "bbox_cm": [
+   146.63,
+   361.79,
+   274.0
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "height",
+  "measured_cm": 274.0,
+  "target_cm": 274.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\textures\\T_HookHorror_Bare_BC_raw.png",
+   "px": 4096,
+   "sha256": "54d2c9d710f817e0c331005dd92b788634b73a535ac3cbf0b44a8284ec8ba507"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\textures\\T_HookHorror_Bare_BC.png",
+   "px": 4096,
+   "sha256": "a0c9d89d816567808ef383fc8c939a1ef8ae1a379dca9c08c4aebc2a144a99b7"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\textures\\T_HookHorror_Bare_N.png",
+   "px": 4096,
+   "sha256": "d26e476b99eb3f704c12ebff2277cb006f41117e957a9e83ab2a71423bbcef2d"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\textures\\T_HookHorror_Bare_ORM.png",
+   "px": 4096,
+   "sha256": "fa5ee24e040751f1b4001a7ba55017abb5b664c3d18a1b76c591318e82e35e2d"
+  }
+ },
+ "delight": {
+  "lum_up": 0.243796244263649,
+  "lum_down": 0.13972456753253937,
+  "ratio_up_over_down": 1.745,
+  "bc_srgb_p02_p98": [
+   30.0,
+   127.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2706320881843567,
+    "lum_down": 0.041272684931755066,
+    "ratio_up_over_down": 6.557,
+    "bc_srgb_p02_p98": [
+     0.0,
+     141.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.7175,
+    -2.0788,
+    -1.3906,
+    -1.011,
+    -0.8651,
+    -0.5632,
+    0.5249,
+    -2.0652,
+    -1.3631,
+    -1.0611,
+    -0.7723,
+    -0.2192,
+    0.4388,
+    -1.8379,
+    -1.3103,
+    -1.0555,
+    -0.5173,
+    -0.2001,
+    0.2835,
+    -1.7491,
+    -1.4401,
+    -0.9968,
+    -0.4365,
+    -0.0286,
+    0.1963,
+    -1.6082,
+    -1.1957,
+    -0.8091,
+    -0.4345,
+    0.2036,
+    0.0679,
+    -1.3598,
+    -1.0777,
+    -0.6634,
+    -0.3652,
+    0.4476,
+    -0.0718,
+    -1.2677,
+    -1.0212,
+    -0.7242,
+    -0.3295,
+    0.7061,
+    -0.3601,
+    -1.1634,
+    -0.8971,
+    -0.7294,
+    -0.1021,
+    0.7159,
+    -0.5492,
+    -1.3789,
+    -0.699,
+    -0.4825,
+    -0.001,
+    0.8109,
+    -0.5942,
+    -1.041,
+    -0.3224,
+    -0.0263,
+    0.4479,
+    1.0093,
+    -0.6883,
+    -0.7623,
+    0.0649,
+    0.4147,
+    0.709,
+    1.0744,
+    -0.8956,
+    0.0232,
+    0.6917,
+    0.7685,
+    0.7259,
+    1.0988
+   ],
+   "shade_p05_p95": [
+    0.353,
+    2.744
+   ],
+   "after": {
+    "lum_up": 0.243796244263649,
+    "lum_down": 0.13972456753253937,
+    "ratio_up_over_down": 1.745,
+    "bc_srgb_p02_p98": [
+     30.0,
+     127.6
+    ]
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\SM_HookHorror_Bare.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\SM_HookHorror_Bare.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v011\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.13,
+  "orient_scale": 3.39,
+  "remesh_decimate": 4.58,
+  "uv": 0.71,
+  "bake_emit": 16.72,
+  "bake_normal": 4.61,
+  "bake_objnormal": 5.0,
+  "bake_ao": 6.34,
+  "delight_check": 6.07,
+  "export": 1.42,
+  "renders": 0.84
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,183 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Adult Brass Dragon",
+ "slug": "brass-dragon",
+ "index_id": "brass-dragon-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Adult Brass Dragon",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/7",
+   "statblock_sha256": "515a6fd786867ef2dbc5c30fc42adf424e2fda337b28b2c8bcdeb97d73737d87",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Adult Brass Dragon",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/7",
+   "statblock_sha256": "b0be0a1b0d0bc9be625628151c5f67e464cc26abca6eda4958b8e33227c4d136",
+   "size": [
+    "H"
+   ],
+   "type": "dragon",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Brass_dragon",
+   "kind": "fr_wiki",
+   "title": "Brass dragon",
+   "url": "https://forgottenrealms.fandom.com/wiki/Brass_dragon",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Adult Brass Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Adult Brass Dragon",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "brass-dragon.lore.01",
+   "category": "appearance",
+   "text": "Wings joined to the body all the way to the tail tip, so they look triangular from below; widest at the shoulder.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Brass_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: The Book of Dragons"
+    ]
+   }
+  },
+  {
+   "id": "brass-dragon.lore.02",
+   "category": "appearance",
+   "text": "Brass-coloured scales that grow glossier with age; a large curved head plate sweeps up from the eyes and cheeks into two points; two chin horns.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Brass_dragon",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: The Book of Dragons"
+    ]
+   }
+  },
+  {
+   "id": "brass-dragon.lore.03",
+   "category": "scale",
+   "text": "Huge adult; modelled at about 39 ft (1200 cm) nose to tail (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Brass_dragon",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "brass-dragon.lore.04",
+   "category": "behaviour",
+   "text": "The most talkative of true dragons; breathes a line of fire or sleep gas and attacks with bite, claws and tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Brass_dragon",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Draconomicon: The Book of Dragons"
+    ]
+   }
+  },
+  {
+   "id": "brass-dragon.lore.05",
+   "category": "habitat",
+   "text": "Hot deserts and dry plains.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Adult Brass Dragon",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Brass_dragon"
+  ],
+  "scale": [
+   "wiki-Brass_dragon"
+  ],
+  "behaviour": [
+   "wiki-Brass_dragon"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

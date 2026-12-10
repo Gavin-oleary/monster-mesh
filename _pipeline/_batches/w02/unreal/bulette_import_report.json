@@ -1,0 +1,74 @@
+{
+ "slug": "bulette",
+ "asset": "Bulette",
+ "dest": "/Game/ASOT/Creatures/Bulette",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Bulette/SKM_Bulette",
+  "SK": "/Game/ASOT/Creatures/Bulette/SK_Bulette",
+  "PHYS": "/Game/ASOT/Creatures/Bulette/PHYS_Bulette",
+  "ABP": "/Game/ASOT/Creatures/Bulette/ABP_Bulette",
+  "BP": "/Game/ASOT/Creatures/Bulette/BP_Bulette",
+  "MI": "/Game/ASOT/Creatures/Bulette/Materials/MI_Bulette",
+  "T_BC": "/Game/ASOT/Creatures/Bulette/Textures/T_Bulette_BC",
+  "T_N": "/Game/ASOT/Creatures/Bulette/Textures/T_Bulette_N",
+  "T_ORM": "/Game/ASOT/Creatures/Bulette/Textures/T_Bulette_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Bulette/Materials/MI_Bulette.MI_Bulette"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Bulette/Animations/AS_Bulette_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Bulette/Animations/AS_Bulette_move_walk",
+   "length_s": 0.633,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_burrow",
+   "asset": "/Game/ASOT/Creatures/Bulette/Animations/AS_Bulette_move_burrow",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/Bulette/Animations/AS_Bulette_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_deadly_leap",
+   "asset": "/Game/ASOT/Creatures/Bulette/Animations/AS_Bulette_attack_deadly_leap",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Bulette/Animations/AS_Bulette_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Bulette/Animations/AS_Bulette_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

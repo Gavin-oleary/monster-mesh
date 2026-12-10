@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "yeth-hound",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "7c68f8d4b17aef12543265b5afda6190a301749cbcd90659f6582cb82e7bdcc8",
+  "tris": 394880,
+  "non_manifold_edges": 335638,
+  "boundary_edges": 335637,
+  "shells": 43658,
+  "largest_shell_faces": 1755
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002",
+  "slug": "yeth-hound",
+  "measure": "length",
+  "target_cm": 240.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.005975659454378321
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 269459,
+  "bbox_cm": [
+   161.5,
+   240.04,
+   207.95
+  ],
+  "origin_z_min_cm": -0.006,
+  "measure": "length",
+  "measured_cm": 240.04,
+  "target_cm": 240.0,
+  "scale_error_pct": 0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\textures\\T_yeth-hound_BC_raw.png",
+   "px": 4096,
+   "sha256": "e0178cc94d79ed4b27a6f2f6bd749b17d35e3f4af012ca2bc4e860525fe5719d"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\textures\\T_yeth-hound_BC.png",
+   "px": 4096,
+   "sha256": "d8e0a18149d527f77d705cc0e0f2e1dafc24855efcfebf1d8f165f3aec42b147"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\textures\\T_yeth-hound_N.png",
+   "px": 4096,
+   "sha256": "a2ceb91e92c9e72dd77653d82f387e7a7f9977e18eaaa885abe0f55dff9c81d6"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\textures\\T_yeth-hound_ORM.png",
+   "px": 4096,
+   "sha256": "0fb3ea0ee417cc018eb90d81f23c43fae6b3d7dbf0d78dde71d9944714e751aa"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2987923324108124,
+  "lum_down": 0.0295678973197937,
+  "ratio_up_over_down": 10.105,
+  "bc_srgb_p02_p98": [
+   0.0,
+   136.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3058423399925232,
+    "lum_down": 0.02587776444852352,
+    "ratio_up_over_down": 11.819,
+    "bc_srgb_p02_p98": [
+     0.0,
+     135.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.8847,
+    -1.206,
+    -0.2555,
+    0.4221,
+    0.5127,
+    0.0401,
+    -0.6056,
+    -1.054,
+    -0.4046,
+    0.1788,
+    0.2024,
+    0.201,
+    -0.2582,
+    -0.737,
+    -0.2083,
+    0.2116,
+    0.2814,
+    0.323,
+    -0.1551,
+    -0.4305,
+    -0.0639,
+    0.3299,
+    0.2562,
+    0.4608,
+    -0.1399,
+    -0.1647,
+    -0.04,
+    0.2061,
+    0.254,
+    0.5166,
+    -0.0786,
+    -0.0466,
+    -0.0206,
+    0.1345,
+    0.1147,
+    0.4506,
+    -0.0844,
+    -0.1927,
+    -0.011,
+    0.1546,
+    0.1943,
+    0.4978,
+    -0.0368,
+    -0.2048,
+    -0.0274,
+    0.0852,
+    0.2915,
+    0.4671,
+    -0.0305,
+    -0.1505,
+    -0.0246,
+    0.2443,
+    0.2905,
+    0.4029,
+    -0.2113,
+    -0.2834,
+    0.0121,
+    0.2558,
+    0.2655,
+    0.4875,
+    -0.3731,
+    -0.2455,
+    0.163,
+    0.2625,
+    0.2206,
+    0.4772,
+    -0.2211,
+    -0.2887,
+    0.321,
+    0.4112,
+    0.1676,
+    0.5553
+   ],
+   "shade_p05_p95": [
+    0.479,
+    1.645
+   ],
+   "after": {
+    "lum_up": 0.2987923324108124,
+    "lum_down": 0.0295678973197937,
+    "ratio_up_over_down": 10.105,
+    "bc_srgb_p02_p98": [
+     0.0,
+     136.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     98.0,
+     76.2,
+     81.9
+    ],
+    "before_mean_srgb": [
+     24.5,
+     23.6,
+     24.0
+    ],
+    "spread_gain": [
+     1.146,
+     1.115,
+     1.141
+    ],
+    "after": {
+     "lum_up": 0.5481552481651306,
+     "lum_down": 0.24626341462135315,
+     "ratio_up_over_down": 2.226,
+     "bc_srgb_p02_p98": [
+      54.4,
+      207.3
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\SM_yeth-hound.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\SM_yeth-hound.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\yeth-hound\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.11,
+  "orient_scale": 6.97,
+  "remesh_decimate": 14.81,
+  "uv": 0.47,
+  "bake_emit": 17.51,
+  "bake_normal": 4.42,
+  "bake_objnormal": 5.28,
+  "bake_ao": 5.57,
+  "delight_check": 7.48,
+  "export": 1.04,
+  "renders": 0.71
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

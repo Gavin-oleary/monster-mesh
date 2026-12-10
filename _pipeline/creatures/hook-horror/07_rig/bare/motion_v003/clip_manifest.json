@@ -1,0 +1,107 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "HookHorror",
+ "variant": "bare",
+ "family": "biped_monster",
+ "fps": 30,
+ "clips": [
+  {
+   "id": "idle",
+   "action": "HookHorror_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway"
+  },
+  {
+   "id": "move_walk",
+   "action": "HookHorror_move_walk",
+   "frames": 37,
+   "seconds": 1.2,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 1.03 m/s"
+  },
+  {
+   "id": "move_climb",
+   "action": "HookHorror_move_climb",
+   "frames": 49,
+   "seconds": 1.6,
+   "loop": true,
+   "root_motion": true,
+   "note": "vertical climb proof: root rises; needs a wall-aligned setup in engine"
+  },
+  {
+   "id": "attack_hook",
+   "action": "HookHorror_attack_hook",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Hook"
+  },
+  {
+   "id": "hit_react",
+   "action": "HookHorror_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": ""
+  },
+  {
+   "id": "death",
+   "action": "HookHorror_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root"
+  }
+ ],
+ "skipped": [
+  {
+   "id": "cast",
+   "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+  }
+ ],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\SKM_HookHorror.glb",
+  "sha256": "1b4cbcb73d63a36b12f1fb8dae0413a3b4a187e4ed054035312aa5fea2cc2fdb"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\SKM_HookHorror.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\HookHorror_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\move_climb_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\move_climb_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\move_climb_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\move_climb_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\attack_hook_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\attack_hook_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\attack_hook_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\attack_hook_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_v003\\review\\death_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\studio_unirig_a1\\hookhorror_rig_unirig.glb",
+  "sha256": "77d87a7ca388cbab4bc43537bd623b787d6b9814101ba517252068dea64428d6"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

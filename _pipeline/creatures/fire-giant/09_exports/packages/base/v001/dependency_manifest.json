@@ -1,0 +1,147 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "FireGiant",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\SKM_FireGiant.fbx",
+   "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab"
+  },
+  {
+   "role": "texture",
+   "name": "T_fire-giant_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\textures\\T_fire-giant_BC.png",
+   "sha256": "f42180a02e76af37b267f4006cca261d833ca0584a58e08cc1d65d4b621fe61a"
+  },
+  {
+   "role": "texture",
+   "name": "T_fire-giant_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\textures\\T_fire-giant_N.png",
+   "sha256": "830c1ca98263bd89b3ce2fa727b88c7971d5156fb81cb552b9d698e73cca725b"
+  },
+  {
+   "role": "texture",
+   "name": "T_fire-giant_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\09_exports\\packages\\base\\v001\\textures\\T_fire-giant_ORM.png",
+   "sha256": "f145fe5b2ddc040a2d7eb42efa005da8b636f2244e497c07822e06dce11d75a4"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_FireGiant_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_FireGiant_move_walk",
+   "frames": 50,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_greatsword",
+   "take": "AS_FireGiant_attack_greatsword",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_rock",
+   "take": "AS_FireGiant_attack_rock",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_flame_sword",
+   "take": "AS_FireGiant_attack_flame_sword",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_hammer_throw",
+   "take": "AS_FireGiant_attack_hammer_throw",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_FireGiant_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_FireGiant_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "bcbd4606442e3e4061ba090921d2c50c88685324e8347ce33e0385b4da41cbab",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "7a113543bcfb1c136c079439cc0bda8c623253e4dc6d662cb91a9e111c1d5733"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\SKM_FireGiant.blend",
+   "sha256": "91ee3adc2a804dea8d75fb71d7cb015138715803e873744083fa5f35f51a19cd"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\fire-giant\\07_rig\\base\\motion_proof_v001\\SKM_FireGiant.glb",
+   "sha256": "ebf884e762beb909be394b39ca225ba7d8c9582338bc81d4829eea55754cbc7a"
+  }
+ },
+ "all_hashed": true
+}

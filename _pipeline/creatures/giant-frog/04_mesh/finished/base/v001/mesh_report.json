@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "giant-frog",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "ee5c7821780e8d1a39a3144ec6972f7b4e51742544044b3066d25999b7a23d2b",
+  "tris": 383825,
+  "non_manifold_edges": 181017,
+  "boundary_edges": 181017,
+  "shells": 15792,
+  "largest_shell_faces": 4224
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001",
+  "slug": "giant-frog",
+  "measure": "length",
+  "target_cm": 120.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0029825556141771336
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 274974,
+  "bbox_cm": [
+   91.97,
+   120.01,
+   78.12
+  ],
+  "origin_z_min_cm": -0.004,
+  "measure": "length",
+  "measured_cm": 120.01,
+  "target_cm": 120.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\textures\\T_giant-frog_BC_raw.png",
+   "px": 4096,
+   "sha256": "33db408c6c57070a88ad54d0bacec52a206e158e47a6de0e4f12258fe52a23c9"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\textures\\T_giant-frog_BC.png",
+   "px": 4096,
+   "sha256": "16138aaa0119ff923dcd34391e665bde344eda4bd12249a980c0d4fd412f95f2"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\textures\\T_giant-frog_N.png",
+   "px": 4096,
+   "sha256": "0298f9b91bc9ccd3164773323d24baf35e431a47ec27feda0279b0fcfcc3df66"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\textures\\T_giant-frog_ORM.png",
+   "px": 4096,
+   "sha256": "cdd4e45d537e9e0eb52da8c57e4c05157df82f2711c39a2d7a0224a4b3bd5df7"
+  }
+ },
+ "delight": {
+  "lum_up": 0.36301082372665405,
+  "lum_down": 0.06177450716495514,
+  "ratio_up_over_down": 5.876,
+  "bc_srgb_p02_p98": [
+   0.0,
+   156.2
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.38808292150497437,
+    "lum_down": 0.06050100177526474,
+    "ratio_up_over_down": 6.414,
+    "bc_srgb_p02_p98": [
+     0.0,
+     155.7
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6173,
+    -1.5239,
+    -0.0326,
+    0.5377,
+    0.8055,
+    0.8482,
+    -0.5661,
+    -0.7514,
+    0.0041,
+    0.3645,
+    0.7608,
+    0.8804,
+    -0.3707,
+    -0.3232,
+    0.1069,
+    0.3964,
+    0.5574,
+    0.7141,
+    -0.2463,
+    -0.5287,
+    -0.2426,
+    0.1841,
+    0.3461,
+    0.3603,
+    -0.1593,
+    -0.3482,
+    -0.3269,
+    0.0288,
+    0.1034,
+    0.2386,
+    0.0219,
+    -0.2767,
+    -0.357,
+    0.0629,
+    0.3266,
+    0.2147,
+    0.0511,
+    -0.2159,
+    0.0115,
+    0.2322,
+    0.3124,
+    0.0433,
+    -0.0184,
+    0.0721,
+    0.1912,
+    0.2226,
+    -0.0046,
+    -0.1906,
+    0.0498,
+    -0.0351,
+    -0.0869,
+    0.0764,
+    -0.1201,
+    -0.1376,
+    0.1674,
+    0.1375,
+    0.2869,
+    0.2826,
+    -0.0261,
+    -0.0812,
+    0.186,
+    0.3143,
+    0.3918,
+    0.235,
+    0.2296,
+    -0.2367,
+    0.4436,
+    0.4382,
+    0.664,
+    0.2629,
+    -0.0306,
+    -0.3302
+   ],
+   "shade_p05_p95": [
+    0.539,
+    2.14
+   ],
+   "after": {
+    "lum_up": 0.36301082372665405,
+    "lum_down": 0.06177450716495514,
+    "ratio_up_over_down": 5.876,
+    "bc_srgb_p02_p98": [
+     0.0,
+     156.2
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     63.2,
+     81.9,
+     40.0
+    ],
+    "before_mean_srgb": [
+     24.7,
+     45.3,
+     18.9
+    ],
+    "spread_gain": [
+     1.216,
+     0.7,
+     1.061
+    ],
+    "after": {
+     "lum_up": 0.4580739140510559,
+     "lum_down": 0.2245682328939438,
+     "ratio_up_over_down": 2.04,
+     "bc_srgb_p02_p98": [
+      45.1,
+      168.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\SM_giant-frog.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\SM_giant-frog.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-frog\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.29,
+  "orient_scale": 11.2,
+  "remesh_decimate": 33.09,
+  "uv": 0.68,
+  "bake_emit": 19.12,
+  "bake_normal": 4.4,
+  "bake_objnormal": 5.6,
+  "bake_ao": 5.65,
+  "delight_check": 7.94,
+  "export": 7.85,
+  "renders": 0.91
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

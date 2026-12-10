@@ -1,0 +1,194 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Homunculus",
+ "slug": "homunculus",
+ "index_id": "homunculus-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Homunculus",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/226",
+   "statblock_sha256": "db1fc128456433d9c1ef8fafaa40a0f2aada9f682d4f277ef9c06efc7950fc00",
+   "size": [
+    "T"
+   ],
+   "type": "construct",
+   "cr": "0",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Homunculus",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/249",
+   "statblock_sha256": "792e0c500da54a9f963fb64d082eb1c2ebfa1b80b9d13a27adab94c9ab545b2c",
+   "size": [
+    "T"
+   ],
+   "type": "construct",
+   "cr": "0",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-10",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Homunculus",
+   "kind": "fr_wiki",
+   "title": "Homunculus",
+   "url": "https://forgottenrealms.fandom.com/wiki/Homunculus",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Homunculus",
+   "present": true,
+   "chars": 870,
+   "images": [
+    "bestiary/MM/Homunculus.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Homunculus",
+   "present": true,
+   "chars": 985,
+   "images": [
+    "bestiary/XMM/Homunculus.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "homunculus.lore.01",
+   "category": "appearance",
+   "text": "A tiny winged construct with leathery bat-like wings, big ears and a long tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Homunculus",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "homunculus.lore.02",
+   "category": "appearance",
+   "text": "Body sculpted from clay, ash and mandrake root.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Homunculus",
+    "locator": "Creation",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "Xanathar's Guide to Everything"
+    ]
+   }
+  },
+  {
+   "id": "homunculus.lore.03",
+   "category": "scale",
+   "text": "Tiny construct, about squirrel-sized; modelled about 1.5 ft (46 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Homunculus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "homunculus.lore.04",
+   "category": "behaviour",
+   "text": "Loyal telepathic spy for its creator; bites with a sleep-inducing poison.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Homunculus",
+    "locator": "Abilities/Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Xanathar's Guide to Everything",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "homunculus.lore.05",
+   "category": "habitat",
+   "text": "Wizards' and artificers' workshops.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Homunculus",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Eberron: Rising from the Last War"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Homunculus"
+  ],
+  "scale": [
+   "wiki-Homunculus"
+  ],
+  "behaviour": [
+   "wiki-Homunculus"
+  ],
+  "habitat": [
+   "wiki-Homunculus"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

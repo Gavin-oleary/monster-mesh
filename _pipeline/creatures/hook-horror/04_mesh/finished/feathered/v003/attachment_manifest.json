@@ -1,0 +1,67 @@
+{
+ "format": "asot.creature_attachment",
+ "schema_version": "0.1.0",
+ "slug": "hook-horror",
+ "variant": "feathered",
+ "kind": "attachment",
+ "body": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v013\\SM_HookHorror_Bare.glb",
+ "attachments_glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v003\\SM_HookHorror_Feathered_Attachments.glb",
+  "sha256": "2df7a954e979fa595da3861bf2cbf577afcf0bdc594ceb42f9d114e79fb8b799"
+ },
+ "tris": 9976,
+ "pieces": {
+  "crest_feathers": 26,
+  "hook_plumes_per_side": 16
+ },
+ "landmarks_m": {
+  "crest": [
+   1.4540067911148071,
+   -0.33695611357688904,
+   2.71077036857605
+  ],
+  "hand_l": {
+   "wrist": [
+    -1.2396740913391113,
+    1.3304437398910522,
+    0.6359619498252869
+   ],
+   "axis_to_tip": [
+    -0.628741979598999,
+    0.7453739047050476,
+    -0.2215878665447235
+   ],
+   "ring_radius_m": 0.13699999451637268
+  },
+  "hand_r": {
+   "wrist": [
+    1.325067400932312,
+    0.07181228697299957,
+    2.456735610961914
+   ],
+   "axis_to_tip": [
+    0.47916102409362793,
+    -0.7505094408988953,
+    0.4551266133785248
+   ],
+   "ring_radius_m": 0.13699999451637268
+  }
+ },
+ "sockets_at_rig": {
+  "crest": "neck_02",
+  "hand_l": "hand_l",
+  "hand_r": "hand_r"
+ },
+ "lore": [
+  "hook-horror.lore.03",
+  "hook-horror.lore.18"
+ ],
+ "renders": {
+  "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v003\\renders\\feathered_front.png",
+  "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v003\\renders\\feathered_three_quarter.png",
+  "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v003\\renders\\feathered_side.png",
+  "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\feathered\\v003\\renders\\feathered_back.png"
+ },
+ "seed": 3,
+ "note": "First pass: placements come from geometry landmarks on the bare mesh and bind to sockets at the rig stage."
+}

@@ -1,0 +1,199 @@
+{
+ "catalog": "/Game/ASOT/Tests/Creatures/DA_CreatureTestCatalog",
+ "layout": "Z:/creatures-monsters/_pipeline/creature_test/layout-creature-test.json",
+ "checks": {
+  "creature.troll.base": {
+   "entity": "cc:instance:waterdeep-1482:troll_test_01",
+   "components": [
+    {
+     "name": "Body",
+     "class": "CapsuleComponent",
+     "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+     "query": true,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0,
+     "radius": 89.71158599853516,
+     "half_height": 141.9511260986328,
+     "agg_shapes": 1,
+     "ok": true
+    },
+    {
+     "name": "Mesh",
+     "class": "SkeletalMeshComponent",
+     "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+     "query": false,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0
+    }
+   ],
+   "query_shape_ok": true,
+   "capsule_bottom_z_cm": 0.0,
+   "grounded": true,
+   "clear_destination_blockers": [],
+   "wall_destination_blockers": [
+    "TestWall_Blocker"
+   ],
+   "clear_destination_ok": true,
+   "blocked_destination_detected": true,
+   "player_probe_hits_body": true,
+   "pass": true
+  },
+  "creature.hook_horror.bare": {
+   "entity": "cc:instance:waterdeep-1482:hook_horror_test_01",
+   "components": [
+    {
+     "name": "Body",
+     "class": "CapsuleComponent",
+     "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+     "query": true,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0,
+     "radius": 102.39541625976562,
+     "half_height": 136.99993896484375,
+     "agg_shapes": 1,
+     "ok": true
+    },
+    {
+     "name": "Mesh",
+     "class": "SkeletalMeshComponent",
+     "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+     "query": false,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0
+    }
+   ],
+   "query_shape_ok": true,
+   "capsule_bottom_z_cm": -0.0,
+   "grounded": true,
+   "clear_destination_blockers": [],
+   "wall_destination_blockers": [
+    "TestWall_Blocker"
+   ],
+   "clear_destination_ok": true,
+   "blocked_destination_detected": true,
+   "player_probe_hits_body": true,
+   "pass": true
+  },
+  "creature.griffon.base": {
+   "entity": "cc:instance:waterdeep-1482:griffon_test_01",
+   "components": [
+    {
+     "name": "Body",
+     "class": "CapsuleComponent",
+     "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+     "query": true,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0,
+     "radius": 39.65620422363281,
+     "half_height": 80.91105651855469,
+     "agg_shapes": 1,
+     "ok": true
+    },
+    {
+     "name": "Mesh",
+     "class": "SkeletalMeshComponent",
+     "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+     "query": false,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0
+    }
+   ],
+   "query_shape_ok": true,
+   "capsule_bottom_z_cm": -0.0,
+   "grounded": true,
+   "clear_destination_blockers": [],
+   "wall_destination_blockers": [
+    "TestWall_Blocker"
+   ],
+   "clear_destination_ok": true,
+   "blocked_destination_detected": true,
+   "player_probe_hits_body": true,
+   "pass": true
+  },
+  "creature.guard_drake.base": {
+   "entity": "cc:instance:waterdeep-1482:guard_drake_test_01",
+   "components": [
+    {
+     "name": "Body",
+     "class": "CapsuleComponent",
+     "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+     "query": true,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0,
+     "radius": 29.338623046875,
+     "half_height": 30.72890853881836,
+     "agg_shapes": 1,
+     "ok": true
+    },
+    {
+     "name": "Mesh",
+     "class": "SkeletalMeshComponent",
+     "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+     "query": false,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0
+    }
+   ],
+   "query_shape_ok": true,
+   "capsule_bottom_z_cm": 0.0,
+   "grounded": true,
+   "clear_destination_blockers": [],
+   "wall_destination_blockers": [
+    "TestWall_Blocker"
+   ],
+   "clear_destination_ok": true,
+   "blocked_destination_detected": true,
+   "player_probe_hits_body": true,
+   "pass": true
+  },
+  "creature.animated_stove.base": {
+   "entity": "cc:instance:waterdeep-1482:animated_stove_test_01",
+   "components": [
+    {
+     "name": "Body",
+     "class": "CapsuleComponent",
+     "collision": "<CollisionEnabled.QUERY_AND_PHYSICS: 3>",
+     "query": true,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0,
+     "radius": 44.713417053222656,
+     "half_height": 99.99999237060547,
+     "agg_shapes": 1,
+     "ok": true
+    },
+    {
+     "name": "Mesh",
+     "class": "SkeletalMeshComponent",
+     "collision": "<CollisionEnabled.NO_COLLISION: 0>",
+     "query": false,
+     "registered": true,
+     "simulating": false,
+     "scale_min": 1.0
+    }
+   ],
+   "query_shape_ok": true,
+   "capsule_bottom_z_cm": 0.0,
+   "grounded": true,
+   "clear_destination_blockers": [],
+   "wall_destination_blockers": [
+    "TestWall_Blocker"
+   ],
+   "clear_destination_ok": true,
+   "blocked_destination_detected": true,
+   "player_probe_hits_body": true,
+   "pass": true
+  }
+ },
+ "errors": [],
+ "level": "/Game/ASOT/Tests/Creatures/L_CreatureTest",
+ "all_pass": true
+}

@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "animated-armor",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\04_mesh\\finished\\base\\v001\\SM_animated-armor.glb",
+  "sha256": "f29bfb87df6dad781e28c6a7999de8be14992b1dd67ac1d7a6226b3a593ce32d"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "277861ffdf5aab8547ef804fab4fc45c0af7f013e641444624b06ffd7aa7f782",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "e8c6370edf50887d7ed88cc655d861316fe4e81f5ba2e8910a0262c64d9cff4d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "52a021b9501717f437ceacf7a986acbf155b7a089f0bc468a900381a77180d63",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "d8b3b9ec3a3715c46c25d24381e4a39acbea4a36145cf88ce0ce92d66397f6cc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "f37b227c64a147965900464af972314858d02bf145422c56a8ca12da4899b062",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "cf33a1384e9cb3f042fc0192705f80c94c3e436859e32d410cfb40ceb1dd04f5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-armor\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  116.7,
+  89.3,
+  183.0
+ ]
+}

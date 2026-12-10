@@ -1,0 +1,225 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "cockatrice",
+ "index_id": "cockatrice-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Cockatrice",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/85",
+    "statblock_sha256": "20a03eb74264f045f1e5c5abeeeba189c80e097aff05e65877522bdce9f52ef0",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/98",
+    "statblock_sha256": "d6edbcf4fa8c5634bc66e02a226d93484f64c5529d6330f4e1623397903c7e9f",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "S",
+  "cr": "1/2"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 91,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "cockatrice.lore.03",
+     "source_id": "wiki-Cockatrice",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 60.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "cockatrice.lore.01",
+    "text": "A chicken-like hybrid with bat wings and a scaly lizard tail.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "cockatrice.lore.01",
+     "source_id": "wiki-Cockatrice",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "cockatrice.lore.02",
+    "text": "Grey wings, yellow beak and feet, golden-brown feathers, yellow-green tail scales.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "cockatrice.lore.02",
+     "source_id": "wiki-Cockatrice",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "feathers",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Cockatrice",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.cockatrice.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 20,
+   "fly": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_petrifying_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Petrifying Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "cockatrice.lore.04",
+    "text": "Its bite petrifies; it attacks wildly when threatened.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "cockatrice.lore.04",
+     "source_id": "5et-fluff-MM",
+     "locator": "Cockatrice"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "cockatrice.lore.json",
+  "source_sha256": "ee2fd4501b35c0120f77da6955fc9210bc2961e2126fb9ed9ddf42025ee7e79f",
+  "fact_ids": [
+   "cockatrice.lore.01",
+   "cockatrice.lore.02",
+   "cockatrice.lore.03",
+   "cockatrice.lore.04",
+   "cockatrice.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "winged_quadruped",
+  "route": "G",
+  "budget_class": "S",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

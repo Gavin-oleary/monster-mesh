@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "intellect-devourer",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "5f155b2c197efdec45b471a8ae8de610700d347d8d24e2c596f5c872600721c3",
+  "tris": 389113,
+  "non_manifold_edges": 160243,
+  "boundary_edges": 160243,
+  "shells": 12675,
+  "largest_shell_faces": 5988
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002",
+  "slug": "intellect-devourer",
+  "measure": "length",
+  "target_cm": 60.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0015048807606220726
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 96538,
+  "bbox_cm": [
+   60.54,
+   60.01,
+   39.43
+  ],
+  "origin_z_min_cm": -0.019,
+  "measure": "length",
+  "measured_cm": 60.01,
+  "target_cm": 60.0,
+  "scale_error_pct": 0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\textures\\T_intellect-devourer_BC_raw.png",
+   "px": 4096,
+   "sha256": "9a8af0227aafccd4d5cbe141b2d69594d1c338fbad191ec8452b609ada448cce"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\textures\\T_intellect-devourer_BC.png",
+   "px": 4096,
+   "sha256": "51980ce87643308f5870b1445d68a0842dd135c953329874575c93538f32e03c"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\textures\\T_intellect-devourer_N.png",
+   "px": 4096,
+   "sha256": "3bfc8a0a37b8a6098e6cfe8b4eb41baedb2082932ff67792f56492c0973a09a2"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\textures\\T_intellect-devourer_ORM.png",
+   "px": 4096,
+   "sha256": "744fb5886902646b8d7009994695197b1ebfe8e0a59d19821529f469b9583234"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3676566779613495,
+  "lum_down": 0.06993300467729568,
+  "ratio_up_over_down": 5.257,
+  "bc_srgb_p02_p98": [
+   0.0,
+   189.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.38308894634246826,
+    "lum_down": 0.06622878462076187,
+    "ratio_up_over_down": 5.784,
+    "bc_srgb_p02_p98": [
+     0.0,
+     202.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.057,
+    -0.8241,
+    -0.6087,
+    -0.4147,
+    -0.5946,
+    -0.226,
+    0.0976,
+    -0.7707,
+    -0.4268,
+    -0.3129,
+    -0.2051,
+    -0.2398,
+    0.1176,
+    -0.594,
+    -0.2742,
+    -0.0709,
+    -0.0459,
+    -0.3113,
+    0.1094,
+    -0.1444,
+    -0.0588,
+    0.2598,
+    0.0332,
+    -0.2044,
+    0.029,
+    0.0757,
+    0.0003,
+    0.3963,
+    0.0595,
+    -0.0658,
+    -0.0678,
+    0.284,
+    0.0957,
+    0.4468,
+    0.1001,
+    -0.2155,
+    -0.191,
+    0.5288,
+    0.4505,
+    0.438,
+    0.2743,
+    -0.1222,
+    -0.204,
+    0.4925,
+    0.4708,
+    0.4388,
+    0.3242,
+    0.1287,
+    -0.2593,
+    0.4449,
+    0.5803,
+    0.6177,
+    0.3994,
+    0.2621,
+    -0.3185,
+    0.3658,
+    0.4369,
+    0.5561,
+    0.4166,
+    0.3757,
+    -0.3647,
+    0.4317,
+    0.3667,
+    0.5415,
+    0.4461,
+    0.3693,
+    -0.4332,
+    0.7985,
+    0.5985,
+    0.4801,
+    0.8329,
+    0.0233
+   ],
+   "shade_p05_p95": [
+    0.648,
+    1.569
+   ],
+   "after": {
+    "lum_up": 0.3676566779613495,
+    "lum_down": 0.06993300467729568,
+    "ratio_up_over_down": 5.257,
+    "bc_srgb_p02_p98": [
+     0.0,
+     189.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     109.1,
+     80.6,
+     69.4
+    ],
+    "before_mean_srgb": [
+     49.6,
+     41.3,
+     38.7
+    ],
+    "spread_gain": [
+     0.7,
+     0.7,
+     0.7
+    ],
+    "after": {
+     "lum_up": 0.47649529576301575,
+     "lum_down": 0.26810067892074585,
+     "ratio_up_over_down": 1.777,
+     "bc_srgb_p02_p98": [
+      55.9,
+      188.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\SM_intellect-devourer.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\SM_intellect-devourer.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\intellect-devourer\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.04,
+  "orient_scale": 5.87,
+  "remesh_decimate": 13.9,
+  "uv": 0.17,
+  "bake_emit": 16.91,
+  "bake_normal": 4.63,
+  "bake_objnormal": 5.37,
+  "bake_ao": 6.12,
+  "delight_check": 8.1,
+  "export": 0.9,
+  "renders": 0.78
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

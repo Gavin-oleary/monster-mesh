@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "azer",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\azer\\04_mesh\\finished\\base\\v002\\SM_azer.glb",
+  "sha256": "9605753afe85d1ca3305dec62a98a94e97ce29c03631be365ff05f80212a2e89"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\azer\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "edfe17a65134a8cfebf5fca35fec6b2397605f68040d328e346d4469cd61d7fd",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\azer\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "e2427d071d56f7c1756ee65fbd6fd6d3e67dbbdd343761d5d94a0e073deec92d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\azer\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "f500243cbef34d16b6101e71353d59600f003c7fe6d26b5a621c703241fd7491",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\azer\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "40da5a3c8542c8154bb2ef78d1a015f062edb1f0c390259464dd1f88b80c6b3d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\azer\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "68135c8678fa71e5094171b2da84f7b93b124ff82d165937398407c4de8a74b5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\azer\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "91fd11d52874cb530da676dea8eb04d9f3d7c060092c30a0bb190e312853930d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\azer\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  87.5,
+  113.5,
+  122.0
+ ]
+}

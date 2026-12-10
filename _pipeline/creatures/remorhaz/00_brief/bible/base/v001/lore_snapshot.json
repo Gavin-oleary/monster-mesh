@@ -1,0 +1,186 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Remorhaz",
+ "slug": "remorhaz",
+ "index_id": "remorhaz-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Remorhaz",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/334",
+   "statblock_sha256": "0c6fd2066a14cf96559956bfccfaf3680d3111e478aad3c181d501298ad44055",
+   "size": [
+    "H"
+   ],
+   "type": "monstrosity",
+   "cr": "11",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Remorhaz",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/371",
+   "statblock_sha256": "e857c93592c183d1e27b4b2da212035bd12a9525ab59aa10fad3ff02597d0afc",
+   "size": [
+    "H"
+   ],
+   "type": "monstrosity",
+   "cr": "11",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Remorhaz",
+   "kind": "fr_wiki",
+   "title": "Remorhaz",
+   "url": "https://forgottenrealms.fandom.com/wiki/Remorhaz",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Remorhaz",
+   "present": true,
+   "chars": 1034,
+   "images": [
+    "bestiary/MM/Remorhaz.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Remorhaz",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "remorhaz.lore.01",
+   "category": "appearance",
+   "text": "Ice-blue, many-legged insect-like body with flightless leathery wing fins and dagger teeth.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Remorhaz",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Sojourn/MMP (1991)",
+     "dragon/2/Creature Features"
+    ]
+   }
+  },
+  {
+   "id": "remorhaz.lore.02",
+   "category": "appearance",
+   "text": "Its back glows red-hot with inner fire.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Remorhaz",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Sojourn/MMP (1991)",
+     "dragon/2/Creature Features"
+    ]
+   }
+  },
+  {
+   "id": "remorhaz.lore.03",
+   "category": "scale",
+   "text": "Huge monstrosity; modelled about 35 ft (1067 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Remorhaz",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "remorhaz.lore.04",
+   "category": "behaviour",
+   "text": "Bursts from snow or ice to ambush; bites and swallows prey whole.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Remorhaz",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/2/Creature Features",
+     "Monster Manual 2 4th edition",
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "remorhaz.lore.05",
+   "category": "habitat",
+   "text": "Arctic wastes; sometimes kept as guardians by frost giants.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Remorhaz",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Races of Faerûn",
+     "Monstrous Manual",
+     "A Reader's Guide to R. A. Salvatore's the Legend of Drizzt",
+     "Monster Manual 2 4th edition",
+     "The Bloodstone Lands",
+     "The Great Glacier"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Remorhaz"
+  ],
+  "scale": [
+   "wiki-Remorhaz"
+  ],
+  "behaviour": [
+   "wiki-Remorhaz"
+  ],
+  "habitat": [
+   "wiki-Remorhaz"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

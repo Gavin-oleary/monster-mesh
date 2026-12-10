@@ -1,0 +1,74 @@
+{
+ "slug": "elephant",
+ "asset": "Elephant",
+ "dest": "/Game/ASOT/Creatures/Elephant",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Elephant/SKM_Elephant",
+  "SK": "/Game/ASOT/Creatures/Elephant/SK_Elephant",
+  "PHYS": "/Game/ASOT/Creatures/Elephant/PHYS_Elephant",
+  "ABP": "/Game/ASOT/Creatures/Elephant/ABP_Elephant",
+  "BP": "/Game/ASOT/Creatures/Elephant/BP_Elephant",
+  "MI": "/Game/ASOT/Creatures/Elephant/Materials/MI_Elephant",
+  "T_BC": "/Game/ASOT/Creatures/Elephant/Textures/T_Elephant_BC",
+  "T_N": "/Game/ASOT/Creatures/Elephant/Textures/T_Elephant_N",
+  "T_ORM": "/Game/ASOT/Creatures/Elephant/Textures/T_Elephant_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Elephant/Materials/MI_Elephant.MI_Elephant"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Elephant/Animations/AS_Elephant_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Elephant/Animations/AS_Elephant_move_walk",
+   "length_s": 0.933,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_gore",
+   "asset": "/Game/ASOT/Creatures/Elephant/Animations/AS_Elephant_attack_gore",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_stomp",
+   "asset": "/Game/ASOT/Creatures/Elephant/Animations/AS_Elephant_attack_stomp",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_trample",
+   "asset": "/Game/ASOT/Creatures/Elephant/Animations/AS_Elephant_attack_trample",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Elephant/Animations/AS_Elephant_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Elephant/Animations/AS_Elephant_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

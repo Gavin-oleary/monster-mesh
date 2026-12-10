@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "rust-monster",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\04_mesh\\finished\\base\\v002\\SM_rust-monster.glb",
+  "sha256": "2505c90fb1e1defd60df26ba2ed26532e3470c8aa3b6f67d1aa33022a9387016"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "328500bb696caa9a9b5378003f47946e129c5491154e2ba3a3020c9a817f8bb7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "3581e08ec286418954f106f2e1326a553b304bd907d510b59f8810b003f9320b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "0c7f67fdea2555a0ba8f3cd0dc99c89ae63b71990597a31986ac7994ff0130f5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "50501c12421cb5c3043ccce54f19c024f2cdfe617f1f6b65b576d0163b769629",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "1791e13f0eb30cad8d0eef7cb279aa2b6dd26c02770da2a38865756f8152e7a0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "16a71ab3a59406eaf51db0c59bffd082b4ea7aaf75d07031101477d5ee06f317",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "727d675484827d070ce6fcfde51f28301df17385611d0dcddb1df111a621947c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\rust-monster\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  114.1,
+  152.0,
+  87.2
+ ]
+}

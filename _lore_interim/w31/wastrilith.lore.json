@@ -1,0 +1,164 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Wastrilith",
+ "slug": "wastrilith",
+ "index_id": "wastrilith-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Wastrilith",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/241",
+   "statblock_sha256": "d3eed3defbc4d349bc07358b288d95ef22d77c70ae1e4c8c899075528b57370d",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Wastrilith",
+   "source": "MTF",
+   "file": "bestiary_mtf.json",
+   "file_sha256": "b1d44119cfc35c0a488a7e76c68aca86c3361745a30345ebc096e7dce5df411f",
+   "pointer": "/monster/130",
+   "statblock_sha256": "16d4d57c0fff6d6285087197058c516f429d9a17771eb5bbdebd3f2b06681e55",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "13",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Wastrilith",
+   "kind": "fr_wiki",
+   "title": "Wastrilith",
+   "url": "https://forgottenrealms.fandom.com/wiki/Wastrilith",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "wastrilith.lore.01",
+   "category": "appearance",
+   "text": "Segmented eel-like demon with a humanoid upper body, clawed arms, bulging unblinking eyes and pin-like fangs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Wastrilith",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix",
+     "Fiend Folio 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "wastrilith.lore.02",
+   "category": "behaviour",
+   "text": "Fouls and corrupts the water around it.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Wastrilith",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix",
+     "Fiend Folio 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "wastrilith.lore.03",
+   "category": "scale",
+   "text": "Huge fiend; modelled about 20 ft (600 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Wastrilith",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "wastrilith.lore.04",
+   "category": "combat",
+   "text": "Bites and claws; grabs prey with its tail.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Wastrilith",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix",
+     "Fiend Folio 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "wastrilith.lore.05",
+   "category": "habitat",
+   "text": "Abyssal waters.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Wastrilith",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix",
+     "Fiend Folio 3rd edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Wastrilith"
+  ],
+  "scale": [
+   "wiki-Wastrilith"
+  ],
+  "behaviour": [
+   "wiki-Wastrilith"
+  ],
+  "habitat": [
+   "wiki-Wastrilith"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

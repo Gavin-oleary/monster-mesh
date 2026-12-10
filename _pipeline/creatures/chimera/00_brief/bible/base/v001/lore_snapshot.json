@@ -1,0 +1,164 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Chimera",
+ "slug": "chimera",
+ "index_id": "chimera-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Chimera",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/80",
+   "statblock_sha256": "ab4e16374c070e9c32ac08db4a75e96d29d0cc52f21c78cb05e2088ab6f3d14d",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "6",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Chimera",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/93",
+   "statblock_sha256": "43dc973ce70c797e7a76107d05d86e02b808b78e6ec61b59100a379763c19de9",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "6",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Chimera",
+   "kind": "fr_wiki",
+   "title": "Chimera",
+   "url": "https://forgottenrealms.fandom.com/wiki/Chimera",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "chimera.lore.01",
+   "category": "appearance",
+   "text": "Goat hindquarters, lion forequarters and dragon wings, with three heads: goat, lion and dragon.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chimera",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "chimera.lore.02",
+   "category": "combat",
+   "text": "Each head attacks; the dragon head breathes like a dragon of its colour, usually fire.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chimera",
+    "locator": "Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "chimera.lore.03",
+   "category": "scale",
+   "text": "Large monstrosity; modelled about 10 ft (300 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chimera",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "chimera.lore.04",
+   "category": "appearance",
+   "text": "The dragon head usually resembles a red dragon.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chimera",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "chimera.lore.05",
+   "category": "behaviour",
+   "text": "Cruel predator that enjoys tormenting prey.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Chimera",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "Monstrous Manual",
+     "Monster Manual 3rd edition",
+     "Elminster's Ecologies/Cormanthor"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Chimera"
+  ],
+  "scale": [
+   "wiki-Chimera"
+  ],
+  "behaviour": [
+   "wiki-Chimera"
+  ],
+  "habitat": [],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "habitat",
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

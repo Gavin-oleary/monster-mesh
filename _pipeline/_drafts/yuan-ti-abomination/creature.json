@@ -1,0 +1,240 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "yuan-ti-abomination",
+ "index_id": "yuan-ti-abomination-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Yuan-ti Abomination",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/444",
+    "statblock_sha256": "8994fa716d5a85d571552298c320ba24ccc86117b29d90379c670e937a5c8ee8",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/497",
+    "statblock_sha256": "f73aa3809c5fc600f2b0d8bfd45e50499d720a083274c6878c2e51a455a9846e",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "L",
+  "cr": "7"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 450,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "yuan-ti-abomination.lore.03",
+     "source_id": "wiki-Yuan-ti_abomination",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "serpentine",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "yuan-ti-abomination.lore.01",
+    "text": "Towering yuan-ti with a snake head, scaled humanoid arms and a massive serpent lower body.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "yuan-ti-abomination.lore.01",
+     "source_id": "wiki-Yuan-ti_abomination",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Yuan-ti abomination",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.yuan_ti_abomination.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "climb": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_constrict",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Constrict",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_scimitar",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Scimitar (Abomination Form Only)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_longbow",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Longbow (Abomination Form Only)",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_poison_spray",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Poison Spray",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "yuan-ti-abomination.lore.02",
+    "text": "The purest and most powerful of the yuan-ti castes; rules temples.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "yuan-ti-abomination.lore.02",
+     "source_id": "wiki-Yuan-ti_abomination",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "yuan-ti-abomination.lore.json",
+  "source_sha256": "80abfb5cf060b48529a1013bd98220c6ae4151ca7525c4f9078624f9c5193ce7",
+  "fact_ids": [
+   "yuan-ti-abomination.lore.01",
+   "yuan-ti-abomination.lore.02",
+   "yuan-ti-abomination.lore.03",
+   "yuan-ti-abomination.lore.04",
+   "yuan-ti-abomination.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "serpentine",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

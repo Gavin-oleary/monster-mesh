@@ -1,0 +1,34 @@
+{
+ "slug": "animated-stove",
+ "asset": "AnimatedStove",
+ "bounds_cm": [
+  110.54,
+  89.5,
+  203.83
+ ],
+ "expect_cm": {
+  "axis": "height",
+  "value": 200
+ },
+ "measured_cm": 203.83,
+ "height_error_pct": 1.92,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 44.8,
+  "half_height": 101.9
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  -28.07,
+  40.66,
+  104.43
+ ],
+ "forward_ok": true,
+ "forward_note": "mesh asset faces +Y (head ahead along +Y); BP yaws the mesh -90 so the actor faces +X",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)"
+}

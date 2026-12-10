@@ -1,0 +1,101 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "xorn",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\04_mesh\\finished\\base\\v002\\SM_xorn.glb",
+  "sha256": "c3704d9bea79f593280a0f237684854e866d455c48b958a90768b74827efc4ee"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "0e24c10bbc397562cefc9565c61680bdd7bdc9a1373fa67f6c65c4e68cf00515",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "8fdc5e54ca9c48d5cfa432b5ef3d7e31af60beadb3cc58c426a39ecf6c677fc7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "81c2ef623e60a74062a6b80bfc2d62c3ebd7c054f71e7d0fb0b20d2790dcd46b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "18818e922cb1c52dc3eacff0d203c775425b7e985268dd55ce01d6f84a7c7745",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "1996ac16aef405124dfb08bdbec18f53fc1f276bc025027dbdfe40bae3d1eebb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "600bcdfb5782e8522e7f41dc5f4ec87ad09c2fee1c86d15ef0b35a3882fe962b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "33b0d76c3694900f488e62bb46e8a4d6caf6b4ac23ca07ebbfb433c57e745764",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\xorn\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  128.1,
+  158.9,
+  152.0
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

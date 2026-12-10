@@ -1,0 +1,132 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Elephant",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\09_exports\\packages\\base\\v001\\SKM_Elephant.fbx",
+   "sha256": "d93b6d759f9ce56cf188e8489645c752354307d3f388f3d30fd0a5970a1a930d"
+  },
+  {
+   "role": "texture",
+   "name": "T_elephant_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\09_exports\\packages\\base\\v001\\textures\\T_elephant_BC.png",
+   "sha256": "d8445689c704d0b663f830d103ddc1e62adcb58a7f7d4052cad51c13f57e9381"
+  },
+  {
+   "role": "texture",
+   "name": "T_elephant_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\09_exports\\packages\\base\\v001\\textures\\T_elephant_N.png",
+   "sha256": "8bd08799af2d3f9704c5a346591600dc57394a0c13ab6f613ea7325ba33ccd2b"
+  },
+  {
+   "role": "texture",
+   "name": "T_elephant_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\09_exports\\packages\\base\\v001\\textures\\T_elephant_ORM.png",
+   "sha256": "2a63382e80cc6055ac513224c2789bdb10c1a1b89db920f72af5a14d97fddcea"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Elephant_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "d93b6d759f9ce56cf188e8489645c752354307d3f388f3d30fd0a5970a1a930d",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Elephant_move_walk",
+   "frames": 29,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "d93b6d759f9ce56cf188e8489645c752354307d3f388f3d30fd0a5970a1a930d",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_gore",
+   "take": "AS_Elephant_attack_gore",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "d93b6d759f9ce56cf188e8489645c752354307d3f388f3d30fd0a5970a1a930d",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_stomp",
+   "take": "AS_Elephant_attack_stomp",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "d93b6d759f9ce56cf188e8489645c752354307d3f388f3d30fd0a5970a1a930d",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_trample",
+   "take": "AS_Elephant_attack_trample",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "d93b6d759f9ce56cf188e8489645c752354307d3f388f3d30fd0a5970a1a930d",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Elephant_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "d93b6d759f9ce56cf188e8489645c752354307d3f388f3d30fd0a5970a1a930d",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Elephant_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "d93b6d759f9ce56cf188e8489645c752354307d3f388f3d30fd0a5970a1a930d",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "b58eef77c81eb17d4f2cbd47acba069ec982d5956880adcee83f986cb7e3165c"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\SKM_Elephant.blend",
+   "sha256": "e50f2b3c22464936b99ab27270e6657777f754e77258060da5c6665b1a0748cd"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\elephant\\07_rig\\base\\motion_proof_v001\\SKM_Elephant.glb",
+   "sha256": "70e3e0415d8a72abc6bbd98a009b64313988cf8da3fcf5aa5a1bffb560ad07e8"
+  }
+ },
+ "all_hashed": true
+}

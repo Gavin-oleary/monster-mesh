@@ -1,0 +1,19 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 9 provisional overrides (Claude, 2026-12-09); facts from _lore_interim/w09",
+ "notes": {
+  "black-dragon": "Adult, winged quadruped, length 1200 cm provisional.",
+  "green-dragon": "Adult, winged quadruped, length 1200 cm provisional; art is upright on hind legs.",
+  "flesh-golem": "Upright biped construct 244 cm.",
+  "darkmantle": "Hovering tentacled body, height 91 cm provisional.",
+  "ochre-jelly": "Amorphous ooze, 300 cm across provisional (wiki says mature up to 15 ft)."
+ },
+ "creatures": {
+  "black-dragon": {"family": "winged_quadruped", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 1200, "fact_id": "black-dragon.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Adult black dragon", "default": true}], "materials": [{"part": "body", "surface": "scales", "shading": "default_lit"}, {"part": "wings", "surface": "skin", "shading": "default_lit"}, {"part": "horns", "surface": "horn", "shading": "default_lit"}, {"part": "teeth_claws", "surface": "teeth_claws", "shading": "default_lit"}, {"part": "eyes", "surface": "eye", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "green-dragon": {"family": "winged_quadruped", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 1200, "fact_id": "green-dragon.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Adult green dragon", "default": true}], "materials": [{"part": "body", "surface": "scales", "shading": "default_lit"}, {"part": "wings", "surface": "skin", "shading": "default_lit"}, {"part": "horns", "surface": "horn", "shading": "default_lit"}, {"part": "teeth_claws", "surface": "teeth_claws", "shading": "default_lit"}, {"part": "eyes", "surface": "eye", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "flesh-golem": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 244, "fact_id": "flesh-golem.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Flesh golem", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "subsurface"}, {"part": "cloth", "surface": "cloth", "shading": "default_lit"}, {"part": "eyes", "surface": "eye", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "darkmantle": {"family": "hover", "stance": "hover", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 91, "fact_id": "darkmantle.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Darkmantle", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}, {"part": "shell", "surface": "stone", "shading": "default_lit"}, {"part": "teeth_claws", "surface": "teeth_claws", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "ochre-jelly": {"family": "many_legged", "stance": "amorphous", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 300, "fact_id": "ochre-jelly.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Ochre jelly", "default": true}], "materials": [{"part": "body", "surface": "ooze", "shading": "translucent"}], "provisional": ["PD-03", "PD-04", "PD-07"]}
+ }
+}

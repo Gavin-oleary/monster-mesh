@@ -1,0 +1,81 @@
+{
+ "slug": "roper",
+ "asset": "Roper",
+ "dest": "/Game/ASOT/Creatures/Roper",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Roper/SKM_Roper",
+  "SK": "/Game/ASOT/Creatures/Roper/SK_Roper",
+  "PHYS": "/Game/ASOT/Creatures/Roper/PHYS_Roper",
+  "ABP": "/Game/ASOT/Creatures/Roper/ABP_Roper",
+  "BP": "/Game/ASOT/Creatures/Roper/BP_Roper",
+  "MI": "/Game/ASOT/Creatures/Roper/Materials/MI_Roper",
+  "T_BC": "/Game/ASOT/Creatures/Roper/Textures/T_Roper_BC",
+  "T_N": "/Game/ASOT/Creatures/Roper/Textures/T_Roper_N",
+  "T_ORM": "/Game/ASOT/Creatures/Roper/Textures/T_Roper_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Roper/Materials/MI_Roper.MI_Roper"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_move_walk",
+   "length_s": 2.2,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_climb",
+   "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_move_climb",
+   "length_s": 1.6,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_tendril",
+   "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_attack_tendril",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_tentacle",
+   "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_attack_tentacle",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

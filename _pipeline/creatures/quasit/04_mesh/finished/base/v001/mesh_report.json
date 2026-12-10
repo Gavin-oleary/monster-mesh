@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "quasit",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "b526f28b6ef2bcaf446b834ec8f47ecb6070962310f10b233ee33e0ad6b80955",
+  "tris": 381702,
+  "non_manifold_edges": 270704,
+  "boundary_edges": 270704,
+  "shells": 27773,
+  "largest_shell_faces": 6998
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001",
+  "slug": "quasit",
+  "measure": "height",
+  "target_cm": 61.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0015804780248112784
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 95578,
+  "bbox_cm": [
+   49.07,
+   53.44,
+   61.01
+  ],
+  "origin_z_min_cm": 0.001,
+  "measure": "height",
+  "measured_cm": 61.01,
+  "target_cm": 61.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\textures\\T_quasit_BC_raw.png",
+   "px": 4096,
+   "sha256": "b6519ddb0f2bb324c46f156c7f1bcb8d44b3f9f7563384afaf2a9771bc0ced20"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\textures\\T_quasit_BC.png",
+   "px": 4096,
+   "sha256": "d2bb7c2c6a66af4f6ebdd1fd8cf70fed9928eddca8af2e98282c73ad42c5b7c7"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\textures\\T_quasit_N.png",
+   "px": 4096,
+   "sha256": "d397842a5c1c06c50184c64208cf63c7c2c07b3fdcfafd41c136e7701c9da705"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\textures\\T_quasit_ORM.png",
+   "px": 4096,
+   "sha256": "4ae34fcf3f405faa4e65b576250b89f68b287b461e8e72aa630341aea727af05"
+  }
+ },
+ "delight": {
+  "lum_up": 0.47854048013687134,
+  "lum_down": 0.06711722165346146,
+  "ratio_up_over_down": 7.13,
+  "bc_srgb_p02_p98": [
+   0.0,
+   219.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.54477858543396,
+    "lum_down": 0.06820246577262878,
+    "ratio_up_over_down": 7.988,
+    "bc_srgb_p02_p98": [
+     0.0,
+     220.3
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6643,
+    -0.8187,
+    0.0379,
+    0.3119,
+    0.3297,
+    1.0862,
+    -0.5579,
+    -0.7842,
+    -0.1787,
+    0.2792,
+    0.2229,
+    0.3859,
+    -0.3889,
+    -0.8054,
+    -0.2551,
+    0.0741,
+    0.1872,
+    0.4433,
+    -0.3549,
+    -0.5754,
+    -0.3573,
+    -0.0206,
+    -0.0081,
+    0.4788,
+    -0.3239,
+    -0.5678,
+    -0.3376,
+    -0.1342,
+    -0.0795,
+    0.3115,
+    -0.3004,
+    -0.2064,
+    -0.104,
+    -0.1295,
+    -0.1298,
+    0.1046,
+    -0.1786,
+    -0.0459,
+    0.1974,
+    -0.1227,
+    -0.1818,
+    0.0078,
+    -0.0389,
+    0.05,
+    0.2001,
+    -0.0559,
+    -0.1748,
+    -0.052,
+    0.0948,
+    0.1536,
+    0.181,
+    -0.0078,
+    -0.1667,
+    -0.1274,
+    0.1257,
+    0.2281,
+    0.2543,
+    0.0364,
+    -0.1011,
+    -0.0899,
+    0.2333,
+    0.2841,
+    0.2509,
+    0.2071,
+    -0.0044,
+    0.0273,
+    0.3294,
+    0.4414,
+    0.6206,
+    0.9204,
+    0.806,
+    0.2656
+   ],
+   "shade_p05_p95": [
+    0.562,
+    2.51
+   ],
+   "after": {
+    "lum_up": 0.47854048013687134,
+    "lum_down": 0.06711722165346146,
+    "ratio_up_over_down": 7.13,
+    "bc_srgb_p02_p98": [
+     0.0,
+     219.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     133.4,
+     126.4,
+     95.5
+    ],
+    "before_mean_srgb": [
+     50.7,
+     44.9,
+     35.6
+    ],
+    "spread_gain": [
+     0.874,
+     1.08,
+     1.287
+    ],
+    "after": {
+     "lum_up": 0.7776087522506714,
+     "lum_down": 0.37091323733329773,
+     "ratio_up_over_down": 2.096,
+     "bc_srgb_p02_p98": [
+      78.3,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\SM_quasit.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\SM_quasit.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\quasit\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.19,
+  "orient_scale": 5.02,
+  "remesh_decimate": 10.46,
+  "uv": 0.21,
+  "bake_emit": 15.89,
+  "bake_normal": 4.11,
+  "bake_objnormal": 4.95,
+  "bake_ao": 5.35,
+  "delight_check": 7.68,
+  "export": 1.13,
+  "renders": 0.8
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

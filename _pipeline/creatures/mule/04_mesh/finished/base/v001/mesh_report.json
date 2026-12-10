@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "mule",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "e1096327aa3e0bf6574c12405e81b144175d8a1ca5670ef9d5e064bf1773ca15",
+  "tris": 388465,
+  "non_manifold_edges": 132123,
+  "boundary_edges": 132123,
+  "shells": 6906,
+  "largest_shell_faces": 7871
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001",
+  "slug": "mule",
+  "measure": "length",
+  "target_cm": 200.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.008785031675870488
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 263937,
+  "bbox_cm": [
+   353.28,
+   200.07,
+   277.03
+  ],
+  "origin_z_min_cm": -0.015,
+  "measure": "length",
+  "measured_cm": 200.07,
+  "target_cm": 200.0,
+  "scale_error_pct": 0.04,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\textures\\T_mule_BC_raw.png",
+   "px": 4096,
+   "sha256": "351c63446a2f1bd8790442e5b3db8ecef8ff1affe840fce85cedfdac28795dbc"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\textures\\T_mule_BC.png",
+   "px": 4096,
+   "sha256": "d203fc89c89025fb14c691ae5b3081878e8013882d8378af43ca840cb56999d7"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\textures\\T_mule_N.png",
+   "px": 4096,
+   "sha256": "c11bfc9f332f5f98adef2d1a5053cfe7458c4f38dbd59cc5a0397b1e5f1d123f"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\textures\\T_mule_ORM.png",
+   "px": 4096,
+   "sha256": "46ca0c254cc897d72d8ae0ae419ec2376414915b3239e9192712e83612475a38"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3249836266040802,
+  "lum_down": 0.05800224095582962,
+  "ratio_up_over_down": 5.603,
+  "bc_srgb_p02_p98": [
+   0.0,
+   171.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3407782316207886,
+    "lum_down": 0.05564951151609421,
+    "ratio_up_over_down": 6.124,
+    "bc_srgb_p02_p98": [
+     0.0,
+     170.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.3277,
+    -1.2744,
+    -0.1665,
+    0.2984,
+    0.3929,
+    0.5651,
+    -0.3311,
+    -1.3826,
+    -0.7001,
+    -0.2921,
+    0.1682,
+    -0.0834,
+    -0.1458,
+    -1.0331,
+    -0.8343,
+    -0.3477,
+    0.1322,
+    0.2193,
+    -0.1096,
+    -0.829,
+    -0.4963,
+    -0.2207,
+    0.1017,
+    0.1357,
+    0.0281,
+    -0.6634,
+    -0.6054,
+    -0.4287,
+    0.0949,
+    0.1485,
+    0.1796,
+    -0.6256,
+    -0.6396,
+    -0.1557,
+    0.1254,
+    0.1747,
+    0.1294,
+    -0.5569,
+    -0.3095,
+    -0.0436,
+    0.2428,
+    0.0488,
+    0.0325,
+    -0.3601,
+    -0.1559,
+    -0.0478,
+    0.1757,
+    0.0631,
+    0.0938,
+    -0.4174,
+    -0.1905,
+    -0.0099,
+    0.0621,
+    -0.0948,
+    0.0255,
+    -0.4307,
+    -0.3586,
+    0.0226,
+    0.0163,
+    0.0752,
+    -0.0378,
+    -0.7175,
+    -0.5395,
+    0.0032,
+    0.028,
+    -0.0076,
+    -0.0763,
+    -0.7589,
+    0.2239,
+    0.705,
+    0.3791,
+    0.0628
+   ],
+   "shade_p05_p95": [
+    0.546,
+    1.76
+   ],
+   "after": {
+    "lum_up": 0.3249836266040802,
+    "lum_down": 0.05800224095582962,
+    "ratio_up_over_down": 5.603,
+    "bc_srgb_p02_p98": [
+     0.0,
+     171.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     121.7,
+     101.3,
+     77.8
+    ],
+    "before_mean_srgb": [
+     45.1,
+     35.6,
+     23.8
+    ],
+    "spread_gain": [
+     0.824,
+     0.962,
+     1.211
+    ],
+    "after": {
+     "lum_up": 0.5763423442840576,
+     "lum_down": 0.3263915181159973,
+     "ratio_up_over_down": 1.766,
+     "bc_srgb_p02_p98": [
+      69.5,
+      226.6
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\SM_mule.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\SM_mule.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\mule\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.2,
+  "orient_scale": 5.97,
+  "remesh_decimate": 12.98,
+  "uv": 0.5,
+  "bake_emit": 16.63,
+  "bake_normal": 4.41,
+  "bake_objnormal": 5.19,
+  "bake_ao": 5.79,
+  "delight_check": 7.67,
+  "export": 1.4,
+  "renders": 0.87
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

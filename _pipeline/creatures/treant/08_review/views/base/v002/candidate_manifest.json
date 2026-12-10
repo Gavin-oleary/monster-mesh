@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "treant",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\treant\\04_mesh\\finished\\base\\v002\\SM_treant.glb",
+  "sha256": "1db38b640bb3bee88829278ef5b8543e28475c21155ab6e38c56f762cc94eb99"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\treant\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "fa78efff22a0e191348b707428d8a0e71b74ed94cb9344557ceeddc3e4357276",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\treant\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "c1e3cdb2be4e20ad86966b2c4701da4df0210ae81f540ba22bc38bda5414e793",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\treant\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "d0fc9712aeaf29ddd4284c87c84ad212c28f07c369156cc3972f77540194a07c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\treant\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "b44a7dbcabe4decc58ce16fe628ac836225067979ab1ad12c7d99d836505db2b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\treant\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "4ac7d3dc739985e99489316554ba8d250e402947ac62d28b95d6802bcf914d72",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\treant\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "7d54e37272f7f62e3ccd33eba4c4e13fdf721778f7045f57d8aab3e1f3e3b092",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\treant\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  428.7,
+  354.6,
+  549.0
+ ]
+}

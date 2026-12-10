@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "goristro",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\04_mesh\\finished\\base\\v001\\SM_goristro.glb",
+  "sha256": "3c8a2e02b1fb678f73bb3fbf8defb28f345f663ed2e4b46a0c1d0c1123887f27"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "44906a19fcaf5d4e9f890360ed24eadbc012006ae1f14e0cc0e92c8cd43fc7e3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "406e736a68c054af0753e4c4dc6326e6351f14c568433152349583721a5edb62",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "3ffc6ecda8d1cd396d5486ffc4d0acb05eb133139c5afe23f0da8a76ffdf66a4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "d1abc1455ebbe49dd9d39b1736bf6a244d3d5ec09ebe72100876ba4770038fa4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "2f9d3592a93aa67a4910cc9e4d75c5062805cf35b82de5ee644ead6f0ed6a2aa",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "70aa1cd8345a4b745291563d342e36a7856477bbc866d962ca9abbda1bc7db21",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\goristro\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  595.8,
+  506.3,
+  549.0
+ ]
+}

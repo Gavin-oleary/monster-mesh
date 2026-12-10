@@ -1,0 +1,224 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "clockwork-horror",
+ "index_id": "clockwork-horror-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Clockwork Horror",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MCV1SC",
+    "file": "bestiary_mcv1sc.json",
+    "file_sha256": "c4dba6d5517acc24a21b0508d1bcb0e034471c24c5935d99b91021e73b8906af",
+    "pointer": "/monster/1",
+    "statblock_sha256": "89be39867ed9f96faf22e7505dccfa753078eecfe899db2f9d3d94df0ef0c971",
+    "role": "primary"
+   }
+  ],
+  "creature_type": "construct",
+  "size_category": "S",
+  "cr": "2"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 120,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "clockwork-horror.lore.03",
+     "source_id": "wiki-Clockwork_horror",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 60.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "clockwork-horror.lore.01",
+    "text": "Mechanical spider with four legs, a crystal eye on the front of its head and two small limbs below.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "clockwork-horror.lore.01",
+     "source_id": "wiki-Clockwork_horror",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "clockwork-horror.lore.02",
+    "text": "Body cast as one piece of polished metal covered in pulsing runes.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "clockwork-horror.lore.02",
+     "source_id": "wiki-Clockwork_horror",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "metal",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Clockwork horror",
+   "default": true,
+   "statblocks": [
+    "MCV1SC"
+   ],
+   "asset_key": "creature.clockwork_horror.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "climb": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_climb",
+    "category": "move",
+    "mode": "climb",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_rotating_saw",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rotating Saw",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_lightning_jolt",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Lightning Jolt",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "clockwork-horror.lore.04",
+    "text": "Works in a strict hierarchy of horror types.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "clockwork-horror.lore.04",
+     "source_id": "wiki-Clockwork_horror",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "clockwork-horror.lore.json",
+  "source_sha256": "ddb8f567e9cf4d421b9a6377a736371008d6f4f0934a4a115189e920f3a8f3c1",
+  "fact_ids": [
+   "clockwork-horror.lore.01",
+   "clockwork-horror.lore.02",
+   "clockwork-horror.lore.03",
+   "clockwork-horror.lore.04",
+   "clockwork-horror.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "S",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

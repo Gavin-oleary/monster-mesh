@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "shield-guardian",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "de07a3d87b08842f386accbb81593b7a84bac709f29e84230275d3d57169760d",
+  "tris": 390937,
+  "non_manifold_edges": 201251,
+  "boundary_edges": 201251,
+  "shells": 16664,
+  "largest_shell_faces": 11222
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001",
+  "slug": "shield-guardian",
+  "measure": "height",
+  "target_cm": 274.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006827257905543257
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 242855,
+  "bbox_cm": [
+   250.29,
+   176.51,
+   274.01
+  ],
+  "origin_z_min_cm": -0.008,
+  "measure": "height",
+  "measured_cm": 274.01,
+  "target_cm": 274.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\textures\\T_shield-guardian_BC_raw.png",
+   "px": 4096,
+   "sha256": "eed4060aac7a1d5e569495c54f886f905bff4918b6e7a22b637f90d6ccee491a"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\textures\\T_shield-guardian_BC.png",
+   "px": 4096,
+   "sha256": "d4b70b610404616fbcd20637fd98665a63236c696dc2eae2791b3bf6e490c396"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\textures\\T_shield-guardian_N.png",
+   "px": 4096,
+   "sha256": "09f441c5fd12aa6b42270cfdd5c838fd8978f84ff00b6cd03bfc509b44a5a227"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\textures\\T_shield-guardian_ORM.png",
+   "px": 4096,
+   "sha256": "db8ae35df9ac47cac65f8b66aeb2b0b97beedc8f60342de832a8b5af081640ae"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2569202780723572,
+  "lum_down": 0.039068181067705154,
+  "ratio_up_over_down": 6.576,
+  "bc_srgb_p02_p98": [
+   0.0,
+   110.2
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2656812369823456,
+    "lum_down": 0.03503604978322983,
+    "ratio_up_over_down": 7.583,
+    "bc_srgb_p02_p98": [
+     0.0,
+     110.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.5211,
+    -0.89,
+    -0.4325,
+    -0.134,
+    0.1428,
+    -0.0966,
+    -0.2917,
+    -0.9636,
+    -0.3639,
+    -0.0185,
+    0.2698,
+    0.1135,
+    -0.0775,
+    -0.8921,
+    -0.3513,
+    -0.0742,
+    0.2241,
+    0.3145,
+    0.0339,
+    -0.437,
+    -0.3662,
+    -0.0768,
+    0.0968,
+    0.3201,
+    0.0931,
+    -0.3855,
+    -0.2959,
+    -0.0784,
+    0.14,
+    0.366,
+    0.0353,
+    -0.4352,
+    -0.2049,
+    -0.158,
+    -0.0287,
+    0.3641,
+    0.0115,
+    -0.4174,
+    0.0156,
+    -0.0873,
+    -0.0614,
+    0.3134,
+    -0.0031,
+    -0.2105,
+    -0.0023,
+    0.0199,
+    0.1078,
+    0.4286,
+    -0.0544,
+    -0.3347,
+    -0.0743,
+    0.1458,
+    0.167,
+    0.4152,
+    -0.1155,
+    -0.5705,
+    -0.1602,
+    0.1415,
+    0.3549,
+    0.5192,
+    -0.1837,
+    -0.5341,
+    0.0261,
+    0.4059,
+    0.5572,
+    0.4387,
+    -0.3581,
+    -0.5135,
+    0.2649,
+    1.0023,
+    0.0279,
+    -0.9885
+   ],
+   "shade_p05_p95": [
+    0.594,
+    1.551
+   ],
+   "after": {
+    "lum_up": 0.2569202780723572,
+    "lum_down": 0.039068181067705154,
+    "ratio_up_over_down": 6.576,
+    "bc_srgb_p02_p98": [
+     0.0,
+     110.2
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     83.9,
+     83.1,
+     78.3
+    ],
+    "before_mean_srgb": [
+     28.3,
+     27.1,
+     25.7
+    ],
+    "spread_gain": [
+     0.87,
+     1.008,
+     1.028
+    ],
+    "after": {
+     "lum_up": 0.4720097780227661,
+     "lum_down": 0.2586917281150818,
+     "ratio_up_over_down": 1.825,
+     "bc_srgb_p02_p98": [
+      56.2,
+      164.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\SM_shield-guardian.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\SM_shield-guardian.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\shield-guardian\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.18,
+  "orient_scale": 4.78,
+  "remesh_decimate": 9.41,
+  "uv": 0.55,
+  "bake_emit": 17.69,
+  "bake_normal": 4.85,
+  "bake_objnormal": 5.83,
+  "bake_ao": 6.22,
+  "delight_check": 8.3,
+  "export": 1.12,
+  "renders": 0.7
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,112 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "HookHorror",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\SKM_HookHorror.fbx",
+   "sha256": "4c57fe949e3521c42e7a21cd8419235bc1efca70decaf388da53618c29560742"
+  },
+  {
+   "role": "texture",
+   "name": "T_HookHorror_Bare_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\textures\\T_HookHorror_Bare_BC.png",
+   "sha256": "3fd11046849d2a8ff42f04b4ad3d3c59165f6687a835f48067a2ef52666bf287"
+  },
+  {
+   "role": "texture",
+   "name": "T_HookHorror_Bare_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\textures\\T_HookHorror_Bare_N.png",
+   "sha256": "540fde759ef29cdf6c07a9cbdca03eeb938ea4e51380240f6c504da961134398"
+  },
+  {
+   "role": "texture",
+   "name": "T_HookHorror_Bare_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\textures\\T_HookHorror_Bare_ORM.png",
+   "sha256": "57166803b89e6a2dde07b01e9a37973cfc98a0a46e2eb497ce8f21752c023ac9"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_HookHorror_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "4c57fe949e3521c42e7a21cd8419235bc1efca70decaf388da53618c29560742",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_HookHorror_move_walk",
+   "frames": 37,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "4c57fe949e3521c42e7a21cd8419235bc1efca70decaf388da53618c29560742",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_climb",
+   "take": "AS_HookHorror_move_climb",
+   "frames": 49,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "4c57fe949e3521c42e7a21cd8419235bc1efca70decaf388da53618c29560742",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_hook",
+   "take": "AS_HookHorror_attack_hook",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "4c57fe949e3521c42e7a21cd8419235bc1efca70decaf388da53618c29560742",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_HookHorror_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "4c57fe949e3521c42e7a21cd8419235bc1efca70decaf388da53618c29560742",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_HookHorror_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "4c57fe949e3521c42e7a21cd8419235bc1efca70decaf388da53618c29560742",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\clip_manifest.json",
+   "sha256": "1c7f23c75224f0e3ea50d37f4054351b7a99058e9e31d47610e39d74f1662941"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\SKM_HookHorror.blend",
+   "sha256": "88b16115877c12ad29716b6958f05f359d68b6af9367e9d9e3efff8f19c96237"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\SKM_HookHorror.glb",
+   "sha256": "1b4cbcb73d63a36b12f1fb8dae0413a3b4a187e4ed054035312aa5fea2cc2fdb"
+  }
+ },
+ "all_hashed": true
+}

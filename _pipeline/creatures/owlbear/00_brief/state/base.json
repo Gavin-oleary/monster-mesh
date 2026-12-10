@@ -1,0 +1,1123 @@
+{
+  "schema_version": 2,
+  "character": "owlbear",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:51.414425+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 6008,
+            "sha256": "06ec6db5d441ea6dcb7ba1b98375358f0d7f7620974edcd3e49a32d45a1d76aa"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "dd16b1cb07204d2d86a5c43a3c40bfc5a75c02c40b6075ec6734f4655ef01e28"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T01:12:51.421245+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "bd8e89b0aa6daa2714cd94a95d098ab2597ed86c07b253755a93fa5bc6a83f7f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:51.427674+00:00",
+          "fingerprint": "bd8e89b0aa6daa2714cd94a95d098ab2597ed86c07b253755a93fa5bc6a83f7f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "bd8e89b0aa6daa2714cd94a95d098ab2597ed86c07b253755a93fa5bc6a83f7f"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:51.444221+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 6008,
+            "sha256": "06ec6db5d441ea6dcb7ba1b98375358f0d7f7620974edcd3e49a32d45a1d76aa"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2117,
+            "sha256": "95b62a90b96e12b5befa36433c0eb405df31a1b2a2d28b4d570975a19e5ed13e"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 7631,
+            "sha256": "1ccb1c6d24be0732598765bac6106fd7e8e751b69e16d94d5915e233660aa35a"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "bd8e89b0aa6daa2714cd94a95d098ab2597ed86c07b253755a93fa5bc6a83f7f"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T01:12:51.459821+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "8c53cc1b61977a56a0f03ab1db99d3feb5d7ed27b9d008ea6453b41e06453eae",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:51.479702+00:00",
+          "fingerprint": "8c53cc1b61977a56a0f03ab1db99d3feb5d7ed27b9d008ea6453b41e06453eae",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "8c53cc1b61977a56a0f03ab1db99d3feb5d7ed27b9d008ea6453b41e06453eae"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:22.282658+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 533,
+            "sha256": "13d6d113fc764999545e4361a989bccc8467d03fc97e9352abe8608c41bc1a1e"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "8c53cc1b61977a56a0f03ab1db99d3feb5d7ed27b9d008ea6453b41e06453eae"
+          }
+        },
+        "notes": "Wave-3 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T04:16:22.304982+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "50ad7946111e7a7d8be466f464ac20456de7565ee1f5271ed276b46de49d39c6",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:22.372047+00:00",
+          "fingerprint": "50ad7946111e7a7d8be466f464ac20456de7565ee1f5271ed276b46de49d39c6",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "50ad7946111e7a7d8be466f464ac20456de7565ee1f5271ed276b46de49d39c6"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:22.457214+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\candidate_manifest.json",
+            "bytes": 3222,
+            "sha256": "e5185a8fef86fa11a4e74e38bcf8c0e5bd1937a4e9f2c50c943a70f5f4058dbe"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\SM_owlbear.glb",
+            "bytes": 45509616,
+            "sha256": "51d3240eebbdb1b0671d2e38c0d6d90465a07092dd61b9c551b5d712b99d9c4b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 975582,
+            "sha256": "3c4c3324d7cbe63ff45e6abaace684efb8ee66b34175bfd6fb49ceee7ba4a877"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 1033527,
+            "sha256": "1d46901e612c6cb78ea0d9f7363cd0afa05cda09ec5652cdb3ff488369b67dc0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 930063,
+            "sha256": "1145cf34f739b093b31b79cd2a580b04c288d489158cd5267de947d2655fb9d9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 864016,
+            "sha256": "7fd096d2079c57dfa96aa9d76a022fde8279822b954711a605fb0dc35aa72464"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1431830,
+            "sha256": "d5ed6baa5ac9baf4a010648739c8ae6cd6198140563a6c74f22c068b8eac8ab7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 1027997,
+            "sha256": "d120606135d4132669f233fccc4342537edd794a2a0b1811e60aacbaa04938a6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 891154,
+            "sha256": "0c3b2cc603f9be138feb9c60b2b952a53023aa93a675e3336af222075b2d0fb2"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "50ad7946111e7a7d8be466f464ac20456de7565ee1f5271ed276b46de49d39c6"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-09T04:16:22.534810+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "4b96c55e89b11855b77532c00b0007e58d7d015bd0363acb0c8d4779362c82ad",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:22.631034+00:00",
+          "fingerprint": "4b96c55e89b11855b77532c00b0007e58d7d015bd0363acb0c8d4779362c82ad",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "4b96c55e89b11855b77532c00b0007e58d7d015bd0363acb0c8d4779362c82ad"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:22.765623+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3539,
+            "sha256": "aa0e4f2e6d0c202d39631beaae8ca75f8d7eab0a95566ae310a34e0f787707f9"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 6239,
+            "sha256": "6cfc11469ab136fed14ced41da4e9b242f10900050f303f53e6ed6a49cc1135e"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\SM_owlbear.glb",
+            "bytes": 45509616,
+            "sha256": "51d3240eebbdb1b0671d2e38c0d6d90465a07092dd61b9c551b5d712b99d9c4b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 975582,
+            "sha256": "3c4c3324d7cbe63ff45e6abaace684efb8ee66b34175bfd6fb49ceee7ba4a877"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 1033527,
+            "sha256": "1d46901e612c6cb78ea0d9f7363cd0afa05cda09ec5652cdb3ff488369b67dc0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 930063,
+            "sha256": "1145cf34f739b093b31b79cd2a580b04c288d489158cd5267de947d2655fb9d9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 864016,
+            "sha256": "7fd096d2079c57dfa96aa9d76a022fde8279822b954711a605fb0dc35aa72464"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1431830,
+            "sha256": "d5ed6baa5ac9baf4a010648739c8ae6cd6198140563a6c74f22c068b8eac8ab7"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 1027997,
+            "sha256": "d120606135d4132669f233fccc4342537edd794a2a0b1811e60aacbaa04938a6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 891154,
+            "sha256": "0c3b2cc603f9be138feb9c60b2b952a53023aa93a675e3336af222075b2d0fb2"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "4b96c55e89b11855b77532c00b0007e58d7d015bd0363acb0c8d4779362c82ad"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T04:16:22.898666+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ffe220e2e81dc5b43938a1a92ac368ed478e733b348ec6e535ed91b4e7018bfb",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:23.105780+00:00",
+          "fingerprint": "ffe220e2e81dc5b43938a1a92ac368ed478e733b348ec6e535ed91b4e7018bfb",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ffe220e2e81dc5b43938a1a92ac368ed478e733b348ec6e535ed91b4e7018bfb"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:23.245534+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 83,
+            "sha256": "68b7e2dcedcedabda1e5946770e7c56e561564ffc6308052050145f85585864f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "ffe220e2e81dc5b43938a1a92ac368ed478e733b348ec6e535ed91b4e7018bfb"
+          }
+        },
+        "notes": "MM 5e art; route G",
+        "validation": {
+          "at": "2026-12-09T04:16:23.380385+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "756323d2896845f3c22ef0d43756cc52d9a9962430161c87389f2127fda0a677",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:23.645929+00:00",
+          "fingerprint": "756323d2896845f3c22ef0d43756cc52d9a9962430161c87389f2127fda0a677",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "756323d2896845f3c22ef0d43756cc52d9a9962430161c87389f2127fda0a677"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:23.868397+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 418,
+            "sha256": "13c9be6f5ad920ae820dfcd3cae9ca0c29e1c9a4496610b2f71a4d09c055c30f"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 43127516,
+            "sha256": "ffcca2e7f83e5a9e37a39c38cd51e9e6419f678b3cdeaee1477b55dcd9ef937e"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 43127516,
+            "sha256": "ffcca2e7f83e5a9e37a39c38cd51e9e6419f678b3cdeaee1477b55dcd9ef937e"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "756323d2896845f3c22ef0d43756cc52d9a9962430161c87389f2127fda0a677"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 0, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T04:16:24.064979+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "30983236233a5a2f154d35dc66e41baa1f07727ff8d5089e5b9c55118347245b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:24.413775+00:00",
+          "fingerprint": "30983236233a5a2f154d35dc66e41baa1f07727ff8d5089e5b9c55118347245b",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "30983236233a5a2f154d35dc66e41baa1f07727ff8d5089e5b9c55118347245b"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:24.747611+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\SM_owlbear.glb",
+            "bytes": 45509616,
+            "sha256": "51d3240eebbdb1b0671d2e38c0d6d90465a07092dd61b9c551b5d712b99d9c4b"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\SM_owlbear.blend",
+            "bytes": 43051791,
+            "sha256": "21aa43e8d900ad743435b13cb9ec401be7253866d9eb49830d88a4f62ff10b56"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 5932,
+            "sha256": "a5d5266b8758ced17cda13809df61ab5e878f7eada5d650cff2f7a926cbb4332"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\textures\\T_owlbear_BC.png",
+            "bytes": 14715068,
+            "sha256": "353d89e62de465740fce6262dc1c80e7722e3f6c3e9c8468166d8c132bb56a3b"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 43127516,
+            "sha256": "ffcca2e7f83e5a9e37a39c38cd51e9e6419f678b3cdeaee1477b55dcd9ef937e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\textures\\T_owlbear_BC_raw.png",
+            "bytes": 13867797,
+            "sha256": "52a9f7c95121f027820c0200689aadd58e0cb214c772466525c49838213dea68"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\textures\\T_owlbear_BC.png",
+            "bytes": 14715068,
+            "sha256": "353d89e62de465740fce6262dc1c80e7722e3f6c3e9c8468166d8c132bb56a3b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\textures\\T_owlbear_N.png",
+            "bytes": 12772209,
+            "sha256": "970df22f1d512b014131c278db4f151190e01e35ab626b00598bc3348859b90d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\04_mesh\\finished\\base\\v002\\textures\\T_owlbear_ORM.png",
+            "bytes": 7773571,
+            "sha256": "cf903bf765e30c6d3f905eeb7e76a124d4f0e7388f2e14f903a5f6e0080dbb51"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "30983236233a5a2f154d35dc66e41baa1f07727ff8d5089e5b9c55118347245b"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-09T04:16:25.076746+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=5.522 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 155.0] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:26.172555+00:00",
+          "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "created",
+        "created_at": "2026-12-09T05:03:38.914718+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\SKM_Owlbear.blend",
+            "bytes": 50359088,
+            "sha256": "20feed367a64e368e7ed706cc9451099eb22c4b821929201650ca35a7cd43ef6"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 695,
+            "sha256": "2528f8fa8007bd94aaf220a76baadfd4864ab49ebea9b9fdcf74a782650aea2a"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "8c8252ae15f8ffd3d9fda4c355db79194bb616894e508489e635aa27359d85e7"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 422841,
+            "sha256": "0130aaf56b6ceffec7432d48cfe3537ec3a41a59c646bd23a2fa9b0da6d9b676"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:03:39.279367+00:00",
+          "errors": [
+            "RG-R1 all required family bones present (SKELETON_ANIMATION_STANDARD.md): family_bones_missing=['leg_hind_r'] len_le0 None"
+          ],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "6b8a99c5a916be00e7bbbffcc0118682c30432ef0a19aa09245e03b42da15147",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "6b8a99c5a916be00e7bbbffcc0118682c30432ef0a19aa09245e03b42da15147"
+      },
+      {
+        "version": 2,
+        "status": "created",
+        "created_at": "2026-12-09T05:03:52.024229+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\rig_rec2\\SKM_Owlbear.blend",
+            "bytes": 50359088,
+            "sha256": "20feed367a64e368e7ed706cc9451099eb22c4b821929201650ca35a7cd43ef6"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\rig_rec2\\skeleton_map.json",
+            "bytes": 695,
+            "sha256": "2528f8fa8007bd94aaf220a76baadfd4864ab49ebea9b9fdcf74a782650aea2a"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\rig_rec2\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "8c8252ae15f8ffd3d9fda4c355db79194bb616894e508489e635aa27359d85e7"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\rig_rec2\\deformation_sheet.jpg",
+            "bytes": 422841,
+            "sha256": "0130aaf56b6ceffec7432d48cfe3537ec3a41a59c646bd23a2fa9b0da6d9b676"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py (re-recorded from rig_rec2 after a failed validation)",
+        "validation": {
+          "at": "2026-12-09T05:03:52.407444+00:00",
+          "errors": [
+            "RG-R1 all required family bones present (SKELETON_ANIMATION_STANDARD.md): family_bones_missing=['leg_hind_r'] len_le0 None"
+          ],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "71b148e2f7cc38ddc4cddad4f88cf751bca093c7efc606ad2583010aa89b4c44",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "71b148e2f7cc38ddc4cddad4f88cf751bca093c7efc606ad2583010aa89b4c44"
+      },
+      {
+        "version": 3,
+        "status": "created",
+        "created_at": "2026-12-09T05:46:05.986154+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\rig_rec3\\SKM_Owlbear.blend",
+            "bytes": 50359088,
+            "sha256": "20feed367a64e368e7ed706cc9451099eb22c4b821929201650ca35a7cd43ef6"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\rig_rec3\\skeleton_map.json",
+            "bytes": 695,
+            "sha256": "2528f8fa8007bd94aaf220a76baadfd4864ab49ebea9b9fdcf74a782650aea2a"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\rig_rec3\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "8c8252ae15f8ffd3d9fda4c355db79194bb616894e508489e635aa27359d85e7"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_v001\\rig_rec3\\deformation_sheet.jpg",
+            "bytes": 422841,
+            "sha256": "0130aaf56b6ceffec7432d48cfe3537ec3a41a59c646bd23a2fa9b0da6d9b676"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py (re-recorded from rig_rec3 after a failed validation)",
+        "validation": {
+          "at": "2026-12-09T05:46:06.356989+00:00",
+          "errors": [
+            "RG-R1 all required family bones present (SKELETON_ANIMATION_STANDARD.md): family_bones_missing=['leg_hind_r'] len_le0 None"
+          ],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "c2d3ed28c8ccd74ce931fc50be8103c03cbcb179e74b6a6463cfc5b960155cb0",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "c2d3ed28c8ccd74ce931fc50be8103c03cbcb179e74b6a6463cfc5b960155cb0"
+      },
+      {
+        "version": 4,
+        "status": "approved",
+        "created_at": "2026-12-09T05:46:12.001048+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\SKM_Owlbear.blend",
+            "bytes": 52256398,
+            "sha256": "6f566b813de31b0ed2e3c511bd4be014f274361e0cfd601f24852bc35270c71e"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\skeleton_map.json",
+            "bytes": 850,
+            "sha256": "ade32602c64006a943be53b9960ebc2efe0380715f3b88b1bc72ddcf797537d9"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "5983697839efc075c51e89dfe01013728215d241fa45cffdcca27f02b717a739"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\deformation_sheet.jpg",
+            "bytes": 415308,
+            "sha256": "b64541c9472a36e6941d9223cceb3fa63554c03f5a885da476c3b46dc87b09ad"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c"
+          }
+        },
+        "notes": "SkinTokens rig + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:46:12.388012+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "7e88f1e92b5052032161b2a1727b9e049b78bbe5be12e50896dd7e2422e3f876",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:46:13.093672+00:00",
+          "fingerprint": "7e88f1e92b5052032161b2a1727b9e049b78bbe5be12e50896dd7e2422e3f876",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "7e88f1e92b5052032161b2a1727b9e049b78bbe5be12e50896dd7e2422e3f876"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-09T05:46:13.611898+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\clip_manifest.json",
+            "bytes": 8020,
+            "sha256": "8efac90ebb8d04076bf41193bc504b909376b552c59cec5b83df398a123b052e"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\SKM_Owlbear.blend",
+            "bytes": 52256398,
+            "sha256": "6f566b813de31b0ed2e3c511bd4be014f274361e0cfd601f24852bc35270c71e"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\review\\Owlbear_motion_proof.mp4",
+            "bytes": 1033773,
+            "sha256": "bfda1285f7cfcc7b5536bd5982cdc7f363366952b941bc98b383c21281ec2ef9"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\SKM_Owlbear.glb",
+            "bytes": 49858100,
+            "sha256": "0919846bae94ddd61138475ee40dcfddf550571ca32f112dab698521e6b2b503"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\skintokens_a1\\owlbear_skintokens.glb",
+            "bytes": 49691376,
+            "sha256": "5e7168bc63ece6feff9ad06402aa27c5a06a268e8444a6a596d83a7276004273"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 4,
+            "fingerprint": "7e88f1e92b5052032161b2a1727b9e049b78bbe5be12e50896dd7e2422e3f876"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T05:46:14.287507+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "7de5e639c61cbc1c44a3d8d2726c1cbefa2918d7e7c56400c5b5832d8ddddea9",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "7de5e639c61cbc1c44a3d8d2726c1cbefa2918d7e7c56400c5b5832d8ddddea9"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T01:12:51.406697+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T01:12:51.414456+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:51.421253+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:51.427680+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:12:51.444258+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:51.459831+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:51.479715+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:22.282694+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:22.304992+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:22.314143+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:22.323281+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:22.336396+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:22.372059+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:22.457265+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:22.534821+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:22.631046+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:22.765669+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:22.898676+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:23.105791+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:23.245568+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:23.380395+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:23.645940+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:23.868449+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:24.064988+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:24.413786+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:24.747662+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:25.076756+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=5.522 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 155.0] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:16:25.211615+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:25.347672+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:25.505940+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:25.640810+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:26.172566+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T05:03:38.914765+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:03:39.279380+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [
+        "RG-R1 all required family bones present (SKELETON_ANIMATION_STANDARD.md): family_bones_missing=['leg_hind_r'] len_le0 None"
+      ],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:03:52.024297+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 2
+    },
+    {
+      "time": "2026-12-09T05:03:52.407455+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [
+        "RG-R1 all required family bones present (SKELETON_ANIMATION_STANDARD.md): family_bones_missing=['leg_hind_r'] len_le0 None"
+      ],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:46:05.986201+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 3
+    },
+    {
+      "time": "2026-12-09T05:46:06.357003+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [
+        "RG-R1 all required family bones present (SKELETON_ANIMATION_STANDARD.md): family_bones_missing=['leg_hind_r'] len_le0 None"
+      ],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:46:12.001106+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 4
+    },
+    {
+      "time": "2026-12-09T05:46:12.388022+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:46:13.093690+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 4,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:46:13.611952+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:46:14.287520+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "50ad7946111e7a7d8be466f464ac20456de7565ee1f5271ed276b46de49d39c6",
+      "version": 1,
+      "at": "2026-12-09T04:16:22.314135+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "50ad7946111e7a7d8be466f464ac20456de7565ee1f5271ed276b46de49d39c6",
+      "version": 1,
+      "at": "2026-12-09T04:16:22.323274+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "50ad7946111e7a7d8be466f464ac20456de7565ee1f5271ed276b46de49d39c6",
+      "version": 1,
+      "at": "2026-12-09T04:16:22.336389+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c",
+      "version": 1,
+      "at": "2026-12-09T04:16:25.211602+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c",
+      "version": 1,
+      "at": "2026-12-09T04:16:25.347632+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c",
+      "version": 1,
+      "at": "2026-12-09T04:16:25.505926+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "658659626f8205de3a0cfef904c2e60d5aafc714cad96478361f13e784a6ba4c",
+      "version": 1,
+      "at": "2026-12-09T04:16:25.640797+00:00"
+    }
+  ]
+}

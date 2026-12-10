@@ -1,0 +1,142 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Owlbear",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\09_exports\\packages\\base\\v002\\SKM_Owlbear.fbx",
+   "sha256": "76f8c4b3c40dc018bed736fb8674ee9ebaa2f185e0a55de3a7788a64fb01a8eb"
+  },
+  {
+   "role": "texture",
+   "name": "T_owlbear_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\09_exports\\packages\\base\\v002\\textures\\T_owlbear_BC.png",
+   "sha256": "353d89e62de465740fce6262dc1c80e7722e3f6c3e9c8468166d8c132bb56a3b"
+  },
+  {
+   "role": "texture",
+   "name": "T_owlbear_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\09_exports\\packages\\base\\v002\\textures\\T_owlbear_N.png",
+   "sha256": "970df22f1d512b014131c278db4f151190e01e35ab626b00598bc3348859b90d"
+  },
+  {
+   "role": "texture",
+   "name": "T_owlbear_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\09_exports\\packages\\base\\v002\\textures\\T_owlbear_ORM.png",
+   "sha256": "cf903bf765e30c6d3f905eeb7e76a124d4f0e7388f2e14f903a5f6e0080dbb51"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Owlbear_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "76f8c4b3c40dc018bed736fb8674ee9ebaa2f185e0a55de3a7788a64fb01a8eb",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Owlbear_move_walk",
+   "frames": 16,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "76f8c4b3c40dc018bed736fb8674ee9ebaa2f185e0a55de3a7788a64fb01a8eb",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_climb",
+   "take": "AS_Owlbear_move_climb",
+   "frames": 49,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "76f8c4b3c40dc018bed736fb8674ee9ebaa2f185e0a55de3a7788a64fb01a8eb",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_beak",
+   "take": "AS_Owlbear_attack_beak",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "76f8c4b3c40dc018bed736fb8674ee9ebaa2f185e0a55de3a7788a64fb01a8eb",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_claws",
+   "take": "AS_Owlbear_attack_claws",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "76f8c4b3c40dc018bed736fb8674ee9ebaa2f185e0a55de3a7788a64fb01a8eb",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_rend",
+   "take": "AS_Owlbear_attack_rend",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "76f8c4b3c40dc018bed736fb8674ee9ebaa2f185e0a55de3a7788a64fb01a8eb",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Owlbear_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "76f8c4b3c40dc018bed736fb8674ee9ebaa2f185e0a55de3a7788a64fb01a8eb",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Owlbear_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "76f8c4b3c40dc018bed736fb8674ee9ebaa2f185e0a55de3a7788a64fb01a8eb",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\clip_manifest.json",
+   "sha256": "8efac90ebb8d04076bf41193bc504b909376b552c59cec5b83df398a123b052e"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\SKM_Owlbear.blend",
+   "sha256": "6f566b813de31b0ed2e3c511bd4be014f274361e0cfd601f24852bc35270c71e"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\owlbear\\07_rig\\base\\motion_proof_qs_st_v001\\SKM_Owlbear.glb",
+   "sha256": "0919846bae94ddd61138475ee40dcfddf550571ca32f112dab698521e6b2b503"
+  }
+ },
+ "all_hashed": true
+}

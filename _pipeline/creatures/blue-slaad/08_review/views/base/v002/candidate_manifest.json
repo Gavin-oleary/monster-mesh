@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "blue-slaad",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blue-slaad\\04_mesh\\finished\\base\\v002\\SM_blue-slaad.glb",
+  "sha256": "aee11554b4819149966e697dd0826d721d901e912cd5d051d71f3791e53f50c2"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blue-slaad\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "ce6b636b916ee2aeaae005d96d9de49199b47dfcb930881d5f7bfcf3bd6b88aa",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blue-slaad\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "feff524d2b9e39b5c0c94fab67f72f49c1e8debd877ca2b2db4e9d18e3f7ded6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blue-slaad\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "c41b440c40f1a1eec00d7ac3621a17d067ef5cfaa34f6cc4a80319724932fbb0",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blue-slaad\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "e4278d6559eccf238249ff78c416e2e431b1badf553910515637eb0be9e7325d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blue-slaad\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "ba6286f8bebc29e94d6cea96d3a0197b4d7826cf4e285a4732cfcdcf74eee0b5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blue-slaad\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "78ba9cb6a2f53e7f7ea8b0f9a980556432f792a566c2d2a8d3bad9e7ab5fd042",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\blue-slaad\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  254.9,
+  283.1,
+  244.0
+ ]
+}

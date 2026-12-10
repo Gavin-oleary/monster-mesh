@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "black-dragon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "e8627f196fc6ef4bb0124c6a344fc25855d6524344ebca690dee806be0eee7b8",
+  "tris": 396362,
+  "non_manifold_edges": 248024,
+  "boundary_edges": 248024,
+  "shells": 28039,
+  "largest_shell_faces": 3261
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001",
+  "slug": "black-dragon",
+  "measure": "length",
+  "target_cm": 1200.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.034748002728384866
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 313909,
+  "bbox_cm": [
+   1396.25,
+   1200.0,
+   973.95
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 1200.0,
+  "target_cm": 1200.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_black-dragon_BC_raw.png",
+   "px": 4096,
+   "sha256": "8386d1c9b54605a50cf482086f4b24db462d49d19c96cf88bcdef05e85e48525"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_black-dragon_BC.png",
+   "px": 4096,
+   "sha256": "733837b8883107b91f5211c3b9a6b7e018e1f7a7352aebb6a8615e6a90d548fe"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_black-dragon_N.png",
+   "px": 4096,
+   "sha256": "d20cb439de64b219cb4b608cf3e096ef7b86b39675f9a94fc5c0fc7bd2c3e8e0"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\textures\\T_black-dragon_ORM.png",
+   "px": 4096,
+   "sha256": "e04cd97df1626ca34079e0292ae703bd08232eb281585cc3f8d0c918eb43a2c2"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4748882055282593,
+  "lum_down": 0.08484012633562088,
+  "ratio_up_over_down": 5.597,
+  "bc_srgb_p02_p98": [
+   0.0,
+   187.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4829404354095459,
+    "lum_down": 0.09071040153503418,
+    "ratio_up_over_down": 5.324,
+    "bc_srgb_p02_p98": [
+     0.0,
+     192.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.1594,
+    -1.5496,
+    -0.5605,
+    0.1722,
+    0.5108,
+    0.3977,
+    -2.0897,
+    -1.0918,
+    -0.1582,
+    0.1814,
+    0.4022,
+    0.3196,
+    -1.437,
+    -1.0081,
+    -0.0775,
+    0.1546,
+    0.2685,
+    0.25,
+    -0.4378,
+    -0.415,
+    -0.2905,
+    -0.0118,
+    0.1329,
+    0.1975,
+    -0.2383,
+    -0.2228,
+    -0.3146,
+    -0.001,
+    0.0105,
+    0.0797,
+    -0.2079,
+    -0.0571,
+    -0.1997,
+    -0.154,
+    -0.0456,
+    0.0278,
+    -0.2728,
+    -0.2653,
+    -0.2763,
+    -0.1135,
+    -0.0384,
+    -0.1086,
+    -0.1788,
+    -0.1638,
+    -0.1768,
+    -0.0745,
+    -0.0186,
+    -0.0465,
+    -0.2588,
+    -0.2823,
+    -0.1792,
+    -0.0564,
+    -0.0018,
+    0.0336,
+    -0.3368,
+    -0.0864,
+    -0.1587,
+    0.0001,
+    0.0849,
+    0.1422,
+    -0.0885,
+    -0.3994,
+    -0.2861,
+    -0.0973,
+    0.0416,
+    0.2091,
+    0.1677,
+    -0.3231,
+    -0.2567,
+    -0.2907,
+    -0.0227,
+    0.233
+   ],
+   "shade_p05_p95": [
+    0.66,
+    1.495
+   ],
+   "after": {
+    "lum_up": 0.4748882055282593,
+    "lum_down": 0.08484012633562088,
+    "ratio_up_over_down": 5.597,
+    "bc_srgb_p02_p98": [
+     0.0,
+     187.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     90.4,
+     97.6,
+     93.7
+    ],
+    "before_mean_srgb": [
+     51.0,
+     52.6,
+     52.4
+    ],
+    "spread_gain": [
+     0.7,
+     0.7,
+     0.7
+    ],
+    "after": {
+     "lum_up": 0.5646141767501831,
+     "lum_down": 0.2915843725204468,
+     "ratio_up_over_down": 1.936,
+     "bc_srgb_p02_p98": [
+      59.2,
+      190.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\SM_black-dragon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\SM_black-dragon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.12,
+  "orient_scale": 3.17,
+  "remesh_decimate": 3.18,
+  "uv": 0.61,
+  "bake_emit": 17.02,
+  "bake_normal": 4.61,
+  "bake_objnormal": 5.21,
+  "bake_ao": 5.63,
+  "delight_check": 7.75,
+  "export": 1.35,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

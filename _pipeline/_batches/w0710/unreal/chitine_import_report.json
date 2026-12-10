@@ -1,0 +1,67 @@
+{
+ "slug": "chitine",
+ "asset": "Chitine",
+ "dest": "/Game/ASOT/Creatures/Chitine",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Chitine/SKM_Chitine",
+  "SK": "/Game/ASOT/Creatures/Chitine/SK_Chitine",
+  "PHYS": "/Game/ASOT/Creatures/Chitine/PHYS_Chitine",
+  "ABP": "/Game/ASOT/Creatures/Chitine/ABP_Chitine",
+  "BP": "/Game/ASOT/Creatures/Chitine/BP_Chitine",
+  "MI": "/Game/ASOT/Creatures/Chitine/Materials/MI_Chitine",
+  "T_BC": "/Game/ASOT/Creatures/Chitine/Textures/T_Chitine_BC",
+  "T_N": "/Game/ASOT/Creatures/Chitine/Textures/T_Chitine_N",
+  "T_ORM": "/Game/ASOT/Creatures/Chitine/Textures/T_Chitine_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Chitine/Materials/MI_Chitine.MI_Chitine"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Chitine/Animations/AS_Chitine_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Chitine/Animations/AS_Chitine_move_walk",
+   "length_s": 0.5,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_climb",
+   "asset": "/Game/ASOT/Creatures/Chitine/Animations/AS_Chitine_move_climb",
+   "length_s": 1.6,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_dagger",
+   "asset": "/Game/ASOT/Creatures/Chitine/Animations/AS_Chitine_attack_dagger",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Chitine/Animations/AS_Chitine_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Chitine/Animations/AS_Chitine_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

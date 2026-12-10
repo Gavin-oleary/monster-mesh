@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "awakened-tree",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "ceb104f32f884238081ec9e37bba66516bdec4c6a9240fd04ca363913476fdb7",
+  "tris": 391627,
+  "non_manifold_edges": 220117,
+  "boundary_edges": 220116,
+  "shells": 18240,
+  "largest_shell_faces": 1654
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001",
+  "slug": "awakened-tree",
+  "measure": "height",
+  "target_cm": 600.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.014921600275246532
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 310500,
+  "bbox_cm": [
+   565.03,
+   419.72,
+   600.0
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "height",
+  "measured_cm": 600.0,
+  "target_cm": 600.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\textures\\T_awakened-tree_BC_raw.png",
+   "px": 4096,
+   "sha256": "65f424d48ad6105cfe1a56730d8cc65cfafa499d2d1e097612f39fbc6ed7687f"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\textures\\T_awakened-tree_BC.png",
+   "px": 4096,
+   "sha256": "9d983c20e9fc321098bf8a1452ebba5e2c63e0b0efa2192cd68742d5037ee51b"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\textures\\T_awakened-tree_N.png",
+   "px": 4096,
+   "sha256": "d683396a0e4e6f08eb47888fe369aaf55955a9fbafac5a0a99d25da9075cda30"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\textures\\T_awakened-tree_ORM.png",
+   "px": 4096,
+   "sha256": "78a0269b9250173612b6cb19444d41d400fd0daa6d422e8cc55a0e171ec4f9ee"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2607986032962799,
+  "lum_down": 0.03523796424269676,
+  "ratio_up_over_down": 7.401,
+  "bc_srgb_p02_p98": [
+   0.0,
+   102.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2638218402862549,
+    "lum_down": 0.034844376146793365,
+    "ratio_up_over_down": 7.571,
+    "bc_srgb_p02_p98": [
+     0.0,
+     104.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.5124,
+    -1.8405,
+    -0.6949,
+    0.017,
+    0.1491,
+    -0.0387,
+    -2.3949,
+    -1.5094,
+    -0.6148,
+    -0.0975,
+    0.1958,
+    0.3324,
+    -1.7756,
+    -1.3988,
+    -0.647,
+    -0.0396,
+    0.1799,
+    0.344,
+    -0.8841,
+    -1.386,
+    -0.7326,
+    -0.0644,
+    0.1547,
+    0.3065,
+    -0.9082,
+    -1.0989,
+    -0.7225,
+    -0.0299,
+    0.155,
+    0.2686,
+    -0.4742,
+    -0.7217,
+    -0.5302,
+    -0.0399,
+    0.0922,
+    0.2279,
+    -0.1493,
+    -0.5311,
+    -0.344,
+    -0.1085,
+    0.0543,
+    0.2185,
+    -0.0225,
+    -0.2323,
+    -0.2781,
+    -0.1502,
+    -0.0364,
+    0.1002,
+    -0.0065,
+    -0.1484,
+    -0.2686,
+    -0.167,
+    -0.0321,
+    0.0767,
+    0.1306,
+    -0.0997,
+    -0.1622,
+    -0.167,
+    -0.0213,
+    0.1479,
+    -0.1866,
+    -0.0481,
+    -0.0828,
+    -0.101,
+    -0.0517,
+    0.1832,
+    -0.178,
+    -0.0159,
+    -0.1394,
+    -0.0905,
+    -0.0346,
+    0.3483
+   ],
+   "shade_p05_p95": [
+    0.524,
+    1.394
+   ],
+   "after": {
+    "lum_up": 0.2607986032962799,
+    "lum_down": 0.03523796424269676,
+    "ratio_up_over_down": 7.401,
+    "bc_srgb_p02_p98": [
+     0.0,
+     102.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     81.5,
+     68.2,
+     67.4
+    ],
+    "before_mean_srgb": [
+     28.0,
+     24.2,
+     21.5
+    ],
+    "spread_gain": [
+     0.933,
+     1.008,
+     1.139
+    ],
+    "after": {
+     "lum_up": 0.4414258599281311,
+     "lum_down": 0.2162218689918518,
+     "ratio_up_over_down": 2.042,
+     "bc_srgb_p02_p98": [
+      46.2,
+      148.5
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\SM_awakened-tree.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\SM_awakened-tree.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\awakened-tree\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.31,
+  "orient_scale": 3.36,
+  "remesh_decimate": 4.0,
+  "uv": 0.76,
+  "bake_emit": 19.2,
+  "bake_normal": 4.71,
+  "bake_objnormal": 6.03,
+  "bake_ao": 6.03,
+  "delight_check": 7.74,
+  "export": 1.73,
+  "renders": 0.85
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

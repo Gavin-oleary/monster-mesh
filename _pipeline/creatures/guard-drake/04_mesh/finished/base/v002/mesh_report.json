@@ -1,0 +1,206 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "GuardDrake",
+ "tool": "mesh_finish.py 0.2.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "sha256": "b681b44b8c247993b45ae11c30d7bd24933c4c84803ba8e0c86cbddb5d35e7be",
+  "tris": 282481,
+  "non_manifold_edges": 148799,
+  "boundary_edges": 148799,
+  "shells": 9881,
+  "largest_shell_faces": 1981
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002",
+  "slug": "GuardDrake",
+  "measure": "length",
+  "target_cm": 180.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "voxel_m": 0.004476399984188786
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 157219,
+  "bbox_cm": [
+   58.68,
+   180.0,
+   61.46
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 180.0,
+  "target_cm": 180.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\textures\\T_GuardDrake_BC_raw.png",
+   "px": 4096,
+   "sha256": "bd7ad2cf02db69c940f93aea987df082b35ba86dd72ce02912036784f902d398"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\textures\\T_GuardDrake_BC.png",
+   "px": 4096,
+   "sha256": "8eec97b93d35fa1bea61710a9fe88aaf0281872319b8b520f69e44d505fb8a6c"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\textures\\T_GuardDrake_N.png",
+   "px": 4096,
+   "sha256": "1d4771457c43ca0120de9773f2b365ed2caf61ccd4686ed7801c43df3fc99f7b"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\textures\\T_GuardDrake_ORM.png",
+   "px": 4096,
+   "sha256": "e571520397c6bc01475acb0dffd02d64e48398832a16aab94d04d914b5c58bac"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2162109762430191,
+  "lum_down": 0.14000459015369415,
+  "ratio_up_over_down": 1.544,
+  "bc_srgb_p02_p98": [
+   30.0,
+   98.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.24153384566307068,
+    "lum_down": 0.04205095395445824,
+    "ratio_up_over_down": 5.744,
+    "bc_srgb_p02_p98": [
+     0.0,
+     100.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.6855,
+    -1.3078,
+    -0.5422,
+    0.0336,
+    -0.0846,
+    -0.4733,
+    -1.6376,
+    -1.4089,
+    -0.5588,
+    0.0021,
+    -0.3122,
+    -0.2401,
+    -2.2322,
+    -1.533,
+    -0.5897,
+    -0.3865,
+    -0.316,
+    -0.0341,
+    -2.2039,
+    -1.429,
+    -0.7373,
+    -0.3822,
+    -0.2897,
+    0.1929,
+    -2.0566,
+    -1.2513,
+    -0.7741,
+    -0.2905,
+    -0.2272,
+    0.0761,
+    0.0,
+    -1.0668,
+    -0.7564,
+    -0.2072,
+    -0.0257,
+    0.0898,
+    0.0,
+    -1.2019,
+    -0.7439,
+    -0.2429,
+    0.1075,
+    0.1091,
+    0.0,
+    -1.3309,
+    -0.8177,
+    -0.2179,
+    0.0982,
+    0.0924,
+    0.333,
+    -0.5467,
+    -0.3662,
+    -0.3452,
+    0.0753,
+    0.2674,
+    0.0,
+    -0.6966,
+    -0.44,
+    -0.2345,
+    0.0146,
+    0.3287,
+    0.0,
+    -0.515,
+    -0.341,
+    -0.1828,
+    -0.0269,
+    0.405,
+    0.0,
+    -0.5415,
+    -0.3764,
+    -0.2498,
+    0.0563,
+    0.3081
+   ],
+   "shade_p05_p95": [
+    0.623,
+    1.499
+   ],
+   "after": {
+    "lum_up": 0.2162109762430191,
+    "lum_down": 0.14000459015369415,
+    "ratio_up_over_down": 1.544,
+    "bc_srgb_p02_p98": [
+     30.0,
+     98.1
+    ]
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\SM_GuardDrake.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\SM_GuardDrake.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 0.86,
+  "orient_scale": 1.53,
+  "remesh_decimate": 0.65,
+  "uv": 0.33,
+  "bake_emit": 15.34,
+  "bake_normal": 4.41,
+  "bake_objnormal": 4.75,
+  "bake_ao": 5.02,
+  "delight_check": 5.79,
+  "export": 1.13,
+  "renders": 0.72
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

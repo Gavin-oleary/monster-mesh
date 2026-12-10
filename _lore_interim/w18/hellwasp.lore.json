@@ -1,0 +1,151 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Hellwasp",
+ "slug": "hellwasp",
+ "index_id": "hellwasp-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Hellwasp",
+   "source": "BGDIA",
+   "file": "bestiary_bgdia.json",
+   "file_sha256": "bf7944ef642e1aec29a0d490e0e75614eca51bbf372833e3cab386a869ebdd08",
+   "pointer": "/monster/22",
+   "statblock_sha256": "f588c6b2bbb0c0e01324945b54d2cc2caec2b4531d93866319b59254fbf2f513",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Hellwasp",
+   "kind": "fr_wiki",
+   "title": "Hellwasp",
+   "url": "https://forgottenrealms.fandom.com/wiki/Hellwasp",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "hellwasp.lore.01",
+   "category": "appearance",
+   "text": "Large insect with a tough carapace, sword-like talons on its legs and a big stinger; thin metallic wings that drone.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hellwasp",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Baldur's Gate: Descent into Avernus",
+     "adventurers league/Tipping the Scales",
+     "Monster Manual 3 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "hellwasp.lore.02",
+   "category": "behaviour",
+   "text": "Aggressive, ruthless hive fiends, unswervingly loyal to their queen; telepathic.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hellwasp",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Baldur's Gate: Descent into Avernus",
+     "Monster Manual 3 4th edition"
+    ]
+   }
+  },
+  {
+   "id": "hellwasp.lore.03",
+   "category": "scale",
+   "text": "Large fiend; modelled about 8 ft (240 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hellwasp",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "hellwasp.lore.04",
+   "category": "combat",
+   "text": "Fights deftly in the air with talons; the sting injects a fiery paralytic poison. Slow on land.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hellwasp",
+    "locator": "Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3 4th edition",
+     "Baldur's Gate: Descent into Avernus",
+     "adventurers league/The Swarmed Heart"
+    ]
+   }
+  },
+  {
+   "id": "hellwasp.lore.05",
+   "category": "habitat",
+   "text": "Hives in the Nine Hells.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hellwasp",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Baldur's Gate: Descent into Avernus",
+     "adventurers league/Tipping the Scales",
+     "Monster Manual 3 4th edition"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Hellwasp"
+  ],
+  "scale": [
+   "wiki-Hellwasp"
+  ],
+  "behaviour": [
+   "wiki-Hellwasp"
+  ],
+  "habitat": [
+   "wiki-Hellwasp"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

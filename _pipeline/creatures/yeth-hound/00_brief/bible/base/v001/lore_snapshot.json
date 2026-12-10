@@ -1,0 +1,172 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Yeth Hound",
+ "slug": "yeth-hound",
+ "index_id": "yeth-hound-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Yeth Hound",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/251",
+   "statblock_sha256": "42b39f71614fbaee249518301a53575e6372d49ca075a290a150f65d6c4bef48",
+   "size": [
+    "L"
+   ],
+   "type": "fey",
+   "cr": "4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Yeth Hound",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/135",
+   "statblock_sha256": "d4658664ca812c7fdd6b7ac59d7debe4a2908ea63d13f3bdd3e5015cff43456f",
+   "size": [
+    "L"
+   ],
+   "type": "fey",
+   "cr": "4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Yeth_hound",
+   "kind": "fr_wiki",
+   "title": "Yeth hound",
+   "url": "https://forgottenrealms.fandom.com/wiki/Yeth_hound",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "yeth-hound.lore.01",
+   "category": "appearance",
+   "text": "Large night-black greyhound with a strangely human-like face, red glowing eyes and short horn-like ears.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeth_hound",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual II 1st edition",
+     "Volo's Guide to Monsters",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "yeth-hound.lore.02",
+   "category": "behaviour",
+   "text": "Obedient pack hunter that serves evil masters and fears sunlight.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeth_hound",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix",
+     "Monster Manual II 1st edition",
+     "Monster Manual 3.5",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "yeth-hound.lore.03",
+   "category": "scale",
+   "text": "Large fey; modelled about 8 ft (240 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeth_hound",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "yeth-hound.lore.04",
+   "category": "combat",
+   "text": "Bites and a baying that frightens prey.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeth_hound",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual II 1st edition",
+     "Volo's Guide to Monsters",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "yeth-hound.lore.05",
+   "category": "habitat",
+   "text": "Wilderness at night; dens by day.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeth_hound",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Planescape Appendix",
+     "Monster Manual II 1st edition",
+     "Monster Manual 3.5",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Yeth_hound"
+  ],
+  "scale": [
+   "wiki-Yeth_hound"
+  ],
+  "behaviour": [
+   "wiki-Yeth_hound"
+  ],
+  "habitat": [
+   "wiki-Yeth_hound"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

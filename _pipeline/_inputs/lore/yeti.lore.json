@@ -1,0 +1,202 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Yeti",
+ "slug": "yeti",
+ "index_id": "yeti-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Yeti",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/430",
+   "statblock_sha256": "27da0efabc2e046d482819af93214a54f4be097be1bded99a9b7cdd89ad26149",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Yeti",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/484",
+   "statblock_sha256": "5c9aae3d7216af6b14dd6dcc850791885a39efa1729f0ce412069c499fa1a45f",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Yeti",
+   "kind": "fr_wiki",
+   "title": "Yeti",
+   "url": "https://forgottenrealms.fandom.com/wiki/Yeti",
+   "revid": 1113823,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1113823",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Yeti",
+   "present": true,
+   "chars": 2692,
+   "images": [
+    "bestiary/MM/Yeti.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Yeti",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "yeti.lore.01",
+   "category": "appearance",
+   "text": "Upright cross between a human and a bear, with heavy white fur that turns brown in short northern summers.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeti",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113823",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "A Reader's Guide to R. A. Salvatore's the Legend of Drizzt",
+     "Frostburn"
+    ]
+   }
+  },
+  {
+   "id": "yeti.lore.02",
+   "category": "appearance",
+   "text": "Extra translucent eyelid lets it see through snowstorms; big clawed hands.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeti",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113823",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "A Reader's Guide to R. A. Salvatore's the Legend of Drizzt",
+     "Frostburn"
+    ]
+   }
+  },
+  {
+   "id": "yeti.lore.03",
+   "category": "scale",
+   "text": "Stands about 8 ft (244 cm) and weighs around 400 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeti",
+    "locator": "infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113823",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 3 4th edition",
+     "Frostburn",
+     "Oriental Adventures (3rd edition)",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Forgotten Realms Campaign Setting 3rd edition",
+     "game/Neverwinter",
+     "The Great Glacier",
+     "The Horde/Volume I",
+     "Dungeon Master's Guide 5th edition",
+     "The North: Guide to the Savage Frontier/Tables-1-15",
+     "A Reader's Guide to R. A. Salvatore's the Legend of Drizzt",
+     "game/Baldur's Gate II: The Black Pits II – Gladiators of Thay"
+    ]
+   }
+  },
+  {
+   "id": "yeti.lore.04",
+   "category": "behaviour",
+   "text": "Ambushes from snow or long grass; fights with claws and crushing grip; its gaze can freeze a startled victim.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeti",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113823",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Frostburn",
+     "dragon/127/The Ecology of the Yeti",
+     "A Reader's Guide to R. A. Salvatore's the Legend of Drizzt",
+     "Monstrous Manual"
+    ]
+   }
+  },
+  {
+   "id": "yeti.lore.05",
+   "category": "habitat",
+   "text": "Glaciers and high valleys, especially Icewind Dale and the Spine of the World.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yeti",
+    "locator": "Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113823",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "game/Neverwinter Nights: Doom of Icewind Dale",
+     "Forgotten Realms Campaign Setting 3rd edition",
+     "The Horde/Volume II",
+     "The Shining South (1993)",
+     "Desert of Desolation",
+     "The Great Glacier"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Yeti"
+  ],
+  "scale": [
+   "wiki-Yeti"
+  ],
+  "behaviour": [
+   "wiki-Yeti"
+  ],
+  "habitat": [
+   "wiki-Yeti"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

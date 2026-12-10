@@ -1,0 +1,206 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "behir",
+ "tool": "mesh_finish.py 0.2.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "sha256": "5f23cde141c0ac2e06265c5709c189c159b209305f6c62542889854db012ec00",
+  "tris": 392675,
+  "non_manifold_edges": 210817,
+  "boundary_edges": 210817,
+  "shells": 14004,
+  "largest_shell_faces": 4465
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001",
+  "slug": "behir",
+  "measure": "length",
+  "target_cm": 1219.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "voxel_m": 0.03031917652228383
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 350671,
+  "bbox_cm": [
+   744.19,
+   1219.0,
+   687.09
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 1219.0,
+  "target_cm": 1219.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\textures\\T_behir_BC_raw.png",
+   "px": 4096,
+   "sha256": "dad151d1b642a85e4eecbe35e5651791942f7601edf501271769212d9946f0f8"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\textures\\T_behir_BC.png",
+   "px": 4096,
+   "sha256": "678d6030d7a4832922b062c3ae1f524e4b9be0c9da515a0161125d858003ab05"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\textures\\T_behir_N.png",
+   "px": 4096,
+   "sha256": "8a7714eaf1da3d5ab29adde29b570da4244d5bbb2675b9abd9d44395ae82589d"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\textures\\T_behir_ORM.png",
+   "px": 4096,
+   "sha256": "485511592981052f661cde0132a225f53ed3744a9efd4346bd0fcc19df58cedf"
+  }
+ },
+ "delight": {
+  "lum_up": 0.16372385621070862,
+  "lum_down": 0.12615153193473816,
+  "ratio_up_over_down": 1.298,
+  "bc_srgb_p02_p98": [
+   30.0,
+   84.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.1280847191810608,
+    "lum_down": 0.025238268077373505,
+    "ratio_up_over_down": 5.075,
+    "bc_srgb_p02_p98": [
+     0.0,
+     88.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.2258,
+    0.8461,
+    0.3176,
+    0.6037,
+    0.9646,
+    -0.0501,
+    -0.2825,
+    0.7744,
+    0.5068,
+    0.3904,
+    0.2344,
+    0.2441,
+    -0.2247,
+    0.2814,
+    0.5114,
+    0.328,
+    0.2562,
+    0.124,
+    -0.0263,
+    0.3112,
+    0.1432,
+    0.2989,
+    0.1838,
+    0.1624,
+    0.0374,
+    0.0643,
+    -0.1369,
+    0.2327,
+    0.3027,
+    0.2446,
+    -0.0148,
+    0.063,
+    -0.0693,
+    0.0642,
+    0.2692,
+    0.2865,
+    -0.0827,
+    0.3084,
+    0.1304,
+    0.0828,
+    0.2864,
+    0.2647,
+    -0.1077,
+    0.297,
+    0.0596,
+    0.1539,
+    0.3289,
+    0.2326,
+    -0.2327,
+    0.752,
+    -0.1889,
+    0.0598,
+    0.1413,
+    0.1292,
+    -0.2566,
+    0.9149,
+    -0.0185,
+    0.096,
+    -0.0336,
+    -0.073,
+    -0.2009,
+    0.6146,
+    0.4493,
+    -0.1068,
+    -0.145,
+    -0.1487,
+    -0.2545,
+    1.2728,
+    0.4779,
+    0.1529,
+    -0.2515,
+    -0.2922
+   ],
+   "shade_p05_p95": [
+    0.754,
+    1.478
+   ],
+   "after": {
+    "lum_up": 0.16372385621070862,
+    "lum_down": 0.12615153193473816,
+    "ratio_up_over_down": 1.298,
+    "bc_srgb_p02_p98": [
+     30.0,
+     84.1
+    ]
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\SM_behir.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\SM_behir.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\behir\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.23,
+  "orient_scale": 4.14,
+  "remesh_decimate": 6.51,
+  "uv": 0.85,
+  "bake_emit": 20.03,
+  "bake_normal": 5.21,
+  "bake_objnormal": 6.23,
+  "bake_ao": 6.69,
+  "delight_check": 5.84,
+  "export": 1.42,
+  "renders": 0.72
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,216 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "blink-dog",
+ "index_id": "blink-dog-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Blink Dog",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/57",
+    "statblock_sha256": "45b6a107d79b4b2473a6520507a783f005b260548036ee1ee1f82667d8aea787",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/67",
+    "statblock_sha256": "1af9e6c086f2fcde9d6ed0d919a45f081d168b1cbe5255313b788d0f22f9dfe0",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "fey",
+  "size_category": "M",
+  "cr": "1/4"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 120,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "blink-dog.lore.03",
+     "source_id": "wiki-Blink_dog",
+     "locator": "Intro (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 90.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "blink-dog.lore.01",
+    "text": "Intelligent canine with yellow-brown fur and large ears.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "blink-dog.lore.01",
+     "source_id": "wiki-Blink_dog",
+     "locator": "Intro"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "fur",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Blink dog",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.blink_dog.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_teleport",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Teleport",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "blink-dog.lore.02",
+    "text": "Teleports short distances at will (blinks).",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "blink-dog.lore.02",
+     "source_id": "wiki-Blink_dog",
+     "locator": "Intro"
+    }
+   },
+   {
+    "id": "blink-dog.lore.04",
+    "text": "Keen senses: sees in the dark and tracks by scent.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "blink-dog.lore.04",
+     "source_id": "wiki-Blink_dog",
+     "locator": "Abilities"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "blink-dog.lore.json",
+  "source_sha256": "887dd772acdfdda05876f6451b37a2272f8e29d6660cccc5ed2ae93693f06703",
+  "fact_ids": [
+   "blink-dog.lore.01",
+   "blink-dog.lore.02",
+   "blink-dog.lore.03",
+   "blink-dog.lore.04",
+   "blink-dog.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "quadruped",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

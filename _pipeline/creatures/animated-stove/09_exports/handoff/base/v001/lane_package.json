@@ -1,0 +1,187 @@
+{
+ "format": "asot.creature_lane_package",
+ "schema_version": "0.1.0",
+ "created": "2026-12-07T22:16:24+00:00",
+ "slug": "animated-stove",
+ "variant": "base",
+ "name": "Animated Stove",
+ "bible": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\bible\\base\\v002\\creature.json",
+ "asset_keys": [
+  {
+   "asset_key": "creature.animated_stove.base",
+   "actor_class": "/Game/ASOT/Creatures/AnimatedStove/BP_AnimatedStove.BP_AnimatedStove_C",
+   "content_root": "/Game/ASOT/Creatures/AnimatedStove",
+   "shared_dependencies": [
+    "/Game/ASOT/Creatures/_Shared/M_CreatureMaster",
+    "/Game/ASOT/Creatures/_Shared/AN_Hit"
+   ],
+   "assets": {
+    "SKM": "/Game/ASOT/Creatures/AnimatedStove/SKM_AnimatedStove",
+    "SK": "/Game/ASOT/Creatures/AnimatedStove/SK_AnimatedStove",
+    "PHYS": "/Game/ASOT/Creatures/AnimatedStove/PHYS_AnimatedStove",
+    "ABP": "/Game/ASOT/Creatures/AnimatedStove/ABP_AnimatedStove",
+    "BP": "/Game/ASOT/Creatures/AnimatedStove/BP_AnimatedStove",
+    "MI": "/Game/ASOT/Creatures/AnimatedStove/Materials/MI_AnimatedStove",
+    "T_BC": "/Game/ASOT/Creatures/AnimatedStove/Textures/T_AnimatedStove_BC",
+    "T_N": "/Game/ASOT/Creatures/AnimatedStove/Textures/T_AnimatedStove_N",
+    "T_ORM": "/Game/ASOT/Creatures/AnimatedStove/Textures/T_AnimatedStove_ORM"
+   },
+   "source_project": "X:\\UE_Projects\\ASOT_YP_Rebuild"
+  }
+ ],
+ "statblock_binding": {
+  "primary": {
+   "source": "WDMM",
+   "file": "bestiary_wdmm.json",
+   "file_sha256": "f519ba22a0dd34d48025d5bc9d1d9a9d7c1be6034cf652787f264ab6ef10971f",
+   "pointer": "/monster/5",
+   "statblock_sha256": "eae78beac31f8b3092f3ae31786d6e1d02bb10fe863f3a92647d16f15b968aff",
+   "role": "primary",
+   "file_sha_ok": true,
+   "statblock_sha_recomputed": "eae78beac31f8b3092f3ae31786d6e1d02bb10fe863f3a92647d16f15b968aff",
+   "statblock_sha_ok": true,
+   "name_in_file": "Animated Stove",
+   "speed": {
+    "walk": 30
+   }
+  },
+  "all_pins": [
+   {
+    "source": "WDMM",
+    "file": "bestiary_wdmm.json",
+    "file_sha256": "f519ba22a0dd34d48025d5bc9d1d9a9d7c1be6034cf652787f264ab6ef10971f",
+    "pointer": "/monster/5",
+    "statblock_sha256": "eae78beac31f8b3092f3ae31786d6e1d02bb10fe863f3a92647d16f15b968aff",
+    "role": "primary",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "eae78beac31f8b3092f3ae31786d6e1d02bb10fe863f3a92647d16f15b968aff",
+    "statblock_sha_ok": true,
+    "name_in_file": "Animated Stove",
+    "speed": {
+     "walk": 30
+    }
+   }
+  ],
+  "note": "pin = file sha256 + JSON pointer + canonical entry sha256 (draft_bible.canon_sha)"
+ },
+ "statblock_pins_ok": true,
+ "catalog_entry": {
+  "asset_key": "creature.animated_stove.base",
+  "actor_class": "/Game/ASOT/Creatures/AnimatedStove/BP_AnimatedStove.BP_AnimatedStove_C",
+  "note": "for the scene UASOTAssemblyCatalog; the Yawning Portal catalog list is hard-coded in ASOTDmGameMode.cpp, so the integration owner adds it"
+ },
+ "layout_example": {
+  "id": "animated-stove_01",
+  "asset_key": "creature.animated_stove.base",
+  "translation_cm": [
+   0,
+   0,
+   0
+  ],
+  "quaternion": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ],
+  "entity": {
+   "id": "cc:instance:waterdeep-1482:animated_stove_01",
+   "campaign_id": "waterdeep-1482"
+  }
+ },
+ "body_contract": {
+  "units": "cm",
+  "up": "Z",
+  "forward": "+X",
+  "forward_ok": true,
+  "root_bone": "root",
+  "origin": "ground",
+  "query_collision": true,
+  "simulate_physics": false,
+  "capsule_cm": {
+   "radius": 44.7,
+   "half_height": 100.0
+  },
+  "size_error_pct": -0.0,
+  "render_path": "nanite_skinned",
+  "nanite_ok": true,
+  "crowd_gpu_ms_24_copies": 0.138,
+  "root_motion": "from montages; idle has none",
+  "hit_notify": "_Shared/AN_Hit on attack clips",
+  "clips": [
+   {
+    "id": "idle",
+    "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_idle",
+    "length_s": 2.0,
+    "root_motion": false,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_walk",
+    "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_move_walk",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "attack_slam",
+    "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_attack_slam",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.533
+   },
+   {
+    "id": "attack_belch_fire",
+    "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_attack_belch_fire",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.3
+   },
+   {
+    "id": "hit_react",
+    "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_hit_react",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "death",
+    "asset": "/Game/ASOT/Creatures/AnimatedStove/Animations/AS_AnimatedStove_death",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   }
+  ]
+ },
+ "movement": {
+  "statblock_walk_ft": 30,
+  "statblock_walk_cm_per_round": 914.4,
+  "note": "ASOT reads walk speed from the statblock; the move clip is not yet matched to it (MP-4 warning)"
+ },
+ "approvals": {
+  "look_canon": "approved",
+  "mesh_finish": "approved",
+  "rig": "approved",
+  "motion_proof": "approved",
+  "export": "approved",
+  "unreal_stage": "approved"
+ },
+ "provenance": {
+  "pipeline": "CREATURE_BIBLE_FIRST_V1",
+  "mesh_route": "B",
+  "licence_basis": "ASOT is private and non-commercial (Gavin, D1 2026-12-05)",
+  "lore": "provisional_lore (D6 stopgap)"
+ },
+ "migration": {
+  "how": "Migrate /Game/ASOT/Creatures/AnimatedStove (and _Shared) from the staging project into ASOT_Unreal via the Dnd-Engine lane; this package does not write the live project.",
+  "owner": "integration owner (D19, not named yet)"
+ },
+ "known_issues": [
+  "leg names fl/fr mirrored"
+ ]
+}

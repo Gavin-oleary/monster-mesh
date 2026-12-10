@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "osyluth",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\04_mesh\\finished\\base\\v001\\SM_osyluth.glb",
+  "sha256": "f9f45b9c8c9a83d3a781ba5c1659cb60c542e06975248e9358c3703fd591d420"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "c8bfb993bf05f736b5e271f0a61dcc25461736c442a7ab1ccc67847ed446539c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "71c8af4fed2c35322ff1918d5b936d578f448c1d23d0f5ba5adda72e5746fabb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "3cf61e068dc9af026746287863d9bbd3ea7ba1e7536ee5ac5601d5cde568e35b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "1bdc072491ef2b0bde974d569e582aa61fd97c2839b50fa01c9ed00fab4583ec",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "e883efa28f7c92a8cb02fa685f80093ba9443d630c31ad1ec9c4705835bdf916",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "bd5c71d610e2480a90bf5d6c7a1dd00635f8d8b765d21c97a65529f35e5239ff",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\osyluth\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  444.3,
+  329.7,
+  274.0
+ ]
+}

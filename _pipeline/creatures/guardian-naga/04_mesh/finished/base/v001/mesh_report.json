@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "guardian-naga",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "4c49e21f46fb1da97121a41bff29744fe41bb52e847704fe86db9e6abd37e12d",
+  "tris": 381692,
+  "non_manifold_edges": 212348,
+  "boundary_edges": 212348,
+  "shells": 16043,
+  "largest_shell_faces": 9463
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001",
+  "slug": "guardian-naga",
+  "measure": "length",
+  "target_cm": 610.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.015167494628063256
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 267302,
+  "bbox_cm": [
+   555.77,
+   609.95,
+   596.63
+  ],
+  "origin_z_min_cm": -0.004,
+  "measure": "length",
+  "measured_cm": 609.95,
+  "target_cm": 610.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\textures\\T_guardian-naga_BC_raw.png",
+   "px": 4096,
+   "sha256": "a10c75676ea915f083fb0e0d0e76b98a0b753c16a97df4df4f1d46accfa63d12"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\textures\\T_guardian-naga_BC.png",
+   "px": 4096,
+   "sha256": "e69cf829ef96704f64b8be071099c779021adf84caaa9d4777a4d5549de80448"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\textures\\T_guardian-naga_N.png",
+   "px": 4096,
+   "sha256": "92fc1ac3beb90372aed749799d90875adfb86a798771eee52f66ce640434ca6a"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\textures\\T_guardian-naga_ORM.png",
+   "px": 4096,
+   "sha256": "4fa603af4e791c7f7d9f70b87c0b781fc3bdbc622bc5fec8ac69771c87546c6d"
+  }
+ },
+ "delight": {
+  "lum_up": 0.38553765416145325,
+  "lum_down": 0.06445790827274323,
+  "ratio_up_over_down": 5.981,
+  "bc_srgb_p02_p98": [
+   0.0,
+   200.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.436318963766098,
+    "lum_down": 0.0693967342376709,
+    "ratio_up_over_down": 6.287,
+    "bc_srgb_p02_p98": [
+     0.0,
+     200.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6,
+    -0.9755,
+    -0.3047,
+    -0.2353,
+    -0.3021,
+    1.6479,
+    -0.671,
+    -0.8431,
+    -0.6022,
+    -0.2558,
+    -0.2939,
+    0.5868,
+    -0.4947,
+    -0.6845,
+    -0.4047,
+    -0.1977,
+    -0.1966,
+    0.2578,
+    -0.4093,
+    -0.472,
+    -0.3423,
+    0.0211,
+    0.2033,
+    0.3283,
+    -0.4813,
+    -0.3245,
+    -0.7112,
+    -0.1128,
+    -0.1245,
+    0.1646,
+    -0.3842,
+    -0.2227,
+    -0.5931,
+    -0.4166,
+    -0.1629,
+    0.121,
+    -0.3203,
+    -0.1365,
+    -0.4995,
+    -0.3932,
+    -0.2258,
+    0.0227,
+    -0.3041,
+    -0.228,
+    -0.3752,
+    -0.4581,
+    -0.0403,
+    -0.0258,
+    -0.3215,
+    0.1613,
+    -0.3155,
+    -0.265,
+    0.3579,
+    0.252,
+    -0.2154,
+    0.4728,
+    -0.428,
+    -0.492,
+    -0.3229,
+    -0.0866,
+    -0.0879,
+    0.7726,
+    0.1331,
+    -0.6333,
+    -0.6463,
+    -0.411,
+    0.2498,
+    1.6624,
+    1.6271,
+    1.4775,
+    0.5587,
+    -0.1316
+   ],
+   "shade_p05_p95": [
+    0.511,
+    4.0
+   ],
+   "after": {
+    "lum_up": 0.38553765416145325,
+    "lum_down": 0.06445790827274323,
+    "ratio_up_over_down": 5.981,
+    "bc_srgb_p02_p98": [
+     0.0,
+     200.5
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     92.7,
+     93.3,
+     61.1
+    ],
+    "before_mean_srgb": [
+     41.1,
+     41.2,
+     31.8
+    ],
+    "spread_gain": [
+     0.846,
+     0.87,
+     0.967
+    ],
+    "after": {
+     "lum_up": 0.5519334673881531,
+     "lum_down": 0.273742139339447,
+     "ratio_up_over_down": 2.016,
+     "bc_srgb_p02_p98": [
+      55.6,
+      230.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\SM_guardian-naga.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\SM_guardian-naga.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\guardian-naga\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.39,
+  "orient_scale": 6.54,
+  "remesh_decimate": 13.92,
+  "uv": 0.46,
+  "bake_emit": 16.96,
+  "bake_normal": 4.41,
+  "bake_objnormal": 5.11,
+  "bake_ao": 6.39,
+  "delight_check": 7.56,
+  "export": 1.04,
+  "renders": 0.68
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

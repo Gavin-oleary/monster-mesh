@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "black-dragon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\04_mesh\\finished\\base\\v002\\SM_black-dragon.glb",
+  "sha256": "f0f45d62248803d07aaf458e4aad96d9a059b6f7b413761f2d8d93f913c28ebd"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "680e3a7233711b981823ac9990010eea47a68da10be10aa759daa9a5bc64ac6c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "243fed4a2fbbab20fad32038d5be776d7e78a3b925dcac714e5eadae657c14a6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "8af9428ceb432f428270f6f50742b1d47a9b813ba1f11b4f720b60fd39998d89",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "1cbdf48c38d41c442d6a64bd015d4300968b7095dc5c623162413ff86055507f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "64a448be528d2a35ef4080794d8eb8335af275d62253e9216eb84b7fa7e3fd0d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "1243b17f8ce3172c49cb585edd1429cb653826f67b717fb3a3e7a95882c78352",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "79a2a1243b64357f0f7688e6d17c70d57c5ebde0d3d413fce6257c4a00d8a1cc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\black-dragon\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  1031.3,
+  1200.0,
+  837.1
+ ]
+}

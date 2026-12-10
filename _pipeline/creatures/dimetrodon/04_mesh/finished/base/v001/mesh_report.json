@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "dimetrodon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "dfa1cf52caa0bcb0b18304bb3238e8f3cf2c35f69f24590b2987479f081ac71c",
+  "tris": 371358,
+  "non_manifold_edges": 121888,
+  "boundary_edges": 121888,
+  "shells": 5444,
+  "largest_shell_faces": 3441
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001",
+  "slug": "dimetrodon",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.012094671092108152
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 226539,
+  "bbox_cm": [
+   486.51,
+   300.04,
+   342.59
+  ],
+  "origin_z_min_cm": -0.004,
+  "measure": "length",
+  "measured_cm": 300.04,
+  "target_cm": 300.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\textures\\T_dimetrodon_BC_raw.png",
+   "px": 4096,
+   "sha256": "d4a2a4788e62b740d7b4585f6038779df7d07d3890219033952c1ff12cd4767a"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\textures\\T_dimetrodon_BC.png",
+   "px": 4096,
+   "sha256": "7d5401ef2b10387fe34564c3c058ca9ad59cace678bd548c669e511f76e9376f"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\textures\\T_dimetrodon_N.png",
+   "px": 4096,
+   "sha256": "d57713eb60fa27941dd9ba8a78141e3079353d0fdb76fdf8cfea7accd4a74412"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\textures\\T_dimetrodon_ORM.png",
+   "px": 4096,
+   "sha256": "747af0c10ca5b2abb09a65511fc5a6a39f5c9dd650797aa729cd2162db14e749"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2191491425037384,
+  "lum_down": 0.045676883310079575,
+  "ratio_up_over_down": 4.798,
+  "bc_srgb_p02_p98": [
+   0.0,
+   81.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.23194710910320282,
+    "lum_down": 0.05146846920251846,
+    "ratio_up_over_down": 4.507,
+    "bc_srgb_p02_p98": [
+     0.0,
+     83.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.8744,
+    -0.7655,
+    0.0733,
+    0.5311,
+    0.5428,
+    0.7444,
+    -1.9385,
+    -0.5434,
+    0.0946,
+    0.2809,
+    0.1333,
+    0.1905,
+    -1.8849,
+    -0.4505,
+    0.0033,
+    0.0615,
+    0.0073,
+    0.0866,
+    -1.4878,
+    -0.6882,
+    -0.2519,
+    -0.0855,
+    -0.111,
+    0.0175,
+    -0.9382,
+    -0.3683,
+    -0.36,
+    -0.1928,
+    -0.279,
+    -0.2244,
+    -0.6857,
+    -0.0861,
+    -0.2572,
+    -0.1686,
+    -0.2837,
+    -0.3427,
+    -0.2632,
+    0.1948,
+    -0.0252,
+    -0.0678,
+    -0.2019,
+    -0.2608,
+    0.3099,
+    0.2473,
+    0.0513,
+    -0.086,
+    -0.174,
+    -0.1557,
+    0.5776,
+    0.1892,
+    -0.0161,
+    -0.1128,
+    -0.0655,
+    0.0328,
+    0.8918,
+    0.2387,
+    0.1364,
+    -0.0035,
+    0.0273,
+    0.1412,
+    0.1908,
+    0.1107,
+    0.1394,
+    0.0298,
+    0.0218,
+    0.2224,
+    -0.0835,
+    0.1183,
+    0.1463,
+    0.0183,
+    0.1088,
+    0.2192
+   ],
+   "shade_p05_p95": [
+    0.71,
+    2.105
+   ],
+   "after": {
+    "lum_up": 0.2191491425037384,
+    "lum_down": 0.045676883310079575,
+    "ratio_up_over_down": 4.798,
+    "bc_srgb_p02_p98": [
+     0.0,
+     81.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     90.3,
+     69.3,
+     63.0
+    ],
+    "before_mean_srgb": [
+     37.0,
+     28.5,
+     20.5
+    ],
+    "spread_gain": [
+     0.7,
+     0.783,
+     0.988
+    ],
+    "after": {
+     "lum_up": 0.36635470390319824,
+     "lum_down": 0.232855886220932,
+     "ratio_up_over_down": 1.573,
+     "bc_srgb_p02_p98": [
+      50.4,
+      113.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\SM_dimetrodon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\SM_dimetrodon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\dimetrodon\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.18,
+  "orient_scale": 3.06,
+  "remesh_decimate": 4.31,
+  "uv": 0.45,
+  "bake_emit": 17.0,
+  "bake_normal": 4.54,
+  "bake_objnormal": 5.0,
+  "bake_ao": 6.06,
+  "delight_check": 7.85,
+  "export": 1.46,
+  "renders": 0.84
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

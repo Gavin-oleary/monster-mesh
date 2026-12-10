@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "giant-crab",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "d30342e7a31aaebbb71460e11273166c20bd177046ff208bd8bc60add3655766",
+  "tris": 395187,
+  "non_manifold_edges": 130277,
+  "boundary_edges": 130277,
+  "shells": 6708,
+  "largest_shell_faces": 6482
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001",
+  "slug": "giant-crab",
+  "measure": "length",
+  "target_cm": 120.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.002983272174208374
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 263549,
+  "bbox_cm": [
+   118.5,
+   120.0,
+   79.98
+  ],
+  "origin_z_min_cm": -0.002,
+  "measure": "length",
+  "measured_cm": 120.0,
+  "target_cm": 120.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\textures\\T_giant-crab_BC_raw.png",
+   "px": 4096,
+   "sha256": "e12e32d38d042aca35b1759b020a492a861c4a20f8e9e0dd16d08d868f1a6616"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\textures\\T_giant-crab_BC.png",
+   "px": 4096,
+   "sha256": "ad7ff383b94c497d6376b3609268111041b713b3f49cc1d87a2be548a4b0ccc8"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\textures\\T_giant-crab_N.png",
+   "px": 4096,
+   "sha256": "0c965043ebe1a92d5eee07f798ea3cca001dd4847009d3f0bb927eeef9a5fbe9"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\textures\\T_giant-crab_ORM.png",
+   "px": 4096,
+   "sha256": "3459fc1ad79c905bec72ae7fa544271a63a82e30cec9b69fca0c4454a01d594c"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4428078532218933,
+  "lum_down": 0.07756209373474121,
+  "ratio_up_over_down": 5.709,
+  "bc_srgb_p02_p98": [
+   0.0,
+   178.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.47490862011909485,
+    "lum_down": 0.0739654079079628,
+    "ratio_up_over_down": 6.421,
+    "bc_srgb_p02_p98": [
+     0.0,
+     171.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.5565,
+    -1.6566,
+    -0.4915,
+    0.1636,
+    0.4619,
+    0.5352,
+    -0.3473,
+    -0.7047,
+    -0.2072,
+    0.1373,
+    0.342,
+    0.3495,
+    -0.2255,
+    -0.5062,
+    -0.0494,
+    0.1868,
+    0.2485,
+    -0.034,
+    -0.1725,
+    -0.593,
+    -0.1397,
+    0.2312,
+    0.1888,
+    -0.1612,
+    -0.1264,
+    -0.6309,
+    -0.2924,
+    0.2182,
+    0.214,
+    0.0592,
+    -0.0943,
+    -0.5308,
+    -0.2164,
+    0.1901,
+    0.1887,
+    0.1408,
+    -0.0317,
+    -0.3811,
+    -0.0166,
+    0.0911,
+    0.1665,
+    0.2153,
+    -0.0208,
+    -0.1486,
+    0.1057,
+    0.0168,
+    0.1376,
+    0.2458,
+    -0.0896,
+    -0.1549,
+    -0.1203,
+    0.0158,
+    0.1771,
+    0.2192,
+    0.0058,
+    -0.2334,
+    0.0877,
+    0.2105,
+    0.2502,
+    0.1557,
+    0.2015,
+    -0.3084,
+    0.1216,
+    0.2081,
+    0.3376,
+    0.0787,
+    0.4201,
+    -0.5985,
+    0.2713,
+    0.4114,
+    0.1838,
+    0.0815
+   ],
+   "shade_p05_p95": [
+    0.573,
+    1.522
+   ],
+   "after": {
+    "lum_up": 0.4428078532218933,
+    "lum_down": 0.07756209373474121,
+    "ratio_up_over_down": 5.709,
+    "bc_srgb_p02_p98": [
+     0.0,
+     178.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     165.2,
+     121.5,
+     66.9
+    ],
+    "before_mean_srgb": [
+     56.9,
+     43.0,
+     25.4
+    ],
+    "spread_gain": [
+     0.851,
+     0.947,
+     1.194
+    ],
+    "after": {
+     "lum_up": 0.7342711091041565,
+     "lum_down": 0.4021186828613281,
+     "ratio_up_over_down": 1.826,
+     "bc_srgb_p02_p98": [
+      85.2,
+      234.3
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\SM_giant-crab.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\SM_giant-crab.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-crab\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.24,
+  "orient_scale": 6.04,
+  "remesh_decimate": 12.97,
+  "uv": 0.5,
+  "bake_emit": 16.84,
+  "bake_normal": 4.34,
+  "bake_objnormal": 5.12,
+  "bake_ao": 5.86,
+  "delight_check": 7.79,
+  "export": 1.22,
+  "renders": 0.84
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

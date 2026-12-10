@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "manticore",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\04_mesh\\finished\\base\\v002\\SM_manticore.glb",
+  "sha256": "57fce1ee0b9427d130693518505817cade28e3a90d70e53ccc7f6aab7685e16a"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "4ccaaf3c783a235c23407e0aef95492c6de090d1ae4e865b024608abf763411b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "8dd5dcd428385ebccdf9910505dc6ecd340c71087987269e4f075956dc7b87e5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "70dcbee77232d6367a7524947781db0b41e2d8ecd21d215db84d319e15e52fcc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "cc39b98a52d6fa11619e912324cb474bd40192c4c7aaaedd9d9a7c186d9cbe58",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "64421c6528193539297cb2fda02a0bee81bf7b9fb56d7f002748885ddf7fa520",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "099cf2e557bc3da0575a4a28dcf2d5c6dc4689925c7618781d771640aa2d98f5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "6de90bf74a672390d231911b6a9a40b9e284c6cf7f58d217c9f2d5d661f2966c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\manticore\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  285.2,
+  305.0,
+  240.7
+ ]
+}

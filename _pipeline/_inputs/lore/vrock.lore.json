@@ -1,0 +1,197 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Vrock",
+ "slug": "vrock",
+ "index_id": "vrock-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Vrock",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/408",
+   "statblock_sha256": "519d646836b4f9afbcbfe76cefdbcf5e84d172f2abb9baa7b4e9095d84e5b659",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "6",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Vrock",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/459",
+   "statblock_sha256": "f44c912fbb34b2906213e011e9028879f1ac930cae63a918447a07177120843e",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "6",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Vrock",
+   "kind": "fr_wiki",
+   "title": "Vrock",
+   "url": "https://forgottenrealms.fandom.com/wiki/Vrock",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Vrock",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Vrock",
+   "present": true,
+   "chars": 505,
+   "images": [
+    "bestiary/XMM/Vrock.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "vrock.lore.01",
+   "category": "appearance",
+   "text": "Demon like a cross between a vulture and a human, with a long neck and beaked head.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Vrock",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "The Paladins"
+    ]
+   }
+  },
+  {
+   "id": "vrock.lore.02",
+   "category": "appearance",
+   "text": "Grey feathered body and broad feathered wings; clawed hands and talons.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Vrock",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "The Paladins"
+    ]
+   }
+  },
+  {
+   "id": "vrock.lore.03",
+   "category": "scale",
+   "text": "About 8 ft (244 cm) tall and 500 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Vrock",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition",
+     "The Paladins"
+    ]
+   }
+  },
+  {
+   "id": "vrock.lore.04",
+   "category": "behaviour",
+   "text": "Attacks with beak and talons, releases spores and a stunning screech.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Vrock",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Faces of Evil: The Fiends",
+     "Heroes of Battle",
+     "Monstrous Compendium Planescape Appendix",
+     "Monster Manual 3.5",
+     "Hellbound: The Blood War/The Dark of the War"
+    ]
+   }
+  },
+  {
+   "id": "vrock.lore.05",
+   "category": "habitat",
+   "text": "The Abyss.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Vrock",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Vrock"
+  ],
+  "scale": [
+   "wiki-Vrock"
+  ],
+  "behaviour": [
+   "wiki-Vrock"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

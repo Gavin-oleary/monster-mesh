@@ -1,0 +1,82 @@
+{
+ "slug": "troll",
+ "asset": "Troll",
+ "bounds_cm": [
+  205.76,
+  179.42,
+  283.9
+ ],
+ "render_bounds_after_nanite_cm": [
+  205.76,
+  179.42,
+  283.9
+ ],
+ "expect_cm": {
+  "axis": "height",
+  "value": 274
+ },
+ "measured_cm": 283.9,
+ "height_error_pct": 3.61,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 89.7,
+  "half_height": 142.0
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  -48.7,
+  25.15,
+  241.36
+ ],
+ "forward_ok": true,
+ "forward_note": "measured by ue_lineup.py in lineup_v004: head bone minus actor location",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": 0.337,
+ "crowd_note": "PD-01 proxy: GPUTime median over 80 frames, 24 idle copies in view minus empty view, editor -RenderOffScreen on SAGE (not a packaged-game number)",
+ "facing": {
+  "head_bone": "bone_5",
+  "head_minus_actor_cm": [
+   25.2,
+   48.7,
+   241.4
+  ],
+  "forward_ok": true,
+  "mesh_yaw_deg": -90
+ },
+ "crowd": {
+  "frame_ms_empty": 9.16,
+  "frame_ms_24_copies": 8.92,
+  "delta_ms": -0.25,
+  "method": "csvprofile 80 frames, median; editor -RenderOffScreen on SAGE; 0 vs 24 copies in view",
+  "csv_order": [
+   "empty",
+   "24_copies"
+  ],
+  "csv": {
+   "empty": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151115).csv",
+   "24_copies": "X:/UE_Projects/ASOT_YP_Rebuild/Saved/Profiling/CSV/Profile(20261207_151117).csv"
+  },
+  "gpu_ms_empty": 2.133,
+  "gpu_ms_24_copies": 2.47,
+  "gpu_delta_ms": 0.337,
+  "render_thread_delta_ms": 0.0,
+  "gpu_col": "GPUTime",
+  "gpu_cols_seen": [
+   "GPU/RayTracingGeometry",
+   "GPU/DistanceFields",
+   "GPU/AllocateRendertargets",
+   "GPU/VisibilityCommands",
+   "GPU/UpdateLumenSceneBuffers",
+   "GPU/NaniteStreaming",
+   "GPU/NaniteReadback",
+   "GPU/FXSystemPreRender"
+  ]
+ },
+ "screenshots": [
+  "pilot_run\\unreal\\lineup_v004\\troll.png",
+  "pilot_run\\unreal\\lineup_v004\\lineup.png"
+ ]
+}

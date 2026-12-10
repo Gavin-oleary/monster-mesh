@@ -1,0 +1,17 @@
+{
+ "format": "asot.creature_overrides",
+ "schema_version": "0.1.0",
+ "note": "Phase 4 wave 16 provisional overrides (Claude, 2026-12-10); facts from _lore_interim/w16",
+ "notes": {
+  "aurochs": "Wild bull, 300 cm long.",
+  "barbazu": "Bearded devil with glaive, 183 cm.",
+  "barghest": "Goblin-wolf fiend, 244 cm long.",
+  "blue-slaad": "Hunched frog-like slaad, 244 cm."
+ },
+ "creatures": {
+  "aurochs": {"family": "quadruped", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 300, "fact_id": "aurochs.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Aurochs", "default": true}], "materials": [{"part": "body", "surface": "fur", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "barbazu": {"family": "biped_monster", "stance": "upright_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 183, "fact_id": "barbazu.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Bearded devil", "default": true}], "materials": [{"part": "body", "surface": "scales", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "barghest": {"family": "quadruped", "stance": "quadruped", "route": "G", "primary_measure": "length", "measures": {"length": {"cm": 244, "fact_id": "barghest.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Barghest", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]},
+  "blue-slaad": {"family": "biped_monster", "stance": "hunched_biped", "route": "G", "primary_measure": "height", "measures": {"height": {"cm": 244, "fact_id": "blue-slaad.lore.03"}}, "canon_edition": "5e/5.5e", "variants": [{"id": "base", "kind": "base", "label": "Blue slaad", "default": true}], "materials": [{"part": "body", "surface": "skin", "shading": "default_lit"}], "provisional": ["PD-03", "PD-04", "PD-07"]}
+ }
+}

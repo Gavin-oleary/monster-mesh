@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "death-slaad",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "7f12e585a8f9247f50e6d2c7361dd121159cf1bd2db9dc1428db0b62262959c9",
+  "tris": 373422,
+  "non_manifold_edges": 106190,
+  "boundary_edges": 106190,
+  "shells": 4166,
+  "largest_shell_faces": 3873
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002",
+  "slug": "death-slaad",
+  "measure": "height",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006067030635247853
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 254762,
+  "bbox_cm": [
+   202.83,
+   232.28,
+   244.01
+  ],
+  "origin_z_min_cm": -0.005,
+  "measure": "height",
+  "measured_cm": 244.01,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\textures\\T_death-slaad_BC_raw.png",
+   "px": 4096,
+   "sha256": "3f158403a8069c668f0b7b6a5e84a78b7706f6dbf25911d135e4efe5899c3a5d"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\textures\\T_death-slaad_BC.png",
+   "px": 4096,
+   "sha256": "0d3eb14ba3eda717038462e182182c2d42cbbc911dafe1d6121e0a82dbde2773"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\textures\\T_death-slaad_N.png",
+   "px": 4096,
+   "sha256": "1c9b75a800956dd0eac33cae8291e7668e977af3fc6812babab55358195ba77b"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\textures\\T_death-slaad_ORM.png",
+   "px": 4096,
+   "sha256": "8640d5d9e5b0bf8e5d4ffd1b1eb9c103d33e46f5b88172b4595e617c8ad75b0e"
+  }
+ },
+ "delight": {
+  "lum_up": 0.22709833085536957,
+  "lum_down": 0.04153316095471382,
+  "ratio_up_over_down": 5.468,
+  "bc_srgb_p02_p98": [
+   0.0,
+   88.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.22040237486362457,
+    "lum_down": 0.04184480011463165,
+    "ratio_up_over_down": 5.267,
+    "bc_srgb_p02_p98": [
+     0.0,
+     87.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.0824,
+    -0.9136,
+    -0.216,
+    0.1401,
+    0.3029,
+    -0.0269,
+    -1.035,
+    -0.8329,
+    -0.2674,
+    0.0408,
+    0.2421,
+    0.2343,
+    -0.8711,
+    -0.7486,
+    -0.1823,
+    0.0355,
+    0.1486,
+    0.2289,
+    -0.194,
+    -0.4957,
+    -0.3361,
+    -0.0626,
+    0.095,
+    0.1514,
+    -0.0719,
+    -0.4437,
+    -0.5007,
+    -0.0758,
+    0.0118,
+    0.1116,
+    -0.1453,
+    -0.3311,
+    -0.3952,
+    -0.1005,
+    -0.0883,
+    0.0871,
+    -0.1078,
+    -0.1901,
+    -0.1445,
+    -0.0956,
+    -0.0434,
+    0.0962,
+    -0.0588,
+    0.105,
+    -0.107,
+    -0.1362,
+    -0.0468,
+    0.1152,
+    -0.0276,
+    0.1064,
+    0.0533,
+    -0.1675,
+    -0.0972,
+    0.1221,
+    0.051,
+    0.0883,
+    0.1775,
+    -0.0663,
+    -0.1393,
+    0.0774,
+    -0.306,
+    -0.0494,
+    0.147,
+    -0.0386,
+    -0.1764,
+    0.0021,
+    -0.5921,
+    -0.2715,
+    0.0804,
+    0.0722,
+    -0.0982,
+    -0.2614
+   ],
+   "shade_p05_p95": [
+    0.718,
+    1.274
+   ],
+   "after": {
+    "lum_up": 0.22709833085536957,
+    "lum_down": 0.04153316095471382,
+    "ratio_up_over_down": 5.468,
+    "bc_srgb_p02_p98": [
+     0.0,
+     88.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     75.6,
+     67.1,
+     66.4
+    ],
+    "before_mean_srgb": [
+     28.2,
+     27.7,
+     26.5
+    ],
+    "spread_gain": [
+     0.954,
+     1.019,
+     1.112
+    ],
+    "after": {
+     "lum_up": 0.38984745740890503,
+     "lum_down": 0.20210880041122437,
+     "ratio_up_over_down": 1.929,
+     "bc_srgb_p02_p98": [
+      40.8,
+      129.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\SM_death-slaad.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\SM_death-slaad.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\death-slaad\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.12,
+  "orient_scale": 4.93,
+  "remesh_decimate": 11.15,
+  "uv": 0.5,
+  "bake_emit": 18.16,
+  "bake_normal": 4.83,
+  "bake_objnormal": 5.43,
+  "bake_ao": 5.75,
+  "delight_check": 8.68,
+  "export": 1.2,
+  "renders": 0.73
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

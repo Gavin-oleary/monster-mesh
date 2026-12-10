@@ -1,0 +1,145 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Giant Venomous Snake",
+ "slug": "giant-venomous-snake",
+ "index_id": "giant-venomous-snake-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Giant Venomous Snake",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/195",
+   "statblock_sha256": "7b4210d331941fc2ae78238c84bc8c17c4ea0755aac26fe08835fa39ff07e5f3",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1/4",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Giant_poisonous_snake",
+   "kind": "fr_wiki",
+   "title": "Giant venomous snake",
+   "url": "https://forgottenrealms.fandom.com/wiki/Giant_poisonous_snake",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "giant-venomous-snake.lore.01",
+   "category": "appearance",
+   "text": "Larger, deadlier version of an ordinary venomous snake, as long as or longer than a human.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_poisonous_snake",
+    "locator": "Intro",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "giant-venomous-snake.lore.02",
+   "category": "behaviour",
+   "text": "Roams in groups of up to six, biting with venom and swallowing prey whole.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_poisonous_snake",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "dragon/237/The Dragon's Bestiary: Venomous!"
+    ]
+   }
+  },
+  {
+   "id": "giant-venomous-snake.lore.03",
+   "category": "scale",
+   "text": "Medium beast; modelled about 10 ft (300 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_poisonous_snake",
+    "locator": "Intro (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "giant-venomous-snake.lore.04",
+   "category": "combat",
+   "text": "Injects venom through hollow fangs; some species also constrict small creatures.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_poisonous_snake",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "dragon/237/The Dragon's Bestiary: Venomous!"
+    ]
+   }
+  },
+  {
+   "id": "giant-venomous-snake.lore.05",
+   "category": "habitat",
+   "text": "Warm jungles and wilds across Faerun.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Giant_poisonous_snake",
+    "locator": "Habitat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Elminster's Ecologies/Cormanthor",
+     "Desert of Desolation"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Giant_poisonous_snake"
+  ],
+  "scale": [
+   "wiki-Giant_poisonous_snake"
+  ],
+  "behaviour": [
+   "wiki-Giant_poisonous_snake"
+  ],
+  "habitat": [
+   "wiki-Giant_poisonous_snake"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

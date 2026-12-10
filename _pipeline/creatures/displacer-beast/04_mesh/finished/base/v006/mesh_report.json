@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "displacer-beast",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "sha256": "a5fb02ed9e9b28b78dd5be6d9155dba25068e6dc77ed04fe84d6e120a2690adf",
+  "tris": 396429,
+  "non_manifold_edges": 179035,
+  "boundary_edges": 179032,
+  "shells": 11369,
+  "largest_shell_faces": 3509
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\02_generation\\jobs\\base\\spark_pixal_a2\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006",
+  "slug": "displacer-beast",
+  "measure": "length",
+  "target_cm": 274.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": -90.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+  "voxel_m": 0.006817380672725703
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 206926,
+  "bbox_cm": [
+   141.14,
+   274.01,
+   152.2
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 274.01,
+  "target_cm": 274.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\textures\\T_displacer-beast_BC_raw.png",
+   "px": 4096,
+   "sha256": "94b756bb85a29e80f05a785bb791c3a7f6233dd099a7263e27f92f259c00c545"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\textures\\T_displacer-beast_BC.png",
+   "px": 4096,
+   "sha256": "78760f6faaf322a788088a51a4d29caf60510915afecc5950e7a7afed56d08af"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\textures\\T_displacer-beast_N.png",
+   "px": 4096,
+   "sha256": "47d6e012abdddf4794e66f4923a1871bfcc326bab0ee528dd98538520c89cd5a"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\textures\\T_displacer-beast_ORM.png",
+   "px": 4096,
+   "sha256": "b404048bf813b38eac5b16cc08c06376ee2a21da1358bb9c0eb62da31a26f5f4"
+  }
+ },
+ "delight": {
+  "lum_up": 0.15198247134685516,
+  "lum_down": 0.025176074355840683,
+  "ratio_up_over_down": 6.037,
+  "bc_srgb_p02_p98": [
+   0.0,
+   67.2
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.13638059794902802,
+    "lum_down": 0.02159801311790943,
+    "ratio_up_over_down": 6.314,
+    "bc_srgb_p02_p98": [
+     0.0,
+     67.5
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.1839,
+    -0.2342,
+    -0.3216,
+    -0.1936,
+    0.0089,
+    0.0855,
+    -0.1487,
+    0.0315,
+    0.056,
+    0.1782,
+    0.1462,
+    0.1239,
+    -0.1397,
+    0.1784,
+    0.1918,
+    0.3045,
+    0.2865,
+    0.1047,
+    -0.1451,
+    0.3291,
+    0.2029,
+    0.2761,
+    0.2765,
+    0.0535,
+    -0.1223,
+    0.2427,
+    0.0522,
+    0.2144,
+    0.1696,
+    0.0004,
+    -0.1961,
+    0.2804,
+    0.0516,
+    -0.0169,
+    0.0569,
+    -0.0521,
+    -0.2808,
+    0.3325,
+    0.0781,
+    -0.056,
+    0.0548,
+    0.0704,
+    -0.1775,
+    0.2803,
+    0.1101,
+    -0.0423,
+    0.0375,
+    0.1331,
+    -0.0768,
+    0.1277,
+    0.0518,
+    -0.097,
+    -0.0973,
+    0.0935,
+    -0.0038,
+    -0.0603,
+    0.1833,
+    -0.0958,
+    -0.1737,
+    0.0579,
+    -0.0101,
+    0.2173,
+    0.0441,
+    -0.1935,
+    -0.1676,
+    0.1277,
+    -0.1566,
+    0.2999,
+    0.1755,
+    -0.1757,
+    -0.1735,
+    0.1865
+   ],
+   "shade_p05_p95": [
+    0.822,
+    1.318
+   ],
+   "after": {
+    "lum_up": 0.15198247134685516,
+    "lum_down": 0.025176074355840683,
+    "ratio_up_over_down": 6.037,
+    "bc_srgb_p02_p98": [
+     0.0,
+     67.2
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\02_generation\\jobs\\base\\spark_pixal_a2\\ref.png",
+    "ref_mean_srgb": [
+     50.0,
+     49.2,
+     50.7
+    ],
+    "before_mean_srgb": [
+     16.1,
+     15.3,
+     15.2
+    ],
+    "spread_gain": [
+     0.819,
+     1.06,
+     1.217
+    ],
+    "after": {
+     "lum_up": 0.2870326638221741,
+     "lum_down": 0.15783269703388214,
+     "ratio_up_over_down": 1.819,
+     "bc_srgb_p02_p98": [
+      33.7,
+      102.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\SM_displacer-beast.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\SM_displacer-beast.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\displacer-beast\\04_mesh\\finished\\base\\v006\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 2.29,
+  "remesh_decimate": 2.45,
+  "uv": 0.38,
+  "bake_emit": 16.56,
+  "bake_normal": 4.34,
+  "bake_objnormal": 5.04,
+  "bake_ao": 5.66,
+  "delight_check": 7.52,
+  "export": 1.03,
+  "renders": 0.65
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

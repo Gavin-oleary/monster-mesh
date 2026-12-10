@@ -1,0 +1,81 @@
+{
+ "slug": "gargoyle",
+ "asset": "Gargoyle",
+ "dest": "/Game/ASOT/Creatures/Gargoyle",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Gargoyle/SKM_Gargoyle",
+  "SK": "/Game/ASOT/Creatures/Gargoyle/SK_Gargoyle",
+  "PHYS": "/Game/ASOT/Creatures/Gargoyle/PHYS_Gargoyle",
+  "ABP": "/Game/ASOT/Creatures/Gargoyle/ABP_Gargoyle",
+  "BP": "/Game/ASOT/Creatures/Gargoyle/BP_Gargoyle",
+  "MI": "/Game/ASOT/Creatures/Gargoyle/Materials/MI_Gargoyle",
+  "T_BC": "/Game/ASOT/Creatures/Gargoyle/Textures/T_Gargoyle_BC",
+  "T_N": "/Game/ASOT/Creatures/Gargoyle/Textures/T_Gargoyle_N",
+  "T_ORM": "/Game/ASOT/Creatures/Gargoyle/Textures/T_Gargoyle_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/Gargoyle/Materials/MI_Gargoyle.MI_Gargoyle"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Gargoyle/Animations/AS_Gargoyle_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Gargoyle/Animations/AS_Gargoyle_move_walk",
+   "length_s": 0.533,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_fly",
+   "asset": "/Game/ASOT/Creatures/Gargoyle/Animations/AS_Gargoyle_move_fly",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_bite",
+   "asset": "/Game/ASOT/Creatures/Gargoyle/Animations/AS_Gargoyle_attack_bite",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_claws",
+   "asset": "/Game/ASOT/Creatures/Gargoyle/Animations/AS_Gargoyle_attack_claws",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_claw",
+   "asset": "/Game/ASOT/Creatures/Gargoyle/Animations/AS_Gargoyle_attack_claw",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Gargoyle/Animations/AS_Gargoyle_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Gargoyle/Animations/AS_Gargoyle_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

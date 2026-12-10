@@ -1,0 +1,132 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Troll",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\09_exports\\packages\\base\\v001\\SKM_Troll.fbx",
+   "sha256": "f08663d7feaca4cdd683fbd09f0222ed99570cf41772e7bb485295c91f8556a8"
+  },
+  {
+   "role": "texture",
+   "name": "T_Troll_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\09_exports\\packages\\base\\v001\\textures\\T_Troll_BC.png",
+   "sha256": "ce81046a6cbebb052423c0beb0f784eb64f13ffbe13796189621829e70c168e7"
+  },
+  {
+   "role": "texture",
+   "name": "T_Troll_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\09_exports\\packages\\base\\v001\\textures\\T_Troll_N.png",
+   "sha256": "7fa74b359d556b2c9d2456e4c91a837480d2b5e190014c3cfe4c9d013445fead"
+  },
+  {
+   "role": "texture",
+   "name": "T_Troll_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\09_exports\\packages\\base\\v001\\textures\\T_Troll_ORM.png",
+   "sha256": "0c90f3a775d378fd46ced75aa1374ab0f72097be3a42f7c89f62011c5423982f"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Troll_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "f08663d7feaca4cdd683fbd09f0222ed99570cf41772e7bb485295c91f8556a8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Troll_move_walk",
+   "frames": 37,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "f08663d7feaca4cdd683fbd09f0222ed99570cf41772e7bb485295c91f8556a8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_Troll_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "f08663d7feaca4cdd683fbd09f0222ed99570cf41772e7bb485295c91f8556a8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_claw",
+   "take": "AS_Troll_attack_claw",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "f08663d7feaca4cdd683fbd09f0222ed99570cf41772e7bb485295c91f8556a8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_rend",
+   "take": "AS_Troll_attack_rend",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "f08663d7feaca4cdd683fbd09f0222ed99570cf41772e7bb485295c91f8556a8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Troll_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "f08663d7feaca4cdd683fbd09f0222ed99570cf41772e7bb485295c91f8556a8",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Troll_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "f08663d7feaca4cdd683fbd09f0222ed99570cf41772e7bb485295c91f8556a8",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v002\\clip_manifest.json",
+   "sha256": "65c1b659d75c74a644b2306c322e7969be193f4187195ff86b2fe93c9609da41"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v002\\SKM_Troll.blend",
+   "sha256": "b77407aa1918d0f4ee4a12284b5956fd85b07ca6fb89c59b71723cb5a6aab8c6"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\troll\\07_rig\\base\\motion_proof_v002\\SKM_Troll.glb",
+   "sha256": "ba984ef09c120b138258f35449b4e3f43ff0d95eee3bef0f8d64a9bbab801218"
+  }
+ },
+ "all_hashed": true
+}

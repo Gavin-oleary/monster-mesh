@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "helmed-horror",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "a9b4d927739c903139b714b9f693ab5de1144f114baf5393d0630c35faae5f88",
+  "tris": 372944,
+  "non_manifold_edges": 170838,
+  "boundary_edges": 170838,
+  "shells": 10104,
+  "largest_shell_faces": 4330
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001",
+  "slug": "helmed-horror",
+  "measure": "height",
+  "target_cm": 183.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006447470209693835
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 265169,
+  "bbox_cm": [
+   258.94,
+   185.89,
+   182.98
+  ],
+  "origin_z_min_cm": 0.014,
+  "measure": "height",
+  "measured_cm": 182.98,
+  "target_cm": 183.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\textures\\T_helmed-horror_BC_raw.png",
+   "px": 4096,
+   "sha256": "46398b31d86cb1bcc183b14be2c36c76234162ae9a7a12c8b1691f435b43ea6b"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\textures\\T_helmed-horror_BC.png",
+   "px": 4096,
+   "sha256": "d2fc186d7e54b55942a7c1ace0358893da0fdb6fcdd25973568f7434f35d1be1"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\textures\\T_helmed-horror_N.png",
+   "px": 4096,
+   "sha256": "b6d0ca8f7524f8911806f89a72e4c21d7b23af9368d03e88971b010f4854946c"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\textures\\T_helmed-horror_ORM.png",
+   "px": 4096,
+   "sha256": "8a89619a501dfa46cf37fd36ca4e1aed07d886baaa572713f46afa3cdc042661"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3085067570209503,
+  "lum_down": 0.035659633576869965,
+  "ratio_up_over_down": 8.651,
+  "bc_srgb_p02_p98": [
+   0.0,
+   126.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3363807797431946,
+    "lum_down": 0.03158264979720116,
+    "ratio_up_over_down": 10.651,
+    "bc_srgb_p02_p98": [
+     0.0,
+     126.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.4784,
+    -1.4657,
+    -0.6822,
+    -0.2518,
+    -0.124,
+    0.1401,
+    -0.2973,
+    -0.754,
+    -0.4812,
+    -0.1401,
+    -0.0291,
+    0.1687,
+    -0.128,
+    -0.6754,
+    -0.2597,
+    -0.0342,
+    -0.0686,
+    0.2033,
+    -0.0277,
+    -0.3708,
+    -0.315,
+    -0.0129,
+    0.1449,
+    0.2793,
+    -0.0704,
+    -0.2899,
+    -0.3711,
+    0.0445,
+    0.2209,
+    0.3288,
+    0.0142,
+    -0.0947,
+    -0.1867,
+    0.0902,
+    0.2772,
+    0.2343,
+    0.0887,
+    0.0918,
+    0.0859,
+    0.1318,
+    0.2838,
+    0.206,
+    0.0947,
+    0.1598,
+    0.2342,
+    0.2753,
+    0.3221,
+    0.3035,
+    0.0471,
+    0.2455,
+    0.2931,
+    0.3712,
+    0.2654,
+    0.3427,
+    -0.0141,
+    0.2916,
+    0.4575,
+    0.3856,
+    0.2447,
+    0.3627,
+    -0.0218,
+    0.2508,
+    0.3664,
+    0.3276,
+    0.2047,
+    0.3692,
+    0.2166,
+    0.2993,
+    0.287,
+    0.1711,
+    0.2198,
+    0.4106
+   ],
+   "shade_p05_p95": [
+    0.62,
+    1.447
+   ],
+   "after": {
+    "lum_up": 0.3085067570209503,
+    "lum_down": 0.035659633576869965,
+    "ratio_up_over_down": 8.651,
+    "bc_srgb_p02_p98": [
+     0.0,
+     126.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     112.5,
+     83.4,
+     65.8
+    ],
+    "before_mean_srgb": [
+     28.0,
+     20.4,
+     17.7
+    ],
+    "spread_gain": [
+     0.967,
+     1.114,
+     1.101
+    ],
+    "after": {
+     "lum_up": 0.5830398797988892,
+     "lum_down": 0.29213327169418335,
+     "ratio_up_over_down": 1.996,
+     "bc_srgb_p02_p98": [
+      64.9,
+      198.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\SM_helmed-horror.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\SM_helmed-horror.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\helmed-horror\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.14,
+  "orient_scale": 6.5,
+  "remesh_decimate": 15.12,
+  "uv": 0.55,
+  "bake_emit": 17.41,
+  "bake_normal": 4.21,
+  "bake_objnormal": 5.66,
+  "bake_ao": 5.97,
+  "delight_check": 7.61,
+  "export": 1.13,
+  "renders": 0.82
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

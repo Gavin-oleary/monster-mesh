@@ -1,0 +1,1264 @@
+{
+  "schema_version": 2,
+  "character": "basilisk",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:27.612959+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5186,
+            "sha256": "fc22b37b52abab0efba5e84009fa33009bba36a504f1681151c40fceaf2542d2"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 577,
+            "sha256": "d8935e50e6bd10a1673707b8b167b8e12712b2378c649a88882d9e8b6ff4b6c6"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T01:12:27.619940+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "8c18ffe72c0507dcab522252712bb7a72fa4ca213ac444605a90d26eb188f7b2",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:27.626401+00:00",
+          "fingerprint": "8c18ffe72c0507dcab522252712bb7a72fa4ca213ac444605a90d26eb188f7b2",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "8c18ffe72c0507dcab522252712bb7a72fa4ca213ac444605a90d26eb188f7b2"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:27.642530+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5186,
+            "sha256": "fc22b37b52abab0efba5e84009fa33009bba36a504f1681151c40fceaf2542d2"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1851,
+            "sha256": "7d3699ef6bb60eab806b16f8f143fb8ba436cb436738a1648c230af21f28b3e4"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 6361,
+            "sha256": "45e07b451fd80967fd3929f242c13d95544f09caea99eeb74253a2d945d2c058"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "8c18ffe72c0507dcab522252712bb7a72fa4ca213ac444605a90d26eb188f7b2"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T01:12:27.658389+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "dbbdd14ee0235e351ee5bee99278baff985c8c53c1afd8493353aede5b47e862",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:27.679341+00:00",
+          "fingerprint": "dbbdd14ee0235e351ee5bee99278baff985c8c53c1afd8493353aede5b47e862",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "dbbdd14ee0235e351ee5bee99278baff985c8c53c1afd8493353aede5b47e862"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:26.200250+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 537,
+            "sha256": "bad8b5251e44d708a2e1aa6cd01824cfdce09c83f5b9b638ee04fc399fec7dae"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "dbbdd14ee0235e351ee5bee99278baff985c8c53c1afd8493353aede5b47e862"
+          }
+        },
+        "notes": "Wave-3 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T04:16:26.224625+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "f11dd9e4534274f414fc0282f97c7b4dec72b3418ba1dfb67e6c55610e4574e7",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:26.288592+00:00",
+          "fingerprint": "f11dd9e4534274f414fc0282f97c7b4dec72b3418ba1dfb67e6c55610e4574e7",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f11dd9e4534274f414fc0282f97c7b4dec72b3418ba1dfb67e6c55610e4574e7"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:26.370111+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\candidate_manifest.json",
+            "bytes": 3233,
+            "sha256": "80912ce78530f2eb59c31cd7474650d3821f23c4e389c65610e8ec427800a4bb"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\SM_basilisk.glb",
+            "bytes": 43936080,
+            "sha256": "8b8d3ada5ecc39a8a275377a58cad1679858b0542313ef5d52cfa420061f3e9f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 703916,
+            "sha256": "7a5e51351cfe9fabd8bd16a9f566668c6e1989ad4be8dca944322069376131de"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 838091,
+            "sha256": "5a8df95206a3d9b66f517cd2cec9e905ff833ac4b23fa1159b9156f329410d3b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 707149,
+            "sha256": "e19580984e18945092e7a4d4793e70cd07926e3829df2537ce380dd720e9c41c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 729949,
+            "sha256": "2f86527bd3a2641aea558dc814cfbf96c5ee0a8890278937f000504227d7a790"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1332486,
+            "sha256": "eee576187a176ad1b8b77ca84e9e48ba19e186e19bae9a4431944c7267cea494"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 705624,
+            "sha256": "099ea24b0b6ddc1b02b9adb1c51aac7719b7e8511e48ef65199cd0c7c730019e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 968566,
+            "sha256": "29ddba74063c965f3e6f9e62364e3f40a89a26d1fd8b1a2759e2b93709fc9248"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "f11dd9e4534274f414fc0282f97c7b4dec72b3418ba1dfb67e6c55610e4574e7"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-09T04:16:26.449220+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "4d9a6828a57e5bf10e3b6ba9b11706b459abf94800bc1603ac896be9c34c388c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:26.544307+00:00",
+          "fingerprint": "4d9a6828a57e5bf10e3b6ba9b11706b459abf94800bc1603ac896be9c34c388c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "4d9a6828a57e5bf10e3b6ba9b11706b459abf94800bc1603ac896be9c34c388c"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:26.678056+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3550,
+            "sha256": "30d22cd41cb02c9b335884affb69113b01ccbea8a87da02856ef063a745363bb"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5418,
+            "sha256": "f2c32b136196bd1c4f09b1bf586edb3703a5a4c03bf7d61569d278004a52615d"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\SM_basilisk.glb",
+            "bytes": 43936080,
+            "sha256": "8b8d3ada5ecc39a8a275377a58cad1679858b0542313ef5d52cfa420061f3e9f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 703916,
+            "sha256": "7a5e51351cfe9fabd8bd16a9f566668c6e1989ad4be8dca944322069376131de"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 838091,
+            "sha256": "5a8df95206a3d9b66f517cd2cec9e905ff833ac4b23fa1159b9156f329410d3b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 707149,
+            "sha256": "e19580984e18945092e7a4d4793e70cd07926e3829df2537ce380dd720e9c41c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 729949,
+            "sha256": "2f86527bd3a2641aea558dc814cfbf96c5ee0a8890278937f000504227d7a790"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 1332486,
+            "sha256": "eee576187a176ad1b8b77ca84e9e48ba19e186e19bae9a4431944c7267cea494"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 705624,
+            "sha256": "099ea24b0b6ddc1b02b9adb1c51aac7719b7e8511e48ef65199cd0c7c730019e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\top.png",
+            "bytes": 968566,
+            "sha256": "29ddba74063c965f3e6f9e62364e3f40a89a26d1fd8b1a2759e2b93709fc9248"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "4d9a6828a57e5bf10e3b6ba9b11706b459abf94800bc1603ac896be9c34c388c"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T04:16:26.809963+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "fbf5075fcd911dd72dd74fb1ade9d0cb34b0eaaa6538d2cd439abefda7480905",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:27.013757+00:00",
+          "fingerprint": "fbf5075fcd911dd72dd74fb1ade9d0cb34b0eaaa6538d2cd439abefda7480905",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "fbf5075fcd911dd72dd74fb1ade9d0cb34b0eaaa6538d2cd439abefda7480905"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:27.168954+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 94,
+            "sha256": "01137a1f1f13f6bda6ef1a979ee2939b381ae94d23003307bb3c3414e29232f8"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "fbf5075fcd911dd72dd74fb1ade9d0cb34b0eaaa6538d2cd439abefda7480905"
+          }
+        },
+        "notes": "MM 5e art, side view; route G",
+        "validation": {
+          "at": "2026-12-09T04:16:27.300952+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "a235eba891e4db28e6c3a9ba59ff8afef6ffbc4e9c67d4ce08ba7ea47f69bda6",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:27.571266+00:00",
+          "fingerprint": "a235eba891e4db28e6c3a9ba59ff8afef6ffbc4e9c67d4ce08ba7ea47f69bda6",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "a235eba891e4db28e6c3a9ba59ff8afef6ffbc4e9c67d4ce08ba7ea47f69bda6"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:27.804430+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 420,
+            "sha256": "11b9cf4bcac7e90fd6daafd87ec32ebcc25d4e2d701dc4d58ba8f74e57b00943"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 51124284,
+            "sha256": "727e7e12ec49fc0db206f4271c2af0c20ac851d70c8cfbe39268291294bed345"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 51124284,
+            "sha256": "727e7e12ec49fc0db206f4271c2af0c20ac851d70c8cfbe39268291294bed345"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "a235eba891e4db28e6c3a9ba59ff8afef6ffbc4e9c67d4ce08ba7ea47f69bda6"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 90, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T04:16:28.009486+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "f17583149cd55ec5c43d1751a0e339bcd031b6325aebf08b14b5ec053b834ba7",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:28.364383+00:00",
+          "fingerprint": "f17583149cd55ec5c43d1751a0e339bcd031b6325aebf08b14b5ec053b834ba7",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f17583149cd55ec5c43d1751a0e339bcd031b6325aebf08b14b5ec053b834ba7"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:28.709553+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\SM_basilisk.glb",
+            "bytes": 43936080,
+            "sha256": "8b8d3ada5ecc39a8a275377a58cad1679858b0542313ef5d52cfa420061f3e9f"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\SM_basilisk.blend",
+            "bytes": 47575304,
+            "sha256": "40a63d113e53cbcceca9a46165fee6badfac79d48cbd9fe97ffe9f7f2f2ae9a0"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 5974,
+            "sha256": "a4d43ef9935dcb7b4aefd0703e610b3be6d319a380d27df7c69b4344eead5f73"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\textures\\T_basilisk_BC.png",
+            "bytes": 12903717,
+            "sha256": "a0c187755bc939eb608c87e0eda39296c13544a2bdf1ab39cbe22416e438026b"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 51124284,
+            "sha256": "727e7e12ec49fc0db206f4271c2af0c20ac851d70c8cfbe39268291294bed345"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\textures\\T_basilisk_BC_raw.png",
+            "bytes": 12132529,
+            "sha256": "32ddc7d6a41edf5e2d6eebf1801736ec659042131d1e0207202d10a2b3cc16ea"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\textures\\T_basilisk_BC.png",
+            "bytes": 12903717,
+            "sha256": "a0c187755bc939eb608c87e0eda39296c13544a2bdf1ab39cbe22416e438026b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\textures\\T_basilisk_N.png",
+            "bytes": 12023990,
+            "sha256": "009fa38acbf956bb3c5f8cddfe7ba42fa4c2faf4670ed9d1964168a3f2593064"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\textures\\T_basilisk_ORM.png",
+            "bytes": 8477965,
+            "sha256": "4d4ddb3ef43c416c9a0093c3b5892d4dd1c52bde4241b3312b104bb80468a18c"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "f17583149cd55ec5c43d1751a0e339bcd031b6325aebf08b14b5ec053b834ba7"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-09T04:16:29.048498+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.636 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 127.8] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "656fb510d3e2eda1994e3a172b7f05a927b89021003bf9306e5cdee59e8265ed",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:30.180944+00:00",
+          "fingerprint": "656fb510d3e2eda1994e3a172b7f05a927b89021003bf9306e5cdee59e8265ed",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "656fb510d3e2eda1994e3a172b7f05a927b89021003bf9306e5cdee59e8265ed"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:03:53.400555+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\SKM_Basilisk.blend",
+            "bytes": 50768969,
+            "sha256": "b66554788a53e472495b263f10600022daf3c442a971058b2460f0749077b360"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\skeleton_map.json",
+            "bytes": 1000,
+            "sha256": "5f47947604f5cc52a75779be4c6fb87bb54494ee2fcc19883e2cad3c950abb4d"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "d90a6dede8391fa47799db1a8445b3d8a35742b06cc2be17ce63413f3945c638"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\deformation_sheet.jpg",
+            "bytes": 275373,
+            "sha256": "f202088ae44cd883bb751bc1eaa04025558aa87633f3461027dfd2d0fe5e5cbc"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "656fb510d3e2eda1994e3a172b7f05a927b89021003bf9306e5cdee59e8265ed"
+          }
+        },
+        "notes": "SkinTokens rig + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:03:53.837845+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "d3c975f1a07abe8f85a2dde469d7aa08c52604c3da51cb4c9b368a50f61e7540",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:03:54.600919+00:00",
+          "fingerprint": "d3c975f1a07abe8f85a2dde469d7aa08c52604c3da51cb4c9b368a50f61e7540",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d3c975f1a07abe8f85a2dde469d7aa08c52604c3da51cb4c9b368a50f61e7540"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:03:55.067977+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\clip_manifest.json",
+            "bytes": 6357,
+            "sha256": "62eefbfd11e4c75505084235715ce227947771db43a60dc7aa21d1f5cd7c108e"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\SKM_Basilisk.blend",
+            "bytes": 50768969,
+            "sha256": "b66554788a53e472495b263f10600022daf3c442a971058b2460f0749077b360"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\review\\Basilisk_motion_proof.mp4",
+            "bytes": 791471,
+            "sha256": "ee5def20f0104f6fc29aed7b4820ee5093c8c7d37194bcead24835d596e94eb5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\SKM_Basilisk.glb",
+            "bytes": 48451004,
+            "sha256": "2ba4788ed7494c3d4e3a5cdfc9a629acea5badb36bd4c9588bc89a28f41908ca"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\skintokens_a1\\basilisk_skintokens.glb",
+            "bytes": 48295744,
+            "sha256": "6dd13074f1df3f1745c3a6b7473939c630a66f7ff744d5103a60cd4758da6901"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "d3c975f1a07abe8f85a2dde469d7aa08c52604c3da51cb4c9b368a50f61e7540"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T05:03:55.598489+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "04dfbac8e0f27f929cec296beb4650558e6619aa2c814d20aa23c12f6277f478",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:19:45.419173+00:00",
+          "fingerprint": "04dfbac8e0f27f929cec296beb4650558e6619aa2c814d20aa23c12f6277f478",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "04dfbac8e0f27f929cec296beb4650558e6619aa2c814d20aa23c12f6277f478"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:19:46.056635+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\SKM_Basilisk.fbx",
+            "bytes": 32048092,
+            "sha256": "b342d76427fa1b7e5fed740a2d6af336a7208de53f9fbb8cd8cfae78f7ba101e"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 3671,
+            "sha256": "0458ab2900c267180aa3a0816579e0962a82979c4ce6eb62cdc39accdba2adbb"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 560,
+            "sha256": "783d8bd8d6d20de83012d62946c0df881ab418ab4a9e7c4149af44689cbdbb90"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\SKM_Basilisk.fbx",
+            "bytes": 32048092,
+            "sha256": "b342d76427fa1b7e5fed740a2d6af336a7208de53f9fbb8cd8cfae78f7ba101e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\textures\\T_basilisk_BC.png",
+            "bytes": 12903717,
+            "sha256": "a0c187755bc939eb608c87e0eda39296c13544a2bdf1ab39cbe22416e438026b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\textures\\T_basilisk_N.png",
+            "bytes": 12023990,
+            "sha256": "009fa38acbf956bb3c5f8cddfe7ba42fa4c2faf4670ed9d1964168a3f2593064"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\textures\\T_basilisk_ORM.png",
+            "bytes": 8477965,
+            "sha256": "4d4ddb3ef43c416c9a0093c3b5892d4dd1c52bde4241b3312b104bb80468a18c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\clip_manifest.json",
+            "bytes": 6357,
+            "sha256": "62eefbfd11e4c75505084235715ce227947771db43a60dc7aa21d1f5cd7c108e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\SKM_Basilisk.blend",
+            "bytes": 50768969,
+            "sha256": "b66554788a53e472495b263f10600022daf3c442a971058b2460f0749077b360"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\SKM_Basilisk.glb",
+            "bytes": 48451004,
+            "sha256": "2ba4788ed7494c3d4e3a5cdfc9a629acea5badb36bd4c9588bc89a28f41908ca"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "04dfbac8e0f27f929cec296beb4650558e6619aa2c814d20aa23c12f6277f478"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-10T03:19:46.681898+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "b7106a4a5e581ef5748e3b920d0a5f3ae76e3d3087506bb310cf517f8fadb38e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:19:47.793856+00:00",
+          "fingerprint": "b7106a4a5e581ef5748e3b920d0a5f3ae76e3d3087506bb310cf517f8fadb38e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b7106a4a5e581ef5748e3b920d0a5f3ae76e3d3087506bb310cf517f8fadb38e"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:19:48.423195+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\unreal\\base\\v001\\basilisk_import_report.json",
+            "bytes": 1964,
+            "sha256": "dffcc89f02ff2ccb66bded302d777a42dc0799272c87847d95e119201635c656"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\unreal\\base\\v001\\basilisk_engine_check.json",
+            "bytes": 1603,
+            "sha256": "bbf60becc237473b52e0e6c48302e206106b1aca6ce795401d4ea1a4391aba11"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\unreal\\base\\v001\\basilisk.png",
+            "bytes": 2087453,
+            "sha256": "8163598cc91bd2733905451aad5a88562d92f5ab5ebf9fcdd076750e71fd2b49"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "b7106a4a5e581ef5748e3b920d0a5f3ae76e3d3087506bb310cf517f8fadb38e"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/Basilisk); lineup lineup_v004",
+        "validation": {
+          "at": "2026-12-10T03:19:49.039117+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "76e8b25af393d3c275d28936c2d9d175a0b98967ad9d18dffb981d65b28163c8",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:19:50.312387+00:00",
+          "fingerprint": "76e8b25af393d3c275d28936c2d9d175a0b98967ad9d18dffb981d65b28163c8",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "76e8b25af393d3c275d28936c2d9d175a0b98967ad9d18dffb981d65b28163c8"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T03:21:31.896270+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6466,
+            "sha256": "365db2934dca8af3c3933d008ac29e82f6cb16e3360dcd3d91669054bc75cd40"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "76e8b25af393d3c275d28936c2d9d175a0b98967ad9d18dffb981d65b28163c8"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-10T03:21:32.515772+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ee3cba95174d5a51608ae142f281de3215c32b5ec3c6a148d878394f6c437a26",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "ee3cba95174d5a51608ae142f281de3215c32b5ec3c6a148d878394f6c437a26"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T01:12:27.605200+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T01:12:27.612988+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:27.619947+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:27.626410+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:12:27.642567+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:27.658398+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:27.679353+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:26.200286+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:26.224636+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:26.234112+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:26.243771+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:26.253092+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:26.288604+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:26.370160+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:26.449230+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:26.544318+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:26.678101+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:26.809973+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:27.013769+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:27.168987+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:27.300961+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:27.571277+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:27.804482+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:28.009496+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:28.364394+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:28.709605+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:29.048508+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=6.636 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 127.8] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:16:29.187028+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:29.329525+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:29.490482+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:29.629617+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:30.180956+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T05:03:53.400613+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:03:53.837859+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:03:54.600936+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:03:55.068046+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:03:55.598503+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:19:44.333288+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:44.431595+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:44.523903+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:45.419173+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:19:46.056635+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:19:46.681898+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:19:47.793856+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:19:48.423195+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:19:49.039117+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:19:49.049764+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:49.057864+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:49.071864+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:19:50.312387+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:21:31.896270+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:21:32.515772+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "f11dd9e4534274f414fc0282f97c7b4dec72b3418ba1dfb67e6c55610e4574e7",
+      "version": 1,
+      "at": "2026-12-09T04:16:26.234102+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "f11dd9e4534274f414fc0282f97c7b4dec72b3418ba1dfb67e6c55610e4574e7",
+      "version": 1,
+      "at": "2026-12-09T04:16:26.243760+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "f11dd9e4534274f414fc0282f97c7b4dec72b3418ba1dfb67e6c55610e4574e7",
+      "version": 1,
+      "at": "2026-12-09T04:16:26.253083+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "656fb510d3e2eda1994e3a172b7f05a927b89021003bf9306e5cdee59e8265ed",
+      "version": 1,
+      "at": "2026-12-09T04:16:29.187015+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "656fb510d3e2eda1994e3a172b7f05a927b89021003bf9306e5cdee59e8265ed",
+      "version": 1,
+      "at": "2026-12-09T04:16:29.329504+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "656fb510d3e2eda1994e3a172b7f05a927b89021003bf9306e5cdee59e8265ed",
+      "version": 1,
+      "at": "2026-12-09T04:16:29.490468+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "656fb510d3e2eda1994e3a172b7f05a927b89021003bf9306e5cdee59e8265ed",
+      "version": 1,
+      "at": "2026-12-09T04:16:29.629604+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "04dfbac8e0f27f929cec296beb4650558e6619aa2c814d20aa23c12f6277f478",
+      "version": 1,
+      "at": "2026-12-10T03:19:44.333288+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "04dfbac8e0f27f929cec296beb4650558e6619aa2c814d20aa23c12f6277f478",
+      "version": 1,
+      "at": "2026-12-10T03:19:44.431595+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "04dfbac8e0f27f929cec296beb4650558e6619aa2c814d20aa23c12f6277f478",
+      "version": 1,
+      "at": "2026-12-10T03:19:44.523903+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "76e8b25af393d3c275d28936c2d9d175a0b98967ad9d18dffb981d65b28163c8",
+      "version": 1,
+      "at": "2026-12-10T03:19:49.049764+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "76e8b25af393d3c275d28936c2d9d175a0b98967ad9d18dffb981d65b28163c8",
+      "version": 1,
+      "at": "2026-12-10T03:19:49.057864+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "76e8b25af393d3c275d28936c2d9d175a0b98967ad9d18dffb981d65b28163c8",
+      "version": 1,
+      "at": "2026-12-10T03:19:49.071864+00:00"
+    }
+  ]
+}

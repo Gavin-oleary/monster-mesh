@@ -1,0 +1,11 @@
+{
+ "slug": "guard-drake",
+ "asset": "GuardDrake",
+ "dest": "/Game/ASOT/Creatures/GuardDrake",
+ "assets": {},
+ "notes": [
+  "removed earlier test import /Game/ASOT/Creatures/GuardDrake/SKM_GuardDrake"
+ ],
+ "ok": false,
+ "error": "Traceback (most recent call last):\n  File \"Z:/creatures-monsters/_pipeline/tools/unreal/ue_stage.py\", line 130, in <module>\n    d = mc.get_editor_property('animation_data'); d.set_editor_property('anim_to_play', anims['idle']); d.set_editor_property('looping', True)\n                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nException: SingleAnimationPlayData: Failed to find property 'looping' for attribute 'looping' on 'SingleAnimationPlayData'\n"
+}

@@ -1,0 +1,187 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Shield Guardian",
+ "slug": "shield-guardian",
+ "index_id": "shield-guardian-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Shield Guardian",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/356",
+   "statblock_sha256": "db3d10feeeb542e34f36de199d758f6a7cda2e70eb020fb6f8c9171abe805eaa",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "7",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Shield Guardian",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/397",
+   "statblock_sha256": "d2ab50929cb860f8a0827e1ee8e0faf3ad719468e5d9d0c2d4c258f6babd9836",
+   "size": [
+    "L"
+   ],
+   "type": "construct",
+   "cr": "7",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Shield_guardian",
+   "kind": "fr_wiki",
+   "title": "Shield guardian",
+   "url": "https://forgottenrealms.fandom.com/wiki/Shield_guardian",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Shield Guardian",
+   "present": true,
+   "chars": 1717,
+   "images": [
+    "bestiary/MM/Shield Guardian.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Shield Guardian",
+   "present": true,
+   "chars": 1211,
+   "images": [
+    "bestiary/XMM/Shield Guardian.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "shield-guardian.lore.01",
+   "category": "appearance",
+   "text": "Large construct of wood, stone and metal, a crude armoured stick figure with a blank face.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Shield_guardian",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "shield-guardian.lore.02",
+   "category": "appearance",
+   "text": "Heavy fists; a rune-carved body keyed to a matching amulet.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Shield Guardian",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "shield-guardian.lore.03",
+   "category": "scale",
+   "text": "About 9 ft (274 cm) tall and over 1,200 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Shield_guardian",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "shield-guardian.lore.04",
+   "category": "behaviour",
+   "text": "Protects the amulet wearer, absorbs harm for them and stores one spell.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Shield_guardian",
+    "locator": "Abilities",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5"
+    ]
+   }
+  },
+  {
+   "id": "shield-guardian.lore.05",
+   "category": "habitat",
+   "text": "Wherever its amulet holder goes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Shield Guardian",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Shield_guardian"
+  ],
+  "scale": [
+   "wiki-Shield_guardian"
+  ],
+  "behaviour": [
+   "wiki-Shield_guardian"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

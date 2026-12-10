@@ -1,0 +1,41 @@
+{
+ "slug": "banderhobb",
+ "asset": "Banderhobb",
+ "bounds_cm": [
+  188.17,
+  198.73,
+  274.03
+ ],
+ "render_bounds_after_nanite_cm": [
+  193.24,
+  206.88,
+  283.13
+ ],
+ "expect_cm": {
+  "axis": "height",
+  "value": 274
+ },
+ "measured_cm": 274.03,
+ "height_error_pct": 0.01,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 94.1,
+  "half_height": 137.0,
+  "extra_capsules": [],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  -14.46,
+  -1.58,
+  224.24
+ ],
+ "forward_ok": null,
+ "forward_note": "set by ue_lineup.py from the spawned actor (head bone ahead of the actor along +X)",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)"
+}

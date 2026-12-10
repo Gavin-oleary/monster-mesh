@@ -1,0 +1,306 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-08",
+ "creature": "Fire Giant",
+ "slug": "fire-giant",
+ "index_id": "fire-giant-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Fire Giant",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/140",
+   "statblock_sha256": "b5362ddbb61352b3fae86d8fe441de86959fd75c2142fe690171e90c8cc0f80d",
+   "size": [
+    "H"
+   ],
+   "type": "giant",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Fire Giant",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/153",
+   "statblock_sha256": "f792e2ffbfb73a3f90e72fc7b23b63a6fef820304f1621b1d6ad22b40f40d391",
+   "size": [
+    "H"
+   ],
+   "type": "giant",
+   "cr": "9",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Fire_giant",
+   "kind": "fr_wiki",
+   "title": "Fire giant",
+   "url": "https://forgottenrealms.fandom.com/wiki/Fire_giant",
+   "revid": 1094406,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1094406",
+   "retrieved": "2026-12-08",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Fire Giant",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Fire Giant",
+   "present": true,
+   "chars": 973,
+   "images": [
+    "bestiary/XMM/Fire Giant.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "fire-giant.lore.01",
+   "category": "appearance",
+   "text": "Very broad, bulky, almost dwarf-like build; coal-black skin, flame-orange or red hair and red eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Fire_giant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094406",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Monstrous Manual",
+     "Giantcraft",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "fire-giant.lore.02",
+   "category": "appearance",
+   "text": "Wears flame-coloured or singed black clothing and armour forged from steel or dragon scales.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Fire_giant",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094406",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Monstrous Manual",
+     "Giantcraft",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "fire-giant.lore.03",
+   "category": "appearance",
+   "text": "5.5e: broad frames, skin in rock-like shades, hair like flame.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Fire Giant",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "fire-giant.lore.04",
+   "category": "scale",
+   "text": "Stands about 18 ft (549 cm); males 18'2\"-19'8\", females 17'5\"-19'0\"; weighs over 7,000 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Fire_giant",
+    "locator": "Description + infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094406",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "Monstrous Manual",
+     "Giantcraft",
+     "Monster Manual 5th edition",
+     "Volo's Guide to Monsters",
+     "Monster Manual 4th edition",
+     "Deities and Demigods",
+     "Manual of the Planes 3rd edition"
+    ]
+   }
+  },
+  {
+   "id": "fire-giant.lore.05",
+   "category": "behaviour",
+   "text": "Opens a fight by hurling rocks heated in fire or lava, then closes in with large, often flame-enchanted swords.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Fire_giant",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094406",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "dragon/254/...The Harder They Fall"
+    ]
+   }
+  },
+  {
+   "id": "fire-giant.lore.06",
+   "category": "behaviour",
+   "text": "Disciplined, trained soldiers and shrewd tacticians rather than wild brutes; prize bravery above all.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Martial Experts",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "fire-giant.lore.07",
+   "category": "habitat",
+   "text": "Fortress-forges in and around volcanoes, lava flows, magma caverns and mountain depths.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Fire Forged",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "fire-giant.lore.08",
+   "category": "society",
+   "text": "Feudal lords who make conquered humanoids serfs and miners; the greatest smiths and engineers among giants.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Feudal Lords + Skilled Artisans",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "fire-giant.lore.09",
+   "category": "society",
+   "text": "Small family groups (huslyder) under a king or queen; speak Giant/Jotunild and Common.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Fire_giant",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094406",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Giantcraft"
+    ]
+   }
+  },
+  {
+   "id": "fire-giant.lore.10",
+   "category": "uses",
+   "text": "Iron or dragonskin boots covered with fur or leather against caltrops.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Fire_giant",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094406",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 1st edition",
+     "dragon/254/...The Harder They Fall"
+    ]
+   }
+  },
+  {
+   "id": "fire-giant.lore.11",
+   "category": "history",
+   "text": "Descended from Masud, a child of Annam All-Father, who ruled the southern volcanoes of Ostoria.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Fire_giant",
+    "locator": "History",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1094406",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "game/Dungeons & Dragons: Dark Alliance",
+     "Volo's Guide to Monsters"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-XMM",
+   "wiki-Fire_giant"
+  ],
+  "scale": [
+   "wiki-Fire_giant"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "wiki-Fire_giant"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [
+   "5et-fluff-MM",
+   "wiki-Fire_giant"
+  ],
+  "variants": [],
+  "uses": [
+   "wiki-Fire_giant"
+  ],
+  "history": [
+   "wiki-Fire_giant"
+  ]
+ },
+ "gaps": [
+  "ecology",
+  "variants"
+ ],
+ "notes": []
+}

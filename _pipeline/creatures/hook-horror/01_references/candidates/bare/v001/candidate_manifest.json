@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "hook-horror",
+ "variant": "bare",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v007\\SM_HookHorror_Bare.glb",
+  "sha256": "720f502725c7fc6d3633bd267456c86d1d0e11daef312ef84ec9473bb0c4822c"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1536,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v001\\front.png",
+   "sha256": "080ef640b22c850d9a2e3569086cb1dd4a98bcc16faa3e5c1fbbe0a62df03044",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v001\\side_left.png",
+   "sha256": "bb1d5c3af620d832884af4ffc86fdd95011eb973f3358ef61a20f38cca52049c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v001\\back.png",
+   "sha256": "0785ed457b0df17fb9c2608ce16351c9af4f9a96714b23cc17f3ef4230533bfd",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v001\\three_quarter_front.png",
+   "sha256": "026629b5966e6638844ce7fea7d239a5e56c9e749557189f4a173f2433bfdad7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v001\\head_front.png",
+   "sha256": "67ee75456febc1984b7249f7f31c74c1adcff55b9c58ea5463572f3d3b879bc3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v001\\head_side.png",
+   "sha256": "10937087bc188741d496441bb504f2fa77f2058f0dfa9948ad6b678d55454bc3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v001\\scale_check.png",
+ "bbox_cm": [
+  383.2,
+  324.3,
+  274.0
+ ]
+}

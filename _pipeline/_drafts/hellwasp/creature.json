@@ -1,0 +1,215 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "hellwasp",
+ "index_id": "hellwasp-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Hellwasp",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "BGDIA",
+    "file": "bestiary_bgdia.json",
+    "file_sha256": "bf7944ef642e1aec29a0d490e0e75614eca51bbf372833e3cab386a869ebdd08",
+    "pointer": "/monster/22",
+    "statblock_sha256": "f588c6b2bbb0c0e01324945b54d2cc2caec2b4531d93866319b59254fbf2f513",
+    "role": "primary"
+   }
+  ],
+  "creature_type": "fiend",
+  "size_category": "L",
+  "cr": "5"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 240,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hellwasp.lore.03",
+     "source_id": "wiki-Hellwasp",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "flyer",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "hellwasp.lore.01",
+    "text": "Large insect with a tough carapace, sword-like talons on its legs and a big stinger; thin metallic wings that drone.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hellwasp.lore.01",
+     "source_id": "wiki-Hellwasp",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "chitin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Hellwasp",
+   "default": true,
+   "statblocks": [
+    "BGDIA"
+   ],
+   "asset_key": "creature.hellwasp.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 10,
+   "fly": 60,
+   "hover": 60
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_hover",
+    "category": "move",
+    "mode": "hover",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_sting",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Sting",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_sword_talons",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Sword Talons",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "hellwasp.lore.02",
+    "text": "Aggressive, ruthless hive fiends, unswervingly loyal to their queen; telepathic.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "hellwasp.lore.02",
+     "source_id": "wiki-Hellwasp",
+     "locator": "Personality"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "hellwasp.lore.json",
+  "source_sha256": "e407619fbfb9c02d71f98f8508869d19b4ac6bd1810549282ba6a17de1932b00",
+  "fact_ids": [
+   "hellwasp.lore.01",
+   "hellwasp.lore.02",
+   "hellwasp.lore.03",
+   "hellwasp.lore.04",
+   "hellwasp.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "hover",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

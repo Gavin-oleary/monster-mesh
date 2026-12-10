@@ -1,0 +1,117 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Lemure",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\09_exports\\packages\\base\\v001\\SKM_Lemure.fbx",
+   "sha256": "ebf93ad31b7ff068bfc16ed78193bee8220b9a9d2b1c65c31313486df4b90ebc"
+  },
+  {
+   "role": "texture",
+   "name": "T_lemure_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\09_exports\\packages\\base\\v001\\textures\\T_lemure_BC.png",
+   "sha256": "e3a9a187c68d3de051ced95cabb5ee78d3f78f25657d5778ed781f8f7e2d39b2"
+  },
+  {
+   "role": "texture",
+   "name": "T_lemure_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\09_exports\\packages\\base\\v001\\textures\\T_lemure_N.png",
+   "sha256": "31f28c78d3506a6cf071764b3a854d5e3ca371ab613ef645b3369bace6bd7b93"
+  },
+  {
+   "role": "texture",
+   "name": "T_lemure_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\09_exports\\packages\\base\\v001\\textures\\T_lemure_ORM.png",
+   "sha256": "61e0da1ab1d0268aa420383cc853edc23e4b15fa912527812e8dcd5aa52b52b2"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Lemure_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "ebf93ad31b7ff068bfc16ed78193bee8220b9a9d2b1c65c31313486df4b90ebc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Lemure_move_walk",
+   "frames": 21,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "ebf93ad31b7ff068bfc16ed78193bee8220b9a9d2b1c65c31313486df4b90ebc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_fist",
+   "take": "AS_Lemure_attack_fist",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "ebf93ad31b7ff068bfc16ed78193bee8220b9a9d2b1c65c31313486df4b90ebc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_vile_slime",
+   "take": "AS_Lemure_attack_vile_slime",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "ebf93ad31b7ff068bfc16ed78193bee8220b9a9d2b1c65c31313486df4b90ebc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Lemure_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "ebf93ad31b7ff068bfc16ed78193bee8220b9a9d2b1c65c31313486df4b90ebc",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Lemure_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "ebf93ad31b7ff068bfc16ed78193bee8220b9a9d2b1c65c31313486df4b90ebc",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "63068e73e73cfd3aa27f9cd4d5134e2ad6acb525e311b3fbbe99c32091cb3e63"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\SKM_Lemure.blend",
+   "sha256": "36c8c15422c7e22551dbf70f26fccbd099b781e67a9a4a0e69a71ec930588980"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\lemure\\07_rig\\base\\motion_proof_v001\\SKM_Lemure.glb",
+   "sha256": "da5b74bd8884914992ccc422020fad5d7553827672a2e96b08f7b843ac764748"
+  }
+ },
+ "all_hashed": true
+}

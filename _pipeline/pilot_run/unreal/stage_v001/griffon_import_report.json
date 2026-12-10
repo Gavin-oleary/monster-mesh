@@ -1,0 +1,80 @@
+{
+ "slug": "griffon",
+ "asset": "Griffon",
+ "dest": "/Game/ASOT/Creatures/Griffon",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/Griffon/SKM_Griffon",
+  "SK": "/Game/ASOT/Creatures/Griffon/SK_Griffon",
+  "PHYS": "/Game/ASOT/Creatures/Griffon/PHYS_Griffon",
+  "ABP": "/Game/ASOT/Creatures/Griffon/ABP_Griffon",
+  "BP": "/Game/ASOT/Creatures/Griffon/BP_Griffon",
+  "MI": "/Game/ASOT/Creatures/Griffon/Materials/MI_Griffon",
+  "T_BC": "/Game/ASOT/Creatures/Griffon/Textures/T_Griffon_BC",
+  "T_N": "/Game/ASOT/Creatures/Griffon/Textures/T_Griffon_N",
+  "T_ORM": "/Game/ASOT/Creatures/Griffon/Textures/T_Griffon_ORM"
+ },
+ "notes": [
+  "removed earlier test import /Game/ASOT/Creatures/Griffon/SKM_Griffon"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/Griffon/Animations/AS_Griffon_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/Griffon/Animations/AS_Griffon_move_walk",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_fly",
+   "asset": "/Game/ASOT/Creatures/Griffon/Animations/AS_Griffon_move_fly",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_beak",
+   "asset": "/Game/ASOT/Creatures/Griffon/Animations/AS_Griffon_attack_beak",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_claws",
+   "asset": "/Game/ASOT/Creatures/Griffon/Animations/AS_Griffon_attack_claws",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_rend",
+   "asset": "/Game/ASOT/Creatures/Griffon/Animations/AS_Griffon_attack_rend",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/Griffon/Animations/AS_Griffon_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/Griffon/Animations/AS_Griffon_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "nalfeshnee",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "54e504f3e03d1a3e2f6a67a3f46fe7ddf43d6fece599e17f53d6e3aa7bb85c1d",
+  "tris": 394386,
+  "non_manifold_edges": 439276,
+  "boundary_edges": 439273,
+  "shells": 67036,
+  "largest_shell_faces": 1126
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001",
+  "slug": "nalfeshnee",
+  "measure": "height",
+  "target_cm": 610.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.015196569225636643
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 243317,
+  "bbox_cm": [
+   504.79,
+   464.14,
+   610.01
+  ],
+  "origin_z_min_cm": -0.006,
+  "measure": "height",
+  "measured_cm": 610.01,
+  "target_cm": 610.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\textures\\T_nalfeshnee_BC_raw.png",
+   "px": 4096,
+   "sha256": "f01da40a67586724347406b13006d548c143e427770e733f1b943052547e452a"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\textures\\T_nalfeshnee_BC.png",
+   "px": 4096,
+   "sha256": "5e37ce310bb356e16b1223615c72530b3eca0413f6b680b723b71be58fda5670"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\textures\\T_nalfeshnee_N.png",
+   "px": 4096,
+   "sha256": "70fc76eed73aa80514f1042888c0d47fabfa29c2d9e34c6461fb998cc1f3e831"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\textures\\T_nalfeshnee_ORM.png",
+   "px": 4096,
+   "sha256": "8bfa7ee9389f221d49530a22980e50cf5141d51102b3afb00935fed6de96701d"
+  }
+ },
+ "delight": {
+  "lum_up": 0.31309497356414795,
+  "lum_down": 0.04186162352561951,
+  "ratio_up_over_down": 7.479,
+  "bc_srgb_p02_p98": [
+   0.0,
+   133.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3510378897190094,
+    "lum_down": 0.04125755652785301,
+    "ratio_up_over_down": 8.508,
+    "bc_srgb_p02_p98": [
+     0.0,
+     159.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.8749,
+    -0.924,
+    -0.2844,
+    -0.0618,
+    -0.2049,
+    2.188,
+    -1.2008,
+    -0.8129,
+    -0.3241,
+    -0.0642,
+    -0.0527,
+    0.0043,
+    -0.7585,
+    -0.6945,
+    -0.2677,
+    -0.0862,
+    0.0003,
+    0.1516,
+    -0.5209,
+    -0.552,
+    -0.2783,
+    -0.082,
+    0.0239,
+    0.2561,
+    -0.5623,
+    -0.3527,
+    -0.3366,
+    -0.1278,
+    -0.0206,
+    0.2244,
+    -0.4934,
+    -0.3183,
+    -0.2231,
+    -0.2154,
+    -0.0288,
+    0.2159,
+    -0.3325,
+    -0.0838,
+    -0.0939,
+    -0.1786,
+    -0.1045,
+    0.2606,
+    -0.1917,
+    0.2147,
+    0.0883,
+    -0.0437,
+    -0.016,
+    0.1836,
+    -0.1928,
+    0.061,
+    -0.0682,
+    -0.0622,
+    -0.0339,
+    0.1079,
+    0.0054,
+    -0.0396,
+    -0.1085,
+    -0.1907,
+    -0.1959,
+    -0.0499,
+    0.0233,
+    -0.3325,
+    -0.2212,
+    -0.3367,
+    -0.417,
+    -0.2116,
+    -0.4275,
+    -0.4193,
+    0.7175,
+    1.8321,
+    1.0521,
+    -0.3739
+   ],
+   "shade_p05_p95": [
+    0.444,
+    2.864
+   ],
+   "after": {
+    "lum_up": 0.31309497356414795,
+    "lum_down": 0.04186162352561951,
+    "ratio_up_over_down": 7.479,
+    "bc_srgb_p02_p98": [
+     0.0,
+     133.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     83.6,
+     71.3,
+     65.0
+    ],
+    "before_mean_srgb": [
+     25.8,
+     24.6,
+     22.4
+    ],
+    "spread_gain": [
+     1.259,
+     1.127,
+     1.188
+    ],
+    "after": {
+     "lum_up": 0.5336734056472778,
+     "lum_down": 0.2239750176668167,
+     "ratio_up_over_down": 2.383,
+     "bc_srgb_p02_p98": [
+      44.8,
+      199.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\SM_nalfeshnee.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\SM_nalfeshnee.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\nalfeshnee\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.4,
+  "orient_scale": 5.66,
+  "remesh_decimate": 10.76,
+  "uv": 0.61,
+  "bake_emit": 20.88,
+  "bake_normal": 4.67,
+  "bake_objnormal": 5.78,
+  "bake_ao": 6.34,
+  "delight_check": 7.62,
+  "export": 1.33,
+  "renders": 0.81
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

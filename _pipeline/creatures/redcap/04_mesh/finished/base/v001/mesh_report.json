@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "redcap",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "4e24f74a74700187c1cc160dd24cc82067cb5bc1aa1684878cff80a9da3b4f94",
+  "tris": 383181,
+  "non_manifold_edges": 252255,
+  "boundary_edges": 252255,
+  "shells": 27496,
+  "largest_shell_faces": 1714
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001",
+  "slug": "redcap",
+  "measure": "height",
+  "target_cm": 91.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0024263681800404157
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 97457,
+  "bbox_cm": [
+   97.58,
+   73.95,
+   91.01
+  ],
+  "origin_z_min_cm": -0.004,
+  "measure": "height",
+  "measured_cm": 91.01,
+  "target_cm": 91.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\textures\\T_redcap_BC_raw.png",
+   "px": 4096,
+   "sha256": "fc2bf6d1c00d4f9ff7a0c45815a2abf5ece7997f6c14bfc92797986796f00541"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\textures\\T_redcap_BC.png",
+   "px": 4096,
+   "sha256": "8ec37e8b0cf76045c4c9d156046d13148853c51478fa502eb56bb78bb2142883"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\textures\\T_redcap_N.png",
+   "px": 4096,
+   "sha256": "b0ee744b58e489f13d42a2ad83079b676bff63d65eb5140c56a0e0e101ef8017"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\textures\\T_redcap_ORM.png",
+   "px": 4096,
+   "sha256": "d05f3e0b35ad08185b52b80d5eb4e48e59ba72a2e795790639bcc7edc6f4f2a8"
+  }
+ },
+ "delight": {
+  "lum_up": 0.26729708909988403,
+  "lum_down": 0.0324314683675766,
+  "ratio_up_over_down": 8.242,
+  "bc_srgb_p02_p98": [
+   0.0,
+   159.6
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.26306310296058655,
+    "lum_down": 0.030251476913690567,
+    "ratio_up_over_down": 8.696,
+    "bc_srgb_p02_p98": [
+     0.0,
+     185.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.3959,
+    0.6121,
+    0.5627,
+    0.1027,
+    0.3677,
+    -1.2788,
+    -0.3245,
+    0.4965,
+    0.5164,
+    0.3806,
+    0.3761,
+    -0.4572,
+    -0.1883,
+    0.6297,
+    0.3274,
+    0.2647,
+    0.5667,
+    0.3795,
+    -0.166,
+    0.6903,
+    0.2353,
+    0.3221,
+    0.5098,
+    0.5335,
+    -0.21,
+    0.6092,
+    0.2947,
+    0.2049,
+    0.3518,
+    0.5322,
+    -0.2418,
+    0.5134,
+    0.3182,
+    0.1863,
+    0.2525,
+    0.456,
+    -0.214,
+    0.574,
+    0.3605,
+    0.2968,
+    0.4452,
+    0.3037,
+    -0.2121,
+    0.5729,
+    0.5641,
+    0.3486,
+    0.438,
+    0.3536,
+    -0.1838,
+    0.4615,
+    0.7575,
+    0.3641,
+    0.4768,
+    0.5107,
+    -0.1884,
+    0.5577,
+    0.6443,
+    0.4655,
+    0.5361,
+    0.515,
+    -0.2946,
+    0.5316,
+    0.1105,
+    0.4791,
+    0.3577,
+    0.4737,
+    -0.5365,
+    0.2058,
+    0.0134,
+    -0.0212,
+    0.1885,
+    0.6027
+   ],
+   "shade_p05_p95": [
+    0.585,
+    1.827
+   ],
+   "after": {
+    "lum_up": 0.26729708909988403,
+    "lum_down": 0.0324314683675766,
+    "ratio_up_over_down": 8.242,
+    "bc_srgb_p02_p98": [
+     0.0,
+     159.6
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     105.9,
+     75.5,
+     71.5
+    ],
+    "before_mean_srgb": [
+     30.5,
+     20.8,
+     19.1
+    ],
+    "spread_gain": [
+     1.247,
+     1.389,
+     1.293
+    ],
+    "after": {
+     "lum_up": 0.540834367275238,
+     "lum_down": 0.2411070019006729,
+     "ratio_up_over_down": 2.243,
+     "bc_srgb_p02_p98": [
+      51.1,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\SM_redcap.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\SM_redcap.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\redcap\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.07,
+  "orient_scale": 8.48,
+  "remesh_decimate": 20.27,
+  "uv": 0.19,
+  "bake_emit": 16.24,
+  "bake_normal": 4.19,
+  "bake_objnormal": 5.03,
+  "bake_ao": 5.27,
+  "delight_check": 7.55,
+  "export": 1.09,
+  "renders": 0.89
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,284 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-07",
+ "creature": "Roper",
+ "slug": "roper",
+ "index_id": "roper-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Roper",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/339",
+   "statblock_sha256": "fa83c5f98ad72c934e6b8c288f15e16d6a0250793583c4ed5d90680ae7193f5e",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Roper",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/376",
+   "statblock_sha256": "0cdd9fc315836665f7f6bbddd1c9841171a89f16a74239a4bdb5f987bf491e16",
+   "size": [
+    "L"
+   ],
+   "type": "aberration",
+   "cr": "5",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "statblock-pins",
+   "kind": "statblock_pin",
+   "file": "Z:\\creatures-monsters\\_pipeline\\_inputs\\w01\\w01_statblock_pins.json",
+   "note": "Dnd-Engine 5etools bestiary snapshot 2025-11-12, pinned by sha256"
+  },
+  {
+   "id": "wiki-Roper",
+   "kind": "fr_wiki",
+   "title": "Roper",
+   "url": "https://forgottenrealms.fandom.com/wiki/Roper",
+   "revid": 1110944,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1110944",
+   "retrieved": "2026-12-07",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Roper",
+   "present": true,
+   "chars": 1692,
+   "images": [
+    "bestiary/MM/Roper.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Roper",
+   "present": true,
+   "chars": 1391,
+   "images": [
+    "bestiary/XMM/Roper.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "roper.lore.01",
+   "category": "appearance",
+   "text": "Looks like a stalagmite or stalactite with one eye and a mouth of stony teeth; six nubs along the body extrude sticky tendrils.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro + Weakening Tendrils",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "roper.lore.02",
+   "category": "appearance",
+   "text": "Underside covered in sticky cilia it crawls on.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Roper",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "roper.lore.03",
+   "category": "scale",
+   "text": "About 9 ft (274 cm) tall and 2,200 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Roper",
+    "locator": "Infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110944",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition (revised)",
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "web enhancement/Deity Do's and Don'ts",
+     "MTG"
+    ]
+   }
+  },
+  {
+   "id": "roper.lore.04",
+   "category": "behaviour",
+   "text": "Waits for hours with its eye shut, then shoots tendrils that sap strength and reels prey to its mouth with guttural noises.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Underdark Hunters",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "roper.lore.05",
+   "category": "behaviour",
+   "text": "Moves slowly; climbs walls and hangs from ceilings; regrows severed tendrils quickly.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Roper",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "roper.lore.06",
+   "category": "ecology",
+   "text": "Digests anything except platinum, gems and magic items, which collect in its gizzard; its digestive juice is a prized solvent.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Underdark Hunters",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "roper.lore.07",
+   "category": "ecology",
+   "text": "Mature form of the piercer.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Roper",
+    "locator": "Larval Form",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110944",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition (revised)",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "roper.lore.08",
+   "category": "habitat",
+   "text": "Underdark caves and caverns.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Habitat",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "roper.lore.09",
+   "category": "variants",
+   "text": "Storoper (smaller, rocky) and ghauroper (larger).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Roper",
+    "locator": "Subspecies",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110944",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Drizzt Do'Urden's Guide to the Underdark"
+    ]
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "size",
+   "claims": [
+    {
+     "text": "Large in 5e.",
+     "source_id": "statblock-pins"
+    },
+    {
+     "text": "Medium in 5.5e per the wiki infobox.",
+     "source_id": "wiki-Roper"
+    }
+   ],
+   "resolution": {
+    "status": "unresolved",
+    "decision": "note only"
+   }
+  }
+ ],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM"
+  ],
+  "scale": [
+   "wiki-Roper"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM"
+  ],
+  "habitat": [
+   "5et-fluff-XMM"
+  ],
+  "ecology": [
+   "5et-fluff-MM",
+   "wiki-Roper"
+  ],
+  "society": [],
+  "variants": [
+   "wiki-Roper"
+  ],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "society",
+  "uses",
+  "history"
+ ],
+ "notes": [
+  "No skeleton family fits a tendril stalk; provisional family many_legged with six tendril chains and no walking legs."
+ ]
+}

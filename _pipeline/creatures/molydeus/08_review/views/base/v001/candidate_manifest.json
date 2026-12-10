@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "molydeus",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\04_mesh\\finished\\base\\v001\\SM_molydeus.glb",
+  "sha256": "6dacd4a9c96f5adaa1def485c0750e48d8ebc4995d826e19245e6a12ff827f46"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "42e0f313b62841c9cc4cf0650588849ce9095092a05129b8e3fd29a55d177f95",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "2c08b5f043b5f41263c4b8ece3ddcdb5ae0184bc64b05300b5f0a215cdb36d61",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "13f2ed8729f6b0ae9ec4677b3efbad337255c9e6d313f74800b4953aa0c7dca5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "bc86cb3665df8e9bec80c580c0946d8a090f4db99c9d1a8e7d1de60740524c92",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "6f286805bdc622aedc88aef8ef7d0f5c3bce5d65768fc52c699dcb75cee74473",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "15bf9b71411d9be7ca6de522a7cf5fc937072522562e8ca8d3d533c0fd82a920",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\molydeus\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  320.6,
+  280.0,
+  366.0
+ ]
+}

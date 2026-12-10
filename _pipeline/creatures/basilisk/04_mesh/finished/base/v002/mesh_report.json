@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "basilisk",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "727e7e12ec49fc0db206f4271c2af0c20ac851d70c8cfbe39268291294bed345",
+  "tris": 381360,
+  "non_manifold_edges": 472514,
+  "boundary_edges": 472510,
+  "shells": 85241,
+  "largest_shell_faces": 1024
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002",
+  "slug": "basilisk",
+  "measure": "length",
+  "target_cm": 366.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 90.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.00912529199138114
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 271472,
+  "bbox_cm": [
+   271.55,
+   366.06,
+   233.85
+  ],
+  "origin_z_min_cm": -0.011,
+  "measure": "length",
+  "measured_cm": 366.06,
+  "target_cm": 366.0,
+  "scale_error_pct": 0.02,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\textures\\T_basilisk_BC_raw.png",
+   "px": 4096,
+   "sha256": "32ddc7d6a41edf5e2d6eebf1801736ec659042131d1e0207202d10a2b3cc16ea"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\textures\\T_basilisk_BC.png",
+   "px": 4096,
+   "sha256": "a0c187755bc939eb608c87e0eda39296c13544a2bdf1ab39cbe22416e438026b"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\textures\\T_basilisk_N.png",
+   "px": 4096,
+   "sha256": "009fa38acbf956bb3c5f8cddfe7ba42fa4c2faf4670ed9d1964168a3f2593064"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\textures\\T_basilisk_ORM.png",
+   "px": 4096,
+   "sha256": "4d4ddb3ef43c416c9a0093c3b5892d4dd1c52bde4241b3312b104bb80468a18c"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2963864803314209,
+  "lum_down": 0.04466179758310318,
+  "ratio_up_over_down": 6.636,
+  "bc_srgb_p02_p98": [
+   0.0,
+   127.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3180330693721771,
+    "lum_down": 0.04671216756105423,
+    "ratio_up_over_down": 6.808,
+    "bc_srgb_p02_p98": [
+     0.0,
+     141.9
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.168,
+    -0.6024,
+    -0.2254,
+    0.3983,
+    1.0163,
+    1.3361,
+    -0.2508,
+    -0.5007,
+    -0.3902,
+    -0.0243,
+    0.7363,
+    1.0736,
+    -0.2038,
+    -0.5141,
+    -0.4889,
+    -0.1737,
+    0.3754,
+    0.4179,
+    -0.1182,
+    -0.5357,
+    -0.5224,
+    -0.3003,
+    -0.0075,
+    0.0785,
+    -0.1122,
+    -0.5805,
+    -0.6378,
+    -0.2183,
+    -0.2088,
+    -0.036,
+    -0.0939,
+    -0.5486,
+    -0.4861,
+    -0.1879,
+    -0.2311,
+    -0.1239,
+    -0.053,
+    -0.3661,
+    -0.2157,
+    -0.2052,
+    -0.2154,
+    -0.104,
+    -0.012,
+    -0.1865,
+    -0.1086,
+    -0.2097,
+    -0.2346,
+    -0.1157,
+    0.036,
+    -0.0764,
+    -0.2249,
+    -0.1985,
+    -0.2066,
+    -0.1106,
+    0.0504,
+    -0.1346,
+    -0.2751,
+    -0.2326,
+    -0.185,
+    -0.0915,
+    0.258,
+    -0.0595,
+    -0.21,
+    -0.1484,
+    -0.1764,
+    -0.1468,
+    0.7705,
+    0.2632,
+    -0.0963,
+    -0.0849,
+    0.0161,
+    -0.0525
+   ],
+   "shade_p05_p95": [
+    0.606,
+    2.926
+   ],
+   "after": {
+    "lum_up": 0.2963864803314209,
+    "lum_down": 0.04466179758310318,
+    "ratio_up_over_down": 6.636,
+    "bc_srgb_p02_p98": [
+     0.0,
+     127.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     92.4,
+     95.5,
+     95.0
+    ],
+    "before_mean_srgb": [
+     24.0,
+     26.3,
+     26.5
+    ],
+    "spread_gain": [
+     1.072,
+     1.138,
+     1.198
+    ],
+    "after": {
+     "lum_up": 0.5921765565872192,
+     "lum_down": 0.3078736960887909,
+     "ratio_up_over_down": 1.923,
+     "bc_srgb_p02_p98": [
+      65.7,
+      209.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\SM_basilisk.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\SM_basilisk.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 8.12,
+  "remesh_decimate": 17.04,
+  "uv": 0.49,
+  "bake_emit": 22.0,
+  "bake_normal": 4.35,
+  "bake_objnormal": 5.34,
+  "bake_ao": 5.73,
+  "delight_check": 7.65,
+  "export": 1.43,
+  "renders": 2.46
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

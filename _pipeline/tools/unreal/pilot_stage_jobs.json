@@ -1,0 +1,249 @@
+[
+ {
+  "slug": "troll",
+  "asset": "Troll",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/troll/09_exports/packages/base/v003/SKM_Troll.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/troll/09_exports/packages/base/v003/textures/T_Troll_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/troll/09_exports/packages/base/v003/textures/T_Troll_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/troll/09_exports/packages/base/v003/textures/T_Troll_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "height",
+   "value": 274
+  },
+  "head_bone": "bone_5",
+  "forward_by_stride": true,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "attack_bite",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_claw",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_rend",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Troll/SKM_Troll"
+  ]
+ },
+ {
+  "slug": "hook-horror",
+  "asset": "HookHorror",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/hook-horror/09_exports/packages/bare/v003/SKM_HookHorror.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/hook-horror/09_exports/packages/bare/v003/textures/T_HookHorror_Bare_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/hook-horror/09_exports/packages/bare/v003/textures/T_HookHorror_Bare_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/hook-horror/09_exports/packages/bare/v003/textures/T_HookHorror_Bare_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "height",
+   "value": 274
+  },
+  "head_bone": "bone_7",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "move_climb",
+    "hit_s": null
+   },
+   {
+    "id": "attack_hook",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/HookHorror/SKM_HookHorror"
+  ]
+ },
+ {
+  "slug": "griffon",
+  "asset": "Griffon",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/griffon/09_exports/packages/base/v003/SKM_Griffon.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/griffon/09_exports/packages/base/v003/textures/T_Griffon_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/griffon/09_exports/packages/base/v003/textures/T_Griffon_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/griffon/09_exports/packages/base/v003/textures/T_Griffon_ORM.png"
+  },
+  "nanite": false,
+  "render_path": "classic_lod",
+  "expect_cm": {
+   "axis": "length",
+   "value": 244
+  },
+  "head_bone": "bone_8",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "move_fly",
+    "hit_s": null
+   },
+   {
+    "id": "attack_beak",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_claws",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_rend",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/Griffon/SKM_Griffon"
+  ]
+ },
+ {
+  "slug": "guard-drake",
+  "asset": "GuardDrake",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/guard-drake/09_exports/packages/base/v003/SKM_GuardDrake.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/guard-drake/09_exports/packages/base/v003/textures/T_GuardDrake_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/guard-drake/09_exports/packages/base/v003/textures/T_GuardDrake_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/guard-drake/09_exports/packages/base/v003/textures/T_GuardDrake_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "length",
+   "value": 180
+  },
+  "head_bone": "bone_15",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "attack_bite",
+    "hit_s": 0.5
+   },
+   {
+    "id": "attack_tail",
+    "hit_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/GuardDrake/SKM_GuardDrake"
+  ]
+ },
+ {
+  "slug": "animated-stove",
+  "asset": "AnimatedStove",
+  "fbx": "Z:/creatures-monsters/_pipeline/creatures/animated-stove/09_exports/packages/base/v003/SKM_AnimatedStove.fbx",
+  "textures": {
+   "BC": "Z:/creatures-monsters/_pipeline/creatures/animated-stove/09_exports/packages/base/v003/textures/T_AnimatedStove_BC.png",
+   "N": "Z:/creatures-monsters/_pipeline/creatures/animated-stove/09_exports/packages/base/v003/textures/T_AnimatedStove_N.png",
+   "ORM": "Z:/creatures-monsters/_pipeline/creatures/animated-stove/09_exports/packages/base/v003/textures/T_AnimatedStove_ORM.png"
+  },
+  "nanite": true,
+  "render_path": "nanite_skinned",
+  "expect_cm": {
+   "axis": "height",
+   "value": 200
+  },
+  "head_bone": "door",
+  "forward_by_stride": false,
+  "clips": [
+   {
+    "id": "idle",
+    "hit_s": null
+   },
+   {
+    "id": "move_walk",
+    "hit_s": null
+   },
+   {
+    "id": "attack_slam",
+    "hit_s": 0.533
+   },
+   {
+    "id": "attack_belch_fire",
+    "hit_s": 0.3
+   },
+   {
+    "id": "hit_react",
+    "hit_s": null
+   },
+   {
+    "id": "death",
+    "hit_s": null
+   }
+  ],
+  "clean": [
+   "/Game/ASOT/Creatures/AnimatedStove/SKM_AnimatedStove"
+  ]
+ }
+]

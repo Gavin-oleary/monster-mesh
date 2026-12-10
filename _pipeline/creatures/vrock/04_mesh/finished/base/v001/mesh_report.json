@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "vrock",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "83a5a0df0818ca95095613d3eed3063da781d746a99ae746f44ae346aeb7c03f",
+  "tris": 375898,
+  "non_manifold_edges": 144326,
+  "boundary_edges": 144326,
+  "shells": 9944,
+  "largest_shell_faces": 7574
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001",
+  "slug": "vrock",
+  "measure": "height",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0065522682351183605
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 270914,
+  "bbox_cm": [
+   262.81,
+   246.3,
+   244.01
+  ],
+  "origin_z_min_cm": -0.009,
+  "measure": "height",
+  "measured_cm": 244.01,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\textures\\T_vrock_BC_raw.png",
+   "px": 4096,
+   "sha256": "e0258091f3f4417c7b0342b53728c996b7bbcf8165155f6bae1c69ff8fb00896"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\textures\\T_vrock_BC.png",
+   "px": 4096,
+   "sha256": "ec59511bf0c58af41083991e82ca9760c976ed2a1022264157877371359995b8"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\textures\\T_vrock_N.png",
+   "px": 4096,
+   "sha256": "e9c56a0f14d4808aa5c849277fa67ec134a6466bf61dc97edb0d26367d5709b8"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\textures\\T_vrock_ORM.png",
+   "px": 4096,
+   "sha256": "f50986822309ee833a4f2d51c22dc7bd9fbcf68ca189dfe86de6a7d7a4479af3"
+  }
+ },
+ "delight": {
+  "lum_up": 0.22484911978244781,
+  "lum_down": 0.029488638043403625,
+  "ratio_up_over_down": 7.625,
+  "bc_srgb_p02_p98": [
+   0.0,
+   121.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.23938561975955963,
+    "lum_down": 0.027553165331482887,
+    "ratio_up_over_down": 8.688,
+    "bc_srgb_p02_p98": [
+     0.0,
+     124.1
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.1255,
+    -1.7365,
+    -1.0818,
+    -0.6553,
+    -0.1505,
+    -0.391,
+    0.0359,
+    -1.5139,
+    -0.9175,
+    -0.3385,
+    -0.0233,
+    0.0262,
+    -0.0232,
+    -1.3412,
+    -0.804,
+    -0.1856,
+    0.0755,
+    0.2077,
+    -0.1655,
+    -1.1652,
+    -0.7719,
+    -0.2265,
+    0.1646,
+    0.3279,
+    -0.2371,
+    -0.7429,
+    -0.7774,
+    -0.1637,
+    0.2255,
+    0.3449,
+    -0.3206,
+    -0.3931,
+    -0.5444,
+    -0.1083,
+    0.1878,
+    0.068,
+    0.0335,
+    -0.0663,
+    -0.0869,
+    -0.0266,
+    0.0687,
+    -0.3542,
+    0.2007,
+    -0.0768,
+    0.213,
+    0.1192,
+    0.0732,
+    -0.1874,
+    0.1835,
+    0.2827,
+    0.3774,
+    0.3714,
+    0.3654,
+    -0.1412,
+    0.1396,
+    0.1424,
+    0.2481,
+    0.5862,
+    0.4747,
+    0.0565,
+    -0.0275,
+    0.083,
+    0.4161,
+    0.7118,
+    0.4517,
+    0.1594,
+    -0.3494,
+    -0.3697,
+    0.7432,
+    0.9885,
+    0.4769,
+    0.2617
+   ],
+   "shade_p05_p95": [
+    0.702,
+    1.45
+   ],
+   "after": {
+    "lum_up": 0.22484911978244781,
+    "lum_down": 0.029488638043403625,
+    "ratio_up_over_down": 7.625,
+    "bc_srgb_p02_p98": [
+     0.0,
+     121.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     63.4,
+     65.3,
+     61.4
+    ],
+    "before_mean_srgb": [
+     21.7,
+     22.1,
+     20.8
+    ],
+    "spread_gain": [
+     0.973,
+     1.091,
+     1.155
+    ],
+    "after": {
+     "lum_up": 0.40160492062568665,
+     "lum_down": 0.19259634613990784,
+     "ratio_up_over_down": 2.085,
+     "bc_srgb_p02_p98": [
+      41.1,
+      170.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\SM_vrock.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\SM_vrock.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\vrock\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.06,
+  "orient_scale": 6.78,
+  "remesh_decimate": 14.72,
+  "uv": 0.46,
+  "bake_emit": 17.36,
+  "bake_normal": 4.4,
+  "bake_objnormal": 5.07,
+  "bake_ao": 5.64,
+  "delight_check": 7.52,
+  "export": 0.99,
+  "renders": 0.74
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

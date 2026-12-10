@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "braxat",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\SM_braxat.glb",
+  "sha256": "cff8941a3220ac6436a0b0a6267e63c9bc109c51e5c1e4f745c8366d0e0aee44"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "c5f7fd994e16862e490e424bb47c65188c2c70ecebfa094c9a5c3d92785e0b7a",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "e2238f21182e27a5b5908d7303cf88d07dd0eb866173aa8d01966bc283464848",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "b39d4dee5cee61c6c779599d60958753139e904c8da18ba92d69a8bc3a05a92b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "ee86943688f7e5abcf451a39df0b7385abf2a35443524277b554faefbac78b56",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "b780a766f2d2006a48da0040063741a96f63b75c48c062a0c47f7d6f93619c0d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "5e963620a1698ee79165c85066831f1b86f29c5505092e3e8da9a1313c3151b5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  282.6,
+  186.0,
+  305.0
+ ]
+}

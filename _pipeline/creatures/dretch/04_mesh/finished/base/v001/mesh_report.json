@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "dretch",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "ea050a5616689df478d4d7ba6df6c030212c992494e29eb9583644437001654a",
+  "tris": 377111,
+  "non_manifold_edges": 151295,
+  "boundary_edges": 151295,
+  "shells": 12004,
+  "largest_shell_faces": 18303
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001",
+  "slug": "dretch",
+  "measure": "height",
+  "target_cm": 122.0,
+  "tris": 100000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.003119475234622207
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 92930,
+  "bbox_cm": [
+   125.03,
+   123.66,
+   122.02
+  ],
+  "origin_z_min_cm": -0.01,
+  "measure": "height",
+  "measured_cm": 122.02,
+  "target_cm": 122.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\textures\\T_dretch_BC_raw.png",
+   "px": 4096,
+   "sha256": "ed6db857c4ab0d2d3ba946e1677b40dd8a3e30dd739081fe20cdbd96f86b8b3b"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\textures\\T_dretch_BC.png",
+   "px": 4096,
+   "sha256": "eff71171af2518f504c68eecc56a63151ae8d75feca6bc9dec953ec40ce34415"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\textures\\T_dretch_N.png",
+   "px": 4096,
+   "sha256": "1e43e1b33a9eed40399949940dcf807dc1216dbe1251797f1fcbc7f98e6fedff"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\textures\\T_dretch_ORM.png",
+   "px": 4096,
+   "sha256": "af5bee3e03d1fbf05ec4d03cc6ba37d01c523db22df07cfcc3e546c7a88a1ea5"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2789749205112457,
+  "lum_down": 0.08327136933803558,
+  "ratio_up_over_down": 3.35,
+  "bc_srgb_p02_p98": [
+   0.0,
+   128.5
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3151417374610901,
+    "lum_down": 0.08591622114181519,
+    "ratio_up_over_down": 3.668,
+    "bc_srgb_p02_p98": [
+     0.0,
+     137.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.144,
+    -1.0973,
+    0.016,
+    0.3911,
+    0.6861,
+    0.5132,
+    -1.1192,
+    -1.1642,
+    -0.6473,
+    -0.3735,
+    -0.0198,
+    0.0755,
+    -0.9298,
+    -0.9375,
+    -0.6888,
+    -0.4045,
+    -0.1954,
+    -0.0378,
+    -0.7306,
+    -0.7284,
+    -0.7016,
+    -0.35,
+    -0.2248,
+    0.0066,
+    -0.6353,
+    -0.5901,
+    -0.6318,
+    -0.3679,
+    -0.2483,
+    0.179,
+    -0.5383,
+    -0.4906,
+    -0.3459,
+    -0.1163,
+    -0.0969,
+    0.2001,
+    -0.3885,
+    -0.4771,
+    -0.2477,
+    -0.1539,
+    0.0815,
+    0.1423,
+    -0.2252,
+    -0.2808,
+    -0.2077,
+    -0.1279,
+    0.0054,
+    0.0942,
+    -0.2347,
+    -0.1855,
+    -0.1034,
+    -0.1437,
+    -0.0101,
+    -0.1448,
+    -0.1704,
+    -0.1007,
+    0.0137,
+    -0.1354,
+    -0.0756,
+    -0.337,
+    -0.1827,
+    0.0544,
+    0.0549,
+    -0.1118,
+    -0.303,
+    -0.4586,
+    -0.2747,
+    0.1963,
+    0.1746,
+    0.7085,
+    0.6588,
+    0.1835
+   ],
+   "shade_p05_p95": [
+    0.392,
+    1.986
+   ],
+   "after": {
+    "lum_up": 0.2789749205112457,
+    "lum_down": 0.08327136933803558,
+    "ratio_up_over_down": 3.35,
+    "bc_srgb_p02_p98": [
+     0.0,
+     128.5
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     83.8,
+     87.8,
+     75.6
+    ],
+    "before_mean_srgb": [
+     43.6,
+     40.7,
+     32.7
+    ],
+    "spread_gain": [
+     0.81,
+     0.863,
+     1.07
+    ],
+    "after": {
+     "lum_up": 0.4399958848953247,
+     "lum_down": 0.271420419216156,
+     "ratio_up_over_down": 1.621,
+     "bc_srgb_p02_p98": [
+      50.9,
+      161.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\SM_dretch.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\SM_dretch.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\dretch\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.26,
+  "orient_scale": 5.69,
+  "remesh_decimate": 12.63,
+  "uv": 0.21,
+  "bake_emit": 14.97,
+  "bake_normal": 4.2,
+  "bake_objnormal": 4.55,
+  "bake_ao": 4.74,
+  "delight_check": 7.9,
+  "export": 1.11,
+  "renders": 0.92
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

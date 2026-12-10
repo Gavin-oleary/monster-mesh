@@ -1,0 +1,254 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Owlbear",
+ "slug": "owlbear",
+ "index_id": "owlbear-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Owlbear",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/303",
+   "statblock_sha256": "e2fc258d51e35d1185d2c8008feac2f0015563a4b81d7d3bda7a81fdd2c3586b",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Owlbear",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/333",
+   "statblock_sha256": "b5b3da4c9fce66a023908f5236a2a816315d3ade3f71df4a20b549f11d766010",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Owlbear",
+   "kind": "fr_wiki",
+   "title": "Owlbear",
+   "url": "https://forgottenrealms.fandom.com/wiki/Owlbear",
+   "revid": 1110827,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1110827",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Owlbear",
+   "present": true,
+   "chars": 3017,
+   "images": [
+    "bestiary/MM/Owlbear.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Owlbear",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "owlbear.lore.01",
+   "category": "appearance",
+   "text": "Bear body under a shaggy coat of bristly fur and feathers, yellowish brown to brownish black; feathers dominate around the head.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Owlbear",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110827",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 3.5",
+     "Monster Vault",
+     "Monster Manual 5th edition",
+     "Monster Manual 1st edition",
+     "Greyhawk",
+     "Van Richten's Guide to the Created",
+     "Van Richten's Monster Hunter's Compendium",
+     "dragon/214/The Ecology of the Owlbear",
+     "Realms of the Arcane/The Grotto of Dreams"
+    ]
+   }
+  },
+  {
+   "id": "owlbear.lore.02",
+   "category": "appearance",
+   "text": "Owl head with big round red-rimmed eyes and a hooked or serrated beak in yellow to dull ivory; heavy talon-like claws.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Owlbear",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110827",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 3.5",
+     "Monster Vault",
+     "Monster Manual 5th edition",
+     "Monster Manual 1st edition",
+     "Greyhawk",
+     "Van Richten's Guide to the Created",
+     "Van Richten's Monster Hunter's Compendium",
+     "dragon/214/The Ecology of the Owlbear",
+     "Realms of the Arcane/The Grotto of Dreams"
+    ]
+   }
+  },
+  {
+   "id": "owlbear.lore.03",
+   "category": "scale",
+   "text": "A grown male stands about 8 ft (244 cm) and weighs 1,300-1,500 lb; males are a little larger and darker than females.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Owlbear",
+    "locator": "Description + infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110827",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monster Manual 3.5",
+     "Monster Vault",
+     "Monster Manual 5th edition",
+     "Monster Manual 1st edition",
+     "Greyhawk",
+     "Van Richten's Guide to the Created",
+     "Van Richten's Monster Hunter's Compendium",
+     "dragon/214/The Ecology of the Owlbear",
+     "Realms of the Arcane/The Grotto of Dreams",
+     "Monster Manual 5th edition (revised)",
+     "Monster Manual 4th edition",
+     "Monstrous Compendium Volume One",
+     "Icewind Dale: Rime of the Frostmaiden",
+     "Swords of Eveningstar/Hardcover 2006"
+    ]
+   }
+  },
+  {
+   "id": "owlbear.lore.04",
+   "category": "behaviour",
+   "text": "Fights with claws and beak: grabs prey, crushes it in a bear hug and tears at it with the beak; screeches when wounded.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Owlbear",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110827",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Greyhawk",
+     "Monster Manual 1st edition",
+     "Monstrous Manual",
+     "Monster Manual 3.5",
+     "Monster Manual 4th edition",
+     "Monster Vault",
+     "Monster Manual 5th edition",
+     "dragon/214/The Ecology of the Owlbear"
+    ]
+   }
+  },
+  {
+   "id": "owlbear.lore.05",
+   "category": "behaviour",
+   "text": "Extremely aggressive, attacks almost anything that moves; poor tree climber because of its weight.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Owlbear",
+    "locator": "Behavior + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110827",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monstrous Manual",
+     "Monster Manual 5th edition",
+     "Monster Vault",
+     "Greyhawk",
+     "Monster Manual 3.5",
+     "Monster Manual 4th edition",
+     "Princes of the Apocalypse",
+     "Monstrous Compendium Annual Volume Three",
+     "Monstrous Compendium Volume One",
+     "dragon/214/The Ecology of the Owlbear",
+     "Realms of the Arcane/The Grotto of Dreams",
+     "Sons of Gruumsh"
+    ]
+   }
+  },
+  {
+   "id": "owlbear.lore.06",
+   "category": "habitat",
+   "text": "Temperate forests; lairs in tangled woods, shallow caves, hollow trees and ruins littered with bones.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Owlbear",
+    "locator": "Ecology",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110827",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Monster Manual 4th edition",
+     "Monster Vault",
+     "Monster Manual 5th edition",
+     "Monstrous Manual",
+     "dragon/214/The Ecology of the Owlbear",
+     "dungeon/211/Glitterdust",
+     "Arms and Equipment Guide 3rd edition",
+     "The Ruins of Myth Drannor/Monstrous Compendium"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Owlbear"
+  ],
+  "scale": [
+   "wiki-Owlbear"
+  ],
+  "behaviour": [
+   "wiki-Owlbear"
+  ],
+  "habitat": [
+   "wiki-Owlbear"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

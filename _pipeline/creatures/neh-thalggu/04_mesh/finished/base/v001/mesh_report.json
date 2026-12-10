@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "neh-thalggu",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "1f67c1dcfcd0630d73172886df8f6d469a4af1bdc4c4ff9e7f884d099a897f38",
+  "tris": 377053,
+  "non_manifold_edges": 177197,
+  "boundary_edges": 177197,
+  "shells": 12108,
+  "largest_shell_faces": 6845
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001",
+  "slug": "neh-thalggu",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.00964870187769259
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 247167,
+  "bbox_cm": [
+   388.03,
+   299.99,
+   287.06
+  ],
+  "origin_z_min_cm": -0.004,
+  "measure": "length",
+  "measured_cm": 299.99,
+  "target_cm": 300.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\textures\\T_neh-thalggu_BC_raw.png",
+   "px": 4096,
+   "sha256": "60edc9b09850cc3b15873a732fa2d18239ec6ff1c03c64063ae78c58cfb9e5b2"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\textures\\T_neh-thalggu_BC.png",
+   "px": 4096,
+   "sha256": "fbcb47ff4928a339c505569bff28c44bb30923f2b7115913ea95265167fb821a"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\textures\\T_neh-thalggu_N.png",
+   "px": 4096,
+   "sha256": "0d15a41a5a35ef88a85c6de55733470b992f61cd7a7fde97b56b68c5dc050da5"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\textures\\T_neh-thalggu_ORM.png",
+   "px": 4096,
+   "sha256": "8f5953049f44dd9bd32084002fb8c00e8df0fc29b7dfb037fa013fa2828df3d8"
+  }
+ },
+ "delight": {
+  "lum_up": 0.478887140750885,
+  "lum_down": 0.0907115563750267,
+  "ratio_up_over_down": 5.279,
+  "bc_srgb_p02_p98": [
+   0.0,
+   180.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4965532422065735,
+    "lum_down": 0.08428274095058441,
+    "ratio_up_over_down": 5.892,
+    "bc_srgb_p02_p98": [
+     0.0,
+     177.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.3242,
+    -2.0781,
+    -0.9111,
+    -0.3258,
+    0.0459,
+    -0.004,
+    -0.2432,
+    -1.4065,
+    -0.3656,
+    -0.0168,
+    0.087,
+    -0.138,
+    -0.054,
+    -1.207,
+    -0.4589,
+    0.0074,
+    0.081,
+    -0.0988,
+    0.0742,
+    -0.7974,
+    -0.4615,
+    0.1016,
+    0.1479,
+    -0.0626,
+    0.081,
+    -0.5182,
+    -0.3658,
+    0.0751,
+    0.1342,
+    -0.014,
+    0.1046,
+    -0.3523,
+    -0.2969,
+    -0.0292,
+    0.0566,
+    0.068,
+    0.1242,
+    -0.0887,
+    -0.0601,
+    -0.088,
+    -0.0124,
+    0.1103,
+    0.1594,
+    0.0763,
+    0.0877,
+    -0.1281,
+    -0.0328,
+    0.1129,
+    0.1541,
+    0.1384,
+    0.0629,
+    -0.0669,
+    -0.0045,
+    0.1064,
+    0.0672,
+    0.1186,
+    -0.1826,
+    -0.0177,
+    0.0296,
+    0.1258,
+    0.0481,
+    0.1562,
+    -0.2709,
+    -0.1995,
+    0.1269,
+    0.182,
+    0.0528,
+    0.1612,
+    -0.1349,
+    -0.1164,
+    0.1231,
+    0.3052
+   ],
+   "shade_p05_p95": [
+    0.723,
+    1.2
+   ],
+   "after": {
+    "lum_up": 0.478887140750885,
+    "lum_down": 0.0907115563750267,
+    "ratio_up_over_down": 5.279,
+    "bc_srgb_p02_p98": [
+     0.0,
+     180.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     136.1,
+     113.8,
+     108.7
+    ],
+    "before_mean_srgb": [
+     65.8,
+     53.4,
+     51.3
+    ],
+    "spread_gain": [
+     0.7,
+     0.7,
+     0.7
+    ],
+    "after": {
+     "lum_up": 0.6451513767242432,
+     "lum_down": 0.37331733107566833,
+     "ratio_up_over_down": 1.728,
+     "bc_srgb_p02_p98": [
+      79.0,
+      205.6
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\SM_neh-thalggu.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\SM_neh-thalggu.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\neh-thalggu\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.06,
+  "orient_scale": 4.51,
+  "remesh_decimate": 8.45,
+  "uv": 0.46,
+  "bake_emit": 16.71,
+  "bake_normal": 4.55,
+  "bake_objnormal": 5.14,
+  "bake_ao": 6.07,
+  "delight_check": 7.73,
+  "export": 1.14,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

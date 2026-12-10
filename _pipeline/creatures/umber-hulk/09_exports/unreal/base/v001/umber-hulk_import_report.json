@@ -1,0 +1,88 @@
+{
+ "slug": "umber-hulk",
+ "asset": "UmberHulk",
+ "dest": "/Game/ASOT/Creatures/UmberHulk",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/UmberHulk/SKM_UmberHulk",
+  "SK": "/Game/ASOT/Creatures/UmberHulk/SK_UmberHulk",
+  "PHYS": "/Game/ASOT/Creatures/UmberHulk/PHYS_UmberHulk",
+  "ABP": "/Game/ASOT/Creatures/UmberHulk/ABP_UmberHulk",
+  "BP": "/Game/ASOT/Creatures/UmberHulk/BP_UmberHulk",
+  "MI": "/Game/ASOT/Creatures/UmberHulk/Materials/MI_UmberHulk",
+  "T_BC": "/Game/ASOT/Creatures/UmberHulk/Textures/T_UmberHulk_BC",
+  "T_N": "/Game/ASOT/Creatures/UmberHulk/Textures/T_UmberHulk_N",
+  "T_ORM": "/Game/ASOT/Creatures/UmberHulk/Textures/T_UmberHulk_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/UmberHulk/Materials/MI_UmberHulk.MI_UmberHulk"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_move_walk",
+   "length_s": 0.767,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_burrow",
+   "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_move_burrow",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_claw",
+   "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_attack_claw",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_mandibles",
+   "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_attack_mandibles",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_rend",
+   "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_attack_rend",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_confusing_gaze",
+   "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_attack_confusing_gaze",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/UmberHulk/Animations/AS_UmberHulk_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

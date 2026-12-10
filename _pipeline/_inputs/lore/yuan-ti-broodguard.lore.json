@@ -1,0 +1,164 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Yuan-ti Broodguard",
+ "slug": "yuan-ti-broodguard",
+ "index_id": "yuan-ti-broodguard-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Yuan-ti Broodguard",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/254",
+   "statblock_sha256": "f4b2f4b7c575da4ccf6efb6a01f804312937627ffb4029a5cd3f8d4996c2d440",
+   "size": [
+    "M"
+   ],
+   "type": "monstrosity",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Yuan-ti Broodguard",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/137",
+   "statblock_sha256": "0ddbd245dc38205d1479d518693b75c1ded7e6f811cf3e221a3a89b0438a64ca",
+   "size": [
+    "M"
+   ],
+   "type": "humanoid",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Yuan-ti_broodguard",
+   "kind": "fr_wiki",
+   "title": "Yuan-ti broodguard",
+   "url": "https://forgottenrealms.fandom.com/wiki/Yuan-ti_broodguard",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "yuan-ti-broodguard.lore.01",
+   "category": "appearance",
+   "text": "Emaciated scaled humanoid with no hair, small bloodshot eyes, a flicking forked tongue and black claws.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_broodguard",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monsters of Faerûn"
+    ]
+   }
+  },
+  {
+   "id": "yuan-ti-broodguard.lore.02",
+   "category": "behaviour",
+   "text": "Mindless guardian created from a captive by yuan-ti ritual.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_broodguard",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monsters of Faerûn"
+    ]
+   }
+  },
+  {
+   "id": "yuan-ti-broodguard.lore.03",
+   "category": "scale",
+   "text": "Medium monstrosity; modelled about 6 ft (183 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_broodguard",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "yuan-ti-broodguard.lore.04",
+   "category": "combat",
+   "text": "Bites and claws.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_broodguard",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monsters of Faerûn"
+    ]
+   }
+  },
+  {
+   "id": "yuan-ti-broodguard.lore.05",
+   "category": "habitat",
+   "text": "Yuan-ti temples and nurseries.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_broodguard",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Manual",
+     "Monsters of Faerûn"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Yuan-ti_broodguard"
+  ],
+  "scale": [
+   "wiki-Yuan-ti_broodguard"
+  ],
+  "behaviour": [
+   "wiki-Yuan-ti_broodguard"
+  ],
+  "habitat": [
+   "wiki-Yuan-ti_broodguard"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

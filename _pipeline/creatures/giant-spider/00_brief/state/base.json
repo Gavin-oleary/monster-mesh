@@ -1,0 +1,1264 @@
+{
+  "schema_version": 2,
+  "character": "giant-spider",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:29.669606+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5740,
+            "sha256": "835dbf70e2acf6fc22f63b6c00a8d4e6327cda23f615010967e12d1afc3d0c24"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 871,
+            "sha256": "1447988148833bc7279d24e6ca53bf19bae5a13083008bf6d7d03e634a38faa4"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T01:12:29.676240+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d367d945c7a18f1aed13552b151d0f3589fcdcacb276ddaabcc3025b7d305002",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:29.682775+00:00",
+          "fingerprint": "d367d945c7a18f1aed13552b151d0f3589fcdcacb276ddaabcc3025b7d305002",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d367d945c7a18f1aed13552b151d0f3589fcdcacb276ddaabcc3025b7d305002"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:29.701361+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5740,
+            "sha256": "835dbf70e2acf6fc22f63b6c00a8d4e6327cda23f615010967e12d1afc3d0c24"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1838,
+            "sha256": "567087dc1053e17d1827a04b4440e7f44cb6a616a85b5b732cab52c3fde63e3b"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 5681,
+            "sha256": "4922792241d81ced7923a051a0e481b266d283ce758cc274d973397834edd493"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "d367d945c7a18f1aed13552b151d0f3589fcdcacb276ddaabcc3025b7d305002"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T01:12:29.719697+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "b5cf8c9d398f36a9a94a441e19bce1ebd496be45c730e1376c20b2ad06d23367",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:29.739363+00:00",
+          "fingerprint": "b5cf8c9d398f36a9a94a441e19bce1ebd496be45c730e1376c20b2ad06d23367",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b5cf8c9d398f36a9a94a441e19bce1ebd496be45c730e1376c20b2ad06d23367"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:45.192779+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 553,
+            "sha256": "29ee918e47ef236055250689db5639d8daa04d96e747fb017efa48c37ad22601"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 208,
+            "sha256": "b364bbe7ad53407ee714ac05cdda7890777bc2924458de04e32b4135e72fde7d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "b5cf8c9d398f36a9a94a441e19bce1ebd496be45c730e1376c20b2ad06d23367"
+          }
+        },
+        "notes": "Wave-3 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T04:16:45.220907+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ceeb11f6b19e2c6c35172880f0ac043eac3e8b49c67c27f2e1d53d6c4277bc49",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:45.287631+00:00",
+          "fingerprint": "ceeb11f6b19e2c6c35172880f0ac043eac3e8b49c67c27f2e1d53d6c4277bc49",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ceeb11f6b19e2c6c35172880f0ac043eac3e8b49c67c27f2e1d53d6c4277bc49"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:45.432323+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\candidate_manifest.json",
+            "bytes": 3277,
+            "sha256": "4b4b3cd67e8901c79c83f72aab8214f10979a710a89ae0c41fdf6e10adc7611e"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\SM_giant-spider.glb",
+            "bytes": 46244340,
+            "sha256": "a427be78e0f01c41eceaa71d2545c1101f52f55d13490849d0ff5424679604bf"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\front.png",
+            "bytes": 671306,
+            "sha256": "83f5b44f5bf87fd711fc77d32c78a7e7397df493cd8097cf87520a0cb0cdafde"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\side_left.png",
+            "bytes": 681646,
+            "sha256": "edceef640fdc64cb8286261d481376ae4e5e0b4a135f0066700fd637719430eb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\back.png",
+            "bytes": 677549,
+            "sha256": "82290bdedfb0fd6de4f96d02a2a148e77e6a88e14f5abc8e2de4eccc14d944c8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\three_quarter_front.png",
+            "bytes": 521199,
+            "sha256": "f5636d50ac544a606c022b4ac66d68aaad1e1e03e5b43a85ba0ff2bbc66b2c53"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\head_front.png",
+            "bytes": 1333280,
+            "sha256": "91d1ef9d7a0b1ecbcf662752889af38c906dbc0a8b953c99b27a2a21ec9d5c7b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\head_side.png",
+            "bytes": 701090,
+            "sha256": "f497bf144dedeb0b3acc26cd2a161f15b262d11e0f937b5466ffe7e17c47a862"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\top.png",
+            "bytes": 844746,
+            "sha256": "b0aeee5bdee76eef0bc54857db84178f026f8cca72db875dbd5b7479d70f6fb3"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "ceeb11f6b19e2c6c35172880f0ac043eac3e8b49c67c27f2e1d53d6c4277bc49"
+          }
+        },
+        "notes": "3D-first gap-fill views v004",
+        "validation": {
+          "at": "2026-12-09T04:16:45.577324+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ad7dbb175dfa6502bfad39d955fa771b7f521289d00ecbc0213e46a8df576305",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:45.692297+00:00",
+          "fingerprint": "ad7dbb175dfa6502bfad39d955fa771b7f521289d00ecbc0213e46a8df576305",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ad7dbb175dfa6502bfad39d955fa771b7f521289d00ecbc0213e46a8df576305"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:45.826610+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3594,
+            "sha256": "96a8fdd41851d1df6d009121e3f7fddcd54bb2d837f276fbf24cefdc8d0328c1"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5976,
+            "sha256": "2c79b90e21ae62b0134ce0a2e744da50d944a1657d0a9d83770fa6a8734d5c1a"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\SM_giant-spider.glb",
+            "bytes": 46244340,
+            "sha256": "a427be78e0f01c41eceaa71d2545c1101f52f55d13490849d0ff5424679604bf"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\front.png",
+            "bytes": 671306,
+            "sha256": "83f5b44f5bf87fd711fc77d32c78a7e7397df493cd8097cf87520a0cb0cdafde"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\side_left.png",
+            "bytes": 681646,
+            "sha256": "edceef640fdc64cb8286261d481376ae4e5e0b4a135f0066700fd637719430eb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\back.png",
+            "bytes": 677549,
+            "sha256": "82290bdedfb0fd6de4f96d02a2a148e77e6a88e14f5abc8e2de4eccc14d944c8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\three_quarter_front.png",
+            "bytes": 521199,
+            "sha256": "f5636d50ac544a606c022b4ac66d68aaad1e1e03e5b43a85ba0ff2bbc66b2c53"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\head_front.png",
+            "bytes": 1333280,
+            "sha256": "91d1ef9d7a0b1ecbcf662752889af38c906dbc0a8b953c99b27a2a21ec9d5c7b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\head_side.png",
+            "bytes": 701090,
+            "sha256": "f497bf144dedeb0b3acc26cd2a161f15b262d11e0f937b5466ffe7e17c47a862"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\views\\base\\v004\\top.png",
+            "bytes": 844746,
+            "sha256": "b0aeee5bdee76eef0bc54857db84178f026f8cca72db875dbd5b7479d70f6fb3"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "ad7dbb175dfa6502bfad39d955fa771b7f521289d00ecbc0213e46a8df576305"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T04:16:45.958500+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "13a98625c7863714af1c4e9bf0003df63f724d196b0cd69457d83611f9281b5e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:46.164083+00:00",
+          "fingerprint": "13a98625c7863714af1c4e9bf0003df63f724d196b0cd69457d83611f9281b5e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "13a98625c7863714af1c4e9bf0003df63f724d196b0cd69457d83611f9281b5e"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:46.319264+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 83,
+            "sha256": "68b7e2dcedcedabda1e5946770e7c56e561564ffc6308052050145f85585864f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "13a98625c7863714af1c4e9bf0003df63f724d196b0cd69457d83611f9281b5e"
+          }
+        },
+        "notes": "MM 5e art; route G",
+        "validation": {
+          "at": "2026-12-09T04:16:46.456361+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "dd87d92986ce9d7dd6d6ce4663ac0c486fd1015ef3c2e22d4c17093912d62087",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:46.717793+00:00",
+          "fingerprint": "dd87d92986ce9d7dd6d6ce4663ac0c486fd1015ef3c2e22d4c17093912d62087",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "dd87d92986ce9d7dd6d6ce4663ac0c486fd1015ef3c2e22d4c17093912d62087"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:46.935742+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 501,
+            "sha256": "aa3a65286f12294dff668a4b11d6276b87ec503e1740ba495c03fb3539b028d8"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 42411408,
+            "sha256": "0593439fb931fed1436a3f5a51eff0c96c3217c40319da678b309b2aad7ba451"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 42411408,
+            "sha256": "0593439fb931fed1436a3f5a51eff0c96c3217c40319da678b309b2aad7ba451"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "dd87d92986ce9d7dd6d6ce4663ac0c486fd1015ef3c2e22d4c17093912d62087"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 180, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T04:16:47.149104+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "5766192523e737011b521db5a9bf2f0033b018b587d0fd15bc64b3d34226ee7d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:47.481117+00:00",
+          "fingerprint": "5766192523e737011b521db5a9bf2f0033b018b587d0fd15bc64b3d34226ee7d",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "5766192523e737011b521db5a9bf2f0033b018b587d0fd15bc64b3d34226ee7d"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:47.813734+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\SM_giant-spider.glb",
+            "bytes": 46244340,
+            "sha256": "a427be78e0f01c41eceaa71d2545c1101f52f55d13490849d0ff5424679604bf"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\SM_giant-spider.blend",
+            "bytes": 41383384,
+            "sha256": "da18b86aec204afcf5c5f0ddc13119d0a7a75ab0660bcedeba931c4b949e0bc3"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\mesh_report.json",
+            "bytes": 6050,
+            "sha256": "36827be0062c81d3257b6cd7182264405381201a30d9f7b1932383894ed34a14"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\textures\\T_giant-spider_BC.png",
+            "bytes": 15393050,
+            "sha256": "65716791e2fc0d03a0868e8a6127576d8dab119d68eb8674779c21575c682129"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 42411408,
+            "sha256": "0593439fb931fed1436a3f5a51eff0c96c3217c40319da678b309b2aad7ba451"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\textures\\T_giant-spider_BC_raw.png",
+            "bytes": 14132974,
+            "sha256": "5deb96d2aa59e63c9fa6fc42273bf2a0ae34cdaefa00e55cc8df4829f76eeddb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\textures\\T_giant-spider_BC.png",
+            "bytes": 15393050,
+            "sha256": "65716791e2fc0d03a0868e8a6127576d8dab119d68eb8674779c21575c682129"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\textures\\T_giant-spider_N.png",
+            "bytes": 11119466,
+            "sha256": "421d35debf9554e7bedb5f9ed322ca6de17fd4fd68b5fa2947b2d0962126587f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\04_mesh\\finished\\base\\v004\\textures\\T_giant-spider_ORM.png",
+            "bytes": 10293947,
+            "sha256": "97e16a7f85ed29813ccd1f2f99c03d3f71bbabd5a4bf5ea1fa3698d553877193"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "5766192523e737011b521db5a9bf2f0033b018b587d0fd15bc64b3d34226ee7d"
+          }
+        },
+        "notes": "finished v004",
+        "validation": {
+          "at": "2026-12-09T04:16:48.145970+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=4.692 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 174.1] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "3706b05da9e4b33479fb2bf592ddd66b77a8d3180b8189627320555f6dd9c659",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:49.223729+00:00",
+          "fingerprint": "3706b05da9e4b33479fb2bf592ddd66b77a8d3180b8189627320555f6dd9c659",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "3706b05da9e4b33479fb2bf592ddd66b77a8d3180b8189627320555f6dd9c659"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:04:05.315158+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\SKM_GiantSpider.blend",
+            "bytes": 51171307,
+            "sha256": "d4812b800af9d18a8e24d755309df91671f07d9ce0344471f378cf43d63ed686"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 914,
+            "sha256": "68588afa6c8185b06a858d672f6f33eec4b9abe99deb9c82ce321899db9dd6d7"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "16c9faebdf05efed0e28a3d21d981e4b9d3df0fabd56e3443379dec806ff9296"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 254856,
+            "sha256": "a616861b6668c465035a3a13f8c4ae5b773e53dcfd12f9dff00d6a20464edded"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "3706b05da9e4b33479fb2bf592ddd66b77a8d3180b8189627320555f6dd9c659"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:04:05.701468+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "65d7be2f79348de3c34bc3dba73b6370354d6de376a118ea03fcba44ded028aa",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:04:06.410819+00:00",
+          "fingerprint": "65d7be2f79348de3c34bc3dba73b6370354d6de376a118ea03fcba44ded028aa",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "65d7be2f79348de3c34bc3dba73b6370354d6de376a118ea03fcba44ded028aa"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:04:06.881982+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7187,
+            "sha256": "5c1ab574101fbab04119ed4b412b09be992d39087cc2d17661c98cab3616632c"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\SKM_GiantSpider.blend",
+            "bytes": 51171307,
+            "sha256": "d4812b800af9d18a8e24d755309df91671f07d9ce0344471f378cf43d63ed686"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\review\\GiantSpider_motion_proof.mp4",
+            "bytes": 587141,
+            "sha256": "11d91808e25aadf51ac4d822b2de640c8beb5791207844b20387de45d002c95a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\SKM_GiantSpider.glb",
+            "bytes": 50072948,
+            "sha256": "2b8ee92f522bfbce5d542d57ccc9ff22cf43edcf6d43dd6a4447a6516777b6b9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\studio_unirig_a1\\giant-spider_rig_unirig.glb",
+            "bytes": 49905492,
+            "sha256": "f0e1f35510e82e169d9d752bfc51cb2f17588c43bf8b5ead5419579492a3813e"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "65d7be2f79348de3c34bc3dba73b6370354d6de376a118ea03fcba44ded028aa"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T05:04:07.382965+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ff401b15f62618cb1c82f2463d3cee246d6046689479e7f84606d5b2dfc4b4d0",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:20:08.570111+00:00",
+          "fingerprint": "ff401b15f62618cb1c82f2463d3cee246d6046689479e7f84606d5b2dfc4b4d0",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ff401b15f62618cb1c82f2463d3cee246d6046689479e7f84606d5b2dfc4b4d0"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:20:09.181645+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\SKM_GiantSpider.fbx",
+            "bytes": 24222092,
+            "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 3991,
+            "sha256": "00a453c8fbd74d678faca86f8876bb02432f4c04be515166e87dfb95cd83e8b7"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 567,
+            "sha256": "cdfa318196bf5820faf0b207ddabbc6d57171c6165fe672b9aabd8522a33669b"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\SKM_GiantSpider.fbx",
+            "bytes": 24222092,
+            "sha256": "dceb957dc1872f8bb8e0eaf9ad5ef1451f8f055ec0aec4f0628882e34e195096"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\textures\\T_giant-spider_BC.png",
+            "bytes": 15393050,
+            "sha256": "65716791e2fc0d03a0868e8a6127576d8dab119d68eb8674779c21575c682129"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\textures\\T_giant-spider_N.png",
+            "bytes": 11119466,
+            "sha256": "421d35debf9554e7bedb5f9ed322ca6de17fd4fd68b5fa2947b2d0962126587f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\packages\\base\\v001\\textures\\T_giant-spider_ORM.png",
+            "bytes": 10293947,
+            "sha256": "97e16a7f85ed29813ccd1f2f99c03d3f71bbabd5a4bf5ea1fa3698d553877193"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7187,
+            "sha256": "5c1ab574101fbab04119ed4b412b09be992d39087cc2d17661c98cab3616632c"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\SKM_GiantSpider.blend",
+            "bytes": 51171307,
+            "sha256": "d4812b800af9d18a8e24d755309df91671f07d9ce0344471f378cf43d63ed686"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\07_rig\\base\\motion_proof_v001\\SKM_GiantSpider.glb",
+            "bytes": 50072948,
+            "sha256": "2b8ee92f522bfbce5d542d57ccc9ff22cf43edcf6d43dd6a4447a6516777b6b9"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "ff401b15f62618cb1c82f2463d3cee246d6046689479e7f84606d5b2dfc4b4d0"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-10T03:20:09.787213+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "60894e3e3d5854256506920aeac5bacf10e17576fdcc36bdcfd24060e9dc094c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:20:10.842929+00:00",
+          "fingerprint": "60894e3e3d5854256506920aeac5bacf10e17576fdcc36bdcfd24060e9dc094c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "60894e3e3d5854256506920aeac5bacf10e17576fdcc36bdcfd24060e9dc094c"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:20:11.446658+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\unreal\\base\\v001\\giant-spider_import_report.json",
+            "bytes": 2239,
+            "sha256": "6e60724908b537ce67fe6fb7fcc54477443b2774aa61ea1bf06b424f3e04c4a4"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\unreal\\base\\v001\\giant-spider_engine_check.json",
+            "bytes": 1618,
+            "sha256": "b831bf84663ccec303e97452f37c2b8adece6fd78a6e08a1b283461da8941f53"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\unreal\\base\\v001\\giant-spider.png",
+            "bytes": 2069414,
+            "sha256": "629049d43bf88040bdd9be82c277722efcbcd7b8415a01deaa2e2f0c07b4aef4"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "60894e3e3d5854256506920aeac5bacf10e17576fdcc36bdcfd24060e9dc094c"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/GiantSpider); lineup lineup_v004",
+        "validation": {
+          "at": "2026-12-10T03:20:12.043778+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "7431de5f80d876ed5033a209326a2a8fdde003fbb50a40036ee4660f33b60e21",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:20:13.303716+00:00",
+          "fingerprint": "7431de5f80d876ed5033a209326a2a8fdde003fbb50a40036ee4660f33b60e21",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "7431de5f80d876ed5033a209326a2a8fdde003fbb50a40036ee4660f33b60e21"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T03:21:36.918348+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\giant-spider\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 7377,
+            "sha256": "937b934edc0062622d96901ceb671ef57fbdc00cd7cfd490cdd0dfa324277dc6"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "7431de5f80d876ed5033a209326a2a8fdde003fbb50a40036ee4660f33b60e21"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-10T03:21:37.512548+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "effafef4e6ce1288980d507301c050bcca5729f3de36499f2b6c6c708e03359e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "effafef4e6ce1288980d507301c050bcca5729f3de36499f2b6c6c708e03359e"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T01:12:29.661582+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T01:12:29.669634+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:29.676246+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:29.682783+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:12:29.701424+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:29.719706+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:29.739373+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:45.192837+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:45.220925+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:45.231460+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:45.241901+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:45.252400+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:45.287642+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:45.432395+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:45.577340+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:45.692309+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:45.826656+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:45.958510+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:46.164093+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:46.319295+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:46.456370+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:46.717803+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:46.935794+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:47.149115+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:47.481128+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:47.813788+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:48.145979+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=4.692 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 174.1] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:16:48.281066+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:48.439262+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:48.572486+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:48.706502+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:49.223741+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T05:04:05.315198+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:04:05.701477+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:04:06.410835+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:04:06.882090+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:04:07.382977+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:07.513746+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:07.613400+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:07.715502+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:08.570111+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:20:09.181645+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:09.787213+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:10.842929+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:20:11.446658+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:12.043778+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:20:12.051749+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:12.064079+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:12.074896+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:13.303716+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:21:36.918348+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:21:37.512548+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "ceeb11f6b19e2c6c35172880f0ac043eac3e8b49c67c27f2e1d53d6c4277bc49",
+      "version": 1,
+      "at": "2026-12-09T04:16:45.231451+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "ceeb11f6b19e2c6c35172880f0ac043eac3e8b49c67c27f2e1d53d6c4277bc49",
+      "version": 1,
+      "at": "2026-12-09T04:16:45.241888+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "ceeb11f6b19e2c6c35172880f0ac043eac3e8b49c67c27f2e1d53d6c4277bc49",
+      "version": 1,
+      "at": "2026-12-09T04:16:45.252390+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "3706b05da9e4b33479fb2bf592ddd66b77a8d3180b8189627320555f6dd9c659",
+      "version": 1,
+      "at": "2026-12-09T04:16:48.281043+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "3706b05da9e4b33479fb2bf592ddd66b77a8d3180b8189627320555f6dd9c659",
+      "version": 1,
+      "at": "2026-12-09T04:16:48.439250+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "3706b05da9e4b33479fb2bf592ddd66b77a8d3180b8189627320555f6dd9c659",
+      "version": 1,
+      "at": "2026-12-09T04:16:48.572472+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "3706b05da9e4b33479fb2bf592ddd66b77a8d3180b8189627320555f6dd9c659",
+      "version": 1,
+      "at": "2026-12-09T04:16:48.706486+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "ff401b15f62618cb1c82f2463d3cee246d6046689479e7f84606d5b2dfc4b4d0",
+      "version": 1,
+      "at": "2026-12-10T03:20:07.513746+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "ff401b15f62618cb1c82f2463d3cee246d6046689479e7f84606d5b2dfc4b4d0",
+      "version": 1,
+      "at": "2026-12-10T03:20:07.613400+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "ff401b15f62618cb1c82f2463d3cee246d6046689479e7f84606d5b2dfc4b4d0",
+      "version": 1,
+      "at": "2026-12-10T03:20:07.715502+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "7431de5f80d876ed5033a209326a2a8fdde003fbb50a40036ee4660f33b60e21",
+      "version": 1,
+      "at": "2026-12-10T03:20:12.051749+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "7431de5f80d876ed5033a209326a2a8fdde003fbb50a40036ee4660f33b60e21",
+      "version": 1,
+      "at": "2026-12-10T03:20:12.064079+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "7431de5f80d876ed5033a209326a2a8fdde003fbb50a40036ee4660f33b60e21",
+      "version": 1,
+      "at": "2026-12-10T03:20:12.074896+00:00"
+    }
+  ]
+}

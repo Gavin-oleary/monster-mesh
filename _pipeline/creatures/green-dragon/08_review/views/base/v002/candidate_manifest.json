@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "green-dragon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\SM_green-dragon.glb",
+  "sha256": "b6ac63af79958ff1778a5315826d6eee72a4d76051df694b962b98a3d353cd49"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "80ef9ed8f118fd6be23bf8d895b05cefc0f7710c3d8f71c658e45357c2ab7962",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "f51156f52619ef926214ec674abf21ac9a4796a993ddfafd89e9bff3d66e9b39",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "803618db0e20e7ddfd75ef476d93e8769393adad0a36878e9829d7eeabb9b3e3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "1a6b061b1e48e87193ffe52ed3eb98e97a84c23cee83da1c46822f7b393ce0f5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "ec7539a87bbc762259e0afe8d9de8828d42492528cd496323c1b44980f216bcf",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "141086656344f39f0ff356f874bc6f93d8bff54b0622543c10893c00a707fba2",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "9d5844c1036bb7b728c18ffe00591111c79a4c68bdd98b130b6bc03427e39792",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  1639.1,
+  1200.0,
+  898.5
+ ]
+}

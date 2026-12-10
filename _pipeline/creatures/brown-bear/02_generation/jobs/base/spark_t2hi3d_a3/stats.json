@@ -1,0 +1,54 @@
+{
+  "name": "w01_brown-bear_t2hi3d_a3",
+  "spec": {
+    "engine": "trellis2",
+    "refine": "hi3d",
+    "refine_res": 1024,
+    "res": "1024_cascade",
+    "pixal_res": 1536,
+    "faces": 400000,
+    "texture": 4096,
+    "seed": 1,
+    "size_cm": 274,
+    "measure": "length",
+    "pivot": "base",
+    "upright": "none"
+  },
+  "faces": 399929,
+  "vertices": 339851,
+  "extents": [
+    1.0,
+    0.8903,
+    0.0275
+  ],
+  "watertight": false,
+  "engine": "trellis2",
+  "refine": "hi3d",
+  "refine_res": 1024,
+  "texture_from": "TRELLIS.2 texturing pipeline",
+  "rembg": "ZhengPeng7/BiRefNet",
+  "timings": {
+    "generate_s": 160.1,
+    "refine_s": 85.6,
+    "retexture_s": 128.5
+  },
+  "sizing": {
+    "source": "size_cm",
+    "size_cm": 274.0,
+    "measure": "length",
+    "pivot": "base",
+    "domain": null,
+    "class": "large",
+    "scale_from_raw": 2.740027,
+    "raw_extents": [
+      1.0,
+      0.8903,
+      0.0275
+    ],
+    "final_cm": {
+      "width_x": 274.0,
+      "height_y": 243.9,
+      "depth_z": 7.5
+    }
+  }
+}

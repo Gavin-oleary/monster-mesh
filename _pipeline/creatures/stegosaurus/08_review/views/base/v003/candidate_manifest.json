@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "stegosaurus",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v003\\SM_stegosaurus.glb",
+  "sha256": "4960d729150dabbb5faa2f9c5c1fc1ab9de5ae694e99ed217b713d87db0ca3da"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\08_review\\views\\base\\v003\\front.png",
+   "sha256": "b818f8dc6334b40a742643963c2f2836f2a8c98c084eae2c1c2848008b667a18",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\08_review\\views\\base\\v003\\side_left.png",
+   "sha256": "192fb6191a1528c42c9fb81a89dfa96e41f4292dcfdd4f6508c1c7f42b11f899",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\08_review\\views\\base\\v003\\back.png",
+   "sha256": "cf3dbe684bb5c7b22434404a3addfb14067cfce5437dceecb1cb85636246d95d",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\08_review\\views\\base\\v003\\three_quarter_front.png",
+   "sha256": "224212678960b064dd5153be63a7f2bd9221f93451c3c1f66b37f8454b75a144",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\08_review\\views\\base\\v003\\head_front.png",
+   "sha256": "f6f44755c5a64aee86b17f5922754b44a6f0d6da87c203cd6134fb288641ee16",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\08_review\\views\\base\\v003\\head_side.png",
+   "sha256": "29b56ecc25c9482ac3f3380788aca604b8298e30a0e7528740f32b06f4444b64",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\08_review\\views\\base\\v003\\top.png",
+   "sha256": "eb9d4615e9d5541bf6dc71a5f908661cff772225d323aa8f0b6a5974530ce7fc",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\08_review\\views\\base\\v003\\scale_check.png",
+ "bbox_cm": [
+  570.6,
+  599.9,
+  570.8
+ ]
+}

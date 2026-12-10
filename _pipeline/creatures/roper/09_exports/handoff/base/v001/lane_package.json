@@ -1,0 +1,221 @@
+{
+ "format": "asot.creature_lane_package",
+ "schema_version": "0.1.0",
+ "created": "2026-12-08T15:06:36+00:00",
+ "slug": "roper",
+ "variant": "base",
+ "name": "Roper",
+ "bible": "Z:\\creatures-monsters\\_pipeline\\creatures\\roper\\00_brief\\bible\\base\\v002\\creature.json",
+ "asset_keys": [
+  {
+   "asset_key": "creature.roper.base",
+   "actor_class": "/Game/ASOT/Creatures/Roper/BP_Roper.BP_Roper_C",
+   "content_root": "/Game/ASOT/Creatures/Roper",
+   "shared_dependencies": [
+    "/Game/ASOT/Creatures/_Shared/M_CreatureMaster",
+    "/Game/ASOT/Creatures/_Shared/AN_Hit"
+   ],
+   "assets": {
+    "SKM": "/Game/ASOT/Creatures/Roper/SKM_Roper",
+    "SK": "/Game/ASOT/Creatures/Roper/SK_Roper",
+    "PHYS": "/Game/ASOT/Creatures/Roper/PHYS_Roper",
+    "ABP": "/Game/ASOT/Creatures/Roper/ABP_Roper",
+    "BP": "/Game/ASOT/Creatures/Roper/BP_Roper",
+    "MI": "/Game/ASOT/Creatures/Roper/Materials/MI_Roper",
+    "T_BC": "/Game/ASOT/Creatures/Roper/Textures/T_Roper_BC",
+    "T_N": "/Game/ASOT/Creatures/Roper/Textures/T_Roper_N",
+    "T_ORM": "/Game/ASOT/Creatures/Roper/Textures/T_Roper_ORM"
+   },
+   "source_project": "X:\\UE_Projects\\ASOT_YP_Rebuild"
+  }
+ ],
+ "statblock_binding": {
+  "primary": {
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/339",
+   "statblock_sha256": "fa83c5f98ad72c934e6b8c288f15e16d6a0250793583c4ed5d90680ae7193f5e",
+   "role": "primary",
+   "file_sha_ok": true,
+   "statblock_sha_recomputed": "fa83c5f98ad72c934e6b8c288f15e16d6a0250793583c4ed5d90680ae7193f5e",
+   "statblock_sha_ok": true,
+   "name_in_file": "Roper",
+   "speed": {
+    "walk": 10,
+    "climb": 10
+   }
+  },
+  "all_pins": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/339",
+    "statblock_sha256": "fa83c5f98ad72c934e6b8c288f15e16d6a0250793583c4ed5d90680ae7193f5e",
+    "role": "primary",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "fa83c5f98ad72c934e6b8c288f15e16d6a0250793583c4ed5d90680ae7193f5e",
+    "statblock_sha_ok": true,
+    "name_in_file": "Roper",
+    "speed": {
+     "walk": 10,
+     "climb": 10
+    }
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/376",
+    "statblock_sha256": "0cdd9fc315836665f7f6bbddd1c9841171a89f16a74239a4bdb5f987bf491e16",
+    "role": "reprint",
+    "file_sha_ok": true,
+    "statblock_sha_recomputed": "0cdd9fc315836665f7f6bbddd1c9841171a89f16a74239a4bdb5f987bf491e16",
+    "statblock_sha_ok": true,
+    "name_in_file": "Roper",
+    "speed": {
+     "walk": 10,
+     "climb": 20
+    }
+   }
+  ],
+  "note": "pin = file sha256 + JSON pointer + canonical entry sha256 (draft_bible.canon_sha)"
+ },
+ "statblock_pins_ok": true,
+ "catalog_entry": {
+  "asset_key": "creature.roper.base",
+  "actor_class": "/Game/ASOT/Creatures/Roper/BP_Roper.BP_Roper_C",
+  "note": "for the scene UASOTAssemblyCatalog; the Yawning Portal catalog list is hard-coded in ASOTDmGameMode.cpp, so the integration owner adds it"
+ },
+ "layout_example": {
+  "id": "roper_01",
+  "asset_key": "creature.roper.base",
+  "translation_cm": [
+   0,
+   0,
+   0
+  ],
+  "quaternion": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "scale": [
+   1,
+   1,
+   1
+  ],
+  "entity": {
+   "id": "cc:instance:waterdeep-1482:roper_01",
+   "campaign_id": "waterdeep-1482"
+  }
+ },
+ "body_contract": {
+  "units": "cm",
+  "up": "Z",
+  "forward": "+X",
+  "forward_ok": true,
+  "root_bone": "root",
+  "origin": "ground",
+  "query_collision": true,
+  "simulate_physics": false,
+  "capsule_cm": {
+   "radius": 137.0,
+   "half_height": 137.0,
+   "extra_capsules": [],
+   "collision": "QueryOnly, Pawn profile"
+  },
+  "size_error_pct": 0.0,
+  "render_path": "nanite_skinned",
+  "nanite_ok": true,
+  "crowd_gpu_ms_24_copies": null,
+  "root_motion": "from montages; idle has none",
+  "hit_notify": "_Shared/AN_Hit on attack clips",
+  "clips": [
+   {
+    "id": "idle",
+    "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_idle",
+    "length_s": 2.0,
+    "root_motion": false,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_walk",
+    "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_move_walk",
+    "length_s": 2.2,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "move_climb",
+    "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_move_climb",
+    "length_s": 1.6,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "attack_bite",
+    "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_attack_bite",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_tendril",
+    "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_attack_tendril",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "attack_tentacle",
+    "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_attack_tentacle",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": 0.5
+   },
+   {
+    "id": "hit_react",
+    "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_hit_react",
+    "length_s": 1.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   },
+   {
+    "id": "death",
+    "asset": "/Game/ASOT/Creatures/Roper/Animations/AS_Roper_death",
+    "length_s": 2.0,
+    "root_motion": true,
+    "hit_notify_s": null
+   }
+  ]
+ },
+ "movement": {
+  "statblock_walk_ft": 10,
+  "statblock_walk_cm_per_round": 304.8,
+  "note": "ASOT reads walk speed from the statblock; the move clip is not yet matched to it (MP-4 warning)"
+ },
+ "approvals": {
+  "look_canon": "approved",
+  "mesh_finish": "approved",
+  "rig": "approved",
+  "motion_proof": "approved",
+  "export": "approved",
+  "unreal_stage": "approved"
+ },
+ "provenance": {
+  "pipeline": "CREATURE_BIBLE_FIRST_V1",
+  "mesh_route": "G",
+  "licence_basis": "ASOT is private and non-commercial (Gavin, D1 2026-12-05)",
+  "lore": "provisional_lore (D6 stopgap)"
+ },
+ "migration": {
+  "how": "Migrate /Game/ASOT/Creatures/Roper (and _Shared) from the staging project into ASOT_Unreal via the Dnd-Engine lane; this package does not write the live project.",
+  "owner": "integration owner (D19, not named yet)"
+ },
+ "known_issues": [
+  "radial body: facing check overridden"
+ ]
+}

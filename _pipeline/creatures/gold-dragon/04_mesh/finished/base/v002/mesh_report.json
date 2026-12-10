@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "gold-dragon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "53e2917818d787e36a8f62a6ad49fa86dbcba0a6fa988657376dba5cff6dcd67",
+  "tris": 380038,
+  "non_manifold_edges": 212000,
+  "boundary_edges": 212000,
+  "shells": 19088,
+  "largest_shell_faces": 3707
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002",
+  "slug": "gold-dragon",
+  "measure": "length",
+  "target_cm": 1500.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.050904888629589654
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 369783,
+  "bbox_cm": [
+   1728.8,
+   1500.0,
+   1717.08
+  ],
+  "origin_z_min_cm": -0.003,
+  "measure": "length",
+  "measured_cm": 1500.0,
+  "target_cm": 1500.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_gold-dragon_BC_raw.png",
+   "px": 4096,
+   "sha256": "a3f8c84fdb902095e3290b8106783dc2a482632c34a60f480c563f1638fb3f48"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_gold-dragon_BC.png",
+   "px": 4096,
+   "sha256": "39b8f3d7231eacd336115b6b799baa6e478569f04eab218b72fe886c7263a21d"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_gold-dragon_N.png",
+   "px": 4096,
+   "sha256": "f7541179c042653a566ec077ebb3f8e4f58189044fc192dcb7fb8b0d451e61a4"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_gold-dragon_ORM.png",
+   "px": 4096,
+   "sha256": "c6bd990b0dc849de015292e32f726a9c824d45dcd6c832dc1d6cc88692d89cd4"
+  }
+ },
+ "delight": {
+  "lum_up": 0.5143523812294006,
+  "lum_down": 0.056847866624593735,
+  "ratio_up_over_down": 9.048,
+  "bc_srgb_p02_p98": [
+   0.0,
+   226.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5625163912773132,
+    "lum_down": 0.052644386887550354,
+    "ratio_up_over_down": 10.685,
+    "bc_srgb_p02_p98": [
+     0.0,
+     240.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.0117,
+    -1.5975,
+    -0.661,
+    -0.0495,
+    0.3273,
+    0.722,
+    -0.8992,
+    -1.4196,
+    -0.5083,
+    -0.2581,
+    0.2915,
+    0.3065,
+    -0.4791,
+    -1.169,
+    -0.3619,
+    -0.1873,
+    0.2077,
+    0.2644,
+    -0.1462,
+    -0.8458,
+    -0.297,
+    -0.103,
+    0.1913,
+    0.352,
+    -0.1242,
+    -0.5434,
+    -0.2463,
+    0.0914,
+    0.2386,
+    0.3719,
+    -0.1355,
+    -0.0684,
+    -0.1918,
+    0.0815,
+    0.3549,
+    0.4722,
+    -0.1428,
+    0.0175,
+    0.0648,
+    0.1843,
+    0.4514,
+    0.5163,
+    -0.1792,
+    -0.0642,
+    0.1217,
+    0.1854,
+    0.3385,
+    0.4453,
+    -0.1738,
+    -0.0027,
+    0.1811,
+    0.2411,
+    0.3444,
+    0.4579,
+    -0.1209,
+    -0.0476,
+    0.1205,
+    0.2172,
+    0.324,
+    0.4613,
+    -0.1614,
+    0.0381,
+    0.179,
+    0.211,
+    0.2796,
+    0.4886,
+    -0.0517,
+    0.3554,
+    0.3853,
+    0.4589,
+    0.5358,
+    0.4646
+   ],
+   "shade_p05_p95": [
+    0.364,
+    1.676
+   ],
+   "after": {
+    "lum_up": 0.5143523812294006,
+    "lum_down": 0.056847866624593735,
+    "ratio_up_over_down": 9.048,
+    "bc_srgb_p02_p98": [
+     0.0,
+     226.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     197.8,
+     147.7,
+     59.1
+    ],
+    "before_mean_srgb": [
+     54.9,
+     39.2,
+     20.6
+    ],
+    "spread_gain": [
+     0.7,
+     0.938,
+     1.076
+    ],
+    "after": {
+     "lum_up": 0.8238022327423096,
+     "lum_down": 0.49311426281929016,
+     "ratio_up_over_down": 1.671,
+     "bc_srgb_p02_p98": [
+      115.9,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\SM_gold-dragon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\SM_gold-dragon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\gold-dragon\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.06,
+  "orient_scale": 4.46,
+  "remesh_decimate": 6.82,
+  "uv": 0.69,
+  "bake_emit": 17.35,
+  "bake_normal": 4.53,
+  "bake_objnormal": 5.63,
+  "bake_ao": 6.18,
+  "delight_check": 7.67,
+  "export": 1.26,
+  "renders": 0.73
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

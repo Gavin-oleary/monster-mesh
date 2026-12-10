@@ -1,0 +1,117 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "GuardDrake",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\SKM_GuardDrake.fbx",
+   "sha256": "bb7766e6e4d4a7b2db6a9675fb1a59eae6c6a69bc43758028b3b526055a64768"
+  },
+  {
+   "role": "texture",
+   "name": "T_GuardDrake_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\textures\\T_GuardDrake_BC.png",
+   "sha256": "a6686f07fc4067a46abf4978d6d1ee59a65384667d08306f640331c443a02d6d"
+  },
+  {
+   "role": "texture",
+   "name": "T_GuardDrake_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\textures\\T_GuardDrake_N.png",
+   "sha256": "ccb5c11892bfe7c2ef8f484f61bd2c9471850397e646e4f5ac2271cf0755f3e0"
+  },
+  {
+   "role": "texture",
+   "name": "T_GuardDrake_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\09_exports\\packages\\base\\v003\\textures\\T_GuardDrake_ORM.png",
+   "sha256": "e9b290bf801e2ce90d284ae2b5437663b6a63910a7edc2b21ecb8fc17d643afd"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_GuardDrake_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "bb7766e6e4d4a7b2db6a9675fb1a59eae6c6a69bc43758028b3b526055a64768",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_GuardDrake_move_walk",
+   "frames": 16,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "bb7766e6e4d4a7b2db6a9675fb1a59eae6c6a69bc43758028b3b526055a64768",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_GuardDrake_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "bb7766e6e4d4a7b2db6a9675fb1a59eae6c6a69bc43758028b3b526055a64768",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_tail",
+   "take": "AS_GuardDrake_attack_tail",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "bb7766e6e4d4a7b2db6a9675fb1a59eae6c6a69bc43758028b3b526055a64768",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_GuardDrake_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "bb7766e6e4d4a7b2db6a9675fb1a59eae6c6a69bc43758028b3b526055a64768",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_GuardDrake_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "bb7766e6e4d4a7b2db6a9675fb1a59eae6c6a69bc43758028b3b526055a64768",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\clip_manifest.json",
+   "sha256": "38adf3edd7069626d7bfdd0ec186604bb7dfb55f1aaf907e49c7a6c7e0139700"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\SKM_GuardDrake.blend",
+   "sha256": "c8c571a2504a57c1fcb30b3eb4f55d7f8ddc724d0be07c5ac36d45cd2d3e73f3"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\guard-drake\\07_rig\\base\\motion_proof_v003\\SKM_GuardDrake.glb",
+   "sha256": "57e4b3650aa352105b88764038eacde2ba584eaa4c2d8c2698457ed34c460228"
+  }
+ },
+ "all_hashed": true
+}

@@ -1,0 +1,160 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Yuan-ti Abomination",
+ "slug": "yuan-ti-abomination",
+ "index_id": "yuan-ti-abomination-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Yuan-ti Abomination",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/444",
+   "statblock_sha256": "8994fa716d5a85d571552298c320ba24ccc86117b29d90379c670e937a5c8ee8",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "7",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Yuan-ti Abomination",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/497",
+   "statblock_sha256": "f73aa3809c5fc600f2b0d8bfd45e50499d720a083274c6878c2e51a455a9846e",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "7",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Yuan-ti_abomination",
+   "kind": "fr_wiki",
+   "title": "Yuan-ti abomination",
+   "url": "https://forgottenrealms.fandom.com/wiki/Yuan-ti_abomination",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "yuan-ti-abomination.lore.01",
+   "category": "appearance",
+   "text": "Towering yuan-ti with a snake head, scaled humanoid arms and a massive serpent lower body.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_abomination",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual v.3.5"
+    ]
+   }
+  },
+  {
+   "id": "yuan-ti-abomination.lore.02",
+   "category": "behaviour",
+   "text": "The purest and most powerful of the yuan-ti castes; rules temples.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_abomination",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual v.3.5"
+    ]
+   }
+  },
+  {
+   "id": "yuan-ti-abomination.lore.03",
+   "category": "scale",
+   "text": "Large monstrosity; modelled about 15 ft (450 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_abomination",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "yuan-ti-abomination.lore.04",
+   "category": "combat",
+   "text": "Scimitar, constriction and a poisonous bite.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_abomination",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual v.3.5"
+    ]
+   }
+  },
+  {
+   "id": "yuan-ti-abomination.lore.05",
+   "category": "habitat",
+   "text": "Jungle temples and ruined cities.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Yuan-ti_abomination",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual v.3.5"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Yuan-ti_abomination"
+  ],
+  "scale": [
+   "wiki-Yuan-ti_abomination"
+  ],
+  "behaviour": [
+   "wiki-Yuan-ti_abomination"
+  ],
+  "habitat": [
+   "wiki-Yuan-ti_abomination"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

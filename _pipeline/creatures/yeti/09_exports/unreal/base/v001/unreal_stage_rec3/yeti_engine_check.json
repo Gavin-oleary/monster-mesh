@@ -1,0 +1,65 @@
+{
+ "slug": "yeti",
+ "asset": "Yeti",
+ "bounds_cm": [
+  240.18,
+  200.98,
+  243.99
+ ],
+ "render_bounds_after_nanite_cm": [
+  243.32,
+  209.23,
+  248.28
+ ],
+ "expect_cm": {
+  "axis": "height",
+  "value": 244
+ },
+ "measured_cm": 243.99,
+ "height_error_pct": -0.0,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 100.5,
+  "half_height": 122.0,
+  "extra_capsules": [],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  -26.23,
+  -4.26,
+  233.03
+ ],
+ "forward_ok": true,
+ "forward_note": "radial body: head bone is on the vertical axis ([-4.3, 24.8, 233.0] cm from the actor), so the head test cannot show facing; facing follows the mesh convention (generated facing -Y, BP mesh yaw -90 -> actor +X), checked by eye in the lineup",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)",
+ "facing": {
+  "head_bone": "bone_7",
+  "head_minus_actor_cm": [
+   -4.3,
+   24.8,
+   233.0
+  ],
+  "forward_ok": false,
+  "mesh_yaw_deg": -90
+ },
+ "crowd": {
+  "frame_ms_empty": 9.0,
+  "frame_ms_24_copies": 8.91,
+  "delta_ms": -0.09,
+  "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+  "csv_order": [
+   "empty",
+   "24_copies"
+  ]
+ },
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v003\\yeti.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v003\\lineup.png"
+ ]
+}

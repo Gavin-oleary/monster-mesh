@@ -1,0 +1,98 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "crown",
+ "tool": "mesh_finish.py 0.1.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\model.glb",
+  "sha256": "8e1f49d97caa3cf5e8d954b2fcd9306332b73cd865e6d1358d3f9692af73839d",
+  "tris": 186962,
+  "non_manifold_edges": 140940,
+  "boundary_edges": 140940,
+  "shells": 11884,
+  "largest_shell_faces": 1116
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001",
+  "slug": "crown",
+  "measure": "height",
+  "target_cm": 18.0,
+  "tris": 100000,
+  "tex": 2048,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "min_shell_frac": 0.002,
+  "device": "GPU",
+  "voxel_m": 0.0006742970645427704
+ },
+ "finished": {
+  "tris": 100000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 96463,
+  "bbox_cm": [
+   26.97,
+   26.04,
+   17.96
+  ],
+  "origin_z_min_cm": 0.001,
+  "measure": "height",
+  "measured_cm": 17.96,
+  "target_cm": 18.0,
+  "scale_error_pct": -0.21,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001\\textures\\T_crown_BC.png",
+   "px": 2048,
+   "sha256": "3fdccf51b3805ebb96e83336fc846dd2fecb203d5360a8839ae4e77b5479ccf1"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001\\textures\\T_crown_N.png",
+   "px": 2048,
+   "sha256": "2709a6f55667f61bf1c841e30e51c6fb5334375f60e01fd6dcf8ad43d8b7fc16"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001\\textures\\T_crown_ORM.png",
+   "px": 2048,
+   "sha256": "25ac417680aeb7f1a44c38a364f83b625877b3dec6e1d2d51bf5a7cb09bffb23"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3888097405433655,
+  "lum_down": 0.07996079325675964,
+  "ratio_up_over_down": 4.863,
+  "bc_srgb_p02_p98": [
+   0.0,
+   184.5
+  ]
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001\\SM_crown.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001\\SM_crown.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\_tests\\crown_s02\\finish_v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 0.62,
+  "orient_scale": 0.0,
+  "remesh_decimate": 13.26,
+  "uv": 0.21,
+  "bake_emit": 6.65,
+  "bake_normal": 1.41,
+  "bake_objnormal": 1.95,
+  "bake_ao": 1.98,
+  "delight_check": 0.82,
+  "export": 0.5,
+  "renders": 0.75
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

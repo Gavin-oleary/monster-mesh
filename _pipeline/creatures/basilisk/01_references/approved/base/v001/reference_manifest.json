@@ -1,0 +1,101 @@
+{
+ "format": "asot.creature_reference_manifest",
+ "schema_version": "0.1.0",
+ "slug": "basilisk",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\04_mesh\\finished\\base\\v002\\SM_basilisk.glb",
+  "sha256": "8b8d3ada5ecc39a8a275377a58cad1679858b0542313ef5d52cfa420061f3e9f"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "7a5e51351cfe9fabd8bd16a9f566668c6e1989ad4be8dca944322069376131de",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "5a8df95206a3d9b66f517cd2cec9e905ff833ac4b23fa1159b9156f329410d3b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "e19580984e18945092e7a4d4793e70cd07926e3829df2537ce380dd720e9c41c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "2f86527bd3a2641aea558dc814cfbf96c5ee0a8890278937f000504227d7a790",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "eee576187a176ad1b8b77ca84e9e48ba19e186e19bae9a4431944c7267cea494",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "099ea24b0b6ddc1b02b9adb1c51aac7719b7e8511e48ef65199cd0c7c730019e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\top.png",
+   "sha256": "29ddba74063c965f3e6f9e62364e3f40a89a26d1fd8b1a2759e2b93709fc9248",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  271.6,
+  366.1,
+  233.8
+ ],
+ "all_have_licence_class": true,
+ "approved_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "approved_by": "Gavin",
+ "licence_class": "pipeline_render (rendered from our own mesh; source art used under D1 private non-commercial ruling)"
+}

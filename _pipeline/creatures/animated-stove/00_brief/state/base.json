@@ -1,0 +1,1808 @@
+{
+  "schema_version": 2,
+  "character": "animated-stove",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-06T04:48:16.443846+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5324,
+            "sha256": "b1467fdaf3e52ca3f28755189f5099a20927f857e5cdc9becb2bb07a2c96a12b"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 292,
+            "sha256": "84671d2acae9f898637f21c28f4b0269fed0ca302a1945aec951432faf40f4e2"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-06T04:48:16.450375+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e170e9648f6d52d3160f6d56bc385627199da53b9a8663e17cd29200cb643e38",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-06T04:48:16.456720+00:00",
+          "fingerprint": "e170e9648f6d52d3160f6d56bc385627199da53b9a8663e17cd29200cb643e38",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e170e9648f6d52d3160f6d56bc385627199da53b9a8663e17cd29200cb643e38"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-06T04:48:16.473573+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5324,
+            "sha256": "b1467fdaf3e52ca3f28755189f5099a20927f857e5cdc9becb2bb07a2c96a12b"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 2050,
+            "sha256": "b18baba580e54ebcbf43115fc9ef664e2a541694e0b4e5505c52eedc48501a37"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 7406,
+            "sha256": "a5e5cac63e4e346fc57b32627ac505f4b51fce6350c438519e76583b3580a1b9"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "e170e9648f6d52d3160f6d56bc385627199da53b9a8663e17cd29200cb643e38"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-06T04:48:16.489175+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d3212a0b4f874966e7596b2755bfbd7ce1e92b99413f2a51d40fc01f30af81f8",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-06T04:48:16.508062+00:00",
+          "fingerprint": "d3212a0b4f874966e7596b2755bfbd7ce1e92b99413f2a51d40fc01f30af81f8",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d3212a0b4f874966e7596b2755bfbd7ce1e92b99413f2a51d40fc01f30af81f8"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:26.256314+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 567,
+            "sha256": "341daab75fa9e9894f5b4df1d42ce48103278de1e76a0be805aadffae512520a"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\08_review\\base\\pilot\\animated-stove_base_v002.jpg",
+            "bytes": 138576,
+            "sha256": "9a33c98b1b86eb50547440273378a175d057a1e00812afbec955dbf82022f944"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "d3212a0b4f874966e7596b2755bfbd7ce1e92b99413f2a51d40fc01f30af81f8"
+          }
+        },
+        "notes": "Pilot look approved by Gavin from contact sheets",
+        "validation": {
+          "at": "2026-12-07T20:37:26.279841+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "b717b4db27a228fe1226309202a460380859b47a300ed90ec249bea9ead9284c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:26.336172+00:00",
+          "fingerprint": "b717b4db27a228fe1226309202a460380859b47a300ed90ec249bea9ead9284c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b717b4db27a228fe1226309202a460380859b47a300ed90ec249bea9ead9284c"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:26.402437+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\candidate_manifest.json",
+            "bytes": 3022,
+            "sha256": "c72699737bbbca2a25bc1396b07a0728c499eaabc4d8d8cfffc8e5eed8c8491e"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\08_review\\base\\pilot\\animated-stove_base_v002.jpg",
+            "bytes": 138576,
+            "sha256": "9a33c98b1b86eb50547440273378a175d057a1e00812afbec955dbf82022f944"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.glb",
+            "bytes": 35996620,
+            "sha256": "245528ed2dc91305d502cadc317aa6bbbb2094f7d40f28b5c04d301c88f0acca"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\front.png",
+            "bytes": 960411,
+            "sha256": "285f25e65e8d1643a78fca1bc1baf80c19fe23d5a95fdc0d7e3deb5b1ebd0e6b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\side_left.png",
+            "bytes": 921267,
+            "sha256": "1d6d9db6dbd2a543dccceba1decbf0ccb2da8adfc4d8f9b2c30ebadfde547c0d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\back.png",
+            "bytes": 952982,
+            "sha256": "cbcc7982ed54b6de07f13f3fb7248cae90e5e97aaa007db7be83d0cc548505a8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\three_quarter_front.png",
+            "bytes": 1021281,
+            "sha256": "6d2c22c0ea242731a3493820863009368e1cd7f5c0345a3b7bcf66a56d6f1b96"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\head_front.png",
+            "bytes": 1425310,
+            "sha256": "ed335c5759f4d6b072d0ee5c7bcd05b7a1db3b6ccc09119fc575691d787c6e1f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\head_side.png",
+            "bytes": 1320015,
+            "sha256": "8cf8a04ac341f3b94bda2c20d218216b777bf3579aa1555024d96d5da0cb1a1b"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "b717b4db27a228fe1226309202a460380859b47a300ed90ec249bea9ead9284c"
+          }
+        },
+        "notes": "3D-first gap-fill views v001",
+        "validation": {
+          "at": "2026-12-07T20:37:26.465693+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "5fd5c6ecc65c101b258697a32871dcacb01b0330d579455dc2670e6a02630d7a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:26.549871+00:00",
+          "fingerprint": "5fd5c6ecc65c101b258697a32871dcacb01b0330d579455dc2670e6a02630d7a",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "5fd5c6ecc65c101b258697a32871dcacb01b0330d579455dc2670e6a02630d7a"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:26.684575+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3329,
+            "sha256": "66da6a581c453942069a19b024824346bda650e410acf691033496ba516a622c"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5551,
+            "sha256": "bd31cec881a3afe36b95714072fb8e73db99ee895f09fd055abf686fd2dd0224"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\08_review\\base\\pilot\\animated-stove_base_v002.jpg",
+            "bytes": 138576,
+            "sha256": "9a33c98b1b86eb50547440273378a175d057a1e00812afbec955dbf82022f944"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.glb",
+            "bytes": 35996620,
+            "sha256": "245528ed2dc91305d502cadc317aa6bbbb2094f7d40f28b5c04d301c88f0acca"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\front.png",
+            "bytes": 960411,
+            "sha256": "285f25e65e8d1643a78fca1bc1baf80c19fe23d5a95fdc0d7e3deb5b1ebd0e6b"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\side_left.png",
+            "bytes": 921267,
+            "sha256": "1d6d9db6dbd2a543dccceba1decbf0ccb2da8adfc4d8f9b2c30ebadfde547c0d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\back.png",
+            "bytes": 952982,
+            "sha256": "cbcc7982ed54b6de07f13f3fb7248cae90e5e97aaa007db7be83d0cc548505a8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\three_quarter_front.png",
+            "bytes": 1021281,
+            "sha256": "6d2c22c0ea242731a3493820863009368e1cd7f5c0345a3b7bcf66a56d6f1b96"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\head_front.png",
+            "bytes": 1425310,
+            "sha256": "ed335c5759f4d6b072d0ee5c7bcd05b7a1db3b6ccc09119fc575691d787c6e1f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\01_references\\candidates\\base\\v001\\head_side.png",
+            "bytes": 1320015,
+            "sha256": "8cf8a04ac341f3b94bda2c20d218216b777bf3579aa1555024d96d5da0cb1a1b"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "5fd5c6ecc65c101b258697a32871dcacb01b0330d579455dc2670e6a02630d7a"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-07T20:37:26.797794+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "4203a9ef8c57958418080e29b70d556f8f0e392a7e360b3ce6d93be220bd88fd",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:26.965291+00:00",
+          "fingerprint": "4203a9ef8c57958418080e29b70d556f8f0e392a7e360b3ce6d93be220bd88fd",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "4203a9ef8c57958418080e29b70d556f8f0e392a7e360b3ce6d93be220bd88fd"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:27.080206+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 128,
+            "sha256": "d34ac335881b3dae33af96de8f02a256625b88ff77a868a85097c4368542534a"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "4203a9ef8c57958418080e29b70d556f8f0e392a7e360b3ce6d93be220bd88fd"
+          }
+        },
+        "notes": "Construct with no usable art (tier E); Blender override route S",
+        "validation": {
+          "at": "2026-12-07T20:37:27.195023+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "495b1822d7658618149b3f9e8540e6853b5e5cd69def8abe07c94439a400e51c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:27.421255+00:00",
+          "fingerprint": "495b1822d7658618149b3f9e8540e6853b5e5cd69def8abe07c94439a400e51c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "495b1822d7658618149b3f9e8540e6853b5e5cd69def8abe07c94439a400e51c"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:27.646595+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 389,
+            "sha256": "14a39da8c9883e77264183c8f7017f93eb439b0ab7f33c3afed0ee5981dae228"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.glb",
+            "bytes": 35996620,
+            "sha256": "245528ed2dc91305d502cadc317aa6bbbb2094f7d40f28b5c04d301c88f0acca"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\08_review\\base\\pilot\\animated-stove_base_v002.jpg",
+            "bytes": 138576,
+            "sha256": "9a33c98b1b86eb50547440273378a175d057a1e00812afbec955dbf82022f944"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.glb",
+            "bytes": 35996620,
+            "sha256": "245528ed2dc91305d502cadc317aa6bbbb2094f7d40f28b5c04d301c88f0acca"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "495b1822d7658618149b3f9e8540e6853b5e5cd69def8abe07c94439a400e51c"
+          }
+        },
+        "notes": "Blender procedural build (build_animated_stove.py)",
+        "validation": {
+          "at": "2026-12-07T20:37:27.813212+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ccfbca5746c90bc67c6286f009cf954ace75e688bc5beb86c654d53bdbf27793",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:28.093223+00:00",
+          "fingerprint": "ccfbca5746c90bc67c6286f009cf954ace75e688bc5beb86c654d53bdbf27793",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ccfbca5746c90bc67c6286f009cf954ace75e688bc5beb86c654d53bdbf27793"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:28.323949+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.glb",
+            "bytes": 35996620,
+            "sha256": "245528ed2dc91305d502cadc317aa6bbbb2094f7d40f28b5c04d301c88f0acca"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.blend",
+            "bytes": 365565,
+            "sha256": "1a151914c91ecf9936cba5c3ea3fbda1db2c24647179abd65d9ff5d61c30a3a1"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 2896,
+            "sha256": "deefa2870ac701dbf169ecceddcd36f7e08585416b8b8c538181f9b0ceec2b98"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\textures\\T_AnimatedStove_BC.png",
+            "bytes": 4041457,
+            "sha256": "88f3ca30671e1554586300c9ff2d5b1c6f22bc832bcb6ee6f679ea5d28c9bb40"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\08_review\\base\\pilot\\animated-stove_base_v002.jpg",
+            "bytes": 138576,
+            "sha256": "9a33c98b1b86eb50547440273378a175d057a1e00812afbec955dbf82022f944"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\textures\\T_AnimatedStove_BC.png",
+            "bytes": 4041457,
+            "sha256": "88f3ca30671e1554586300c9ff2d5b1c6f22bc832bcb6ee6f679ea5d28c9bb40"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\textures\\T_AnimatedStove_N.png",
+            "bytes": 19444991,
+            "sha256": "c36ae56f6fbe6eb61b24ed1fddc3cdb0b83be3171ab475d411eef3afdd17965e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\textures\\T_AnimatedStove_ORM.png",
+            "bytes": 10914723,
+            "sha256": "ff2f955dcce965ddbd1695bde36491fbcd301ef8c4ed3478c88d3c9922f0ae53"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "ccfbca5746c90bc67c6286f009cf954ace75e688bc5beb86c654d53bdbf27793"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-07T20:37:28.564398+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=None between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "c775b4341fbed957308da3f8a698d343b352f5c4985952347f8bcb83d12295ff",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:29.234137+00:00",
+          "fingerprint": "c775b4341fbed957308da3f8a698d343b352f5c4985952347f8bcb83d12295ff",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c775b4341fbed957308da3f8a698d343b352f5c4985952347f8bcb83d12295ff"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:14:08.248632+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\SKM_AnimatedStove.blend",
+            "bytes": 35121940,
+            "sha256": "a3b2b102d2ec08ff47a4ee6a45987224914934dae989cad52e3f2d75781326be"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\skeleton_map.json",
+            "bytes": 610,
+            "sha256": "54e05c7c5e0b5e1da4ef4d9019127e98671ca14e8883e5adcc74bdd0ed339a47"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\deformation_report.json",
+            "bytes": 202,
+            "sha256": "137a4e19d694dfd9dd75d7d5ce1d0fc8abfeb4ff505b2d9abb44a35cbd8e2521"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\deformation_sheet.jpg",
+            "bytes": 199074,
+            "sha256": "4e437ef66ee279b751d0f6cea6690058b6c8ae777bb5720796ab5fc4010dce6c"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "c775b4341fbed957308da3f8a698d343b352f5c4985952347f8bcb83d12295ff"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-07T21:14:08.524688+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "7f25734d74c4c94bcd185599413e5b6dce3db8cf3105c3f75a379bd140e065f7",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:14:09.077920+00:00",
+          "fingerprint": "7f25734d74c4c94bcd185599413e5b6dce3db8cf3105c3f75a379bd140e065f7",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "7f25734d74c4c94bcd185599413e5b6dce3db8cf3105c3f75a379bd140e065f7"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:38.782553+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\SKM_AnimatedStove.blend",
+            "bytes": 35115625,
+            "sha256": "47400eb6032d1865a8d9e7169fb3e2cf9864eb6b8cce65d6fd35a1d3cf12ee75"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\skeleton_map.json",
+            "bytes": 610,
+            "sha256": "54e05c7c5e0b5e1da4ef4d9019127e98671ca14e8883e5adcc74bdd0ed339a47"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\deformation_report.json",
+            "bytes": 202,
+            "sha256": "137a4e19d694dfd9dd75d7d5ce1d0fc8abfeb4ff505b2d9abb44a35cbd8e2521"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\deformation_sheet.jpg",
+            "bytes": 199126,
+            "sha256": "88aae1e6959321e8370a24725e95d46a2a8a2f18881f0bc3ee0c3532d0bdc36c"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "c775b4341fbed957308da3f8a698d343b352f5c4985952347f8bcb83d12295ff"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-07T23:49:39.085388+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "eabbb1ab1ee9c19bbf433bb6fba8d81022423f7428f08b2d60883863420f46ee",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:49:39.621185+00:00",
+          "fingerprint": "eabbb1ab1ee9c19bbf433bb6fba8d81022423f7428f08b2d60883863420f46ee",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "eabbb1ab1ee9c19bbf433bb6fba8d81022423f7428f08b2d60883863420f46ee"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:14:09.409927+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\clip_manifest.json",
+            "bytes": 6232,
+            "sha256": "d72d10f23868d81a164a211b8642abab5a46d8185a1cc02ae10ca0e169bbf330"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\SKM_AnimatedStove.blend",
+            "bytes": 35121940,
+            "sha256": "a3b2b102d2ec08ff47a4ee6a45987224914934dae989cad52e3f2d75781326be"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\review\\AnimatedStove_motion_proof.mp4",
+            "bytes": 432092,
+            "sha256": "a3fbf51c8e059b251842027c594ed1caba0be9ea6e5a3a8a9e84793fcf20a1b6"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\SKM_AnimatedStove.glb",
+            "bytes": 36255764,
+            "sha256": "256f6f0a320e8a445e314046b21e89b1611721de7bae18a96bf6f6c99d0c5002"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.glb",
+            "bytes": 35996620,
+            "sha256": "245528ed2dc91305d502cadc317aa6bbbb2094f7d40f28b5c04d301c88f0acca"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "7f25734d74c4c94bcd185599413e5b6dce3db8cf3105c3f75a379bd140e065f7"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T21:14:09.755738+00:00",
+          "errors": [],
+          "warnings": [
+            "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+          ],
+          "fingerprint": "855d69f1086399804bded5c27061a6cba8812872740c2c42eb75152bebbec3cc",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+          "at": "2026-12-07T21:41:38.684531+00:00",
+          "fingerprint": "855d69f1086399804bded5c27061a6cba8812872740c2c42eb75152bebbec3cc",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "855d69f1086399804bded5c27061a6cba8812872740c2c42eb75152bebbec3cc"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:40.009812+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\clip_manifest.json",
+            "bytes": 6455,
+            "sha256": "1aa27a91006e80876b0961d5c53c176102364325f5da550f05759ae244648593"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\SKM_AnimatedStove.blend",
+            "bytes": 35115625,
+            "sha256": "47400eb6032d1865a8d9e7169fb3e2cf9864eb6b8cce65d6fd35a1d3cf12ee75"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\review\\AnimatedStove_motion_proof.mp4",
+            "bytes": 406161,
+            "sha256": "0188787fd74aaab3f89272f86c73c8ac7f81e05f085c83524b3a45dc5417390c"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\SKM_AnimatedStove.glb",
+            "bytes": 36252840,
+            "sha256": "e8bad94cc76f9bc674da6b9a06b8db632bfbe43beea6b82afb09b6ab45465048"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\04_mesh\\finished\\base\\v002\\SKM_AnimatedStove.glb",
+            "bytes": 35996620,
+            "sha256": "245528ed2dc91305d502cadc317aa6bbbb2094f7d40f28b5c04d301c88f0acca"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 2,
+            "fingerprint": "eabbb1ab1ee9c19bbf433bb6fba8d81022423f7428f08b2d60883863420f46ee"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T23:49:40.392531+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "732b2869f30523888694a009720600dfb36eeb84ea0aab33eb011cf95dbfadea",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+          "at": "2026-12-07T23:49:46.672397+00:00",
+          "fingerprint": "732b2869f30523888694a009720600dfb36eeb84ea0aab33eb011cf95dbfadea",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "732b2869f30523888694a009720600dfb36eeb84ea0aab33eb011cf95dbfadea"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:43:18.480868+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v001\\SKM_AnimatedStove.fbx",
+            "bytes": 1787516,
+            "sha256": "c2867e6574717fc511d8701ca356f8438911f5528cadf269979ed23fc29cfc01"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 3774,
+            "sha256": "bb2fca06b847e7cacbcfff4a8acbc891af534d6fbc628caf543e9eccecf17a21"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 564,
+            "sha256": "ff1bbe3b8d84569bce639e1c74c45bffeb1e2746f4f5dc1cec3688adf63f9f76"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v001\\SKM_AnimatedStove.fbx",
+            "bytes": 1787516,
+            "sha256": "c2867e6574717fc511d8701ca356f8438911f5528cadf269979ed23fc29cfc01"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v001\\textures\\T_AnimatedStove_BC.png",
+            "bytes": 4041457,
+            "sha256": "88f3ca30671e1554586300c9ff2d5b1c6f22bc832bcb6ee6f679ea5d28c9bb40"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v001\\textures\\T_AnimatedStove_N.png",
+            "bytes": 19444991,
+            "sha256": "c36ae56f6fbe6eb61b24ed1fddc3cdb0b83be3171ab475d411eef3afdd17965e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v001\\textures\\T_AnimatedStove_ORM.png",
+            "bytes": 10914723,
+            "sha256": "ff2f955dcce965ddbd1695bde36491fbcd301ef8c4ed3478c88d3c9922f0ae53"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\clip_manifest.json",
+            "bytes": 6232,
+            "sha256": "d72d10f23868d81a164a211b8642abab5a46d8185a1cc02ae10ca0e169bbf330"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\SKM_AnimatedStove.blend",
+            "bytes": 35121940,
+            "sha256": "a3b2b102d2ec08ff47a4ee6a45987224914934dae989cad52e3f2d75781326be"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\SKM_AnimatedStove.glb",
+            "bytes": 36255764,
+            "sha256": "256f6f0a320e8a445e314046b21e89b1611721de7bae18a96bf6f6c99d0c5002"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "855d69f1086399804bded5c27061a6cba8812872740c2c42eb75152bebbec3cc"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-07T21:43:18.915794+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "4a9ae6d24afe261040f9c068382c87ac03010d63d78e4872df357465863f5266",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:43:19.680107+00:00",
+          "fingerprint": "4a9ae6d24afe261040f9c068382c87ac03010d63d78e4872df357465863f5266",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "4a9ae6d24afe261040f9c068382c87ac03010d63d78e4872df357465863f5266"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T21:43:42.045522+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\SKM_AnimatedStove.fbx",
+            "bytes": 1787292,
+            "sha256": "792e09573f9407ab62dbaf2c37daff8f3f79685bd557dd34da8ef626773f2260"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\dependency_manifest.json",
+            "bytes": 3774,
+            "sha256": "f9bbefd8d41f4775f0bbb0fe9c30fa0a0bab05ed7815e9ce78cedb3f2bc2b0a0"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\roundtrip_report.json",
+            "bytes": 564,
+            "sha256": "97f98c1045981700b9c0a526402a613238746325dd1ac880bafdea0bf36a7f3f"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\SKM_AnimatedStove.fbx",
+            "bytes": 1787292,
+            "sha256": "792e09573f9407ab62dbaf2c37daff8f3f79685bd557dd34da8ef626773f2260"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\textures\\T_AnimatedStove_BC.png",
+            "bytes": 4041457,
+            "sha256": "88f3ca30671e1554586300c9ff2d5b1c6f22bc832bcb6ee6f679ea5d28c9bb40"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\textures\\T_AnimatedStove_N.png",
+            "bytes": 19444991,
+            "sha256": "c36ae56f6fbe6eb61b24ed1fddc3cdb0b83be3171ab475d411eef3afdd17965e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v002\\textures\\T_AnimatedStove_ORM.png",
+            "bytes": 10914723,
+            "sha256": "ff2f955dcce965ddbd1695bde36491fbcd301ef8c4ed3478c88d3c9922f0ae53"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\clip_manifest.json",
+            "bytes": 6232,
+            "sha256": "d72d10f23868d81a164a211b8642abab5a46d8185a1cc02ae10ca0e169bbf330"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\SKM_AnimatedStove.blend",
+            "bytes": 35121940,
+            "sha256": "a3b2b102d2ec08ff47a4ee6a45987224914934dae989cad52e3f2d75781326be"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v002\\SKM_AnimatedStove.glb",
+            "bytes": 36255764,
+            "sha256": "256f6f0a320e8a445e314046b21e89b1611721de7bae18a96bf6f6c99d0c5002"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "855d69f1086399804bded5c27061a6cba8812872740c2c42eb75152bebbec3cc"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-07T21:43:42.458313+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ce8b489b03c5428c6eaddf3813d17bf8e9c65365ce7de40ea3642357312d55e3",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:43:43.231252+00:00",
+          "fingerprint": "ce8b489b03c5428c6eaddf3813d17bf8e9c65365ce7de40ea3642357312d55e3",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ce8b489b03c5428c6eaddf3813d17bf8e9c65365ce7de40ea3642357312d55e3"
+      },
+      {
+        "version": 3,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:57.629416+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v003\\SKM_AnimatedStove.fbx",
+            "bytes": 1772188,
+            "sha256": "8f34f2a30cea08a810a1c62d649e5c57680f25d2b130f0cfa2b95b935961baac"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v003\\dependency_manifest.json",
+            "bytes": 3774,
+            "sha256": "b3cbf0d1159f3424a1e872e16c321106c3704799d31ecb2f8ace021717da6d2d"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v003\\roundtrip_report.json",
+            "bytes": 564,
+            "sha256": "698875835e314db3c589ea58d576d444777b4adf158e9598fc61d9ff9c2ba81a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v003\\SKM_AnimatedStove.fbx",
+            "bytes": 1772188,
+            "sha256": "8f34f2a30cea08a810a1c62d649e5c57680f25d2b130f0cfa2b95b935961baac"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v003\\textures\\T_AnimatedStove_BC.png",
+            "bytes": 4041457,
+            "sha256": "88f3ca30671e1554586300c9ff2d5b1c6f22bc832bcb6ee6f679ea5d28c9bb40"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v003\\textures\\T_AnimatedStove_N.png",
+            "bytes": 19444991,
+            "sha256": "c36ae56f6fbe6eb61b24ed1fddc3cdb0b83be3171ab475d411eef3afdd17965e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\packages\\base\\v003\\textures\\T_AnimatedStove_ORM.png",
+            "bytes": 10914723,
+            "sha256": "ff2f955dcce965ddbd1695bde36491fbcd301ef8c4ed3478c88d3c9922f0ae53"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\clip_manifest.json",
+            "bytes": 6455,
+            "sha256": "1aa27a91006e80876b0961d5c53c176102364325f5da550f05759ae244648593"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\SKM_AnimatedStove.blend",
+            "bytes": 35115625,
+            "sha256": "47400eb6032d1865a8d9e7169fb3e2cf9864eb6b8cce65d6fd35a1d3cf12ee75"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\07_rig\\base\\motion_proof_v003\\SKM_AnimatedStove.glb",
+            "bytes": 36252840,
+            "sha256": "e8bad94cc76f9bc674da6b9a06b8db632bfbe43beea6b82afb09b6ab45465048"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 2,
+            "fingerprint": "732b2869f30523888694a009720600dfb36eeb84ea0aab33eb011cf95dbfadea"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-07T23:49:58.132122+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "bad0d347932e77187f3a8f1058c7b10ad8d0ed08a2b8d3fca742ffb79f111000",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:49:58.983744+00:00",
+          "fingerprint": "bad0d347932e77187f3a8f1058c7b10ad8d0ed08a2b8d3fca742ffb79f111000",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "bad0d347932e77187f3a8f1058c7b10ad8d0ed08a2b8d3fca742ffb79f111000"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T22:14:11.262612+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\unreal\\base\\v001\\animated-stove_import_report.json",
+            "bytes": 2135,
+            "sha256": "5f525156224d6ee99fa7faeb27da752464898ed10b3c68c505952535dec4ba98"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\unreal\\base\\v001\\animated-stove_engine_check.json",
+            "bytes": 2028,
+            "sha256": "19c74fc0025efdc340ab9ac446fe09dbc2806b0a3e028cfd9fd3839d641ed13c"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\unreal\\base\\v001\\animated-stove.png",
+            "bytes": 1195765,
+            "sha256": "8391263f3f32d0f2ab06a8db5234a3a572f54c1c154fb93f7a59858bec3464b0"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 2,
+            "fingerprint": "ce8b489b03c5428c6eaddf3813d17bf8e9c65365ce7de40ea3642357312d55e3"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/). Lineup level /Game/ASOT/Creatures/_Shared/L_CreatureLineup_lineup_v004",
+        "validation": {
+          "at": "2026-12-07T22:14:11.688597+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "081890a92989190da05885c6ea51c12079950bb3615add6f3a53e13400b685d5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+          "at": "2026-12-07T22:15:29.589671+00:00",
+          "fingerprint": "081890a92989190da05885c6ea51c12079950bb3615add6f3a53e13400b685d5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "081890a92989190da05885c6ea51c12079950bb3615add6f3a53e13400b685d5"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:50:05.191473+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\unreal\\base\\v002\\animated-stove_import_report.json",
+            "bytes": 2135,
+            "sha256": "c066872343d3100befb67aad024cf755877bfc8ad16d5cd329702251557424b3"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\unreal\\base\\v002\\animated-stove_engine_check.json",
+            "bytes": 2167,
+            "sha256": "7cea258ed9ee2b649ea29e3f0c60a6d413153b11720013ab747350adfe7da3b6"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\unreal\\base\\v002\\animated-stove.png",
+            "bytes": 1188494,
+            "sha256": "52f87a06d932c78d205fb9383a6447ea36f520d96219313793d766e881d46c58"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 3,
+            "fingerprint": "bad0d347932e77187f3a8f1058c7b10ad8d0ed08a2b8d3fca742ffb79f111000"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/). Lineup level /Game/ASOT/Creatures/_Shared/L_CreatureLineup_lineup_v005",
+        "validation": {
+          "at": "2026-12-07T23:50:05.674642+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "d62a489c0fae887b1baf1bbd7df3a825deca7ae09cde04f50f0c2fbceffe1323",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+          "at": "2026-12-07T23:50:12.441062+00:00",
+          "fingerprint": "d62a489c0fae887b1baf1bbd7df3a825deca7ae09cde04f50f0c2fbceffe1323",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "d62a489c0fae887b1baf1bbd7df3a825deca7ae09cde04f50f0c2fbceffe1323"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-07T22:16:24.989401+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 5980,
+            "sha256": "d6a45a6f97050a49b34746cefa9cc97a8fd76df9cb3a7811fec5da01140b77db"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "081890a92989190da05885c6ea51c12079950bb3615add6f3a53e13400b685d5"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-07T22:16:25.423564+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "68ce875598844649c3e62c8fbd417d4d7b7bc2203d1d387c432efab009bd375c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "68ce875598844649c3e62c8fbd417d4d7b7bc2203d1d387c432efab009bd375c"
+      },
+      {
+        "version": 2,
+        "status": "validated",
+        "created_at": "2026-12-07T23:50:18.676242+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\animated-stove\\09_exports\\handoff\\base\\v002\\lane_package.json",
+            "bytes": 6050,
+            "sha256": "5bbb4ce80af2ff03193567390f26f61e0a431eaaad2ba1924fd8c6c454d5098b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 2,
+            "fingerprint": "d62a489c0fae887b1baf1bbd7df3a825deca7ae09cde04f50f0c2fbceffe1323"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-07T23:50:19.175099+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "01d3c5f4daaa6d0e4c55f74df6d7b7dc6f35a635676e2d68040af3f4220a0b83",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "01d3c5f4daaa6d0e4c55f74df6d7b7dc6f35a635676e2d68040af3f4220a0b83"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-06T04:48:16.436258+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-06T04:48:16.443873+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-06T04:48:16.450380+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-06T04:48:16.456725+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-06T04:48:16.473604+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-06T04:48:16.489183+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-06T04:48:16.508070+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:26.256356+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:26.279852+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:26.288877+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:26.297416+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:26.306262+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:26.336184+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T20:37:26.402485+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:26.465707+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:26.549891+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:26.684633+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:26.797804+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:26.965306+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T20:37:27.080248+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:27.195033+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:27.421269+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:27.646682+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:27.813226+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:28.093234+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:28.324001+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:28.564414+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=None between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-07T20:37:28.653967+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:28.717844+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:28.782052+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:28.844438+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:29.234151+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T21:14:08.248673+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:14:08.524699+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:14:09.077932+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T21:14:09.409980+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:14:09.755748+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": [
+        "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:41:37.943960+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:38.018220+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:38.092678+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:38.684548+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T21:43:18.480920+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:43:18.915803+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T21:43:19.680117+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T21:43:42.045576+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T21:43:42.458324+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T21:43:43.231263+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T22:14:11.262664+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T22:14:11.688611+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T22:15:28.696987+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:28.707090+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:28.717062+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:29.589681+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T22:16:24.989434+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T22:16:25.423574+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:38.782616+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:49:39.085398+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-07T23:49:39.621197+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:49:40.009862+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:49:40.392541+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:45.834401+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:45.929854+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:46.014945+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:46.672410+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T23:49:57.629474+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 3
+    },
+    {
+      "time": "2026-12-07T23:49:58.132133+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:58.983760+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 3,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:50:05.191515+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:50:05.674652+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:50:11.441054+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:11.451598+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:11.462030+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:12.441077+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T23:50:18.676277+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:50:19.175113+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "b717b4db27a228fe1226309202a460380859b47a300ed90ec249bea9ead9284c",
+      "version": 1,
+      "at": "2026-12-07T20:37:26.288869+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "b717b4db27a228fe1226309202a460380859b47a300ed90ec249bea9ead9284c",
+      "version": 1,
+      "at": "2026-12-07T20:37:26.297407+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "b717b4db27a228fe1226309202a460380859b47a300ed90ec249bea9ead9284c",
+      "version": 1,
+      "at": "2026-12-07T20:37:26.306254+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "c775b4341fbed957308da3f8a698d343b352f5c4985952347f8bcb83d12295ff",
+      "version": 1,
+      "at": "2026-12-07T20:37:28.653950+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "c775b4341fbed957308da3f8a698d343b352f5c4985952347f8bcb83d12295ff",
+      "version": 1,
+      "at": "2026-12-07T20:37:28.717828+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "c775b4341fbed957308da3f8a698d343b352f5c4985952347f8bcb83d12295ff",
+      "version": 1,
+      "at": "2026-12-07T20:37:28.782037+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "c775b4341fbed957308da3f8a698d343b352f5c4985952347f8bcb83d12295ff",
+      "version": 1,
+      "at": "2026-12-07T20:37:28.844419+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "855d69f1086399804bded5c27061a6cba8812872740c2c42eb75152bebbec3cc",
+      "version": 1,
+      "at": "2026-12-07T21:41:37.943939+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "855d69f1086399804bded5c27061a6cba8812872740c2c42eb75152bebbec3cc",
+      "version": 1,
+      "at": "2026-12-07T21:41:38.018203+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "855d69f1086399804bded5c27061a6cba8812872740c2c42eb75152bebbec3cc",
+      "version": 1,
+      "at": "2026-12-07T21:41:38.092661+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "081890a92989190da05885c6ea51c12079950bb3615add6f3a53e13400b685d5",
+      "version": 1,
+      "at": "2026-12-07T22:15:28.696976+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "081890a92989190da05885c6ea51c12079950bb3615add6f3a53e13400b685d5",
+      "version": 1,
+      "at": "2026-12-07T22:15:28.707082+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "081890a92989190da05885c6ea51c12079950bb3615add6f3a53e13400b685d5",
+      "version": 1,
+      "at": "2026-12-07T22:15:28.717052+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "732b2869f30523888694a009720600dfb36eeb84ea0aab33eb011cf95dbfadea",
+      "version": 2,
+      "at": "2026-12-07T23:49:45.834374+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "732b2869f30523888694a009720600dfb36eeb84ea0aab33eb011cf95dbfadea",
+      "version": 2,
+      "at": "2026-12-07T23:49:45.929837+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "732b2869f30523888694a009720600dfb36eeb84ea0aab33eb011cf95dbfadea",
+      "version": 2,
+      "at": "2026-12-07T23:49:46.014925+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "d62a489c0fae887b1baf1bbd7df3a825deca7ae09cde04f50f0c2fbceffe1323",
+      "version": 2,
+      "at": "2026-12-07T23:50:11.441044+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "d62a489c0fae887b1baf1bbd7df3a825deca7ae09cde04f50f0c2fbceffe1323",
+      "version": 2,
+      "at": "2026-12-07T23:50:11.451585+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "d62a489c0fae887b1baf1bbd7df3a825deca7ae09cde04f50f0c2fbceffe1323",
+      "version": 2,
+      "at": "2026-12-07T23:50:11.462018+00:00"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Ogre",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\09_exports\\packages\\base\\v001\\SKM_Ogre.fbx",
+   "sha256": "3ca6809677f462912619c51ef43538b84bb66f080049356d27c3dbfef0760023"
+  },
+  {
+   "role": "texture",
+   "name": "T_ogre_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\09_exports\\packages\\base\\v001\\textures\\T_ogre_BC.png",
+   "sha256": "22f42714aa7edaf9896181b52760f3be482f9ed115c0ebe2ebc2e08ec663cc2b"
+  },
+  {
+   "role": "texture",
+   "name": "T_ogre_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\09_exports\\packages\\base\\v001\\textures\\T_ogre_N.png",
+   "sha256": "5552243bc114adddddcb5e027cfde53b12624c22b8f517d9d5b44ea8fd9e77ea"
+  },
+  {
+   "role": "texture",
+   "name": "T_ogre_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\09_exports\\packages\\base\\v001\\textures\\T_ogre_ORM.png",
+   "sha256": "07fc41ef68dfbf83ca3a7c70c70f39d8c5a0cbbc315898d881c0445ecb92e6c2"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Ogre_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "3ca6809677f462912619c51ef43538b84bb66f080049356d27c3dbfef0760023",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Ogre_move_walk",
+   "frames": 21,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "3ca6809677f462912619c51ef43538b84bb66f080049356d27c3dbfef0760023",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_greatclub",
+   "take": "AS_Ogre_attack_greatclub",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "3ca6809677f462912619c51ef43538b84bb66f080049356d27c3dbfef0760023",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_javelin",
+   "take": "AS_Ogre_attack_javelin",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "3ca6809677f462912619c51ef43538b84bb66f080049356d27c3dbfef0760023",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Ogre_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "3ca6809677f462912619c51ef43538b84bb66f080049356d27c3dbfef0760023",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Ogre_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "3ca6809677f462912619c51ef43538b84bb66f080049356d27c3dbfef0760023",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+   "sha256": "25f732e62091903cf1f3563b36bcbfbe75e0e828c4e32c460fce7785860115c7"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\07_rig\\base\\motion_proof_v001\\SKM_Ogre.blend",
+   "sha256": "f1f5a9ab9cd23dc2086ff607aee43ccc8579e041730c179cef608a982f7aba24"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ogre\\07_rig\\base\\motion_proof_v001\\SKM_Ogre.glb",
+   "sha256": "405ca4092fb24def6f736a2844118feedf652e9ab8382b04393138df350ce5cc"
+  }
+ },
+ "all_hashed": true
+}

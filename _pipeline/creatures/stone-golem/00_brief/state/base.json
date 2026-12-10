@@ -1,0 +1,1254 @@
+{
+  "schema_version": 2,
+  "character": "stone-golem",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:29.326731+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5406,
+            "sha256": "5388f3b5c6653d98af9a34acae034d58df2777589e450a8a069de7dfc0f0276f"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "122fc80e37a9e4ac0a74825b63c0503529c0002ad151fc04c2d50abc03c4fa53"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T01:12:29.333535+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c10019bd8a87404dba45f2b2a44eb77644ad033e75c3ae0c1fe4f690abdb1d6d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:29.339954+00:00",
+          "fingerprint": "c10019bd8a87404dba45f2b2a44eb77644ad033e75c3ae0c1fe4f690abdb1d6d",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c10019bd8a87404dba45f2b2a44eb77644ad033e75c3ae0c1fe4f690abdb1d6d"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T01:12:29.358260+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5406,
+            "sha256": "5388f3b5c6653d98af9a34acae034d58df2777589e450a8a069de7dfc0f0276f"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1851,
+            "sha256": "6de008b3d95488c78d539b6ad6246eafc2b3c0f4d457bbed02db8e03276a1cd7"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 5310,
+            "sha256": "70d452af61da7c36703ccf94e1b0feab4792871811bccc47c61a85b95c8858d8"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "c10019bd8a87404dba45f2b2a44eb77644ad033e75c3ae0c1fe4f690abdb1d6d"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T01:12:29.376303+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "81af5ba9e566e87b022787042b07b5894d926e010bc6e7bd8fddd04d32e86b18",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T01:12:29.396735+00:00",
+          "fingerprint": "81af5ba9e566e87b022787042b07b5894d926e010bc6e7bd8fddd04d32e86b18",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "81af5ba9e566e87b022787042b07b5894d926e010bc6e7bd8fddd04d32e86b18"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:41.513713+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 549,
+            "sha256": "72170201d0fba5c2c331591d2d063c99abc786adf247f54b70e1568524f81061"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "81af5ba9e566e87b022787042b07b5894d926e010bc6e7bd8fddd04d32e86b18"
+          }
+        },
+        "notes": "Wave-3 look approved by Gavin (decision card)",
+        "validation": {
+          "at": "2026-12-09T04:16:41.535956+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "73c79b8d3f5a9f849cef65fd09aa8699e984fbbc908c23e42a298c159d615a17",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:41.598932+00:00",
+          "fingerprint": "73c79b8d3f5a9f849cef65fd09aa8699e984fbbc908c23e42a298c159d615a17",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "73c79b8d3f5a9f849cef65fd09aa8699e984fbbc908c23e42a298c159d615a17"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:41.673211+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\candidate_manifest.json",
+            "bytes": 2929,
+            "sha256": "2b8187be622160075467702b3558b033aaf1ef763aa13ff1f1ad9d7732986697"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\SM_stone-golem.glb",
+            "bytes": 42862900,
+            "sha256": "3de1c02f7b38af4cf590561293639a153219a74c26f1b0de5f7543569e97b250"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 752465,
+            "sha256": "cbafc2007eb92116248e5cecdc61065b14d4624ce7a3283c83bafbf94b437f4a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 623036,
+            "sha256": "85681cfb94181ee7b5099fb7e970bd206f6dce1de2cb104178df875a44e38dd4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 732369,
+            "sha256": "b829592891ff148ba8cd1d6a4cd536bae17f49313f9a5d4602aeb581f41f5d85"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 776430,
+            "sha256": "c80bab60b132f345047cee452d10a9c43f0880c915b719db889bc211bb645669"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 713433,
+            "sha256": "e9777bc77a1ac97ac157e97b57ac2c0acea733d054c8f9e3b15dcf2aa3b67821"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 589750,
+            "sha256": "baf5492969fd8202fc372df40bd5bb515b08db8327e19ab6224be0061272f926"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "73c79b8d3f5a9f849cef65fd09aa8699e984fbbc908c23e42a298c159d615a17"
+          }
+        },
+        "notes": "3D-first gap-fill views v002",
+        "validation": {
+          "at": "2026-12-09T04:16:41.747287+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "723fdb4bf7afd54f0c50194a5bd0987cd8d1344d17c05da652b5d413273eac4f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:41.844358+00:00",
+          "fingerprint": "723fdb4bf7afd54f0c50194a5bd0987cd8d1344d17c05da652b5d413273eac4f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "723fdb4bf7afd54f0c50194a5bd0987cd8d1344d17c05da652b5d413273eac4f"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:41.976308+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3236,
+            "sha256": "839e6987a26eb05a4edb4699ca1868ad143c78080cb1fe541ff31ec7bfd306f6"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5630,
+            "sha256": "693a0eeb3ea3af901da5c9a6644cdc811d92ffce47f709dc6d462daafe74c7a7"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\SM_stone-golem.glb",
+            "bytes": 42862900,
+            "sha256": "3de1c02f7b38af4cf590561293639a153219a74c26f1b0de5f7543569e97b250"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\front.png",
+            "bytes": 752465,
+            "sha256": "cbafc2007eb92116248e5cecdc61065b14d4624ce7a3283c83bafbf94b437f4a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\side_left.png",
+            "bytes": 623036,
+            "sha256": "85681cfb94181ee7b5099fb7e970bd206f6dce1de2cb104178df875a44e38dd4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\back.png",
+            "bytes": 732369,
+            "sha256": "b829592891ff148ba8cd1d6a4cd536bae17f49313f9a5d4602aeb581f41f5d85"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\three_quarter_front.png",
+            "bytes": 776430,
+            "sha256": "c80bab60b132f345047cee452d10a9c43f0880c915b719db889bc211bb645669"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\head_front.png",
+            "bytes": 713433,
+            "sha256": "e9777bc77a1ac97ac157e97b57ac2c0acea733d054c8f9e3b15dcf2aa3b67821"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\views\\base\\v002\\head_side.png",
+            "bytes": 589750,
+            "sha256": "baf5492969fd8202fc372df40bd5bb515b08db8327e19ab6224be0061272f926"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "723fdb4bf7afd54f0c50194a5bd0987cd8d1344d17c05da652b5d413273eac4f"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-09T04:16:42.116807+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "e4fa927b37425c7ef0f9c8e73613ed6e57cf9f05d9579cde18f71dde6335e38a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:42.313994+00:00",
+          "fingerprint": "e4fa927b37425c7ef0f9c8e73613ed6e57cf9f05d9579cde18f71dde6335e38a",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "e4fa927b37425c7ef0f9c8e73613ed6e57cf9f05d9579cde18f71dde6335e38a"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:42.442671+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 83,
+            "sha256": "68b7e2dcedcedabda1e5946770e7c56e561564ffc6308052050145f85585864f"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "e4fa927b37425c7ef0f9c8e73613ed6e57cf9f05d9579cde18f71dde6335e38a"
+          }
+        },
+        "notes": "MM 5e art; route G",
+        "validation": {
+          "at": "2026-12-09T04:16:42.570289+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "6f1d043022a3af94143252b7e5ff315eb9ac7dab9bbcc7f9fafb4146a6a81e68",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:42.818050+00:00",
+          "fingerprint": "6f1d043022a3af94143252b7e5ff315eb9ac7dab9bbcc7f9fafb4146a6a81e68",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "6f1d043022a3af94143252b7e5ff315eb9ac7dab9bbcc7f9fafb4146a6a81e68"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:43.021344+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 422,
+            "sha256": "9e5f0bd09cd7b2360665840a09eda11a525c783adb90bd219d467bf77dc5977d"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 38525680,
+            "sha256": "55c8f738ce2ecb00cc1c54c20933ad7b135f29f52a072c2cccba7064ff49300a"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 38525680,
+            "sha256": "55c8f738ce2ecb00cc1c54c20933ad7b135f29f52a072c2cccba7064ff49300a"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "6f1d043022a3af94143252b7e5ff315eb9ac7dab9bbcc7f9fafb4146a6a81e68"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 0, colour-matched)",
+        "validation": {
+          "at": "2026-12-09T04:16:43.218489+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "9484f73cad7159e075271595b1725d1299dffbaa4d5b35a83357080e23d03c1b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T04:16:43.528022+00:00",
+          "fingerprint": "9484f73cad7159e075271595b1725d1299dffbaa4d5b35a83357080e23d03c1b",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "9484f73cad7159e075271595b1725d1299dffbaa4d5b35a83357080e23d03c1b"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T04:16:43.829770+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\SM_stone-golem.glb",
+            "bytes": 42862900,
+            "sha256": "3de1c02f7b38af4cf590561293639a153219a74c26f1b0de5f7543569e97b250"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\SM_stone-golem.blend",
+            "bytes": 38137127,
+            "sha256": "338c8f99cae94a5c6703ac0f0333f17904049a75afedc04e3759905faf1e3527"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\mesh_report.json",
+            "bytes": 6033,
+            "sha256": "dade529e5ae7edcc311c1c30456bc404861f69f2f9bb3b41340d97fb3079dfd8"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\textures\\T_stone-golem_BC.png",
+            "bytes": 13159655,
+            "sha256": "0e5202cecbd7802cb93f1c3b79abf2ebd9a04e757284fe04bf8e7b7fcfebacd0"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\08_review\\base\\w03\\w03_looks_for_review.jpg",
+            "bytes": 559251,
+            "sha256": "77bc50013eec507191f7ca6bd06721bf12549a7f109bc276e00beea7254f2af5"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 38525680,
+            "sha256": "55c8f738ce2ecb00cc1c54c20933ad7b135f29f52a072c2cccba7064ff49300a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\textures\\T_stone-golem_BC_raw.png",
+            "bytes": 12501616,
+            "sha256": "3d15c4125e78cde78201fd9e4ce7d1681d1dffcd4a5bd463708ef07d814dd9cb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\textures\\T_stone-golem_BC.png",
+            "bytes": 13159655,
+            "sha256": "0e5202cecbd7802cb93f1c3b79abf2ebd9a04e757284fe04bf8e7b7fcfebacd0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\textures\\T_stone-golem_N.png",
+            "bytes": 12062640,
+            "sha256": "0a62dfd7c03642636d099f1ca7efca2f0b379dd3a53cab5b9104dfdd1820f34d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\textures\\T_stone-golem_ORM.png",
+            "bytes": 7535823,
+            "sha256": "d70412c5553a88f51378f7c6982717629525068829bac1ab88f3860c22e2ea9f"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "9484f73cad7159e075271595b1725d1299dffbaa4d5b35a83357080e23d03c1b"
+          }
+        },
+        "notes": "finished v002",
+        "validation": {
+          "at": "2026-12-09T04:16:44.135032+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=5.19 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 149.3] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "8acac326a9eebc98c57a9298d33b4c6be67d13094f234b086c71ffc0830c6c7e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+          "at": "2026-12-09T04:16:45.160533+00:00",
+          "fingerprint": "8acac326a9eebc98c57a9298d33b4c6be67d13094f234b086c71ffc0830c6c7e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "8acac326a9eebc98c57a9298d33b4c6be67d13094f234b086c71ffc0830c6c7e"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:04:02.817969+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\SKM_StoneGolem.blend",
+            "bytes": 48067920,
+            "sha256": "d2e9ffe7d53c1ea91fdd11e7fdf64e6e2523c513d3614d03eee63020cd103ef5"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 798,
+            "sha256": "2b7987f5fbc8241d2fb3ee8753ba48a01ac8358c4cc0454a31750fce12171fc2"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "966e0434c40643cea63333ef460a64f827f55ed18eddcc6e14f49d095ef34ffa"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 261091,
+            "sha256": "402bd23df6fcad60eb2a8afbc3bc227c1bfb1fa543e3c9d2f7ab17bffaf437e9"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "8acac326a9eebc98c57a9298d33b4c6be67d13094f234b086c71ffc0830c6c7e"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-09T05:04:03.150570+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "b289bc763a42c134801c2998af4d3a2bdce733be5bc7a8c41e932b72b03bfc34",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:04:03.811108+00:00",
+          "fingerprint": "b289bc763a42c134801c2998af4d3a2bdce733be5bc7a8c41e932b72b03bfc34",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "b289bc763a42c134801c2998af4d3a2bdce733be5bc7a8c41e932b72b03bfc34"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:04:04.236979+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7827,
+            "sha256": "33476a87b2b43353bb6445b4c560ed3086033f5febe5eaf77d4d9a05bbb7c31e"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\SKM_StoneGolem.blend",
+            "bytes": 48067920,
+            "sha256": "d2e9ffe7d53c1ea91fdd11e7fdf64e6e2523c513d3614d03eee63020cd103ef5"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\review\\StoneGolem_motion_proof.mp4",
+            "bytes": 633458,
+            "sha256": "be8a31fba31dff867be0ac8a7edac431882df6c47f88821175af2d8e6c85c384"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\SKM_StoneGolem.glb",
+            "bytes": 47079648,
+            "sha256": "7ba7dad3d4790d0eda8d9e494f4955570e26251055efb3552f02918cf44d5957"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\studio_unirig_a1\\stone-golem_rig_unirig.glb",
+            "bytes": 46956740,
+            "sha256": "3f14218ef15da9ec8db94af7466039d345a12b794c0edfcd79df26ee8d2ce259"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "b289bc763a42c134801c2998af4d3a2bdce733be5bc7a8c41e932b72b03bfc34"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-09T05:04:04.700262+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "1b32a53a3dca5b18f5df8d9ca48cc3c1ec4997f00b8bb4a4d7432ff6ddaf6291",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:20:02.962129+00:00",
+          "fingerprint": "1b32a53a3dca5b18f5df8d9ca48cc3c1ec4997f00b8bb4a4d7432ff6ddaf6291",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "1b32a53a3dca5b18f5df8d9ca48cc3c1ec4997f00b8bb4a4d7432ff6ddaf6291"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:20:03.525196+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\SKM_StoneGolem.fbx",
+            "bytes": 27218300,
+            "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\dependency_manifest.json",
+            "bytes": 4302,
+            "sha256": "6174cd73c93940371c1440822132f61ba6f3efc07f9d3cca0a91ea00a4e39323"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\roundtrip_report.json",
+            "bytes": 565,
+            "sha256": "f0dc46edcf7c1c21854cb30b200d4f82ba9bf25cbcf0c54111f7d7e858a1eee3"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\SKM_StoneGolem.fbx",
+            "bytes": 27218300,
+            "sha256": "4627e058e082b1d1191f1ef30e4cc684b10e5cc363c2299cc34ba05c86194fd8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\textures\\T_stone-golem_BC.png",
+            "bytes": 13159655,
+            "sha256": "0e5202cecbd7802cb93f1c3b79abf2ebd9a04e757284fe04bf8e7b7fcfebacd0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\textures\\T_stone-golem_N.png",
+            "bytes": 12062640,
+            "sha256": "0a62dfd7c03642636d099f1ca7efca2f0b379dd3a53cab5b9104dfdd1820f34d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\packages\\base\\v001\\textures\\T_stone-golem_ORM.png",
+            "bytes": 7535823,
+            "sha256": "d70412c5553a88f51378f7c6982717629525068829bac1ab88f3860c22e2ea9f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 7827,
+            "sha256": "33476a87b2b43353bb6445b4c560ed3086033f5febe5eaf77d4d9a05bbb7c31e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\SKM_StoneGolem.blend",
+            "bytes": 48067920,
+            "sha256": "d2e9ffe7d53c1ea91fdd11e7fdf64e6e2523c513d3614d03eee63020cd103ef5"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\07_rig\\base\\motion_proof_v001\\SKM_StoneGolem.glb",
+            "bytes": 47079648,
+            "sha256": "7ba7dad3d4790d0eda8d9e494f4955570e26251055efb3552f02918cf44d5957"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "1b32a53a3dca5b18f5df8d9ca48cc3c1ec4997f00b8bb4a4d7432ff6ddaf6291"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-10T03:20:04.084715+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "413909fb8b1a11471b51a5c73f422c58ea6e1de3887f605fbddd3a39c388247c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:20:05.090870+00:00",
+          "fingerprint": "413909fb8b1a11471b51a5c73f422c58ea6e1de3887f605fbddd3a39c388247c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "413909fb8b1a11471b51a5c73f422c58ea6e1de3887f605fbddd3a39c388247c"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:20:05.660071+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\unreal\\base\\v001\\stone-golem_import_report.json",
+            "bytes": 2396,
+            "sha256": "67f63d8f7dfde4075b54b4340afc806677172a1fa2096b68aca918f0a92266c9"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\unreal\\base\\v001\\stone-golem_engine_check.json",
+            "bytes": 1465,
+            "sha256": "5464461b18ed70f1a2d983f6d83170d69fbdf10cd8f6798dcefc50fcedea710b"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\unreal\\base\\v001\\stone-golem.png",
+            "bytes": 2232958,
+            "sha256": "7a626d03c56be2aca034c589dfaf1ed1cd23c4bf86363792f7ec9f25e6d63dfc"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "413909fb8b1a11471b51a5c73f422c58ea6e1de3887f605fbddd3a39c388247c"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/StoneGolem); lineup lineup_v004",
+        "validation": {
+          "at": "2026-12-10T03:20:06.240469+00:00",
+          "errors": [],
+          "warnings": [
+            "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+          ],
+          "fingerprint": "430879b21f05131d136d210c2fa0dd100bfec2331512f85faa71e8dc558e585b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+          "at": "2026-12-10T03:20:07.411475+00:00",
+          "fingerprint": "430879b21f05131d136d210c2fa0dd100bfec2331512f85faa71e8dc558e585b",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "430879b21f05131d136d210c2fa0dd100bfec2331512f85faa71e8dc558e585b"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T03:21:35.675080+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\09_exports\\handoff\\base\\v001\\lane_package.json",
+            "bytes": 6791,
+            "sha256": "9a0880031117186898ee3d7345513301b28aba14b264c58c7e83eadca3ce8e71"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "430879b21f05131d136d210c2fa0dd100bfec2331512f85faa71e8dc558e585b"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-10T03:21:36.269868+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ce9df7d2763eaf5fcd79c7e5469a746a36277a47301727af80f95f6528ed013d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "ce9df7d2763eaf5fcd79c7e5469a746a36277a47301727af80f95f6528ed013d"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T01:12:29.318525+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T01:12:29.326757+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:29.333541+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:29.339963+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T01:12:29.358340+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T01:12:29.376312+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T01:12:29.396746+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:41.513748+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:41.535964+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:41.545610+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:41.555049+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:41.564128+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:41.598942+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:41.673258+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:41.747296+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:41.844370+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:41.976370+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:42.116818+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:42.314005+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T04:16:42.442702+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:42.570299+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:42.818062+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:43.021397+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:43.218500+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T04:16:43.528032+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T04:16:43.829821+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T04:16:44.135042+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=5.19 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 149.3] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-09T04:16:44.279918+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:44.405329+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:44.537937+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:44.662795+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-09T04:16:45.160550+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-09T05:04:02.818010+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:04:03.150584+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-09T05:04:03.811118+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:04:04.237049+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:04:04.700272+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:02.003572+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:02.099091+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:02.191726+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:02.962129+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:20:03.525196+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:04.084715+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:20:05.090870+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:20:05.660071+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:20:06.240469+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": [
+        "UE-7 PD-01 crowd test: 24 copies animating add no more than 4 ms GPU on SAGE: crowd_gpu_ms=None le 4.0"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:20:06.251280+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:06.263326+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:06.273117+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:20:07.411475+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:21:35.675080+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:21:36.269868+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "73c79b8d3f5a9f849cef65fd09aa8699e984fbbc908c23e42a298c159d615a17",
+      "version": 1,
+      "at": "2026-12-09T04:16:41.545602+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "73c79b8d3f5a9f849cef65fd09aa8699e984fbbc908c23e42a298c159d615a17",
+      "version": 1,
+      "at": "2026-12-09T04:16:41.555042+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "73c79b8d3f5a9f849cef65fd09aa8699e984fbbc908c23e42a298c159d615a17",
+      "version": 1,
+      "at": "2026-12-09T04:16:41.564120+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "8acac326a9eebc98c57a9298d33b4c6be67d13094f234b086c71ffc0830c6c7e",
+      "version": 1,
+      "at": "2026-12-09T04:16:44.279906+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "8acac326a9eebc98c57a9298d33b4c6be67d13094f234b086c71ffc0830c6c7e",
+      "version": 1,
+      "at": "2026-12-09T04:16:44.405315+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "8acac326a9eebc98c57a9298d33b4c6be67d13094f234b086c71ffc0830c6c7e",
+      "version": 1,
+      "at": "2026-12-09T04:16:44.537924+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-09T04:15:36Z: chose 'Approve all seven' on 'Approve the wave 3 looks for these seven creatures?' (review sheet _batches/w03/w03_looks_for_review.jpg)",
+      "fingerprint": "8acac326a9eebc98c57a9298d33b4c6be67d13094f234b086c71ffc0830c6c7e",
+      "version": 1,
+      "at": "2026-12-09T04:16:44.662782+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "1b32a53a3dca5b18f5df8d9ca48cc3c1ec4997f00b8bb4a4d7432ff6ddaf6291",
+      "version": 1,
+      "at": "2026-12-10T03:20:02.003572+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "1b32a53a3dca5b18f5df8d9ca48cc3c1ec4997f00b8bb4a4d7432ff6ddaf6291",
+      "version": 1,
+      "at": "2026-12-10T03:20:02.099091+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "1b32a53a3dca5b18f5df8d9ca48cc3c1ec4997f00b8bb4a4d7432ff6ddaf6291",
+      "version": 1,
+      "at": "2026-12-10T03:20:02.191726+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "430879b21f05131d136d210c2fa0dd100bfec2331512f85faa71e8dc558e585b",
+      "version": 1,
+      "at": "2026-12-10T03:20:06.251280+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "430879b21f05131d136d210c2fa0dd100bfec2331512f85faa71e8dc558e585b",
+      "version": 1,
+      "at": "2026-12-10T03:20:06.263326+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin 2026-12-09 card cmsg_019kdUGF86Y8XNLyoc5xYbB38J6YcpX6zbc8BJmLDYbgbv: approve some; 2026-12-10T03:18Z: keep moving, park only the rejected (hydra parked)",
+      "fingerprint": "430879b21f05131d136d210c2fa0dd100bfec2331512f85faa71e8dc558e585b",
+      "version": 1,
+      "at": "2026-12-10T03:20:06.273117+00:00"
+    }
+  ]
+}

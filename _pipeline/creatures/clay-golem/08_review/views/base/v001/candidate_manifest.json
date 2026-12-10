@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "clay-golem",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clay-golem\\04_mesh\\finished\\base\\v001\\SM_clay-golem.glb",
+  "sha256": "a16ce2fb6a3492a5290a6118eb5f8205ca83ebb8efde8895fd1a7cb185116350"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clay-golem\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "b0aa963b3bb78e3c8a4f4064384bb593647b6adf1e77aeb1d9cf583c953f9110",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clay-golem\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "e46b9caff13ba1b2f3ac49ed85757ec31345266558b1c1eaac3e63c329a9aa14",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clay-golem\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "e7b97d1eb9b6e1dbced4f6ad0d26f2826b8d970582121260b204966399a6588b",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clay-golem\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "5679e61af9830405dfc308259edbb1c876d18fb578f69353a7edcaee0b2f3d1c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clay-golem\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "334f6fdde0f175bd4b23a744b4160a21f33dfdffdf75df08ad185aea46cfef44",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\clay-golem\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "83234e4d771a830740145144151f5904f5f57273cb05b461a19b4496ecc5e132",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\clay-golem\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  210.2,
+  248.2,
+  244.0
+ ]
+}

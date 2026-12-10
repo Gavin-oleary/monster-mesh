@@ -1,0 +1,160 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Sea Spawn",
+ "slug": "sea-spawn",
+ "index_id": "sea-spawn-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Sea Spawn",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/190",
+   "statblock_sha256": "5274561314b146ddcab6199aa22fb484bce2f29fb36c98a09528878ed71cf8df",
+   "size": [
+    "M"
+   ],
+   "type": "monstrosity",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Sea Spawn",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/103",
+   "statblock_sha256": "c2f1953d6fd4075a129577e71bf989fb1beea69b68bedd92c63f639a9d912c75",
+   "size": [
+    "M"
+   ],
+   "type": "humanoid",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Sea_spawn",
+   "kind": "fr_wiki",
+   "title": "Sea spawn",
+   "url": "https://forgottenrealms.fandom.com/wiki/Sea_spawn",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "sea-spawn.lore.01",
+   "category": "appearance",
+   "text": "Warped humanoid crossed with sea creatures: barnacle-crusted skin, fins, spines and fish-like features.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Sea_spawn",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "sea-spawn.lore.02",
+   "category": "behaviour",
+   "text": "Transformed servant of sea powers, haunting coasts.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Sea_spawn",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "sea-spawn.lore.03",
+   "category": "scale",
+   "text": "Medium monstrosity; modelled about 6 ft (183 cm) tall (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Sea_spawn",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "sea-spawn.lore.04",
+   "category": "combat",
+   "text": "Fists, bite and piscine mutations.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Sea_spawn",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  },
+  {
+   "id": "sea-spawn.lore.05",
+   "category": "habitat",
+   "text": "Coasts and the sea.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Sea_spawn",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Sea_spawn"
+  ],
+  "scale": [
+   "wiki-Sea_spawn"
+  ],
+  "behaviour": [
+   "wiki-Sea_spawn"
+  ],
+  "habitat": [
+   "wiki-Sea_spawn"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

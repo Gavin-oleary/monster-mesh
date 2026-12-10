@@ -1,0 +1,240 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "banderhobb",
+ "index_id": "banderhobb-creature",
+ "bible_version": 2,
+ "identity": {
+  "name": "Banderhobb",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MPMM",
+    "file": "bestiary_mpmm.json",
+    "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+    "pointer": "/monster/20",
+    "statblock_sha256": "9bad4a3bed092a8d1ef041a4be53bbc66865e57954553c2e76b9a151c375ea58",
+    "role": "primary"
+   },
+   {
+    "source": "VGM",
+    "file": "bestiary_vgm.json",
+    "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+    "pointer": "/monster/8",
+    "statblock_sha256": "fae92bafdac8a9bc3a65f8c0192249d1ad549bb59bf512e8b9423a66df649e7d",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "L",
+  "cr": "5"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 274,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "banderhobb.lore.03",
+     "source_id": "wiki-Banderhobb",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "hunched_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 137.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "banderhobb.lore.01",
+    "text": "Looks like a giant upright toad on an ogre-sized frame, with scrawny limbs ending in long claws.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "banderhobb.lore.01",
+     "source_id": "wiki-Banderhobb",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "banderhobb.lore.02",
+    "text": "Huge maw with a serpentine tongue and two rows of saw-like fangs; big blank bulbous eyes; flat flapping feet.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "banderhobb.lore.02",
+     "source_id": "wiki-Banderhobb",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "skin",
+    "shading": "subsurface"
+   },
+   {
+    "part": "teeth_claws",
+    "surface": "teeth_claws",
+    "shading": "default_lit"
+   },
+   {
+    "part": "eyes",
+    "surface": "eye",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Banderhobb",
+   "default": true,
+   "statblocks": [
+    "MPMM",
+    "VGM"
+   ],
+   "asset_key": "creature.banderhobb.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tongue",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tongue",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_swallow",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Swallow",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "banderhobb.lore.04",
+    "text": "Moves silently through darkness, grabs victims with its tongue and swallows them whole.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "banderhobb.lore.04",
+     "source_id": "wiki-Banderhobb",
+     "locator": "Description"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "banderhobb.lore.json",
+  "source_sha256": "ff927d97e7b771a2343006ddb7938d3581e79215ced324c0d25f38516308bc4e",
+  "fact_ids": [
+   "banderhobb.lore.01",
+   "banderhobb.lore.02",
+   "banderhobb.lore.03",
+   "banderhobb.lore.04",
+   "banderhobb.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\01_references\\approved\\base\\v001\\reference_manifest.json",
+  "approved_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

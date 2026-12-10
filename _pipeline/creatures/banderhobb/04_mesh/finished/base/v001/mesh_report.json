@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "banderhobb",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "c9ed80bc7b81584d105cecbcbce1912c2826a58deb8b236590e3bbc8b6f39b19",
+  "tris": 385383,
+  "non_manifold_edges": 174257,
+  "boundary_edges": 174256,
+  "shells": 14312,
+  "largest_shell_faces": 3046
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001",
+  "slug": "banderhobb",
+  "measure": "height",
+  "target_cm": 274.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.00681205957200689
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 276782,
+  "bbox_cm": [
+   188.17,
+   198.73,
+   274.03
+  ],
+  "origin_z_min_cm": -0.018,
+  "measure": "height",
+  "measured_cm": 274.03,
+  "target_cm": 274.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\textures\\T_banderhobb_BC_raw.png",
+   "px": 4096,
+   "sha256": "c83d3ac5a30321a862ee22b2ee8fa14277123a674744b08e235359e1d3ab90e1"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\textures\\T_banderhobb_BC.png",
+   "px": 4096,
+   "sha256": "a6ca3eaa96482f38bbc2ac99f16671d39b11dfa753de5d1e70fd1b4f227dc4ba"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\textures\\T_banderhobb_N.png",
+   "px": 4096,
+   "sha256": "608035b45a9145990ce3d4251c6aff40db998ff1c190c3d113cce6f52201bfdc"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\textures\\T_banderhobb_ORM.png",
+   "px": 4096,
+   "sha256": "6420d1d8e81cd1b0e199e2771a1428b26c6e3393b14ed3c898ee5f4acbc770b1"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3229636549949646,
+  "lum_down": 0.0445646233856678,
+  "ratio_up_over_down": 7.247,
+  "bc_srgb_p02_p98": [
+   0.0,
+   164.4
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3355902135372162,
+    "lum_down": 0.042359016835689545,
+    "ratio_up_over_down": 7.923,
+    "bc_srgb_p02_p98": [
+     0.0,
+     169.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.7237,
+    -0.7817,
+    0.1458,
+    0.5996,
+    0.898,
+    1.2582,
+    -0.6295,
+    -0.4153,
+    -0.0098,
+    0.2987,
+    0.482,
+    0.6136,
+    -0.4227,
+    -0.0528,
+    0.0286,
+    0.26,
+    0.1385,
+    0.3139,
+    -0.2181,
+    0.0432,
+    -0.2432,
+    0.2073,
+    0.0533,
+    0.4032,
+    -0.1705,
+    0.5819,
+    0.1435,
+    0.2647,
+    0.0311,
+    0.2881,
+    -0.0592,
+    0.2799,
+    0.2682,
+    0.3094,
+    0.0374,
+    0.1037,
+    0.0574,
+    0.3603,
+    0.4748,
+    0.2328,
+    0.1354,
+    -0.005,
+    0.1529,
+    0.1582,
+    0.135,
+    0.2919,
+    0.2171,
+    -0.1411,
+    0.1499,
+    0.0855,
+    0.2874,
+    0.0966,
+    -0.0921,
+    -0.2847,
+    0.178,
+    0.6207,
+    0.4096,
+    -0.2578,
+    -0.1492,
+    -0.4366,
+    0.4048,
+    0.6972,
+    0.3094,
+    -0.3201,
+    0.0271,
+    -0.4584,
+    0.4101,
+    0.7887,
+    0.5083,
+    0.0416,
+    0.1419,
+    -0.5698
+   ],
+   "shade_p05_p95": [
+    0.533,
+    1.619
+   ],
+   "after": {
+    "lum_up": 0.3229636549949646,
+    "lum_down": 0.0445646233856678,
+    "ratio_up_over_down": 7.247,
+    "bc_srgb_p02_p98": [
+     0.0,
+     164.4
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     118.9,
+     114.3,
+     93.8
+    ],
+    "before_mean_srgb": [
+     31.0,
+     33.3,
+     27.6
+    ],
+    "spread_gain": [
+     1.29,
+     1.134,
+     1.188
+    ],
+    "after": {
+     "lum_up": 0.6609426140785217,
+     "lum_down": 0.3474164307117462,
+     "ratio_up_over_down": 1.902,
+     "bc_srgb_p02_p98": [
+      76.0,
+      238.8
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\SM_banderhobb.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\SM_banderhobb.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\banderhobb\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 8.15,
+  "remesh_decimate": 22.02,
+  "uv": 0.46,
+  "bake_emit": 17.55,
+  "bake_normal": 4.36,
+  "bake_objnormal": 5.32,
+  "bake_ao": 5.83,
+  "delight_check": 7.71,
+  "export": 1.2,
+  "renders": 0.85
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

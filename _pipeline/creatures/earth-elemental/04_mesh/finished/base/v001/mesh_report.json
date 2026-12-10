@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "earth-elemental",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "sha256": "72c04d3cc85ac074ff496fc315f686a340b1b36e9a6361642fe09efd34abe8e7",
+  "tris": 399434,
+  "non_manifold_edges": 593388,
+  "boundary_edges": 593385,
+  "shells": 132493,
+  "largest_shell_faces": 1248
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001",
+  "slug": "earth-elemental",
+  "measure": "height",
+  "target_cm": 366.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.png",
+  "voxel_m": 0.009101801707920154
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 268211,
+  "bbox_cm": [
+   363.37,
+   276.45,
+   365.98
+  ],
+  "origin_z_min_cm": 0.015,
+  "measure": "height",
+  "measured_cm": 365.98,
+  "target_cm": 366.0,
+  "scale_error_pct": -0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\textures\\T_earth-elemental_BC_raw.png",
+   "px": 4096,
+   "sha256": "b04f2d0acf41d2ce3404fd9e4ce01ee9febd8c417cd523c2562766129d38dd12"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\textures\\T_earth-elemental_BC.png",
+   "px": 4096,
+   "sha256": "35d1cc5de26e506400c175ba3065d7970f86d4760d3375d16d2143acd32ee9af"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\textures\\T_earth-elemental_N.png",
+   "px": 4096,
+   "sha256": "b8b549f7eff321cf5cf884a18b8a5ea362e7b1d9eb421567123f2afb7b8ee375"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\textures\\T_earth-elemental_ORM.png",
+   "px": 4096,
+   "sha256": "146046c7f14b46f352d2727753b83603b63138970ca1430c4b9fbdc64323d71e"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2547245919704437,
+  "lum_down": 0.020372234284877777,
+  "ratio_up_over_down": 12.504,
+  "bc_srgb_p02_p98": [
+   0.0,
+   104.9
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3018190264701843,
+    "lum_down": 0.01583627052605152,
+    "ratio_up_over_down": 19.059,
+    "bc_srgb_p02_p98": [
+     0.0,
+     107.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.9396,
+    -0.6744,
+    -0.4,
+    -0.1472,
+    0.1348,
+    -0.1454,
+    -0.8467,
+    -0.674,
+    -0.1918,
+    0.1274,
+    0.0861,
+    -0.0925,
+    -0.6694,
+    -0.6665,
+    -0.2573,
+    0.1009,
+    0.1398,
+    0.0465,
+    -0.2897,
+    -0.4396,
+    -0.2276,
+    0.0959,
+    0.2098,
+    0.075,
+    -0.2065,
+    -0.3047,
+    -0.1655,
+    0.1846,
+    0.2086,
+    0.1547,
+    0.027,
+    -0.138,
+    -0.0134,
+    0.1948,
+    0.2463,
+    0.158,
+    0.2113,
+    0.0633,
+    0.162,
+    0.3154,
+    0.3433,
+    0.3069,
+    0.2638,
+    0.2175,
+    0.2499,
+    0.3331,
+    0.3633,
+    0.5176,
+    0.2834,
+    0.2893,
+    0.3138,
+    0.3825,
+    0.4166,
+    0.5977,
+    0.2916,
+    0.3304,
+    0.3957,
+    0.4337,
+    0.4273,
+    0.702,
+    0.3226,
+    0.3647,
+    0.4751,
+    0.4961,
+    0.5045,
+    0.744,
+    0.2941,
+    -0.0052,
+    0.281,
+    0.2652,
+    0.2905,
+    0.8085
+   ],
+   "shade_p05_p95": [
+    0.429,
+    1.656
+   ],
+   "after": {
+    "lum_up": 0.2547245919704437,
+    "lum_down": 0.020372234284877777,
+    "ratio_up_over_down": 12.504,
+    "bc_srgb_p02_p98": [
+     0.0,
+     104.9
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\02_generation\\jobs\\base\\spark_t2hi3d_a1\\ref.png",
+    "ref_mean_srgb": [
+     155.5,
+     128.6,
+     105.6
+    ],
+    "before_mean_srgb": [
+     19.8,
+     13.9,
+     10.1
+    ],
+    "spread_gain": [
+     1.131,
+     1.6,
+     1.6
+    ],
+    "after": {
+     "lum_up": 0.7965474128723145,
+     "lum_down": 0.4600459039211273,
+     "ratio_up_over_down": 1.731,
+     "bc_srgb_p02_p98": [
+      110.8,
+      238.9
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\SM_earth-elemental.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\SM_earth-elemental.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\earth-elemental\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.14,
+  "orient_scale": 7.92,
+  "remesh_decimate": 15.39,
+  "uv": 0.48,
+  "bake_emit": 21.03,
+  "bake_normal": 4.16,
+  "bake_objnormal": 5.88,
+  "bake_ao": 6.3,
+  "delight_check": 7.23,
+  "export": 1.03,
+  "renders": 0.7
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

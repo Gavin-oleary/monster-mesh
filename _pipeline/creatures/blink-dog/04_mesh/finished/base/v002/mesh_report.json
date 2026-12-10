@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "blink-dog",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "96bf99ce694b0d19e23d36659fa9fb68d7f838c3fbaa583810691cc04820951a",
+  "tris": 382836,
+  "non_manifold_edges": 165672,
+  "boundary_edges": 165672,
+  "shells": 11272,
+  "largest_shell_faces": 5418
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002",
+  "slug": "blink-dog",
+  "measure": "length",
+  "target_cm": 120.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006363598242070945
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 225776,
+  "bbox_cm": [
+   255.96,
+   120.0,
+   157.62
+  ],
+  "origin_z_min_cm": -0.004,
+  "measure": "length",
+  "measured_cm": 120.0,
+  "target_cm": 120.0,
+  "scale_error_pct": -0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\textures\\T_blink-dog_BC_raw.png",
+   "px": 4096,
+   "sha256": "17656400001cfd215fb84e5d2211c6d8f4aadaa781eece6577af93464252e2aa"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\textures\\T_blink-dog_BC.png",
+   "px": 4096,
+   "sha256": "c88bacfb262edc372401368c8af86c912614424178f6d845cd3c7cce48a5cdae"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\textures\\T_blink-dog_N.png",
+   "px": 4096,
+   "sha256": "fe19fdb1bc43aa89d7359c8efe27e5b87365f06d28c4594cc8973aee1cee9e5b"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\textures\\T_blink-dog_ORM.png",
+   "px": 4096,
+   "sha256": "a7351567fb7e146273c74e15bfeb189609363b201c3177a8777693677f7e4019"
+  }
+ },
+ "delight": {
+  "lum_up": 0.35101088881492615,
+  "lum_down": 0.07624096423387527,
+  "ratio_up_over_down": 4.604,
+  "bc_srgb_p02_p98": [
+   0.0,
+   162.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.392167866230011,
+    "lum_down": 0.07642070204019547,
+    "ratio_up_over_down": 5.132,
+    "bc_srgb_p02_p98": [
+     0.0,
+     172.0
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    0.0975,
+    -1.459,
+    -0.5024,
+    -0.0919,
+    -0.3687,
+    -0.434,
+    0.2915,
+    -1.1945,
+    -0.5441,
+    -0.0998,
+    -0.2004,
+    -0.1914,
+    0.5552,
+    -1.2492,
+    -0.3723,
+    -0.1005,
+    -0.0855,
+    -0.3975,
+    0.4131,
+    -1.0096,
+    -0.6302,
+    -0.1049,
+    -0.203,
+    -0.4583,
+    0.1313,
+    -0.7813,
+    -0.7727,
+    0.0549,
+    -0.2174,
+    -0.5085,
+    -0.1062,
+    -0.6176,
+    -0.4568,
+    0.0011,
+    -0.0518,
+    -0.4393,
+    -0.3017,
+    -0.1145,
+    -0.0402,
+    -0.0105,
+    -0.0194,
+    -0.1287,
+    -0.4289,
+    0.2244,
+    0.1257,
+    0.1164,
+    -0.0481,
+    0.2075,
+    -0.4584,
+    0.0499,
+    0.1105,
+    0.2604,
+    0.1144,
+    0.5309,
+    -0.3872,
+    -0.3823,
+    0.2495,
+    0.2577,
+    0.1769,
+    0.772,
+    -0.2159,
+    -0.1011,
+    0.2922,
+    0.0122,
+    0.1095,
+    0.6954,
+    -0.2287,
+    -0.1459,
+    0.3307,
+    0.0728,
+    0.442,
+    0.7543
+   ],
+   "shade_p05_p95": [
+    0.601,
+    2.126
+   ],
+   "after": {
+    "lum_up": 0.35101088881492615,
+    "lum_down": 0.07624096423387527,
+    "ratio_up_over_down": 4.604,
+    "bc_srgb_p02_p98": [
+     0.0,
+     162.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     122.0,
+     85.9,
+     40.4
+    ],
+    "before_mean_srgb": [
+     50.8,
+     44.4,
+     30.9
+    ],
+    "spread_gain": [
+     0.947,
+     0.888,
+     0.841
+    ],
+    "after": {
+     "lum_up": 0.5114588141441345,
+     "lum_down": 0.2680176794528961,
+     "ratio_up_over_down": 1.908,
+     "bc_srgb_p02_p98": [
+      51.1,
+      194.2
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\SM_blink-dog.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\SM_blink-dog.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\blink-dog\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.21,
+  "orient_scale": 3.09,
+  "remesh_decimate": 5.01,
+  "uv": 0.49,
+  "bake_emit": 17.84,
+  "bake_normal": 4.62,
+  "bake_objnormal": 5.23,
+  "bake_ao": 5.17,
+  "delight_check": 7.84,
+  "export": 1.1,
+  "renders": 0.73
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

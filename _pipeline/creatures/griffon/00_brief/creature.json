@@ -1,0 +1,303 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "griffon",
+ "index_id": "griffon-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Griffon",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/209",
+    "statblock_sha256": "6423896d01e2fdec18047c72f708eef2feb7c4861496b2a87036fbf8be43e0c1",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/230",
+    "statblock_sha256": "341e75071d31b1d3798d80a05915cff9d41c3ff90bff648cea9f1da5a5d6ce14",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "L",
+  "cr": "2"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 244,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "griffon.lore.04",
+     "source_id": "wiki-Griffon",
+     "locator": "Infobox + Description"
+    }
+   },
+   "height": {
+    "cm": 152,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "griffon.lore.04",
+     "source_id": "wiki-Griffon",
+     "locator": "Infobox + Description"
+    }
+   },
+   "wingspan": {
+    "cm": 762,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "griffon.lore.04",
+     "source_id": "wiki-Griffon",
+     "locator": "Infobox + Description"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 76.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "griffon.lore.01",
+    "text": "Muscular lion body and tail with an eagle's head, forelegs and wings.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "griffon.lore.01",
+     "source_id": "5et-fluff-MM",
+     "locator": "intro"
+    }
+   },
+   {
+    "id": "griffon.lore.02",
+    "text": "Large tufted ears unlike a true bird; forelegs are eagle-taloned (talons ~6 in) but as thick and strong as a lion's, not thin bird legs; very rugged chest to power the wings.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "griffon.lore.02",
+     "source_id": "wiki-Griffon",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "griffon.lore.03",
+    "text": "Fur yellow/bronze to dark brown; feathers golden, often with black patterns; males have red undersides, females duller; colours darken with age.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "griffon.lore.03",
+     "source_id": "wiki-Griffon",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "front",
+    "surface": "feathers",
+    "shading": "masked"
+   },
+   {
+    "part": "hind",
+    "surface": "fur",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Eagle-lion griffon",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.griffon.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "fly": 80
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_beak",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Beak",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_claws",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Claws",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_rend",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Rend",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "griffon.lore.05",
+    "text": "Hunts in small prides from clifftop aeries; screeches on spotting horses and the pride dives together. Ignores a rider who abandons the horse but attacks riders who defend it.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "griffon.lore.05",
+     "source_id": "5et-fluff-MM",
+     "locator": "Horse Eaters"
+    }
+   },
+   {
+    "id": "griffon.lore.06",
+    "text": "Aggressive and territorial; brutal aerial combat against flying intruders, tearing wings; plucks climbers off cliffs or knocks them down.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "griffon.lore.06",
+     "source_id": "5et-fluff-MM",
+     "locator": "Sky Dwellers"
+    }
+   },
+   {
+    "id": "griffon.lore.07",
+    "text": "Diurnal; can fly ~72 miles a day in three 3-hour legs with hour rests. Young are not combative.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "griffon.lore.07",
+     "source_id": "wiki-Griffon",
+     "locator": "Infobox + Ecology + Behavior"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "griffon.lore.json",
+  "source_sha256": "ecbea4784fc62c87556b3dcf5b69409b21fd21d7205011351a2887b5c022504a",
+  "fact_ids": [
+   "griffon.lore.01",
+   "griffon.lore.02",
+   "griffon.lore.03",
+   "griffon.lore.04",
+   "griffon.lore.05",
+   "griffon.lore.06",
+   "griffon.lore.07",
+   "griffon.lore.08",
+   "griffon.lore.09",
+   "griffon.lore.10",
+   "griffon.lore.11",
+   "griffon.lore.12",
+   "griffon.lore.13",
+   "griffon.lore.14",
+   "griffon.lore.15",
+   "griffon.lore.16",
+   "griffon.lore.17"
+  ],
+  "conflicts_open": [
+   "climate",
+   "creature type"
+  ]
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "winged_quadruped",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "classic_lod",
+  "render_path_reason": "Feathers and fur likely need masked cards or grooms; UE 5.8 skinned Nanite lacks grooms (PD-10)"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07",
+  "PD-10"
+ ]
+}

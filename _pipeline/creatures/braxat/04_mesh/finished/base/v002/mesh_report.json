@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "braxat",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "52174039d8d9ff7470c2c76589af44f69eb034dbe03e14a088851ed30dcbcdfd",
+  "tris": 378247,
+  "non_manifold_edges": 211785,
+  "boundary_edges": 211785,
+  "shells": 18886,
+  "largest_shell_faces": 6653
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002",
+  "slug": "braxat",
+  "measure": "height",
+  "target_cm": 305.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.0075880746038138516
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 417661,
+  "bbox_cm": [
+   282.57,
+   186.04,
+   305.02
+  ],
+  "origin_z_min_cm": -0.02,
+  "measure": "height",
+  "measured_cm": 305.02,
+  "target_cm": 305.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\textures\\T_braxat_BC_raw.png",
+   "px": 4096,
+   "sha256": "9479ab2ba688e86730a90b4efee48c9e80c79af2ff132bebc5301bae2baac154"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\textures\\T_braxat_BC.png",
+   "px": 4096,
+   "sha256": "93a4b76d0600bfe727a85069e5cac617f8332aa8444902537813bc4bc9dd2532"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\textures\\T_braxat_N.png",
+   "px": 4096,
+   "sha256": "d4ab5faabfccc688e1600bfaecabe4c3c2a149e83ade7d167c9749411e69d5c0"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\textures\\T_braxat_ORM.png",
+   "px": 4096,
+   "sha256": "047a95b33ed7cd8f9ca8bfa6a6d705e798a67015cf49f7fc5ba5a0a889438381"
+  }
+ },
+ "delight": {
+  "lum_up": 0.2953685224056244,
+  "lum_down": 0.03322041779756546,
+  "ratio_up_over_down": 8.891,
+  "bc_srgb_p02_p98": [
+   0.0,
+   116.7
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3265412151813507,
+    "lum_down": 0.03031350113451481,
+    "ratio_up_over_down": 10.772,
+    "bc_srgb_p02_p98": [
+     0.0,
+     114.4
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.6096,
+    -0.91,
+    -0.2483,
+    -0.0724,
+    -0.0401,
+    0.822,
+    -0.3732,
+    -0.848,
+    -0.3039,
+    -0.0918,
+    0.0266,
+    0.3647,
+    -0.2067,
+    -0.7528,
+    -0.2557,
+    -0.0468,
+    0.0373,
+    0.3371,
+    -0.1041,
+    -0.5748,
+    -0.3286,
+    -0.0682,
+    0.0827,
+    0.2668,
+    -0.1436,
+    -0.4294,
+    -0.4535,
+    -0.0594,
+    0.0745,
+    0.2669,
+    -0.0651,
+    -0.1855,
+    -0.2752,
+    -0.0694,
+    -0.0131,
+    0.2988,
+    -0.0218,
+    -0.0185,
+    0.0104,
+    -0.0397,
+    0.0532,
+    0.2927,
+    0.0017,
+    0.0818,
+    0.1094,
+    0.0116,
+    0.0767,
+    0.2086,
+    0.0038,
+    0.245,
+    0.2149,
+    0.0817,
+    0.071,
+    0.2256,
+    -0.0172,
+    0.3513,
+    0.3192,
+    0.1296,
+    0.0708,
+    0.2263,
+    -0.039,
+    0.4225,
+    0.4607,
+    0.2274,
+    0.1806,
+    0.2883,
+    0.0317,
+    0.7365,
+    0.7662,
+    0.6686,
+    0.4498,
+    0.3762
+   ],
+   "shade_p05_p95": [
+    0.544,
+    1.952
+   ],
+   "after": {
+    "lum_up": 0.2953685224056244,
+    "lum_down": 0.03322041779756546,
+    "ratio_up_over_down": 8.891,
+    "bc_srgb_p02_p98": [
+     0.0,
+     116.7
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     113.2,
+     92.6,
+     68.4
+    ],
+    "before_mean_srgb": [
+     25.4,
+     21.7,
+     19.5
+    ],
+    "spread_gain": [
+     1.034,
+     1.256,
+     1.394
+    ],
+    "after": {
+     "lum_up": 0.6245279312133789,
+     "lum_down": 0.3070455491542816,
+     "ratio_up_over_down": 2.034,
+     "bc_srgb_p02_p98": [
+      68.2,
+      209.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\SM_braxat.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\SM_braxat.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\braxat\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.05,
+  "orient_scale": 6.53,
+  "remesh_decimate": 13.0,
+  "uv": 0.72,
+  "bake_emit": 17.5,
+  "bake_normal": 4.42,
+  "bake_objnormal": 5.31,
+  "bake_ao": 5.6,
+  "delight_check": 7.34,
+  "export": 1.2,
+  "renders": 0.69
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

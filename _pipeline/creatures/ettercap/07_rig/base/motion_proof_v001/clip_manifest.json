@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_clip_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Ettercap",
+ "variant": "base",
+ "family": "biped_monster",
+ "fps": 30,
+ "missing_required": [],
+ "root_motion_ok": true,
+ "worst_loop_error_cm": 0.0,
+ "worst_loop_error_deg": 0.0,
+ "attacks_have_hit_notify": true,
+ "worst_speed_error_pct": 1.32,
+ "speed_rule": "move clip root speed = statblock feet * 30.48 / 6 cm/s (ASOT FASOTNpcRaceWalkSpeed)",
+ "clips": [
+  {
+   "id": "idle",
+   "action": "Ettercap_idle",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": true,
+   "root_motion": false,
+   "note": "breathing, head and tail sway",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "move_walk",
+   "action": "Ettercap_move_walk",
+   "frames": 17,
+   "seconds": 0.54,
+   "loop": true,
+   "root_motion": true,
+   "note": "root speed 1.52 m/s",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0,
+   "root_speed_m_s": 1.544,
+   "target_speed_m_s": 1.524,
+   "speed_error_pct": 1.32
+  },
+  {
+   "id": "move_climb",
+   "action": "Ettercap_move_climb",
+   "frames": 49,
+   "seconds": 1.6,
+   "loop": true,
+   "root_motion": true,
+   "note": "vertical climb proof: root rises; needs a wall-aligned setup in engine",
+   "notifies": [],
+   "loop_error_cm": 0.0,
+   "loop_error_deg": 0.0,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_bite",
+   "action": "Ettercap_attack_bite",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Bite",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_claws",
+   "action": "Ettercap_attack_claws",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Claws",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_web",
+   "action": "Ettercap_attack_web",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Web",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_claw",
+   "action": "Ettercap_attack_claw",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Claw",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "attack_web_strand",
+   "action": "Ettercap_attack_web_strand",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "action:Web Strand",
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "hit_react",
+   "action": "Ettercap_hit_react",
+   "frames": 31,
+   "seconds": 1.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  },
+  {
+   "id": "death",
+   "action": "Ettercap_death",
+   "frames": 61,
+   "seconds": 2.0,
+   "loop": false,
+   "root_motion": true,
+   "note": "rolls onto its side about the ground root",
+   "notifies": [],
+   "loop_error_cm": null,
+   "loop_error_deg": null,
+   "non_root_translation_m": 0.0
+  }
+ ],
+ "skipped": [
+  {
+   "id": "cast",
+   "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+  }
+ ],
+ "glb": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\SKM_Ettercap.glb",
+  "sha256": "80957c7d08da3943d75422ae715e98b79ca0b3b144422da8e6369c868e8d9642"
+ },
+ "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\SKM_Ettercap.blend",
+ "review_video": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\Ettercap_motion_proof.mp4",
+ "review_frames": [
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\idle_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\idle_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\idle_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\idle_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\move_walk_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\move_walk_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\move_walk_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\move_walk_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\move_climb_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\move_climb_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\move_climb_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\move_climb_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_bite_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_claws_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_claws_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_claws_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_claws_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_web_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_web_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_web_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_web_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_claw_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_web_strand_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_web_strand_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_web_strand_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\attack_web_strand_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\hit_react_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\hit_react_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\hit_react_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\hit_react_3.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\death_0.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\death_1.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\death_2.png",
+  "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\motion_proof_v001\\review\\death_3.png"
+ ],
+ "source_rig": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ettercap\\07_rig\\base\\studio_unirig_a1\\ettercap_rig_unirig.glb",
+  "sha256": "60c6e4104aaf8be8958cdc5a111fc2cd0c25b984b04665fa1ac1e02e23fe8362"
+ },
+ "method": "procedural FK proof (author_motion.py); not final animation"
+}

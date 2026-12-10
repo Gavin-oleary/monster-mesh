@@ -1,0 +1,235 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "green-dragon",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "899f2c5ed50cbdf02c276ff2e34e7e62d1b2ab7be735f3c1c3c0df77d5d015e8",
+  "tris": 391891,
+  "non_manifold_edges": 269513,
+  "boundary_edges": 269513,
+  "shells": 25355,
+  "largest_shell_faces": 1840
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002",
+  "slug": "green-dragon",
+  "measure": "length",
+  "target_cm": 1200.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.040790795213734174
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 302354,
+  "bbox_cm": [
+   1639.12,
+   1200.0,
+   898.47
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "length",
+  "measured_cm": 1200.0,
+  "target_cm": 1200.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_green-dragon_BC_raw.png",
+   "px": 4096,
+   "sha256": "9f8bbf518272098c37f488a9ca9f12f23e212d1a88e0f147ac13f4097b19fc19"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_green-dragon_BC.png",
+   "px": 4096,
+   "sha256": "cd3173f11184582096581a60f59fe6520cf92f2fe8e0568a1588a927f5a0c2a8"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_green-dragon_N.png",
+   "px": 4096,
+   "sha256": "eaa998cacdb321aaaf424c8b5d92e0018c7f103516ff6463e790740b1bbc4430"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\textures\\T_green-dragon_ORM.png",
+   "px": 4096,
+   "sha256": "9dfbc585678d08a4b07d141e770bd40407396566c4f14f7f8629898fa73dbb5e"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3933810889720917,
+  "lum_down": 0.058224864304065704,
+  "ratio_up_over_down": 6.756,
+  "bc_srgb_p02_p98": [
+   0.0,
+   172.1
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.39887094497680664,
+    "lum_down": 0.05349195376038551,
+    "ratio_up_over_down": 7.457,
+    "bc_srgb_p02_p98": [
+     0.0,
+     171.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.2881,
+    -0.924,
+    -0.2861,
+    -0.0956,
+    -0.0585,
+    0.2745,
+    -0.8883,
+    -1.0262,
+    -0.143,
+    0.1736,
+    0.1355,
+    0.2392,
+    -0.5787,
+    -0.8389,
+    -0.2647,
+    0.3469,
+    0.385,
+    0.2919,
+    -0.5056,
+    -0.6398,
+    -0.416,
+    0.2149,
+    0.5493,
+    0.415,
+    -0.5752,
+    -0.6122,
+    -0.5405,
+    0.1753,
+    0.4847,
+    0.6359,
+    -0.5735,
+    -0.6944,
+    -0.4858,
+    0.049,
+    0.2873,
+    0.6772,
+    -0.4679,
+    -0.6081,
+    -0.4897,
+    0.0631,
+    -0.0336,
+    0.7083,
+    -0.3695,
+    -0.4362,
+    -0.3954,
+    -0.1609,
+    -0.1436,
+    0.7624,
+    -0.1191,
+    -0.4248,
+    -0.3777,
+    -0.3344,
+    -0.1815,
+    0.607,
+    -0.0254,
+    -0.3666,
+    -0.3638,
+    -0.4232,
+    -0.1969,
+    0.5013,
+    0.0087,
+    -0.1347,
+    -0.253,
+    -0.4994,
+    -0.2674,
+    0.3015,
+    0.1941,
+    0.1769,
+    0.1227,
+    0.0811,
+    -0.0687,
+    0.0735
+   ],
+   "shade_p05_p95": [
+    0.411,
+    2.031
+   ],
+   "after": {
+    "lum_up": 0.3933810889720917,
+    "lum_down": 0.058224864304065704,
+    "ratio_up_over_down": 6.756,
+    "bc_srgb_p02_p98": [
+     0.0,
+     172.1
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     111.0,
+     124.9,
+     63.6
+    ],
+    "before_mean_srgb": [
+     35.3,
+     44.0,
+     21.1
+    ],
+    "spread_gain": [
+     1.034,
+     0.883,
+     1.177
+    ],
+    "after": {
+     "lum_up": 0.6749060750007629,
+     "lum_down": 0.366197794675827,
+     "ratio_up_over_down": 1.843,
+     "bc_srgb_p02_p98": [
+      80.1,
+      232.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\SM_green-dragon.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\SM_green-dragon.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\green-dragon\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.1,
+  "orient_scale": 2.92,
+  "remesh_decimate": 2.62,
+  "uv": 0.6,
+  "bake_emit": 17.28,
+  "bake_normal": 4.48,
+  "bake_objnormal": 5.21,
+  "bake_ao": 5.81,
+  "delight_check": 7.63,
+  "export": 1.33,
+  "renders": 0.67
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "stegosaurus",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "f837b49704c1375224380e2988681d26356e82895af01c79e75129095b5993fe",
+  "tris": 388534,
+  "non_manifold_edges": 171526,
+  "boundary_edges": 171526,
+  "shells": 14088,
+  "largest_shell_faces": 3726
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001",
+  "slug": "stegosaurus",
+  "measure": "length",
+  "target_cm": 600.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.015696705053568516
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 423516,
+  "bbox_cm": [
+   630.93,
+   600.04,
+   600.31
+  ],
+  "origin_z_min_cm": 0.023,
+  "measure": "length",
+  "measured_cm": 600.04,
+  "target_cm": 600.0,
+  "scale_error_pct": 0.01,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\textures\\T_stegosaurus_BC_raw.png",
+   "px": 4096,
+   "sha256": "71e536f0fae9ad3612500d0e38b7b4f0d22954d2760eaf473d01a7ed6e46aace"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\textures\\T_stegosaurus_BC.png",
+   "px": 4096,
+   "sha256": "3b1efbca21c0b1fd45f9380dc1397e112d6b101b2ed24a09ae7332e5cd982baa"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\textures\\T_stegosaurus_N.png",
+   "px": 4096,
+   "sha256": "6a8f04b3a6699c847931e92769884be079ac6411bc9c0ef368ce6e619b716459"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\textures\\T_stegosaurus_ORM.png",
+   "px": 4096,
+   "sha256": "94f27188b0262c1e4843c88c6aa3d22e54f9db630d258b08b91fa7234011f0d1"
+  }
+ },
+ "delight": {
+  "lum_up": 0.29872429370880127,
+  "lum_down": 0.03568753972649574,
+  "ratio_up_over_down": 8.371,
+  "bc_srgb_p02_p98": [
+   0.0,
+   149.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.2947654128074646,
+    "lum_down": 0.0313258171081543,
+    "ratio_up_over_down": 9.41,
+    "bc_srgb_p02_p98": [
+     0.0,
+     152.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.7502,
+    -1.7034,
+    -0.9678,
+    -0.9006,
+    -0.8567,
+    0.3354,
+    -0.3611,
+    -1.759,
+    -0.659,
+    -0.8085,
+    -0.473,
+    0.4303,
+    0.024,
+    -1.3625,
+    -0.6423,
+    -0.5265,
+    -0.3372,
+    0.2754,
+    0.1667,
+    -1.0004,
+    -0.4437,
+    -0.1113,
+    -0.2911,
+    0.1305,
+    0.1655,
+    -0.8126,
+    -0.1132,
+    -0.1573,
+    -0.1217,
+    0.1924,
+    0.104,
+    -0.7361,
+    -0.2252,
+    -0.1344,
+    -0.0147,
+    0.3876,
+    -0.0102,
+    -0.9262,
+    -0.4158,
+    -0.0558,
+    0.0007,
+    0.5522,
+    -0.0817,
+    -0.907,
+    -0.3113,
+    -0.0249,
+    0.0695,
+    0.5912,
+    -0.1734,
+    -0.695,
+    -0.4127,
+    0.0109,
+    0.2311,
+    0.6319,
+    -0.2495,
+    -0.522,
+    -0.4553,
+    -0.0727,
+    0.273,
+    0.6576,
+    -0.2924,
+    -0.5678,
+    -0.6069,
+    -0.1779,
+    0.2248,
+    0.677,
+    -0.4196,
+    -0.4727,
+    -0.7069,
+    -0.5595,
+    0.2223,
+    0.8217
+   ],
+   "shade_p05_p95": [
+    0.472,
+    1.881
+   ],
+   "after": {
+    "lum_up": 0.29872429370880127,
+    "lum_down": 0.03568753972649574,
+    "ratio_up_over_down": 8.371,
+    "bc_srgb_p02_p98": [
+     0.0,
+     149.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     108.3,
+     73.1,
+     44.2
+    ],
+    "before_mean_srgb": [
+     37.8,
+     29.4,
+     18.7
+    ],
+    "spread_gain": [
+     0.829,
+     1.003,
+     1.17
+    ],
+    "after": {
+     "lum_up": 0.479059636592865,
+     "lum_down": 0.2288352996110916,
+     "ratio_up_over_down": 2.093,
+     "bc_srgb_p02_p98": [
+      49.7,
+      194.1
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\SM_stegosaurus.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\SM_stegosaurus.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\stegosaurus\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.21,
+  "orient_scale": 7.71,
+  "remesh_decimate": 15.64,
+  "uv": 0.74,
+  "bake_emit": 17.09,
+  "bake_normal": 4.54,
+  "bake_objnormal": 5.16,
+  "bake_ao": 6.16,
+  "delight_check": 7.64,
+  "export": 1.39,
+  "renders": 0.75
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

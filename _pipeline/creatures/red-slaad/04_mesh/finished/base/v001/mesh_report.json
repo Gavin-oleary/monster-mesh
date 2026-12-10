@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "red-slaad",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "c6ce92123fcf2145bd5d3027e2e8906fd2541752bd7efac90ebeab0ddca5e5d8",
+  "tris": 370707,
+  "non_manifold_edges": 108693,
+  "boundary_edges": 108693,
+  "shells": 4852,
+  "largest_shell_faces": 5156
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001",
+  "slug": "red-slaad",
+  "measure": "height",
+  "target_cm": 244.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": true,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.007633843840526592
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 245916,
+  "bbox_cm": [
+   258.09,
+   251.99,
+   244.0
+  ],
+  "origin_z_min_cm": 0.0,
+  "measure": "height",
+  "measured_cm": 244.0,
+  "target_cm": 244.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\textures\\T_red-slaad_BC_raw.png",
+   "px": 4096,
+   "sha256": "70361d3917ee245cdd5fec3c692d8d89377e81b4fc2ad0603cf96b5a1722fd7b"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\textures\\T_red-slaad_BC.png",
+   "px": 4096,
+   "sha256": "8dfca6d120e5ee434dc6ef6603342032a46a58dcf8176920b8f581843dde502a"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\textures\\T_red-slaad_N.png",
+   "px": 4096,
+   "sha256": "fd799f0cdc4a3ed28055d6a80dfa0f723ae0da3080755f665ae68669c711fbcf"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\textures\\T_red-slaad_ORM.png",
+   "px": 4096,
+   "sha256": "406b0ce4e1a0f211c023c7c9c2e347b2a63df7003685b85f3ff6a3ddbba5dc2e"
+  }
+ },
+ "delight": {
+  "lum_up": 0.18778768181800842,
+  "lum_down": 0.03276873007416725,
+  "ratio_up_over_down": 5.731,
+  "bc_srgb_p02_p98": [
+   0.0,
+   64.8
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.19503340125083923,
+    "lum_down": 0.03205828741192818,
+    "ratio_up_over_down": 6.084,
+    "bc_srgb_p02_p98": [
+     0.0,
+     65.8
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.7836,
+    -1.0074,
+    -0.4899,
+    -0.0239,
+    0.1716,
+    0.1855,
+    -0.6208,
+    -0.6456,
+    -0.3077,
+    0.01,
+    0.1937,
+    0.1291,
+    -0.4818,
+    -0.3841,
+    -0.183,
+    -0.0613,
+    0.091,
+    0.1661,
+    -0.4079,
+    -0.3914,
+    -0.254,
+    -0.1057,
+    0.0087,
+    0.1789,
+    -0.2644,
+    -0.2401,
+    -0.3532,
+    -0.1845,
+    -0.0519,
+    0.1695,
+    -0.0997,
+    -0.0672,
+    -0.2516,
+    -0.2353,
+    -0.0439,
+    0.1278,
+    -0.007,
+    -0.0254,
+    -0.1224,
+    -0.1775,
+    -0.0373,
+    0.0597,
+    0.0199,
+    -0.0344,
+    -0.0861,
+    -0.1179,
+    -0.0123,
+    0.0312,
+    -0.025,
+    -0.0657,
+    -0.0871,
+    -0.0416,
+    0.023,
+    0.0919,
+    -0.1239,
+    -0.058,
+    -0.0942,
+    -0.0598,
+    0.0754,
+    0.1527,
+    -0.0876,
+    -0.1494,
+    -0.1774,
+    -0.0977,
+    0.0916,
+    0.1706,
+    0.0612,
+    -0.0624,
+    -0.1547,
+    -0.0829,
+    0.1063,
+    0.1841
+   ],
+   "shade_p05_p95": [
+    0.702,
+    1.202
+   ],
+   "after": {
+    "lum_up": 0.18778768181800842,
+    "lum_down": 0.03276873007416725,
+    "ratio_up_over_down": 5.731,
+    "bc_srgb_p02_p98": [
+     0.0,
+     64.8
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     102.0,
+     63.5,
+     73.5
+    ],
+    "before_mean_srgb": [
+     28.6,
+     18.5,
+     24.4
+    ],
+    "spread_gain": [
+     1.01,
+     1.11,
+     0.904
+    ],
+    "after": {
+     "lum_up": 0.3960513770580292,
+     "lum_down": 0.23072466254234314,
+     "ratio_up_over_down": 1.717,
+     "bc_srgb_p02_p98": [
+      49.9,
+      119.2
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\SM_red-slaad.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\SM_red-slaad.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\red-slaad\\04_mesh\\finished\\base\\v001\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.05,
+  "orient_scale": 3.8,
+  "remesh_decimate": 6.15,
+  "uv": 0.41,
+  "bake_emit": 16.45,
+  "bake_normal": 4.38,
+  "bake_objnormal": 4.98,
+  "bake_ao": 5.19,
+  "delight_check": 7.65,
+  "export": 1.28,
+  "renders": 0.88
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

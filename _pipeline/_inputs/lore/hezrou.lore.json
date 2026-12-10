@@ -1,0 +1,192 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Hezrou",
+ "slug": "hezrou",
+ "index_id": "hezrou-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Hezrou",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/220",
+   "statblock_sha256": "8a3c0437efe243f5aab8e01a9933ddfd6d0405866d3c656512b28accadd616cd",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Hezrou",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/242",
+   "statblock_sha256": "1fe7bc59ad5a33fe875e75434f566d5ec717b296711a380fed67ed5c000987d8",
+   "size": [
+    "L"
+   ],
+   "type": "fiend",
+   "cr": "8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Hezrou",
+   "kind": "fr_wiki",
+   "title": "Hezrou",
+   "url": "https://forgottenrealms.fandom.com/wiki/Hezrou",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Hezrou",
+   "present": true,
+   "chars": 0,
+   "images": []
+  },
+  {
+   "book": "XMM",
+   "name": "Hezrou",
+   "present": true,
+   "chars": 1775,
+   "images": [
+    "bestiary/XMM/Hezrou.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "hezrou.lore.01",
+   "category": "appearance",
+   "text": "Demon like a hulking humanoid toad, with arms and clawed hands instead of forelegs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hezrou",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Unclean",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "hezrou.lore.02",
+   "category": "appearance",
+   "text": "Wide maw of blunt crushing teeth; a row of long spikes down the back.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hezrou",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Unclean",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "hezrou.lore.03",
+   "category": "scale",
+   "text": "Stands about 8 ft (244 cm) and weighs around 750 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hezrou",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Unclean",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  },
+  {
+   "id": "hezrou.lore.04",
+   "category": "behaviour",
+   "text": "Moves on two feet or on all fours but always fights upright; drives dretch mobs forward; gives off a sickening stench.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hezrou",
+    "locator": "Description + Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Unclean",
+     "Monstrous Compendium Planescape Appendix",
+     "Heroes of Battle"
+    ]
+   }
+  },
+  {
+   "id": "hezrou.lore.05",
+   "category": "habitat",
+   "text": "The Abyss, serving stronger demons.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Hezrou",
+    "locator": "Personality",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 4th edition",
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Fiendish Codex I: Hordes of the Abyss",
+     "Monstrous Compendium Planescape Appendix"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Hezrou"
+  ],
+  "scale": [
+   "wiki-Hezrou"
+  ],
+  "behaviour": [
+   "wiki-Hezrou"
+  ],
+  "habitat": [
+   "wiki-Hezrou"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

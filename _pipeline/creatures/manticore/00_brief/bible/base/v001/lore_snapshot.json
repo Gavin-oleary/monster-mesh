@@ -1,0 +1,233 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-08",
+ "creature": "Manticore",
+ "slug": "manticore",
+ "index_id": "manticore-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Manticore",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/264",
+   "statblock_sha256": "652ca203cfc4cd25b26b658f7a54d1b77d0161b323b051b51dbefdc605365898",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Manticore",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/290",
+   "statblock_sha256": "c3d9b8a2f77edf0a3b71dc9c72e0b9b81641601398c414c0225336fe252f229b",
+   "size": [
+    "L"
+   ],
+   "type": "monstrosity",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-08",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Manticore",
+   "kind": "fr_wiki",
+   "title": "Manticore",
+   "url": "https://forgottenrealms.fandom.com/wiki/Manticore",
+   "revid": 1064158,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1064158",
+   "retrieved": "2026-12-08",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Manticore",
+   "present": true,
+   "chars": 1798,
+   "images": [
+    "bestiary/MM/Manticore.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Manticore",
+   "present": true,
+   "chars": 1310,
+   "images": [
+    "bestiary/XMM/Manticore.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "manticore.lore.01",
+   "category": "appearance",
+   "text": "Lion's body, dragon-like leathery wings, a vaguely humanoid head with a bristling mane down the back.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "manticore.lore.02",
+   "category": "appearance",
+   "text": "Long tail ending in a cluster of spikes it can launch; mouth with rows of shark-like teeth.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Manticore",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1064158",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "manticore.lore.03",
+   "category": "scale",
+   "text": "About 10 ft (305 cm) long and 1,000 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Manticore",
+    "locator": "infobox",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1064158",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 5th edition",
+     "Monster Manual 4th edition",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "Monster Manual 1st edition",
+     "Dungeon Masters Guide 1st edition"
+    ]
+   }
+  },
+  {
+   "id": "manticore.lore.04",
+   "category": "behaviour",
+   "text": "Opens with a volley of tail spikes, then lands to claw and bite; stays aloft when outnumbered.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Evil Predators",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "manticore.lore.05",
+   "category": "behaviour",
+   "text": "Talks, taunts and bargains with prey; craves human flesh.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Manticore",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "manticore.lore.06",
+   "category": "habitat",
+   "text": "Prefers warm mountains, caves and marshes; lairs in dismal caves.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Manticore",
+    "locator": "Lairs + Habitats",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1064158",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 1st edition",
+     "Monster Manual 3.5",
+     "Under Illefarn",
+     "Waterdeep (adventure)/Random Encounter Tables"
+    ]
+   }
+  },
+  {
+   "id": "manticore.lore.07",
+   "category": "society",
+   "text": "Serves wicked masters as aerial support; rivals chimeras, griffons, perytons and wyverns; fears dragons.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Monstrous Relationships",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Manticore"
+  ],
+  "scale": [
+   "wiki-Manticore"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM"
+  ],
+  "habitat": [
+   "wiki-Manticore"
+  ],
+  "ecology": [],
+  "society": [
+   "5et-fluff-MM"
+  ],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

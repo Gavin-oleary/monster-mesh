@@ -1,0 +1,196 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Aboleth",
+ "slug": "aboleth",
+ "index_id": "aboleth-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Aboleth",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/1",
+   "statblock_sha256": "86ab942b349927af39e999a374aaa2e8a7835f07472ded052889646d4c73197c",
+   "size": [
+    "L"
+   ],
+   "type": "aberration",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Aboleth",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/3",
+   "statblock_sha256": "b0a18f16172e64f382c81c16ed4039bf729cbfa5a73c1e13bc4285ced8dbb11a",
+   "size": [
+    "L"
+   ],
+   "type": "aberration",
+   "cr": "10",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Aboleth",
+   "kind": "fr_wiki",
+   "title": "Aboleth",
+   "url": "https://forgottenrealms.fandom.com/wiki/Aboleth",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Aboleth",
+   "present": true,
+   "chars": 2626,
+   "images": [
+    "bestiary/MM/Aboleth.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Aboleth",
+   "present": true,
+   "chars": 2203,
+   "images": [
+    "bestiary/XMM/Aboleth.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "aboleth.lore.01",
+   "category": "appearance",
+   "text": "Huge fish-like amphibian, sea-green above and orange-pink below, with three stacked eyes on a triangular head.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Aboleth",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual 3.5",
+     "Lords of Madness: The Book of Aberrations",
+     "Extinction/Paperback"
+    ]
+   }
+  },
+  {
+   "id": "aboleth.lore.02",
+   "category": "appearance",
+   "text": "Four long tentacles behind the head and shorter tendrils under it; coated in grey mucus.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Aboleth",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual 3.5",
+     "Lords of Madness: The Book of Aberrations",
+     "Extinction/Paperback"
+    ]
+   }
+  },
+  {
+   "id": "aboleth.lore.03",
+   "category": "scale",
+   "text": "Often about 20 ft (610 cm) long and 6,500 lb; ancient ones reach 40 ft.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Aboleth",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3rd edition",
+     "Monster Manual 3.5",
+     "Lords of Madness: The Book of Aberrations",
+     "Extinction/Paperback"
+    ]
+   }
+  },
+  {
+   "id": "aboleth.lore.04",
+   "category": "behaviour",
+   "text": "Enslaves minds telepathically; lashes with tentacles whose slime transforms skin.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Aboleth",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "aboleth.lore.05",
+   "category": "habitat",
+   "text": "Underground lakes and seas of the Underdark.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Aboleth",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Aboleth"
+  ],
+  "scale": [
+   "wiki-Aboleth"
+  ],
+  "behaviour": [
+   "wiki-Aboleth"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

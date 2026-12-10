@@ -1,0 +1,242 @@
+{
+ "format": "asot.creature_draft_overrides",
+ "schema_version": "0.1.0",
+ "note": "Per-creature choices the statblock cannot give. Everything here is a provisional default (PD ids in 00_governance/PROVISIONAL_DEFAULTS.md) until a Gavin gate approves it.",
+ "creatures": {
+  "hook-horror": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "G",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 274,
+     "fact_id": "hook-horror.lore.04"
+    }
+   },
+   "canon_edition": "5e/5.5e (bare chitin) as default; feathered older-edition look as a second variant",
+   "variants": [
+    {
+     "id": "bare",
+     "kind": "base",
+     "label": "Bare chitin (5e/5.5e)",
+     "default": true,
+     "fact_ids": [
+      "hook-horror.lore.17"
+     ]
+    },
+    {
+     "id": "feathered",
+     "kind": "attachment",
+     "label": "Feathered crest and hook plumes (older editions)",
+     "default": false,
+     "variant_of": "bare",
+     "fact_ids": [
+      "hook-horror.lore.18"
+     ],
+     "changes": [
+      "adds a neck feather crest and red feather rings at the hook bases as separate attachment meshes on sockets (neck_02, hand_l, hand_r)",
+      "same body mesh, skeleton, textures and clips as 'bare'"
+     ]
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "chitin",
+     "shading": "default_lit"
+    },
+    {
+     "part": "hooks",
+     "surface": "teeth_claws",
+     "shading": "default_lit"
+    },
+    {
+     "part": "beak",
+     "surface": "horn",
+     "shading": "default_lit"
+    },
+    {
+     "part": "eyes",
+     "surface": "eye",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07",
+    "PD-09"
+   ]
+  },
+  "troll": {
+   "family": "biped_monster",
+   "stance": "hunched_biped",
+   "route": "K",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 274,
+     "fact_id": "troll.lore.04"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Common troll",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "skin",
+     "shading": "subsurface"
+    },
+    {
+     "part": "hair",
+     "surface": "fur",
+     "shading": "masked"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07"
+   ]
+  },
+  "griffon": {
+   "family": "winged_quadruped",
+   "stance": "quadruped",
+   "route": "G",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 244,
+     "fact_id": "griffon.lore.04"
+    },
+    "height": {
+     "cm": 152,
+     "fact_id": "griffon.lore.04"
+    },
+    "wingspan": {
+     "cm": 762,
+     "fact_id": "griffon.lore.04"
+    }
+   },
+   "canon_edition": "5e/5.5e",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Eagle-lion griffon",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "front",
+     "surface": "feathers",
+     "shading": "masked"
+    },
+    {
+     "part": "hind",
+     "surface": "fur",
+     "shading": "default_lit"
+    }
+   ],
+   "render_path": "classic_lod",
+   "render_path_reason": "Feathers and fur likely need masked cards or grooms; UE 5.8 skinned Nanite lacks grooms (PD-10)",
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-07",
+    "PD-10"
+   ]
+  },
+  "guard-drake": {
+   "family": "quadruped",
+   "stance": "quadruped",
+   "route": "G_gapfill",
+   "primary_measure": "length",
+   "measures": {
+    "length": {
+     "cm": 180,
+     "default": true
+    }
+   },
+   "canon_edition": "5e (MPMM)",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Guard drake (uncoloured)",
+     "default": true
+    },
+    {
+     "id": "red",
+     "kind": "material",
+     "label": "Red (fire resistance)",
+     "default": false,
+     "variant_of": "base",
+     "fact_ids": [
+      "guard-drake.lore.10"
+     ],
+     "changes": [
+      "material instance only"
+     ]
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "scales",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-05",
+    "PD-07"
+   ]
+  },
+  "animated-stove": {
+   "family": "rigid_object",
+   "stance": "object",
+   "route": "B",
+   "primary_measure": "height",
+   "measures": {
+    "height": {
+     "cm": 200,
+     "default": true
+    }
+   },
+   "canon_edition": "WDMM (unique encounter)",
+   "variants": [
+    {
+     "id": "base",
+     "kind": "base",
+     "label": "Animated stove",
+     "default": true
+    }
+   ],
+   "materials": [
+    {
+     "part": "body",
+     "surface": "metal",
+     "shading": "default_lit"
+    }
+   ],
+   "provisional": [
+    "PD-03",
+    "PD-04",
+    "PD-05",
+    "PD-07",
+    "PD-08"
+   ]
+  }
+ }
+}

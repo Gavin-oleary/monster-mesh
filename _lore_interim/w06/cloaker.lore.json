@@ -1,0 +1,195 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Cloaker",
+ "slug": "cloaker",
+ "index_id": "cloaker-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Cloaker",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/83",
+   "statblock_sha256": "320e2d0fae34f37806232813213f1e19e8c7a6ff16250320d2521201ee92ba9e",
+   "size": [
+    "L"
+   ],
+   "type": "aberration",
+   "cr": "8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Cloaker",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/96",
+   "statblock_sha256": "208673f1eb295ccac09ca2870075247e114c8911af6a30ef8cc6ec198247467e",
+   "size": [
+    "L"
+   ],
+   "type": "aberration",
+   "cr": "8",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Cloaker",
+   "kind": "fr_wiki",
+   "title": "Cloaker",
+   "url": "https://forgottenrealms.fandom.com/wiki/Cloaker",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Cloaker",
+   "present": true,
+   "chars": 2090,
+   "images": [
+    "bestiary/MM/Cloaker.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Cloaker",
+   "present": true,
+   "chars": 1317,
+   "images": [
+    "bestiary/XMM/Cloaker.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "cloaker.lore.01",
+   "category": "appearance",
+   "text": "At rest it looks like a large dark leather cloak; spread out it resembles a leathery manta ray with a pale underside and eyes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Cloaker",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume Three Forgotten Realms Appendix (MC3)",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "cloaker.lore.02",
+   "category": "appearance",
+   "text": "Long whip-like tail and two rows of eyes; ivory claws hidden along the cloak edge.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Cloaker",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume Three Forgotten Realms Appendix (MC3)",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "cloaker.lore.03",
+   "category": "scale",
+   "text": "Wingspan about 8 ft; modelled at 8 ft (244 cm) long.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Cloaker",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monstrous Compendium Volume Three Forgotten Realms Appendix (MC3)",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "cloaker.lore.04",
+   "category": "behaviour",
+   "text": "Ambush predator that engulfs prey, lashes with its tail and uses a subsonic moan to frighten or weaken.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Cloaker",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual v.3.5",
+     "Monster Manual 5th edition",
+     "Monster Manual 3 4th edition",
+     "Monstrous Compendium Volume Three Forgotten Realms Appendix (MC3)"
+    ]
+   }
+  },
+  {
+   "id": "cloaker.lore.05",
+   "category": "habitat",
+   "text": "Dark caverns of the Underdark.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Cloaker",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Cloaker"
+  ],
+  "scale": [
+   "wiki-Cloaker"
+  ],
+  "behaviour": [
+   "wiki-Cloaker"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

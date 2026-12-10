@@ -1,0 +1,232 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "froghemoth",
+ "index_id": "froghemoth-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Froghemoth",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MPMM",
+    "file": "bestiary_mpmm.json",
+    "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+    "pointer": "/monster/101",
+    "statblock_sha256": "2b0558555505ba2767d1522146cb58017ea8cf8b466a57ab4019fc01be5afa55",
+    "role": "primary"
+   },
+   {
+    "source": "VGM",
+    "file": "bestiary_vgm.json",
+    "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+    "pointer": "/monster/53",
+    "statblock_sha256": "1f6be33988772c88130af4789b6d975485073dfcaf85610d2f0984122c295f7c",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "monstrosity",
+  "size_category": "H",
+  "cr": "10"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 400,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "froghemoth.lore.03",
+     "source_id": "wiki-Froghemoth",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "hunched_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 15,
+  "capsule_cm": {
+   "radius": 102.0,
+   "half_height": 200.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "froghemoth.lore.01",
+    "text": "Huge frog-like amphibian with four tentacles, a long tongue, and three eyes on a retractable stalk.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "froghemoth.lore.01",
+     "source_id": "wiki-Froghemoth",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "froghemoth.lore.02",
+    "text": "Yellow belly shading to light green sides and a mottled green back and tentacles.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "froghemoth.lore.02",
+     "source_id": "wiki-Froghemoth",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "skin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Froghemoth",
+   "default": true,
+   "statblocks": [
+    "MPMM",
+    "VGM"
+   ],
+   "asset_key": "creature.froghemoth.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "swim": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tentacle",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tentacle",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tongue",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tongue",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "froghemoth.lore.04",
+    "text": "Bullywug tribes lure froghemoths to their dens and pay them tribute in food.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "froghemoth.lore.04",
+     "source_id": "wiki-Froghemoth",
+     "locator": "Relations"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "froghemoth.lore.json",
+  "source_sha256": "164d801152dc4bf1a5688dd3ca18c96230cdc5369bef6b3b12fc26aa5b211e0f",
+  "fact_ids": [
+   "froghemoth.lore.01",
+   "froghemoth.lore.02",
+   "froghemoth.lore.03",
+   "froghemoth.lore.04",
+   "froghemoth.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "H",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

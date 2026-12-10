@@ -1,0 +1,234 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "stone-golem",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "55c8f738ce2ecb00cc1c54c20933ad7b135f29f52a072c2cccba7064ff49300a",
+  "tris": 395825,
+  "non_manifold_edges": 188275,
+  "boundary_edges": 188275,
+  "shells": 12553,
+  "largest_shell_faces": 16516
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002",
+  "slug": "stone-golem",
+  "measure": "height",
+  "target_cm": 274.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.006972773156252491
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 241869,
+  "bbox_cm": [
+   244.66,
+   279.42,
+   274.01
+  ],
+  "origin_z_min_cm": -0.003,
+  "measure": "height",
+  "measured_cm": 274.01,
+  "target_cm": 274.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\textures\\T_stone-golem_BC_raw.png",
+   "px": 4096,
+   "sha256": "3d15c4125e78cde78201fd9e4ce7d1681d1dffcd4a5bd463708ef07d814dd9cb"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\textures\\T_stone-golem_BC.png",
+   "px": 4096,
+   "sha256": "0e5202cecbd7802cb93f1c3b79abf2ebd9a04e757284fe04bf8e7b7fcfebacd0"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\textures\\T_stone-golem_N.png",
+   "px": 4096,
+   "sha256": "0a62dfd7c03642636d099f1ca7efca2f0b379dd3a53cab5b9104dfdd1820f34d"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\textures\\T_stone-golem_ORM.png",
+   "px": 4096,
+   "sha256": "d70412c5553a88f51378f7c6982717629525068829bac1ab88f3860c22e2ea9f"
+  }
+ },
+ "delight": {
+  "lum_up": 0.36631685495376587,
+  "lum_down": 0.0705794095993042,
+  "ratio_up_over_down": 5.19,
+  "bc_srgb_p02_p98": [
+   0.0,
+   149.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.4041074514389038,
+    "lum_down": 0.06716923415660858,
+    "ratio_up_over_down": 6.016,
+    "bc_srgb_p02_p98": [
+     0.0,
+     145.6
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -0.7432,
+    -1.6492,
+    -0.8847,
+    -0.4839,
+    -0.6508,
+    0.4241,
+    -0.6937,
+    -1.3136,
+    -0.8048,
+    -0.4689,
+    -0.9246,
+    0.3718,
+    -0.1503,
+    -1.1161,
+    -0.617,
+    -0.4414,
+    -0.6147,
+    -0.0748,
+    -0.0581,
+    -0.8026,
+    -0.5714,
+    -0.235,
+    -0.2352,
+    -0.1282,
+    0.0171,
+    -0.5562,
+    -0.4664,
+    -0.2451,
+    0.0199,
+    0.0573,
+    0.0825,
+    -0.3772,
+    -0.3157,
+    -0.2327,
+    0.0577,
+    0.1854,
+    0.0025,
+    -0.1194,
+    -0.0542,
+    -0.0044,
+    0.1644,
+    0.2465,
+    -0.0788,
+    -0.2285,
+    -0.1028,
+    -0.043,
+    0.1258,
+    0.1628,
+    -0.2365,
+    -0.4489,
+    -0.2307,
+    -0.004,
+    0.0911,
+    0.1098,
+    -0.3117,
+    -0.3407,
+    -0.2987,
+    -0.0403,
+    0.1062,
+    0.2494,
+    -0.3712,
+    -0.5836,
+    -0.3561,
+    -0.0348,
+    0.0987,
+    0.2389,
+    -0.2051,
+    0.127,
+    0.127,
+    0.2473,
+    0.3797,
+    0.6013
+   ],
+   "shade_p05_p95": [
+    0.476,
+    1.824
+   ],
+   "after": {
+    "lum_up": 0.36631685495376587,
+    "lum_down": 0.0705794095993042,
+    "ratio_up_over_down": 5.19,
+    "bc_srgb_p02_p98": [
+     0.0,
+     149.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     97.0,
+     100.7,
+     91.3
+    ],
+    "before_mean_srgb": [
+     44.9,
+     45.1,
+     43.3
+    ],
+    "spread_gain": [
+     0.884,
+     0.812,
+     0.92
+    ],
+    "after": {
+     "lum_up": 0.5478079319000244,
+     "lum_down": 0.3008790612220764,
+     "ratio_up_over_down": 1.821,
+     "bc_srgb_p02_p98": [
+      61.7,
+      186.4
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\SM_stone-golem.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\SM_stone-golem.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\stone-golem\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.07,
+  "orient_scale": 4.59,
+  "remesh_decimate": 8.2,
+  "uv": 0.43,
+  "bake_emit": 16.86,
+  "bake_normal": 4.44,
+  "bake_objnormal": 5.13,
+  "bake_ao": 6.1,
+  "delight_check": 7.71,
+  "export": 1.05,
+  "renders": 0.66
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

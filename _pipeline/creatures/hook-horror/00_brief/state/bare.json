@@ -1,0 +1,1782 @@
+{
+  "schema_version": 2,
+  "character": "hook-horror",
+  "variant": "bare",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-06T04:48:15.646904+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\intake\\bare\\v001\\creature_stub.json",
+            "bytes": 8110,
+            "sha256": "5bf16ab1df41bb60b5d53352f5816028b27aa5c8d6d171ce28b59fae0f5f3b1f"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\intake\\bare\\v001\\statblock_pins.json",
+            "bytes": 579,
+            "sha256": "45d1ffda0ffe7512d17534e8a8df0d110f1b0932f8141214cedfb4f281aef957"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-06T04:48:15.653527+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "c48c27e7def9bbe5ea1952c072256a93e76623a33567de7ea7dfa0ed59f55398",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-06T04:48:15.659551+00:00",
+          "fingerprint": "c48c27e7def9bbe5ea1952c072256a93e76623a33567de7ea7dfa0ed59f55398",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "c48c27e7def9bbe5ea1952c072256a93e76623a33567de7ea7dfa0ed59f55398"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-06T04:48:15.675779+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\bible\\bare\\v001\\creature.json",
+            "bytes": 8110,
+            "sha256": "5bf16ab1df41bb60b5d53352f5816028b27aa5c8d6d171ce28b59fae0f5f3b1f"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\bible\\bare\\v001\\BIBLE.md",
+            "bytes": 2867,
+            "sha256": "e94985f65144ca8272ef210c4a7d589520bfcb15c0b2c8f7d8c70ffb981b84da"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\bible\\bare\\v001\\lore_snapshot.json",
+            "bytes": 14997,
+            "sha256": "50a3f7b43295dc0f0dfeec67d66598f2afda026a0fb37418337a295fe8ff14a1"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "c48c27e7def9bbe5ea1952c072256a93e76623a33567de7ea7dfa0ed59f55398"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-06T04:48:15.691565+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "681b3024e1105de2e452c368976fe83dc9eda03e0fb787458c68014cf812f7ef",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-06T04:48:15.713785+00:00",
+          "fingerprint": "681b3024e1105de2e452c368976fe83dc9eda03e0fb787458c68014cf812f7ef",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "681b3024e1105de2e452c368976fe83dc9eda03e0fb787458c68014cf812f7ef"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-06T04:51:03.380925+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\bible\\bare\\v002\\creature.json",
+            "bytes": 8187,
+            "sha256": "12311e16f692b42f6c6da5e5c4647ee5d35afd0bd3219462a9f3e45ad61dbb2f"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\bible\\bare\\v002\\BIBLE.md",
+            "bytes": 2951,
+            "sha256": "cd795b74811cfa121b338a834ef5592100fe2292b58ba383b185cf037a333310"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\bible\\bare\\v002\\lore_snapshot.json",
+            "bytes": 14997,
+            "sha256": "50a3f7b43295dc0f0dfeec67d66598f2afda026a0fb37418337a295fe8ff14a1"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "c48c27e7def9bbe5ea1952c072256a93e76623a33567de7ea7dfa0ed59f55398"
+          }
+        },
+        "notes": "v2: feathered variant changed from look to attachment (VARIANTS.md)",
+        "validation": {
+          "at": "2026-12-06T04:51:03.396714+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "6e9b0b7e4b8f36881afcc2e9955619f2c482eef12fdf3cf54618cc9d93d9189b",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; PD-14",
+          "at": "2026-12-06T04:51:03.416138+00:00",
+          "fingerprint": "6e9b0b7e4b8f36881afcc2e9955619f2c482eef12fdf3cf54618cc9d93d9189b",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "6e9b0b7e4b8f36881afcc2e9955619f2c482eef12fdf3cf54618cc9d93d9189b"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:14.329540+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 686,
+            "sha256": "1f74ffb691fef54a9d401c72025e221aff19c352aca778e2d9ebddb5ee450ebd"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\08_review\\bare\\pilot\\hook-horror_bare_v016.jpg",
+            "bytes": 169609,
+            "sha256": "71eef976d34ed4f1741d4272749e7e486f4a22437dda6c367dddb823273937ab"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 2,
+            "fingerprint": "6e9b0b7e4b8f36881afcc2e9955619f2c482eef12fdf3cf54618cc9d93d9189b"
+          }
+        },
+        "notes": "Pilot look approved by Gavin from contact sheets",
+        "validation": {
+          "at": "2026-12-07T20:37:14.350058+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "1d101c045ded28df4eedf5e30c7909a59085002d0eab1c357317aece86216373",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:14.406702+00:00",
+          "fingerprint": "1d101c045ded28df4eedf5e30c7909a59085002d0eab1c357317aece86216373",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "1d101c045ded28df4eedf5e30c7909a59085002d0eab1c357317aece86216373"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:14.488415+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\candidate_manifest.json",
+            "bytes": 2996,
+            "sha256": "365f76a74d9372ddf1efea0c7b8cce0fca8506596d8a5c0aa324cd1a1cd82804"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\08_review\\bare\\pilot\\hook-horror_bare_v016.jpg",
+            "bytes": 169609,
+            "sha256": "71eef976d34ed4f1741d4272749e7e486f4a22437dda6c367dddb823273937ab"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\SM_HookHorror_Bare.glb",
+            "bytes": 57331664,
+            "sha256": "e44778225ecd6174cbf260f6a741ef28f19c87928e3cb11ee235cf3eb5d539a0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\front.png",
+            "bytes": 1208480,
+            "sha256": "846b17c7a9e824ff9b173bc8f1ce15b4df78028254ac2d85eb57231b67481ca8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\side_left.png",
+            "bytes": 1416784,
+            "sha256": "71d64a15a220f0cb58686d6bde3bd40496c369372d0d5587a092dcc8e9dffba4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\back.png",
+            "bytes": 1194289,
+            "sha256": "db156f4eba827c7b9e69d6a87d9f91c0cd1b05d07ca6ebffeb02174d93fd0769"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\three_quarter_front.png",
+            "bytes": 1192795,
+            "sha256": "fbb9570c6c0995686a1562d43be8113e6bd095dbc80d3be908a367c06f3d4e3a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\head_front.png",
+            "bytes": 1345305,
+            "sha256": "b4bb38617946a8e3430a8813be42a79b1720b2d465544c15da79113b4d767658"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\head_side.png",
+            "bytes": 1636158,
+            "sha256": "097e1c59ba09f650599d40b1d6b9430c8c8765de893b02d57694eb47c053deca"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "1d101c045ded28df4eedf5e30c7909a59085002d0eab1c357317aece86216373"
+          }
+        },
+        "notes": "3D-first gap-fill views v004",
+        "validation": {
+          "at": "2026-12-07T20:37:14.573831+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "224454dd285646d8d43ac2edf4241a5a8aa68c03a06a503922d9f23209f5e5a6",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:14.667691+00:00",
+          "fingerprint": "224454dd285646d8d43ac2edf4241a5a8aa68c03a06a503922d9f23209f5e5a6",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "224454dd285646d8d43ac2edf4241a5a8aa68c03a06a503922d9f23209f5e5a6"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:14.805778+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\approved\\bare\\v001\\reference_manifest.json",
+            "bytes": 3303,
+            "sha256": "0e8bbf0678d4214225b0c1bbd061cbab01adeba590c6c1355dd68f5c5f5046da"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\bible\\bare\\v003\\creature.json",
+            "bytes": 8411,
+            "sha256": "66d1aa909a386460b493523487a099168bc96b05b7d4ca28d390066cae72708c"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\08_review\\bare\\pilot\\hook-horror_bare_v016.jpg",
+            "bytes": 169609,
+            "sha256": "71eef976d34ed4f1741d4272749e7e486f4a22437dda6c367dddb823273937ab"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\SM_HookHorror_Bare.glb",
+            "bytes": 57331664,
+            "sha256": "e44778225ecd6174cbf260f6a741ef28f19c87928e3cb11ee235cf3eb5d539a0"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\front.png",
+            "bytes": 1208480,
+            "sha256": "846b17c7a9e824ff9b173bc8f1ce15b4df78028254ac2d85eb57231b67481ca8"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\side_left.png",
+            "bytes": 1416784,
+            "sha256": "71d64a15a220f0cb58686d6bde3bd40496c369372d0d5587a092dcc8e9dffba4"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\back.png",
+            "bytes": 1194289,
+            "sha256": "db156f4eba827c7b9e69d6a87d9f91c0cd1b05d07ca6ebffeb02174d93fd0769"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\three_quarter_front.png",
+            "bytes": 1192795,
+            "sha256": "fbb9570c6c0995686a1562d43be8113e6bd095dbc80d3be908a367c06f3d4e3a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\head_front.png",
+            "bytes": 1345305,
+            "sha256": "b4bb38617946a8e3430a8813be42a79b1720b2d465544c15da79113b4d767658"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\01_references\\candidates\\bare\\v004\\head_side.png",
+            "bytes": 1636158,
+            "sha256": "097e1c59ba09f650599d40b1d6b9430c8c8765de893b02d57694eb47c053deca"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "224454dd285646d8d43ac2edf4241a5a8aa68c03a06a503922d9f23209f5e5a6"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-07T20:37:14.942621+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "71d2e69d2752bbf8850269f4fcfa2d16a80ace40995982ec7963082cb4555d0e",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:15.149332+00:00",
+          "fingerprint": "71d2e69d2752bbf8850269f4fcfa2d16a80ace40995982ec7963082cb4555d0e",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "71d2e69d2752bbf8850269f4fcfa2d16a80ace40995982ec7963082cb4555d0e"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:15.288386+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\stages\\route_select\\bare\\v001\\route_record.json",
+            "bytes": 149,
+            "sha256": "afb797e768d1dd86b3a82574b0b5f89256cbaef8bf7123c556d34ba401ac3032"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "71d2e69d2752bbf8850269f4fcfa2d16a80ace40995982ec7963082cb4555d0e"
+          }
+        },
+        "notes": "Art-only creature; generation route G; Spark Hi3D candidate recommended and approved",
+        "validation": {
+          "at": "2026-12-07T20:37:15.428807+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ae53ea47ff836a77f0b9db01f5b8f6fed995798cb3d8d20a3dcf7945f7938fcd",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:15.737259+00:00",
+          "fingerprint": "ae53ea47ff836a77f0b9db01f5b8f6fed995798cb3d8d20a3dcf7945f7938fcd",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ae53ea47ff836a77f0b9db01f5b8f6fed995798cb3d8d20a3dcf7945f7938fcd"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:15.970933+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\00_brief\\stages\\mesh_source\\bare\\v001\\job_records.json",
+            "bytes": 447,
+            "sha256": "b77da4faa5e989050bcd0c72e828871e8b5ce2c0e98b62bfb47109f7e1fab5eb"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\02_generation\\jobs\\bare\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 45276708,
+            "sha256": "2225c3b33ed16c47da37a6c781bee4d46f7be9f3eb7334f0d839a7a48b5cdf6a"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\08_review\\bare\\pilot\\hook-horror_bare_v016.jpg",
+            "bytes": 169609,
+            "sha256": "71eef976d34ed4f1741d4272749e7e486f4a22437dda6c367dddb823273937ab"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\02_generation\\jobs\\bare\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 45276708,
+            "sha256": "2225c3b33ed16c47da37a6c781bee4d46f7be9f3eb7334f0d839a7a48b5cdf6a"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "ae53ea47ff836a77f0b9db01f5b8f6fed995798cb3d8d20a3dcf7945f7938fcd"
+          }
+        },
+        "notes": "Spark TRELLIS.2 + Hi3D refine + retexture",
+        "validation": {
+          "at": "2026-12-07T20:37:16.171825+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "28c208900af5c91d56a8285d319ca66fb5d9a0e8fc237c533e6709c8932dd03c",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T20:37:16.513803+00:00",
+          "fingerprint": "28c208900af5c91d56a8285d319ca66fb5d9a0e8fc237c533e6709c8932dd03c",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "28c208900af5c91d56a8285d319ca66fb5d9a0e8fc237c533e6709c8932dd03c"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T20:37:16.896432+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\SM_HookHorror_Bare.glb",
+            "bytes": 57331664,
+            "sha256": "e44778225ecd6174cbf260f6a741ef28f19c87928e3cb11ee235cf3eb5d539a0"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\SM_HookHorror_Bare.blend",
+            "bytes": 47428407,
+            "sha256": "df3b5b980c9974dd0a8d125b63a5161d6cc5603d451b83c11ba1cdaf5d1e8e22"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\mesh_report.json",
+            "bytes": 5387,
+            "sha256": "c193b10735560a4a4d6fe0319743e6e02f36c614f690c4c2174e088f0067dc20"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\textures\\T_HookHorror_Bare_BC.png",
+            "bytes": 11963856,
+            "sha256": "3fd11046849d2a8ff42f04b4ad3d3c59165f6687a835f48067a2ef52666bf287"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\08_review\\bare\\pilot\\hook-horror_bare_v016.jpg",
+            "bytes": 169609,
+            "sha256": "71eef976d34ed4f1741d4272749e7e486f4a22437dda6c367dddb823273937ab"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\02_generation\\jobs\\bare\\spark_t2hi3d_a1\\model.glb",
+            "bytes": 45276708,
+            "sha256": "2225c3b33ed16c47da37a6c781bee4d46f7be9f3eb7334f0d839a7a48b5cdf6a"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\textures\\T_HookHorror_Bare_BC_raw.png",
+            "bytes": 11296124,
+            "sha256": "92dcc78ca273303ea13ee2178b06ba96de82bccdbd37bb083c809bc3d6107d42"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\textures\\T_HookHorror_Bare_BC.png",
+            "bytes": 11963856,
+            "sha256": "3fd11046849d2a8ff42f04b4ad3d3c59165f6687a835f48067a2ef52666bf287"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\textures\\T_HookHorror_Bare_N.png",
+            "bytes": 14064886,
+            "sha256": "540fde759ef29cdf6c07a9cbdca03eeb938ea4e51380240f6c504da961134398"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\04_mesh\\finished\\bare\\v016\\textures\\T_HookHorror_Bare_ORM.png",
+            "bytes": 15951640,
+            "sha256": "57166803b89e6a2dde07b01e9a37973cfc98a0a46e2eb497ce8f21752c023ac9"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "28c208900af5c91d56a8285d319ca66fb5d9a0e8fc237c533e6709c8932dd03c"
+          }
+        },
+        "notes": "finished v016",
+        "validation": {
+          "at": "2026-12-07T20:37:17.242313+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=1.545 between [0.67, 1.5]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "7f562e18e999c7738d14685305b282d865a811030ebacfc0631ed243c62f89fd",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+          "at": "2026-12-07T20:37:18.406638+00:00",
+          "fingerprint": "7f562e18e999c7738d14685305b282d865a811030ebacfc0631ed243c62f89fd",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "7f562e18e999c7738d14685305b282d865a811030ebacfc0631ed243c62f89fd"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:14:01.885821+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\SKM_HookHorror.blend",
+            "bytes": 64382440,
+            "sha256": "88b16115877c12ad29716b6958f05f359d68b6af9367e9d9e3efff8f19c96237"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\skeleton_map.json",
+            "bytes": 833,
+            "sha256": "31b4daf66976bc465517e3308a885462155741b11e15db8db6747c82eb0ff8cb"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "5d9b8c17cbb16d248611b07b0f1dc74432f33fec1d0d28af0efb1ee16df3db1f"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\deformation_sheet.jpg",
+            "bytes": 194599,
+            "sha256": "db3daca6d043d008df80b028cbf36f45478685c0e26475a1a157c9cece85fa10"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "7f562e18e999c7738d14685305b282d865a811030ebacfc0631ed243c62f89fd"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-07T21:14:02.285777+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "f5e9050353d8bf811fdfcc60eb47d92af5eb6851d78fd8adbfec7b69cc41fa94",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:14:03.064870+00:00",
+          "fingerprint": "f5e9050353d8bf811fdfcc60eb47d92af5eb6851d78fd8adbfec7b69cc41fa94",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "f5e9050353d8bf811fdfcc60eb47d92af5eb6851d78fd8adbfec7b69cc41fa94"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:30.225812+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\SKM_HookHorror.blend",
+            "bytes": 64373528,
+            "sha256": "43f61a72a262c2c345765fc2d821e3e3b0d753d744087a8d0c26ce594d427d38"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\skeleton_map.json",
+            "bytes": 833,
+            "sha256": "31b4daf66976bc465517e3308a885462155741b11e15db8db6747c82eb0ff8cb"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\deformation_report.json",
+            "bytes": 203,
+            "sha256": "5d9b8c17cbb16d248611b07b0f1dc74432f33fec1d0d28af0efb1ee16df3db1f"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\deformation_sheet.jpg",
+            "bytes": 194577,
+            "sha256": "8efa7b92711ef7954fc8374fe411a2d43ce059c2e567ebb93ab9cd96025f3164"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "7f562e18e999c7738d14685305b282d865a811030ebacfc0631ed243c62f89fd"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-07T23:49:30.662567+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "21a6b368ab9377bdf363c6a09a73508a46ae0e3ad599b34d59e88652c0516e8a",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:49:31.504298+00:00",
+          "fingerprint": "21a6b368ab9377bdf363c6a09a73508a46ae0e3ad599b34d59e88652c0516e8a",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "21a6b368ab9377bdf363c6a09a73508a46ae0e3ad599b34d59e88652c0516e8a"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:14:03.583901+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\clip_manifest.json",
+            "bytes": 6074,
+            "sha256": "1c7f23c75224f0e3ea50d37f4054351b7a99058e9e31d47610e39d74f1662941"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\SKM_HookHorror.blend",
+            "bytes": 64382440,
+            "sha256": "88b16115877c12ad29716b6958f05f359d68b6af9367e9d9e3efff8f19c96237"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\review\\HookHorror_motion_proof.mp4",
+            "bytes": 550204,
+            "sha256": "4009546b01a2e63d595dc9d2343648686a3b0bb55dcd6f18567a2299994ff657"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\SKM_HookHorror.glb",
+            "bytes": 63370488,
+            "sha256": "1b4cbcb73d63a36b12f1fb8dae0413a3b4a187e4ed054035312aa5fea2cc2fdb"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\studio_unirig_a1\\hookhorror_rig_unirig.glb",
+            "bytes": 63191304,
+            "sha256": "77d87a7ca388cbab4bc43537bd623b787d6b9814101ba517252068dea64428d6"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "f5e9050353d8bf811fdfcc60eb47d92af5eb6851d78fd8adbfec7b69cc41fa94"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T21:14:04.123168+00:00",
+          "errors": [],
+          "warnings": [
+            "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+          ],
+          "fingerprint": "05e7f3e7afa2775a2fbbadc76616f63551f1517b3da4883dcb261cebd656f97f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+          "at": "2026-12-07T21:41:35.675692+00:00",
+          "fingerprint": "05e7f3e7afa2775a2fbbadc76616f63551f1517b3da4883dcb261cebd656f97f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "05e7f3e7afa2775a2fbbadc76616f63551f1517b3da4883dcb261cebd656f97f"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:32.083701+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\clip_manifest.json",
+            "bytes": 6302,
+            "sha256": "9da6f3d7e6a2f0fc35745e51d06e0dbd4b060a1a1ebc6b3dc45e5a4dd89a1afd"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\SKM_HookHorror.blend",
+            "bytes": 64373528,
+            "sha256": "43f61a72a262c2c345765fc2d821e3e3b0d753d744087a8d0c26ce594d427d38"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\review\\HookHorror_motion_proof.mp4",
+            "bytes": 526069,
+            "sha256": "d70bb4d6a6e585032537527d73bb00f5774345a370b5cca940a64bf0c27263f0"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\SKM_HookHorror.glb",
+            "bytes": 63367992,
+            "sha256": "d8d786e5512d46a145df86ad8408d6aebdd2d9591cc9e08cc3a579421bd17e62"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\studio_unirig_a1\\hookhorror_rig_unirig.glb",
+            "bytes": 63191304,
+            "sha256": "77d87a7ca388cbab4bc43537bd623b787d6b9814101ba517252068dea64428d6"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 2,
+            "fingerprint": "21a6b368ab9377bdf363c6a09a73508a46ae0e3ad599b34d59e88652c0516e8a"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py): timing, contacts, root motion. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-07T23:49:32.651212+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "6402cb7df1c6e6b3c5a54a11aadd5d094969b8928bfc8e616b766baf17103113",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+          "at": "2026-12-07T23:49:43.301778+00:00",
+          "fingerprint": "6402cb7df1c6e6b3c5a54a11aadd5d094969b8928bfc8e616b766baf17103113",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "6402cb7df1c6e6b3c5a54a11aadd5d094969b8928bfc8e616b766baf17103113"
+      }
+    ],
+    "export": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T21:43:02.104800+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\SKM_HookHorror.fbx",
+            "bytes": 35919244,
+            "sha256": "4c57fe949e3521c42e7a21cd8419235bc1efca70decaf388da53618c29560742"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\dependency_manifest.json",
+            "bytes": 3662,
+            "sha256": "ce1bfbc4e21a84b58cc79e1528e63aba6ad68693cb336d33cc8b8721406cf3b6"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\roundtrip_report.json",
+            "bytes": 563,
+            "sha256": "815701a8897dd5ee2c703d5bc8749bedd456b104f59aae62627c9d0a2a1da90a"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\SKM_HookHorror.fbx",
+            "bytes": 35919244,
+            "sha256": "4c57fe949e3521c42e7a21cd8419235bc1efca70decaf388da53618c29560742"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\textures\\T_HookHorror_Bare_BC.png",
+            "bytes": 11963856,
+            "sha256": "3fd11046849d2a8ff42f04b4ad3d3c59165f6687a835f48067a2ef52666bf287"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\textures\\T_HookHorror_Bare_N.png",
+            "bytes": 14064886,
+            "sha256": "540fde759ef29cdf6c07a9cbdca03eeb938ea4e51380240f6c504da961134398"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v001\\textures\\T_HookHorror_Bare_ORM.png",
+            "bytes": 15951640,
+            "sha256": "57166803b89e6a2dde07b01e9a37973cfc98a0a46e2eb497ce8f21752c023ac9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\clip_manifest.json",
+            "bytes": 6074,
+            "sha256": "1c7f23c75224f0e3ea50d37f4054351b7a99058e9e31d47610e39d74f1662941"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\SKM_HookHorror.blend",
+            "bytes": 64382440,
+            "sha256": "88b16115877c12ad29716b6958f05f359d68b6af9367e9d9e3efff8f19c96237"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v002\\SKM_HookHorror.glb",
+            "bytes": 63370488,
+            "sha256": "1b4cbcb73d63a36b12f1fb8dae0413a3b4a187e4ed054035312aa5fea2cc2fdb"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 1,
+            "fingerprint": "05e7f3e7afa2775a2fbbadc76616f63551f1517b3da4883dcb261cebd656f97f"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-07T21:43:02.785582+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "90d831aa95cdf5999aa224b7a0dfca312356df40bfbc674bdc9df1f5ca33fa8d",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T21:43:03.986896+00:00",
+          "fingerprint": "90d831aa95cdf5999aa224b7a0dfca312356df40bfbc674bdc9df1f5ca33fa8d",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "90d831aa95cdf5999aa224b7a0dfca312356df40bfbc674bdc9df1f5ca33fa8d"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:49:50.183202+00:00",
+        "artifacts": {
+          "export_file": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v003\\SKM_HookHorror.fbx",
+            "bytes": 35902732,
+            "sha256": "838d3f2ef9494621150de75430b17172f47706cdf5e3cfd8b94ae4ac8220a52e"
+          },
+          "dependency_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v003\\dependency_manifest.json",
+            "bytes": 3662,
+            "sha256": "b980c45215d606dbf154984c00040a1cda77b3995196d29924575a4905a9d436"
+          },
+          "roundtrip_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v003\\roundtrip_report.json",
+            "bytes": 563,
+            "sha256": "9470e55885150311000b59333379813e21c7a126e111dbfa52bb21b44a95d795"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v003\\SKM_HookHorror.fbx",
+            "bytes": 35902732,
+            "sha256": "838d3f2ef9494621150de75430b17172f47706cdf5e3cfd8b94ae4ac8220a52e"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v003\\textures\\T_HookHorror_Bare_BC.png",
+            "bytes": 11963856,
+            "sha256": "3fd11046849d2a8ff42f04b4ad3d3c59165f6687a835f48067a2ef52666bf287"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v003\\textures\\T_HookHorror_Bare_N.png",
+            "bytes": 14064886,
+            "sha256": "540fde759ef29cdf6c07a9cbdca03eeb938ea4e51380240f6c504da961134398"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\packages\\bare\\v003\\textures\\T_HookHorror_Bare_ORM.png",
+            "bytes": 15951640,
+            "sha256": "57166803b89e6a2dde07b01e9a37973cfc98a0a46e2eb497ce8f21752c023ac9"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\clip_manifest.json",
+            "bytes": 6302,
+            "sha256": "9da6f3d7e6a2f0fc35745e51d06e0dbd4b060a1a1ebc6b3dc45e5a4dd89a1afd"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\SKM_HookHorror.blend",
+            "bytes": 64373528,
+            "sha256": "43f61a72a262c2c345765fc2d821e3e3b0d753d744087a8d0c26ce594d427d38"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\07_rig\\bare\\motion_proof_v003\\SKM_HookHorror.glb",
+            "bytes": 63367992,
+            "sha256": "d8d786e5512d46a145df86ad8408d6aebdd2d9591cc9e08cc3a579421bd17e62"
+          }
+        ],
+        "dependencies": {
+          "motion_proof": {
+            "version": 2,
+            "fingerprint": "6402cb7df1c6e6b3c5a54a11aadd5d094969b8928bfc8e616b766baf17103113"
+          }
+        },
+        "notes": "FBX package (cm, -Y forward, one take per clip) from the approved motion proof",
+        "validation": {
+          "at": "2026-12-07T23:49:50.932078+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "726b12bba543cba10e5ce13dd794a08137df9f4b00214be7454a9443e13f76d9",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-07T23:49:52.269094+00:00",
+          "fingerprint": "726b12bba543cba10e5ce13dd794a08137df9f4b00214be7454a9443e13f76d9",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "726b12bba543cba10e5ce13dd794a08137df9f4b00214be7454a9443e13f76d9"
+      }
+    ],
+    "unreal_stage": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-07T22:14:07.869341+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\unreal\\bare\\v001\\hook-horror_import_report.json",
+            "bytes": 2012,
+            "sha256": "a6ac12c53f4b4910951c34659326f7f83e97975f1ba2d1e7861ca9f049cc437d"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\unreal\\bare\\v001\\hook-horror_engine_check.json",
+            "bytes": 2026,
+            "sha256": "bdc901435a4f23d021b88214c13e5a902435a70f3ff51e7cdd15527c22393342"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\unreal\\bare\\v001\\hook-horror.png",
+            "bytes": 1432571,
+            "sha256": "86d071d646398669d52b0539cf96cbae8997f918c3ee60246d7229febf2836b4"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 1,
+            "fingerprint": "90d831aa95cdf5999aa224b7a0dfca312356df40bfbc674bdc9df1f5ca33fa8d"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/). Lineup level /Game/ASOT/Creatures/_Shared/L_CreatureLineup_lineup_v004",
+        "validation": {
+          "at": "2026-12-07T22:14:08.548363+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "fd2a7dc08c188aca07519619c5beee0c64609f82af196c6d52778c7473c24b69",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+          "at": "2026-12-07T22:15:26.299881+00:00",
+          "fingerprint": "fd2a7dc08c188aca07519619c5beee0c64609f82af196c6d52778c7473c24b69",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "fd2a7dc08c188aca07519619c5beee0c64609f82af196c6d52778c7473c24b69"
+      },
+      {
+        "version": 2,
+        "status": "approved",
+        "created_at": "2026-12-07T23:50:01.296910+00:00",
+        "artifacts": {
+          "import_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\unreal\\bare\\v002\\hook-horror_import_report.json",
+            "bytes": 2012,
+            "sha256": "df475d30ec075e1a899c8308e1fefa56de3d2c5da9a7b6b5a955b5eaa758429a"
+          },
+          "engine_check": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\unreal\\bare\\v002\\hook-horror_engine_check.json",
+            "bytes": 2315,
+            "sha256": "92383d92aa9fd96ea11a8bd2772ceb2d0bec1abf885c8ad184a773c77e62274a"
+          },
+          "engine_screenshots": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\unreal\\bare\\v002\\hook-horror.png",
+            "bytes": 1435933,
+            "sha256": "cc92b13878dacde99f72d87e82bbd9e9eb3f4cf5cf8451062e16b1be6ae21fd2"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "export": {
+            "version": 2,
+            "fingerprint": "726b12bba543cba10e5ce13dd794a08137df9f4b00214be7454a9443e13f76d9"
+          }
+        },
+        "notes": "Staging project only (X:\\UE_Projects\\ASOT_YP_Rebuild /Game/ASOT/Creatures/). Lineup level /Game/ASOT/Creatures/_Shared/L_CreatureLineup_lineup_v005",
+        "validation": {
+          "at": "2026-12-07T23:50:02.098880+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "3699d0a5354716015b45fec6ab71e285d1bd2a56987da8713423f44d6327f8f3",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+          "at": "2026-12-07T23:50:08.835678+00:00",
+          "fingerprint": "3699d0a5354716015b45fec6ab71e285d1bd2a56987da8713423f44d6327f8f3",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "3699d0a5354716015b45fec6ab71e285d1bd2a56987da8713423f44d6327f8f3"
+      }
+    ],
+    "asot_handoff": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-07T22:16:21.446970+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\handoff\\bare\\v001\\lane_package.json",
+            "bytes": 6381,
+            "sha256": "2063693cc679b02c1517cd255a8307bf985e2dd77ab89e8126d1ab31e8ac1ec4"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 1,
+            "fingerprint": "fd2a7dc08c188aca07519619c5beee0c64609f82af196c6d52778c7473c24b69"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-07T22:16:22.192666+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "8d676060c539a37856cbbc2cc10b5e2c72b504194b9e6ce28bc9a4df4df5b452",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "8d676060c539a37856cbbc2cc10b5e2c72b504194b9e6ce28bc9a4df4df5b452"
+      },
+      {
+        "version": 2,
+        "status": "validated",
+        "created_at": "2026-12-07T23:50:14.813396+00:00",
+        "artifacts": {
+          "lane_package": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\hook-horror\\09_exports\\handoff\\bare\\v002\\lane_package.json",
+            "bytes": 6612,
+            "sha256": "b5d8dcd37255b29bf43aa8b55cf7781cb4830c7594c159bd33cd422a8ebf01a5"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "unreal_stage": {
+            "version": 2,
+            "fingerprint": "3699d0a5354716015b45fec6ab71e285d1bd2a56987da8713423f44d6327f8f3"
+          }
+        },
+        "notes": "Dnd-Engine lane package; integration owner gate (D19)",
+        "validation": {
+          "at": "2026-12-07T23:50:15.591036+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "4395812a46cd52f4bc4db8d52c08d8df5e4fd15607957023b192af5bbccfcd42",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "4395812a46cd52f4bc4db8d52c08d8df5e4fd15607957023b192af5bbccfcd42"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-06T04:48:15.639203+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-06T04:48:15.646930+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-06T04:48:15.653533+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-06T04:48:15.659557+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-06T04:48:15.675819+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-06T04:48:15.691573+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-06T04:48:15.713795+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-06T04:51:03.380962+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 2
+    },
+    {
+      "time": "2026-12-06T04:51:03.396723+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-06T04:51:03.416148+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:14.329592+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:14.350069+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:14.358971+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:14.367468+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:14.376639+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:14.406718+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T20:37:14.488464+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:14.573851+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:14.667708+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:14.805822+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:14.942630+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:15.149347+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T20:37:15.288428+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:15.428816+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:15.737270+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:15.970983+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:16.171835+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T20:37:16.513814+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T20:37:16.896486+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T20:37:17.242323+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=1.545 between [0.67, 1.5]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-07T20:37:17.389572+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:17.540844+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:17.706820+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:17.852024+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T20:37:18.406650+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T21:14:01.885858+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:14:02.285786+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:14:03.064882+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T21:14:03.583952+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:14:04.123178+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": [
+        "MP-4 move clip speed within 10% of statblock speed (30 ft = 152 cm/s): worst_speed_error_pct='MISSING' abs_le 10"
+      ]
+    },
+    {
+      "time": "2026-12-07T21:41:34.514200+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:34.636390+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:34.768687+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T21:41:35.675711+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T21:43:02.104854+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T21:43:02.785593+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T21:43:03.986906+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T22:14:07.869392+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T22:14:08.548376+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T22:15:24.877922+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:24.888017+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:24.899269+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T22:15:26.299892+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T22:16:21.447004+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 1
+    },
+    {
+      "time": "2026-12-07T22:16:22.192676+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:30.225854+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:49:30.662577+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-07T23:49:31.504311+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:49:32.083764+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:49:32.651222+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:41.984570+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:42.120732+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:42.258858+00:00",
+      "event": "scoped_review",
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:49:43.301791+00:00",
+      "event": "user_approval",
+      "stage": "motion_proof",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T23:49:50.183257+00:00",
+      "event": "created",
+      "stage": "export",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:49:50.932088+00:00",
+      "event": "validation",
+      "stage": "export",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:49:52.269109+00:00",
+      "event": "user_approval",
+      "stage": "export",
+      "version": 2,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-07T23:50:01.296952+00:00",
+      "event": "created",
+      "stage": "unreal_stage",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:50:02.098893+00:00",
+      "event": "validation",
+      "stage": "unreal_stage",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-07T23:50:07.230145+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:07.241040+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:07.251786+00:00",
+      "event": "scoped_review",
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-07T23:50:08.835692+00:00",
+      "event": "user_approval",
+      "stage": "unreal_stage",
+      "version": 2,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-07T23:50:14.813440+00:00",
+      "event": "created",
+      "stage": "asot_handoff",
+      "version": 2
+    },
+    {
+      "time": "2026-12-07T23:50:15.591047+00:00",
+      "event": "validation",
+      "stage": "asot_handoff",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "1d101c045ded28df4eedf5e30c7909a59085002d0eab1c357317aece86216373",
+      "version": 1,
+      "at": "2026-12-07T20:37:14.358962+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "1d101c045ded28df4eedf5e30c7909a59085002d0eab1c357317aece86216373",
+      "version": 1,
+      "at": "2026-12-07T20:37:14.367460+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "1d101c045ded28df4eedf5e30c7909a59085002d0eab1c357317aece86216373",
+      "version": 1,
+      "at": "2026-12-07T20:37:14.376600+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "7f562e18e999c7738d14685305b282d865a811030ebacfc0631ed243c62f89fd",
+      "version": 1,
+      "at": "2026-12-07T20:37:17.389558+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "7f562e18e999c7738d14685305b282d865a811030ebacfc0631ed243c62f89fd",
+      "version": 1,
+      "at": "2026-12-07T20:37:17.540821+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "7f562e18e999c7738d14685305b282d865a811030ebacfc0631ed243c62f89fd",
+      "version": 1,
+      "at": "2026-12-07T20:37:17.706802+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, project chat 2026-12-07T20:34Z: \"I've reviewed the results and Like what I am seeing\" (pilot contact sheets in _pipeline/pilot_run/sheets; coordinator relayed as approval of the recommended candidate per creature)",
+      "fingerprint": "7f562e18e999c7738d14685305b282d865a811030ebacfc0631ed243c62f89fd",
+      "version": 1,
+      "at": "2026-12-07T20:37:17.852010+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "05e7f3e7afa2775a2fbbadc76616f63551f1517b3da4883dcb261cebd656f97f",
+      "version": 1,
+      "at": "2026-12-07T21:41:34.514184+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "05e7f3e7afa2775a2fbbadc76616f63551f1517b3da4883dcb261cebd656f97f",
+      "version": 1,
+      "at": "2026-12-07T21:41:34.636373+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T21:40:40Z: chose 'Approve all five' on 'Approve the five motion proofs so export to the game can start?' (review videos in _pipeline/pilot_run/motion_proof; Griffon on the SkinTokens rig)",
+      "fingerprint": "05e7f3e7afa2775a2fbbadc76616f63551f1517b3da4883dcb261cebd656f97f",
+      "version": 1,
+      "at": "2026-12-07T21:41:34.768669+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "fd2a7dc08c188aca07519619c5beee0c64609f82af196c6d52778c7473c24b69",
+      "version": 1,
+      "at": "2026-12-07T22:15:24.877910+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "fd2a7dc08c188aca07519619c5beee0c64609f82af196c6d52778c7473c24b69",
+      "version": 1,
+      "at": "2026-12-07T22:15:24.888004+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T22:14:53Z: chose 'Approve all five' on 'Approve the five creatures as staged in Unreal, so the game handoff can start?' (screenshots pilot_run/unreal/lineup_v004, level _Shared/L_CreatureLineup_lineup_v004)",
+      "fingerprint": "fd2a7dc08c188aca07519619c5beee0c64609f82af196c6d52778c7473c24b69",
+      "version": 1,
+      "at": "2026-12-07T22:15:24.899259+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "locomotion",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "6402cb7df1c6e6b3c5a54a11aadd5d094969b8928bfc8e616b766baf17103113",
+      "version": 2,
+      "at": "2026-12-07T23:49:41.984551+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "attacks",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "6402cb7df1c6e6b3c5a54a11aadd5d094969b8928bfc8e616b766baf17103113",
+      "version": 2,
+      "at": "2026-12-07T23:49:42.120714+00:00"
+    },
+    {
+      "stage": "motion_proof",
+      "aspect": "reactions",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "6402cb7df1c6e6b3c5a54a11aadd5d094969b8928bfc8e616b766baf17103113",
+      "version": 2,
+      "at": "2026-12-07T23:49:42.258842+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "scale_vs_player",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "3699d0a5354716015b45fec6ab71e285d1bd2a56987da8713423f44d6327f8f3",
+      "version": 2,
+      "at": "2026-12-07T23:50:07.230132+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "lighting",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "3699d0a5354716015b45fec6ab71e285d1bd2a56987da8713423f44d6327f8f3",
+      "version": 2,
+      "at": "2026-12-07T23:50:07.241025+00:00"
+    },
+    {
+      "stage": "unreal_stage",
+      "aspect": "collision",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, decision card 2026-12-07T23:48:48Z: chose 'Approve the updated five' on 'Approve the retimed walk and fly clips and the extra body capsules?' (motion_proof_v003 videos, Unreal stage_v006 + lineup_v005)",
+      "fingerprint": "3699d0a5354716015b45fec6ab71e285d1bd2a56987da8713423f44d6327f8f3",
+      "version": 2,
+      "at": "2026-12-07T23:50:07.251772+00:00"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "ankylosaurus",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "b70df965d87794f7d9712cfa50d8b05fe726b1d3a81d7dd010e13435a4396a76",
+  "tris": 388223,
+  "non_manifold_edges": 122131,
+  "boundary_edges": 122130,
+  "shells": 5295,
+  "largest_shell_faces": 5051
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003",
+  "slug": "ankylosaurus",
+  "measure": "length",
+  "target_cm": 600.0,
+  "tris": 500000,
+  "tex": 4096,
+  "yaw_deg": -90.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.014915734932153459
+ },
+ "finished": {
+  "tris": 500000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 326419,
+  "bbox_cm": [
+   388.03,
+   600.01,
+   448.15
+  ],
+  "origin_z_min_cm": -0.003,
+  "measure": "length",
+  "measured_cm": 600.01,
+  "target_cm": 600.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\textures\\T_ankylosaurus_BC_raw.png",
+   "px": 4096,
+   "sha256": "97f4b7838b43594c777d75b05d23d87a6eba1b19d79570bc84af7fd6b3253198"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\textures\\T_ankylosaurus_BC.png",
+   "px": 4096,
+   "sha256": "fc6a3d88c7a77c63563e570d0473d2a81e0d033dbfc62fcecafd822ec8f33ff3"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\textures\\T_ankylosaurus_N.png",
+   "px": 4096,
+   "sha256": "496a6f7156d34d5afa4b95478a8fae8dff599e76f884c32d93147233e863002c"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\textures\\T_ankylosaurus_ORM.png",
+   "px": 4096,
+   "sha256": "26026e2ea674c0ff479fbe39042d9d3de600cc41080e7838337741424a2f484c"
+  }
+ },
+ "delight": {
+  "lum_up": 0.3065585792064667,
+  "lum_down": 0.0564555823802948,
+  "ratio_up_over_down": 5.43,
+  "bc_srgb_p02_p98": [
+   0.0,
+   136.3
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.3037448227405548,
+    "lum_down": 0.059629205614328384,
+    "ratio_up_over_down": 5.094,
+    "bc_srgb_p02_p98": [
+     0.0,
+     140.7
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -2.727,
+    -1.3624,
+    -0.0373,
+    -0.0187,
+    0.0533,
+    0.4561,
+    -2.9145,
+    -1.7125,
+    -0.4419,
+    -0.1145,
+    -0.0016,
+    0.2182,
+    -2.7208,
+    -1.8277,
+    -0.5637,
+    -0.0907,
+    0.1014,
+    0.4494,
+    -1.9236,
+    -1.5568,
+    -0.7808,
+    -0.2447,
+    0.1124,
+    0.4624,
+    -1.3826,
+    -1.3919,
+    -0.8684,
+    -0.3376,
+    -0.0079,
+    0.2645,
+    -0.9919,
+    -0.9966,
+    -0.8099,
+    -0.3171,
+    -0.2072,
+    0.2487,
+    -0.4921,
+    -0.6544,
+    -0.5148,
+    -0.2172,
+    -0.2223,
+    0.3329,
+    0.1324,
+    -0.201,
+    -0.2389,
+    -0.3515,
+    -0.1946,
+    0.3568,
+    0.2284,
+    -0.0471,
+    -0.3275,
+    -0.3378,
+    -0.1535,
+    0.2388,
+    0.3764,
+    0.0044,
+    -0.2138,
+    -0.2721,
+    -0.1777,
+    0.1682,
+    0.0,
+    0.0835,
+    -0.0847,
+    -0.118,
+    -0.0145,
+    0.0883,
+    0.0,
+    -0.0288,
+    -0.298,
+    -0.0259,
+    -0.0726,
+    0.0166
+   ],
+   "shade_p05_p95": [
+    0.569,
+    1.578
+   ],
+   "after": {
+    "lum_up": 0.3065585792064667,
+    "lum_down": 0.0564555823802948,
+    "ratio_up_over_down": 5.43,
+    "bc_srgb_p02_p98": [
+     0.0,
+     136.3
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     141.1,
+     86.7,
+     62.4
+    ],
+    "before_mean_srgb": [
+     53.4,
+     33.4,
+     20.8
+    ],
+    "spread_gain": [
+     0.874,
+     1.231,
+     1.423
+    ],
+    "after": {
+     "lum_up": 0.557014524936676,
+     "lum_down": 0.2797695994377136,
+     "ratio_up_over_down": 1.991,
+     "bc_srgb_p02_p98": [
+      55.1,
+      208.7
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\SM_ankylosaurus.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\SM_ankylosaurus.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\ankylosaurus\\04_mesh\\finished\\base\\v003\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.05,
+  "orient_scale": 3.13,
+  "remesh_decimate": 3.61,
+  "uv": 0.61,
+  "bake_emit": 16.77,
+  "bake_normal": 4.57,
+  "bake_objnormal": 5.12,
+  "bake_ao": 5.59,
+  "delight_check": 7.73,
+  "export": 1.27,
+  "renders": 0.7
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

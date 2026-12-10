@@ -1,0 +1,117 @@
+{
+ "format": "asot.creature_dependency_manifest",
+ "schema_version": "0.1.0",
+ "asset": "Basilisk",
+ "files": [
+  {
+   "role": "skeletal_mesh_fbx",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\SKM_Basilisk.fbx",
+   "sha256": "b342d76427fa1b7e5fed740a2d6af336a7208de53f9fbb8cd8cfae78f7ba101e"
+  },
+  {
+   "role": "texture",
+   "name": "T_basilisk_BC",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\textures\\T_basilisk_BC.png",
+   "sha256": "a0c187755bc939eb608c87e0eda39296c13544a2bdf1ab39cbe22416e438026b"
+  },
+  {
+   "role": "texture",
+   "name": "T_basilisk_N",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\textures\\T_basilisk_N.png",
+   "sha256": "009fa38acbf956bb3c5f8cddfe7ba42fa4c2faf4670ed9d1964168a3f2593064"
+  },
+  {
+   "role": "texture",
+   "name": "T_basilisk_ORM",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\09_exports\\packages\\base\\v001\\textures\\T_basilisk_ORM.png",
+   "sha256": "4d4ddb3ef43c416c9a0093c3b5892d4dd1c52bde4241b3312b104bb80468a18c"
+  }
+ ],
+ "clips": [
+  {
+   "id": "idle",
+   "take": "AS_Basilisk_idle",
+   "frames": 61,
+   "loop": true,
+   "root_motion": false,
+   "notifies": [],
+   "sha256": "b342d76427fa1b7e5fed740a2d6af336a7208de53f9fbb8cd8cfae78f7ba101e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "move_walk",
+   "take": "AS_Basilisk_move_walk",
+   "frames": 39,
+   "loop": true,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "b342d76427fa1b7e5fed740a2d6af336a7208de53f9fbb8cd8cfae78f7ba101e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_bite",
+   "take": "AS_Basilisk_attack_bite",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b342d76427fa1b7e5fed740a2d6af336a7208de53f9fbb8cd8cfae78f7ba101e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "attack_petrifying_gaze",
+   "take": "AS_Basilisk_attack_petrifying_gaze",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [
+    {
+     "name": "Hit",
+     "frame": 16
+    }
+   ],
+   "sha256": "b342d76427fa1b7e5fed740a2d6af336a7208de53f9fbb8cd8cfae78f7ba101e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "hit_react",
+   "take": "AS_Basilisk_hit_react",
+   "frames": 31,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "b342d76427fa1b7e5fed740a2d6af336a7208de53f9fbb8cd8cfae78f7ba101e",
+   "container": "SKM fbx take"
+  },
+  {
+   "id": "death",
+   "take": "AS_Basilisk_death",
+   "frames": 61,
+   "loop": false,
+   "root_motion": true,
+   "notifies": [],
+   "sha256": "b342d76427fa1b7e5fed740a2d6af336a7208de53f9fbb8cd8cfae78f7ba101e",
+   "container": "SKM fbx take"
+  }
+ ],
+ "sources": {
+  "clip_manifest": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\clip_manifest.json",
+   "sha256": "62eefbfd11e4c75505084235715ce227947771db43a60dc7aa21d1f5cd7c108e"
+  },
+  "blend": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\SKM_Basilisk.blend",
+   "sha256": "b66554788a53e472495b263f10600022daf3c442a971058b2460f0749077b360"
+  },
+  "glb": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\basilisk\\07_rig\\base\\motion_proof_st_v001\\SKM_Basilisk.glb",
+   "sha256": "2ba4788ed7494c3d4e3a5cdfc9a629acea5badb36bd4c9588bc89a28f41908ca"
+  }
+ },
+ "all_hashed": true
+}

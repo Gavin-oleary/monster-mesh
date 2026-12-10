@@ -1,0 +1,89 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "beholder",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder\\04_mesh\\finished\\base\\v001\\SM_beholder.glb",
+  "sha256": "3255bb5638c45e24b44fe97b8e755d1f3d1fe19a0c9daa47a1677e638bef615a"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side",
+  "top"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "9f200b01e1d4a06467aa0c2a846ec4f7e04685cd0bd9cf6bc5a7eadad98d6a52",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "04202f0b2073f341d2c598e1f166925093ebc59d6249efcd912349a1a22fed79",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "319c932f3c5b30df99e91f837be90d76d6931754454a50cbf3e73e7e3284c9e3",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "78d244f210f1a4aa23e83fcae54e9a88cfa1941117eb502f3cedb4b34e9fd0f8",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "c1f9834c6c7c8a5bee32a58f99a50f963540467c425debe69af70b23d70afa76",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "15a0db912ad66a68f00c734cecf2afebb9ccb038fe4afb20dc71dd5d6d0d34ee",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "top",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder\\08_review\\views\\base\\v001\\top.png",
+   "sha256": "cd3e33d7b6f631f4d95bc713f2611c013453702b27701a491b7aa2ae3ac15ed4",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\beholder\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  300.7,
+  275.4,
+  244.0
+ ]
+}

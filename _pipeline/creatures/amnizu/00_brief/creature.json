@@ -1,0 +1,257 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "amnizu",
+ "index_id": "amnizu-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Amnizu",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MPMM",
+    "file": "bestiary_mpmm.json",
+    "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+    "pointer": "/monster/7",
+    "statblock_sha256": "29938e25b4371669617be5d649b949429ad00972d4512f64f8e244ec3df7bed6",
+    "role": "primary"
+   },
+   {
+    "source": "MTF",
+    "file": "bestiary_mtf.json",
+    "file_sha256": "b1d44119cfc35c0a488a7e76c68aca86c3361745a30345ebc096e7dce5df411f",
+    "pointer": "/monster/6",
+    "statblock_sha256": "0ff4da5c2f696b2478b1e88db3a086c36fdc289a01984d6d138d01b1330ece42",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "fiend",
+  "size_category": "M",
+  "cr": "18"
+ },
+ "scale": {
+  "primary_measure": "height",
+  "measures": {
+   "height": {
+    "cm": 183,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "amnizu.lore.03",
+     "source_id": "wiki-Amnizu",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "upright_biped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 91.5
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "amnizu.lore.01",
+    "text": "Green, gruesome devil with a squat body, stubby limbs and black, silver-trimmed leathery wings.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "amnizu.lore.01",
+     "source_id": "wiki-Amnizu",
+     "locator": "Description"
+    }
+   },
+   {
+    "id": "amnizu.lore.02",
+    "text": "Large elongated bald head with piggy eyes and a pug nose; the reference shows ornate robes and a staff.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "amnizu.lore.02",
+     "source_id": "wiki-Amnizu",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "skin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Amnizu",
+   "default": true,
+   "statblocks": [
+    "MPMM",
+    "MTF"
+   ],
+   "asset_key": "creature.amnizu.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "fly": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_fly",
+    "category": "move",
+    "mode": "fly",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_taskmaster_whip",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Taskmaster Whip",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_blinding_rot",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Blinding Rot",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_forgetfulness",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Forgetfulness",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_instinctive_charm",
+    "category": "attack",
+    "status": "required",
+    "source_action": "reaction:Instinctive Charm",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_disruptive_touch",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Disruptive Touch",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_poison_mind",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Poison Mind",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "amnizu.lore.04",
+    "text": "Ruthless, aloof devil officers who scheme constantly for advancement.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "amnizu.lore.04",
+     "source_id": "wiki-Amnizu",
+     "locator": "Personality"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "amnizu.lore.json",
+  "source_sha256": "389e66daf66cebc12ba186efcf67686ca309aab39ac04c508e54cb77814dc882",
+  "fact_ids": [
+   "amnizu.lore.01",
+   "amnizu.lore.02",
+   "amnizu.lore.03",
+   "amnizu.lore.04",
+   "amnizu.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side"
+  ]
+ },
+ "production": {
+  "family": "biped_monster",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

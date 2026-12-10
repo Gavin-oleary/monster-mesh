@@ -1,0 +1,357 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-07",
+ "creature": "Ogre",
+ "slug": "ogre",
+ "index_id": "ogre-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Ogre",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/294",
+   "statblock_sha256": "0e0ab47b0ee4625695c5631d0a445db03a93d83b0d37eda74e5a9861e08b35cd",
+   "size": [
+    "L"
+   ],
+   "type": "giant",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Ogre",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/327",
+   "statblock_sha256": "4ae351b5c208450a881ce5286ec83668c852b644095b0dc3a380ce1f6dcdb6d7",
+   "size": [
+    "L"
+   ],
+   "type": "giant",
+   "cr": "2",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Ogre",
+   "kind": "fr_wiki",
+   "title": "Ogre",
+   "url": "https://forgottenrealms.fandom.com/wiki/Ogre",
+   "revid": 1113857,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1113857",
+   "retrieved": "2026-12-07",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Ogre",
+   "present": true,
+   "chars": 3627,
+   "images": [
+    "bestiary/MM/Ogre.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Ogre",
+   "present": true,
+   "chars": 0,
+   "images": []
+  }
+ ],
+ "facts": [
+  {
+   "id": "ogre.lore.01",
+   "category": "appearance",
+   "text": "Hulking giant-kin with a heavily muscled body and an oversized head.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ogre",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113857",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "game/Icewind Dale: Heart of Winter"
+    ]
+   }
+  },
+  {
+   "id": "ogre.lore.02",
+   "category": "appearance",
+   "text": "Dresses in animal pelts; may wear a loincloth of a victim's skin and a necklace of leftover bones.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Primitive Wanderers + Gruesome Gluttons",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "ogre.lore.03",
+   "category": "appearance",
+   "text": "Some ogres carry marks of the land that spawned them: rocky calluses, mossy growths or frost scars.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Ogres",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "ogre.lore.04",
+   "category": "scale",
+   "text": "Adults stand 9 to 10 ft (274-305 cm); 5e gives close to 1,000 lb, the wiki 600-650 lb.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "ogre.lore.05",
+   "category": "scale",
+   "text": "5.5e frames ogres as 10-foot (305 cm) brutes.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Ogres",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "ogre.lore.06",
+   "category": "behaviour",
+   "text": "Quick tempered; any slight sets off a smashing tantrum that lasts until nothing is left to break.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Furious Tempers",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "ogre.lore.07",
+   "category": "behaviour",
+   "text": "Fights with uprooted trees as clubs and stone-tipped javelins; prefers ambush and weight of numbers.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ogre",
+    "locator": "Combat",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113857",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "ogre.lore.08",
+   "category": "behaviour",
+   "text": "Carries a rough sack on raids and stuffs it with loot of any value, from helmets to a live pig.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Greedy Collectors",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "ogre.lore.09",
+   "category": "ecology",
+   "text": "Eats almost anything; favours dwarves, halflings and elves, and plays with prey before eating it raw. Black blood.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Gruesome Gluttons",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "ogre.lore.10",
+   "category": "habitat",
+   "text": "Arctic, desert, forest, grassland, hill, mountain, swamp, Underdark.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Habitat",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "ogre.lore.11",
+   "category": "habitat",
+   "text": "Lairs on the rural fringes of settled land, sleeping in caves, dens or under trees.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Primitive Wanderers",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "ogre.lore.12",
+   "category": "society",
+   "text": "Lowest rank of giant-kin in the ordning; serves hill giants, hags and others as mercenaries or guards for food and loot.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ogre",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113857",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "comic/Sorcerer's Moon",
+     "Monster Manual 5th edition",
+     "Monstrous Manual",
+     "Monster Manual 3.5",
+     "Giantcraft"
+    ]
+   }
+  },
+  {
+   "id": "ogre.lore.13",
+   "category": "society",
+   "text": "Speaks a crude Giant patois (Jogishk) with a few Common words; worships Vaprak.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ogre",
+    "locator": "Language + Religion",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113857",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "dragon annual/1999",
+     "Giantcraft",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "ogre.lore.14",
+   "category": "variants",
+   "text": "Related kinds: half-ogre, merrow (aquatic), Ice Spire ogre, ogrillon, Zakharan ogre.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Ogre",
+    "locator": "Subraces",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1113857",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "City of Delights/Monstrous Compendium"
+    ]
+   }
+  },
+  {
+   "id": "ogre.lore.15",
+   "category": "history",
+   "text": "5.5e: spawned from earth corrupted by evil gods such as Erythnul, Takhisis and Vaprak.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Ogres",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "weight",
+   "claims": [
+    {
+     "text": "Close to 1,000 lb.",
+     "source_id": "5et-fluff-MM"
+    },
+    {
+     "text": "600-650 lb.",
+     "source_id": "wiki-Ogre"
+    }
+   ],
+   "resolution": {
+    "status": "unresolved",
+    "decision": "note only"
+   }
+  }
+ ],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM",
+   "wiki-Ogre"
+  ],
+  "scale": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM"
+  ],
+  "behaviour": [
+   "5et-fluff-MM",
+   "wiki-Ogre"
+  ],
+  "habitat": [
+   "5et-fluff-MM",
+   "5et-fluff-XMM"
+  ],
+  "ecology": [
+   "5et-fluff-MM"
+  ],
+  "society": [
+   "wiki-Ogre"
+  ],
+  "variants": [
+   "wiki-Ogre"
+  ],
+  "uses": [],
+  "history": [
+   "5et-fluff-XMM"
+  ]
+ },
+ "gaps": [
+  "uses"
+ ],
+ "notes": []
+}

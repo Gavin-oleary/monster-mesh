@@ -1,0 +1,236 @@
+{
+ "format": "asot.creature_mesh_report",
+ "schema_version": "0.1.0",
+ "slug": "gynosphinx",
+ "tool": "mesh_finish.py 0.3.0",
+ "blender": "5.3.0",
+ "source": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "sha256": "fa7e50669e50a981c3f201f79ed8c045edda3ce73b8d5b550075165db44a22c6",
+  "tris": 393721,
+  "non_manifold_edges": 261893,
+  "boundary_edges": 261893,
+  "shells": 28163,
+  "largest_shell_faces": 2494
+ },
+ "params": {
+  "src": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+  "out": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002",
+  "slug": "gynosphinx",
+  "measure": "length",
+  "target_cm": 300.0,
+  "tris": 300000,
+  "tex": 4096,
+  "yaw_deg": 180.0,
+  "pitch_deg": 0.0,
+  "voxel_div": 400.0,
+  "close": "solidify",
+  "min_shell_frac": 0.002,
+  "floater_frac": 0.05,
+  "keep_largest": false,
+  "device": "GPU",
+  "no_delight": false,
+  "match_ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+  "voxel_m": 0.011085484637435927
+ },
+ "finished": {
+  "tris": 300000,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "shells": 1,
+  "largest_shell_faces": 262203,
+  "bbox_cm": [
+   389.82,
+   300.0,
+   445.19
+  ],
+  "origin_z_min_cm": -0.008,
+  "measure": "length",
+  "measured_cm": 300.0,
+  "target_cm": 300.0,
+  "scale_error_pct": 0.0,
+  "uv_layers": 1
+ },
+ "textures": {
+  "BC_raw": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\textures\\T_gynosphinx_BC_raw.png",
+   "px": 4096,
+   "sha256": "54614bb816f5daf235227ef91bccf487a7212caa7d223128578bde88e727b0e4"
+  },
+  "BC": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\textures\\T_gynosphinx_BC.png",
+   "px": 4096,
+   "sha256": "30e97071ef81f9e99e9f880107821cf40e21fc7d253e460baa32d75696ca87e5"
+  },
+  "N": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\textures\\T_gynosphinx_N.png",
+   "px": 4096,
+   "sha256": "838af6aa545baf64ef6fe38b08d131745df60a0383bc6addfe566c82b4e06163"
+  },
+  "ORM": {
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\textures\\T_gynosphinx_ORM.png",
+   "px": 4096,
+   "sha256": "44472cfb5ae22383d8f79fb78d9a2d86b511625e5c5adffe49e79e68a400fea9"
+  }
+ },
+ "delight": {
+  "lum_up": 0.4949103593826294,
+  "lum_down": 0.05581657215952873,
+  "ratio_up_over_down": 8.867,
+  "bc_srgb_p02_p98": [
+   0.0,
+   192.0
+  ],
+  "detail": {
+   "before": {
+    "lum_up": 0.5269692540168762,
+    "lum_down": 0.049355071038007736,
+    "ratio_up_over_down": 10.677,
+    "bc_srgb_p02_p98": [
+     0.0,
+     193.2
+    ]
+   },
+   "applied": true,
+   "model": "mean log-luminance per (normal.z x12, AO x6) cell, divided out",
+   "coef": [
+    -1.818,
+    -1.9687,
+    -0.4947,
+    -0.0499,
+    0.141,
+    0.2754,
+    -0.9215,
+    -1.4723,
+    -0.5351,
+    -0.0639,
+    0.0879,
+    0.3658,
+    -0.1728,
+    -0.687,
+    -0.2494,
+    0.063,
+    0.1198,
+    0.3141,
+    -0.0206,
+    -0.4768,
+    -0.3101,
+    0.1478,
+    0.1322,
+    0.3395,
+    0.0163,
+    -0.3306,
+    -0.372,
+    0.0602,
+    0.1786,
+    0.3292,
+    -0.0641,
+    -0.2726,
+    -0.18,
+    0.094,
+    0.1409,
+    0.4061,
+    -0.0689,
+    -0.0307,
+    0.0107,
+    0.0217,
+    0.2502,
+    0.47,
+    -0.0419,
+    0.1329,
+    0.157,
+    0.1837,
+    0.364,
+    0.5155,
+    -0.0374,
+    0.28,
+    0.2463,
+    0.1799,
+    0.3521,
+    0.4802,
+    -0.0351,
+    0.4768,
+    0.3252,
+    0.1113,
+    0.2398,
+    0.397,
+    -0.1493,
+    0.4083,
+    0.2952,
+    0.078,
+    0.1472,
+    0.3531,
+    0.0444,
+    0.3332,
+    0.35,
+    0.1763,
+    0.2117,
+    0.3018
+   ],
+   "shade_p05_p95": [
+    0.398,
+    1.6
+   ],
+   "after": {
+    "lum_up": 0.4949103593826294,
+    "lum_down": 0.05581657215952873,
+    "ratio_up_over_down": 8.867,
+    "bc_srgb_p02_p98": [
+     0.0,
+     192.0
+    ]
+   },
+   "colour_match": {
+    "ref": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\02_generation\\jobs\\base\\spark_pixal_a1\\ref.png",
+    "ref_mean_srgb": [
+     153.5,
+     123.8,
+     96.3
+    ],
+    "before_mean_srgb": [
+     45.4,
+     40.8,
+     31.6
+    ],
+    "spread_gain": [
+     0.7,
+     0.894,
+     1.158
+    ],
+    "after": {
+     "lum_up": 0.7858871817588806,
+     "lum_down": 0.40810027718544006,
+     "ratio_up_over_down": 1.926,
+     "bc_srgb_p02_p98": [
+      92.6,
+      240.0
+     ]
+    }
+   }
+  }
+ },
+ "outputs": {
+  "glb": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\SM_gynosphinx.glb",
+  "blend": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\SM_gynosphinx.blend",
+  "renders": {
+   "front": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\renders\\front.png",
+   "side": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\renders\\side.png",
+   "back": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\renders\\back.png",
+   "three_quarter": "Z:\\creatures-monsters\\_pipeline\\creatures\\gynosphinx\\04_mesh\\finished\\base\\v002\\renders\\three_quarter.png"
+  }
+ },
+ "timings_s": {
+  "import": 1.09,
+  "orient_scale": 6.0,
+  "remesh_decimate": 12.06,
+  "uv": 0.46,
+  "bake_emit": 17.19,
+  "bake_normal": 4.32,
+  "bake_objnormal": 5.36,
+  "bake_ao": 5.77,
+  "delight_check": 7.44,
+  "export": 1.01,
+  "renders": 0.69
+ },
+ "axes_note": "Blender Z-up metres, creature faces -Y. Unreal import (FBX or glTF) gives cm, Z-up; facing is verified at unreal_stage."
+}

@@ -1,0 +1,918 @@
+{
+  "schema_version": 2,
+  "character": "chitine",
+  "variant": "base",
+  "stages": {
+    "intake": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:14:48.058729+00:00",
+        "artifacts": {
+          "creature_stub": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\intake\\base\\v001\\creature_stub.json",
+            "bytes": 5203,
+            "sha256": "f59ce43d89ff378a5ff993f30a5dea811994c0f5c1bcfc2fe6d809b027e24231"
+          },
+          "statblock_pins": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\intake\\base\\v001\\statblock_pins.json",
+            "bytes": 581,
+            "sha256": "7f4e1ab2e0ed6c1899faf913b098eee4cb08797e308c7c3e1aea37ffb891df73"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {},
+        "notes": "Auto intake from master index + pinned statblocks",
+        "validation": {
+          "at": "2026-12-09T05:14:48.065571+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "ccb838697810ca85c3e9629c0721b57880b2dafdaa993332d178859ea141fafc",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:14:48.071817+00:00",
+          "fingerprint": "ccb838697810ca85c3e9629c0721b57880b2dafdaa993332d178859ea141fafc",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "ccb838697810ca85c3e9629c0721b57880b2dafdaa993332d178859ea141fafc"
+      }
+    ],
+    "bible_draft": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-09T05:14:48.087481+00:00",
+        "artifacts": {
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\bible\\base\\v001\\creature.json",
+            "bytes": 5203,
+            "sha256": "f59ce43d89ff378a5ff993f30a5dea811994c0f5c1bcfc2fe6d809b027e24231"
+          },
+          "bible_md": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\bible\\base\\v001\\BIBLE.md",
+            "bytes": 1802,
+            "sha256": "97ed9a3ff2bbffe18c8c173f555428b819f657dee39a1997d5d5870ada58288f"
+          },
+          "lore_snapshot": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\bible\\base\\v001\\lore_snapshot.json",
+            "bytes": 4503,
+            "sha256": "fb5df4d5a4891e0951554d92b34b10bdaf723ea1f79718f1c1bd2a728d37d4b9"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "intake": {
+            "version": 1,
+            "fingerprint": "ccb838697810ca85c3e9629c0721b57880b2dafdaa993332d178859ea141fafc"
+          }
+        },
+        "notes": "Auto-drafted by draft_bible.py",
+        "validation": {
+          "at": "2026-12-09T05:14:48.102477+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "2d4dadbe2f1118a6bbc992db8c8156345dc55a60a6ab6367d1aadf3927f6fb76",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-09T05:14:48.121340+00:00",
+          "fingerprint": "2d4dadbe2f1118a6bbc992db8c8156345dc55a60a6ab6367d1aadf3927f6fb76",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "2d4dadbe2f1118a6bbc992db8c8156345dc55a60a6ab6367d1aadf3927f6fb76"
+      }
+    ],
+    "look_canon": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:18.220094+00:00",
+        "artifacts": {
+          "canon_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\stages\\look_canon\\v001\\canon_manifest.json",
+            "bytes": 533,
+            "sha256": "bfe721c399c63463f5675543f4cf1b1aff8ada1c99e4fac02e635b303b6ea2aa"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\base\\w08\\w08_looks_for_review.jpg",
+            "bytes": 459457,
+            "sha256": "4e16cbef61a30b4ce46751b5c36692faa30f21f1820475e14105411657cff1bd"
+          },
+          "view_plan": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\stages\\look_canon\\v001\\view_plan.json",
+            "bytes": 198,
+            "sha256": "d0ba75faa5827de5887622be32ba6a78f29861784cfad8024f5dc3d30891b81b"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "bible_draft": {
+            "version": 1,
+            "fingerprint": "2d4dadbe2f1118a6bbc992db8c8156345dc55a60a6ab6367d1aadf3927f6fb76"
+          }
+        },
+        "notes": "Wave 7-10 look approved by Gavin (thread message)",
+        "validation": {
+          "at": "2026-12-10T03:31:18.244135+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "92d93d911a0ad2ec9de8dec301b7140db72f994486ce84e938e652337bbe9de5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+          "at": "2026-12-10T03:31:18.323905+00:00",
+          "fingerprint": "92d93d911a0ad2ec9de8dec301b7140db72f994486ce84e938e652337bbe9de5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "92d93d911a0ad2ec9de8dec301b7140db72f994486ce84e938e652337bbe9de5"
+      }
+    ],
+    "ref_gapfill": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:18.405828+00:00",
+        "artifacts": {
+          "candidate_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\candidate_manifest.json",
+            "bytes": 2888,
+            "sha256": "b483502653807712f55d063ad12a2a3c116248b23065a367fc89c32cb8ef5b8a"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\base\\w08\\w08_looks_for_review.jpg",
+            "bytes": 459457,
+            "sha256": "4e16cbef61a30b4ce46751b5c36692faa30f21f1820475e14105411657cff1bd"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\SM_chitine.glb",
+            "bytes": 36301132,
+            "sha256": "f549333585020fb2f6fda7b243c5a5a2baa53a901413498ebf6bd993011d8d4f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\front.png",
+            "bytes": 782264,
+            "sha256": "e73a3b3e33773c4202858131a1dea76c9d02b7cf339099fd2eb5e893058758a6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\side_left.png",
+            "bytes": 618377,
+            "sha256": "5a6c2e8cd078e14f4b170bdd0c3178a43e577c3626cdb9966ac00758abed949d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\back.png",
+            "bytes": 775824,
+            "sha256": "f21c204f08bd838eb4df470a25e9f43e722f1d79aaad158c7d1d63ebdfe22bfc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\three_quarter_front.png",
+            "bytes": 713262,
+            "sha256": "1963fd46b5d5099a8cad3e45de949ed1486f01e0098af11472c4e727e489f579"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\head_front.png",
+            "bytes": 843759,
+            "sha256": "a754727b220f1e0a3d15ec39edf8b3199f99b45f94c5ef6b0fe9aa4d49d771fe"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\head_side.png",
+            "bytes": 700755,
+            "sha256": "3f623aafee10d0c639979867c71a2033ceeab03464e8114761145ac4ae7b9bb3"
+          }
+        ],
+        "dependencies": {
+          "look_canon": {
+            "version": 1,
+            "fingerprint": "92d93d911a0ad2ec9de8dec301b7140db72f994486ce84e938e652337bbe9de5"
+          }
+        },
+        "notes": "3D-first gap-fill views v001",
+        "validation": {
+          "at": "2026-12-10T03:31:18.486301+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "bcaf5b3c110c392f08ce239f8a7db79d36089a3c4962ac502812f516ff1a4319",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:31:18.592290+00:00",
+          "fingerprint": "bcaf5b3c110c392f08ce239f8a7db79d36089a3c4962ac502812f516ff1a4319",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "bcaf5b3c110c392f08ce239f8a7db79d36089a3c4962ac502812f516ff1a4319"
+      }
+    ],
+    "references": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:18.740825+00:00",
+        "artifacts": {
+          "reference_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\01_references\\approved\\base\\v001\\reference_manifest.json",
+            "bytes": 3195,
+            "sha256": "9330e65af1ef2108d212def971148e89b0e95a730ce2f109a726de835169ad10"
+          },
+          "creature_json": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\bible\\base\\v002\\creature.json",
+            "bytes": 5423,
+            "sha256": "8bad8a155f983367c312dfd840bd56f81720499595a50ef3bdeac7748a5a963b"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\base\\w08\\w08_looks_for_review.jpg",
+            "bytes": 459457,
+            "sha256": "4e16cbef61a30b4ce46751b5c36692faa30f21f1820475e14105411657cff1bd"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\SM_chitine.glb",
+            "bytes": 36301132,
+            "sha256": "f549333585020fb2f6fda7b243c5a5a2baa53a901413498ebf6bd993011d8d4f"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\front.png",
+            "bytes": 782264,
+            "sha256": "e73a3b3e33773c4202858131a1dea76c9d02b7cf339099fd2eb5e893058758a6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\side_left.png",
+            "bytes": 618377,
+            "sha256": "5a6c2e8cd078e14f4b170bdd0c3178a43e577c3626cdb9966ac00758abed949d"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\back.png",
+            "bytes": 775824,
+            "sha256": "f21c204f08bd838eb4df470a25e9f43e722f1d79aaad158c7d1d63ebdfe22bfc"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\three_quarter_front.png",
+            "bytes": 713262,
+            "sha256": "1963fd46b5d5099a8cad3e45de949ed1486f01e0098af11472c4e727e489f579"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\head_front.png",
+            "bytes": 843759,
+            "sha256": "a754727b220f1e0a3d15ec39edf8b3199f99b45f94c5ef6b0fe9aa4d49d771fe"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\views\\base\\v001\\head_side.png",
+            "bytes": 700755,
+            "sha256": "3f623aafee10d0c639979867c71a2033ceeab03464e8114761145ac4ae7b9bb3"
+          }
+        ],
+        "dependencies": {
+          "ref_gapfill": {
+            "version": 1,
+            "fingerprint": "bcaf5b3c110c392f08ce239f8a7db79d36089a3c4962ac502812f516ff1a4319"
+          }
+        },
+        "notes": "Gap-fill views approved with the look; folded back into the bible",
+        "validation": {
+          "at": "2026-12-10T03:31:18.887659+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "904ce114313bc36648ed990e1df07596c0ed33e6b2f05a9c8d2be900dac7bcc5",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+          "at": "2026-12-10T03:31:19.131965+00:00",
+          "fingerprint": "904ce114313bc36648ed990e1df07596c0ed33e6b2f05a9c8d2be900dac7bcc5",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "904ce114313bc36648ed990e1df07596c0ed33e6b2f05a9c8d2be900dac7bcc5"
+      }
+    ],
+    "route_select": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:19.288349+00:00",
+        "artifacts": {
+          "route_record": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\stages\\route_select\\base\\v001\\route_record.json",
+            "bytes": 120,
+            "sha256": "5305570c638348e5a9ad9ade0766283fa8a0a8324a764949879d03ee31a2f68c"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "references": {
+            "version": 1,
+            "fingerprint": "904ce114313bc36648ed990e1df07596c0ed33e6b2f05a9c8d2be900dac7bcc5"
+          }
+        },
+        "notes": "art drop white; route G (thin ground plate known issue)",
+        "validation": {
+          "at": "2026-12-10T03:31:19.432206+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "03d7e4309716a38610d918b362d73261e118b49e5ea24188ffc441c56ac69fdb",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:31:19.708995+00:00",
+          "fingerprint": "03d7e4309716a38610d918b362d73261e118b49e5ea24188ffc441c56ac69fdb",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "03d7e4309716a38610d918b362d73261e118b49e5ea24188ffc441c56ac69fdb"
+      }
+    ],
+    "mesh_source": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:19.963562+00:00",
+        "artifacts": {
+          "job_records": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\00_brief\\stages\\mesh_source\\base\\v001\\job_records.json",
+            "bytes": 420,
+            "sha256": "ade69b0970c45bb8ee6cc12fed47d22945ab2842fdf4d248bde61e3327173b78"
+          },
+          "candidate_meshes": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 52182192,
+            "sha256": "f8bf6ff84bc49998883fbd0b1d155ffe6d3cd694fe0d821ead0d7bc127b4d9d3"
+          },
+          "contact_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\base\\w08\\w08_looks_for_review.jpg",
+            "bytes": 459457,
+            "sha256": "4e16cbef61a30b4ce46751b5c36692faa30f21f1820475e14105411657cff1bd"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 52182192,
+            "sha256": "f8bf6ff84bc49998883fbd0b1d155ffe6d3cd694fe0d821ead0d7bc127b4d9d3"
+          }
+        ],
+        "dependencies": {
+          "route_select": {
+            "version": 1,
+            "fingerprint": "03d7e4309716a38610d918b362d73261e118b49e5ea24188ffc441c56ac69fdb"
+          }
+        },
+        "notes": "Spark Pixal3D; mesh_finish 0.3.0 (yaw 0, colour-matched)",
+        "validation": {
+          "at": "2026-12-10T03:31:20.198481+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "672cf0cabc52031dd5db04f3c54bac3a981f88dfb63c308b460b1b12f375845f",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T03:31:20.560266+00:00",
+          "fingerprint": "672cf0cabc52031dd5db04f3c54bac3a981f88dfb63c308b460b1b12f375845f",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "672cf0cabc52031dd5db04f3c54bac3a981f88dfb63c308b460b1b12f375845f"
+      }
+    ],
+    "mesh_finish": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T03:31:20.932538+00:00",
+        "artifacts": {
+          "finished_glb": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\SM_chitine.glb",
+            "bytes": 36301132,
+            "sha256": "f549333585020fb2f6fda7b243c5a5a2baa53a901413498ebf6bd993011d8d4f"
+          },
+          "finished_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\SM_chitine.blend",
+            "bytes": 43315920,
+            "sha256": "eae54a8affd8fd849918ff56d044010c48b00b91cfe67ee12b17ab1ba2501a8f"
+          },
+          "mesh_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\mesh_report.json",
+            "bytes": 5929,
+            "sha256": "3d3820eb6a896a235de57500fedc22e34ed14d0ec7f84a3631bc064470325a37"
+          },
+          "texture_set": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\textures\\T_chitine_BC.png",
+            "bytes": 11930371,
+            "sha256": "4f8afe03c4f58d0854af629eb26eb9cc65aab9559d705f2baadd8b298614b395"
+          },
+          "comparison_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\08_review\\base\\w08\\w08_looks_for_review.jpg",
+            "bytes": 459457,
+            "sha256": "4e16cbef61a30b4ce46751b5c36692faa30f21f1820475e14105411657cff1bd"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\02_generation\\jobs\\base\\spark_pixal_a1\\model.glb",
+            "bytes": 52182192,
+            "sha256": "f8bf6ff84bc49998883fbd0b1d155ffe6d3cd694fe0d821ead0d7bc127b4d9d3"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\textures\\T_chitine_BC_raw.png",
+            "bytes": 10919967,
+            "sha256": "2e4988d4b9f8368cad7c66dbaf55a6ed706e59a9df776264099b6b9b873ba861"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\textures\\T_chitine_BC.png",
+            "bytes": 11930371,
+            "sha256": "4f8afe03c4f58d0854af629eb26eb9cc65aab9559d705f2baadd8b298614b395"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\textures\\T_chitine_N.png",
+            "bytes": 11547262,
+            "sha256": "8d1a3238b7c9cf165d8ae6cc32e44b4be907b799776e77ba1b6e6391874dde78"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\04_mesh\\finished\\base\\v001\\textures\\T_chitine_ORM.png",
+            "bytes": 8746765,
+            "sha256": "19708a628f93c791e9b376eb64498ab9540de73af66faec5e77a47c16389b1bf"
+          }
+        ],
+        "dependencies": {
+          "mesh_source": {
+            "version": 1,
+            "fingerprint": "672cf0cabc52031dd5db04f3c54bac3a981f88dfb63c308b460b1b12f375845f"
+          }
+        },
+        "notes": "finished v001",
+        "validation": {
+          "at": "2026-12-10T03:31:21.275055+00:00",
+          "errors": [],
+          "warnings": [
+            "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=7.682 between [0.67, 1.5]",
+            "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 121.1] between_pair [15, 245]",
+            "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+          ],
+          "fingerprint": "3ce5eb8be3b244e6bcb5c5b893251672d4b83e10b5ee209ca5f57d6e610fb5eb",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "Gavin",
+          "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+          "at": "2026-12-10T03:31:22.375210+00:00",
+          "fingerprint": "3ce5eb8be3b244e6bcb5c5b893251672d4b83e10b5ee209ca5f57d6e610fb5eb",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "3ce5eb8be3b244e6bcb5c5b893251672d4b83e10b5ee209ca5f57d6e610fb5eb"
+      }
+    ],
+    "rig": [
+      {
+        "version": 1,
+        "status": "approved",
+        "created_at": "2026-12-10T04:18:28.402548+00:00",
+        "artifacts": {
+          "rigged_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\SKM_Chitine.blend",
+            "bytes": 38021799,
+            "sha256": "730e7f319cb1510f8b3ef1fb4020542f21bbb25f64ffcc2a76bc45ca733be9e1"
+          },
+          "skeleton_map": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\skeleton_map.json",
+            "bytes": 801,
+            "sha256": "ad73c08e189e56f795a901b2a21f4d2d054f2c872cffc9d7f02214b57068fa0b"
+          },
+          "deformation_report": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\deformation_report.json",
+            "bytes": 202,
+            "sha256": "ec47cfc2797beac4dd241326bb8ebc96c8d8e148aa4875987cbecdf8c8ac0d18"
+          },
+          "deformation_sheet": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\deformation_sheet.jpg",
+            "bytes": 241468,
+            "sha256": "61b04fe30883a88a53c9c903e446ac47a410da799037e4ab12c2cc62ed3d054d"
+          }
+        },
+        "tracked_inputs": [],
+        "dependencies": {
+          "mesh_finish": {
+            "version": 1,
+            "fingerprint": "3ce5eb8be3b244e6bcb5c5b893251672d4b83e10b5ee209ca5f57d6e610fb5eb"
+          }
+        },
+        "notes": "UniRig (TRELLIS Studio creature mode) + ground root bone; roles detected by author_motion.py",
+        "validation": {
+          "at": "2026-12-10T04:18:28.850736+00:00",
+          "errors": [],
+          "warnings": [
+            "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+          ],
+          "fingerprint": "9dd5380114b8ae23eeb594362b3dcf6579ad668f7b05eef5bfb136a769d92149",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": {
+          "reviewer": "pipeline-auto",
+          "evidence": "validation gate passed; auto-approval of validation-only gates is PD-14 (provisional)",
+          "at": "2026-12-10T04:18:29.653893+00:00",
+          "fingerprint": "9dd5380114b8ae23eeb594362b3dcf6579ad668f7b05eef5bfb136a769d92149",
+          "scope": "production_stage",
+          "visual_acceptance": null
+        },
+        "fingerprint": "9dd5380114b8ae23eeb594362b3dcf6579ad668f7b05eef5bfb136a769d92149"
+      }
+    ],
+    "motion_proof": [
+      {
+        "version": 1,
+        "status": "validated",
+        "created_at": "2026-12-10T04:18:30.110725+00:00",
+        "artifacts": {
+          "clip_manifest": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\clip_manifest.json",
+            "bytes": 6166,
+            "sha256": "177b193eda621773ff8ec3da8fc937836a373cdd48bae4a41c691e95374e66bb"
+          },
+          "clips_blend": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\SKM_Chitine.blend",
+            "bytes": 38021799,
+            "sha256": "730e7f319cb1510f8b3ef1fb4020542f21bbb25f64ffcc2a76bc45ca733be9e1"
+          },
+          "review_video": {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\review\\Chitine_motion_proof.mp4",
+            "bytes": 648701,
+            "sha256": "49b769f09e36dacf00916ef52148aabcdbcb61329a9a06469d992237018eeb59"
+          }
+        },
+        "tracked_inputs": [
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\motion_proof_v001\\SKM_Chitine.glb",
+            "bytes": 38343944,
+            "sha256": "c884da015cd01c5d9ee62b7dffb536ff6c13719f7d15f7de0dd2452e5a89efd6"
+          },
+          {
+            "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\chitine\\07_rig\\base\\studio_unirig_a1\\chitine_rig_unirig.glb",
+            "bytes": 38134732,
+            "sha256": "0a59d05fa57d48031f74b06c8a034be6995279232aff786265b250f6b76ea06f"
+          }
+        ],
+        "dependencies": {
+          "rig": {
+            "version": 1,
+            "fingerprint": "9dd5380114b8ae23eeb594362b3dcf6579ad668f7b05eef5bfb136a769d92149"
+          }
+        },
+        "notes": "Procedural FK motion proofs (author_motion.py); root speed = statblock speed. Gavin gate: awaiting review.",
+        "validation": {
+          "at": "2026-12-10T04:18:30.530704+00:00",
+          "errors": [],
+          "warnings": [],
+          "fingerprint": "305d0b55d0322325fc4e2179ecf6df2b135dc3a2920cc63c5e949fcc9909f756",
+          "review_policy": "CREATURE_BIBLE_FIRST_V1"
+        },
+        "approval": null,
+        "fingerprint": "305d0b55d0322325fc4e2179ecf6df2b135dc3a2920cc63c5e949fcc9909f756"
+      }
+    ]
+  },
+  "jobs": {},
+  "events": [
+    {
+      "time": "2026-12-09T05:14:48.051018+00:00",
+      "event": "initialized"
+    },
+    {
+      "time": "2026-12-09T05:14:48.058754+00:00",
+      "event": "created",
+      "stage": "intake",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:14:48.065579+00:00",
+      "event": "validation",
+      "stage": "intake",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T05:14:48.071824+00:00",
+      "event": "user_approval",
+      "stage": "intake",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-09T05:14:48.087509+00:00",
+      "event": "created",
+      "stage": "bible_draft",
+      "version": 1
+    },
+    {
+      "time": "2026-12-09T05:14:48.102484+00:00",
+      "event": "validation",
+      "stage": "bible_draft",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-09T05:14:48.121350+00:00",
+      "event": "user_approval",
+      "stage": "bible_draft",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:18.220094+00:00",
+      "event": "created",
+      "stage": "look_canon",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:18.244135+00:00",
+      "event": "validation",
+      "stage": "look_canon",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:18.258873+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:18.270912+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:18.281775+00:00",
+      "event": "scoped_review",
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:18.323905+00:00",
+      "event": "user_approval",
+      "stage": "look_canon",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:31:18.405828+00:00",
+      "event": "created",
+      "stage": "ref_gapfill",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:18.486301+00:00",
+      "event": "validation",
+      "stage": "ref_gapfill",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:18.592290+00:00",
+      "event": "user_approval",
+      "stage": "ref_gapfill",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:18.740825+00:00",
+      "event": "created",
+      "stage": "references",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:18.887659+00:00",
+      "event": "validation",
+      "stage": "references",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:19.131965+00:00",
+      "event": "user_approval",
+      "stage": "references",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T03:31:19.288349+00:00",
+      "event": "created",
+      "stage": "route_select",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:19.432206+00:00",
+      "event": "validation",
+      "stage": "route_select",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:19.708995+00:00",
+      "event": "user_approval",
+      "stage": "route_select",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:19.963562+00:00",
+      "event": "created",
+      "stage": "mesh_source",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:20.198481+00:00",
+      "event": "validation",
+      "stage": "mesh_source",
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "time": "2026-12-10T03:31:20.560266+00:00",
+      "event": "user_approval",
+      "stage": "mesh_source",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T03:31:20.932538+00:00",
+      "event": "created",
+      "stage": "mesh_finish",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T03:31:21.275055+00:00",
+      "event": "validation",
+      "stage": "mesh_finish",
+      "errors": [],
+      "warnings": [
+        "MF-9 no baked-in top lighting in base colour (PD-12): delight/ratio_up_over_down=7.682 between [0.67, 1.5]",
+        "MF-10 base colour inside the PBR range (no pure black or white): delight/bc_srgb_p02_p98=[0.0, 121.1] between_pair [15, 245]",
+        "MF-11 silhouette matches the approved views (tool not built yet: PD-13): silhouette_iou_min='MISSING' ge 0.85"
+      ]
+    },
+    {
+      "time": "2026-12-10T03:31:21.399412+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:21.543599+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:21.680983+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:21.824154+00:00",
+      "event": "scoped_review",
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved"
+    },
+    {
+      "time": "2026-12-10T03:31:22.375210+00:00",
+      "event": "user_approval",
+      "stage": "mesh_finish",
+      "version": 1,
+      "reviewer": "Gavin"
+    },
+    {
+      "time": "2026-12-10T04:18:28.402548+00:00",
+      "event": "created",
+      "stage": "rig",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T04:18:28.850736+00:00",
+      "event": "validation",
+      "stage": "rig",
+      "errors": [],
+      "warnings": [
+        "RG-R5 test poses lose no more than 15% local volume (candy-wrapper check): worst_volume_loss_pct=None le 15"
+      ]
+    },
+    {
+      "time": "2026-12-10T04:18:29.653893+00:00",
+      "event": "user_approval",
+      "stage": "rig",
+      "version": 1,
+      "reviewer": "pipeline-auto"
+    },
+    {
+      "time": "2026-12-10T04:18:30.110725+00:00",
+      "event": "created",
+      "stage": "motion_proof",
+      "version": 1
+    },
+    {
+      "time": "2026-12-10T04:18:30.530704+00:00",
+      "event": "validation",
+      "stage": "motion_proof",
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "review_decisions": [
+    {
+      "stage": "look_canon",
+      "aspect": "edition_choice",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "92d93d911a0ad2ec9de8dec301b7140db72f994486ce84e938e652337bbe9de5",
+      "version": 1,
+      "at": "2026-12-10T03:31:18.258873+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "silhouette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "92d93d911a0ad2ec9de8dec301b7140db72f994486ce84e938e652337bbe9de5",
+      "version": 1,
+      "at": "2026-12-10T03:31:18.270912+00:00"
+    },
+    {
+      "stage": "look_canon",
+      "aspect": "palette",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "92d93d911a0ad2ec9de8dec301b7140db72f994486ce84e938e652337bbe9de5",
+      "version": 1,
+      "at": "2026-12-10T03:31:18.281775+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "silhouette_match",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "3ce5eb8be3b244e6bcb5c5b893251672d4b83e10b5ee209ca5f57d6e610fb5eb",
+      "version": 1,
+      "at": "2026-12-10T03:31:21.399412+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "surface_detail",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "3ce5eb8be3b244e6bcb5c5b893251672d4b83e10b5ee209ca5f57d6e610fb5eb",
+      "version": 1,
+      "at": "2026-12-10T03:31:21.543599+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "material_read",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "3ce5eb8be3b244e6bcb5c5b893251672d4b83e10b5ee209ca5f57d6e610fb5eb",
+      "version": 1,
+      "at": "2026-12-10T03:31:21.680983+00:00"
+    },
+    {
+      "stage": "mesh_finish",
+      "aspect": "scale",
+      "decision": "approved",
+      "reviewer": "Gavin",
+      "evidence": "Gavin, thread message 2026-12-10T03:29:36Z answering 'Approve looks for 17 creatures from waves 7 to 10?': 'hold on scarecrow, all adult dragons, devourer, and dark mantle. Everything else is okay for now'",
+      "fingerprint": "3ce5eb8be3b244e6bcb5c5b893251672d4b83e10b5ee209ca5f57d6e610fb5eb",
+      "version": 1,
+      "at": "2026-12-10T03:31:21.824154+00:00"
+    }
+  ]
+}

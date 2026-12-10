@@ -1,0 +1,41 @@
+{
+ "slug": "chitine",
+ "asset": "Chitine",
+ "bounds_cm": [
+  161.12,
+  88.58,
+  122.05
+ ],
+ "render_bounds_after_nanite_cm": [
+  162.97,
+  94.99,
+  123.45
+ ],
+ "expect_cm": {
+  "axis": "height",
+  "value": 122
+ },
+ "measured_cm": 122.05,
+ "height_error_pct": 0.04,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 44.3,
+  "half_height": 61.0,
+  "extra_capsules": [],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": -90,
+ "head_offset_in_mesh_cm": [
+  10.99,
+  -5.37,
+  105.38
+ ],
+ "forward_ok": null,
+ "forward_note": "set by ue_lineup.py from the spawned actor (head bone ahead of the actor along +X)",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)"
+}

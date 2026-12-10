@@ -1,0 +1,223 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "chuul",
+ "index_id": "chuul-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Chuul",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "MM",
+    "file": "bestiary_mm.json",
+    "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+    "pointer": "/monster/81",
+    "statblock_sha256": "56600c6b69ac236252b31222f6b306c2bd1fa40105e6571f17a282350be88b36",
+    "role": "primary"
+   },
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/94",
+    "statblock_sha256": "7da832402f555f58f8009dc9399a4133356d27ce9df74a5a1a776ecbd7985274",
+    "role": "reprint"
+   }
+  ],
+  "creature_type": "aberration",
+  "size_category": "L",
+  "cr": "4"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 270,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "chuul.lore.03",
+     "source_id": "wiki-Chuul",
+     "locator": "Description (size only)"
+    }
+   }
+  },
+  "stance": "quadruped",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 10,
+  "capsule_cm": {
+   "radius": 68.0,
+   "half_height": 170.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "chuul.lore.01",
+    "text": "Yellow-green lobster-like aberration with four long legs, two large claws, a hard exoskeleton, a fan tail, and paralysing tentacles around its mouth.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "chuul.lore.01",
+     "source_id": "wiki-Chuul",
+     "locator": "Description"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "chitin",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Chuul",
+   "default": true,
+   "statblocks": [
+    "MM",
+    "XMM"
+   ],
+   "asset_key": "creature.chuul.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 30,
+   "swim": 30
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_pincer",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Pincer",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_tentacles",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Tentacles",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "attack_paralyzing_tentacles",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Paralyzing Tentacles",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "chuul.lore.02",
+    "text": "Wants only to be left alone and to eat people.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "chuul.lore.02",
+     "source_id": "wiki-Chuul",
+     "locator": "Behavior"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "chuul.lore.json",
+  "source_sha256": "8a8933e9e051d86cfa357af57e93f360ec0087aed6b5095373d6a48a3a25bbd5",
+  "fact_ids": [
+   "chuul.lore.01",
+   "chuul.lore.02",
+   "chuul.lore.03",
+   "chuul.lore.04",
+   "chuul.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "many_legged",
+  "route": "G",
+  "budget_class": "L",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

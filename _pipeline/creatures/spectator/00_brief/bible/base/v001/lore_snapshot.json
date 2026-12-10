@@ -1,0 +1,196 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-09",
+ "creature": "Spectator",
+ "slug": "spectator",
+ "index_id": "spectator-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Spectator",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/363",
+   "statblock_sha256": "0431f285dc891b74e9cc18e2c604f3e42534da501c7fc9ece7b51cd65bee4385",
+   "size": [
+    "M"
+   ],
+   "type": "aberration",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Spectator",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/404",
+   "statblock_sha256": "7e32ca8ad57a45a11e933fc6e4547d8de8264f2ea0182f6fc78668bcff08f434",
+   "size": [
+    "M"
+   ],
+   "type": "aberration",
+   "cr": "3",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-09",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "wiki-Spectator",
+   "kind": "fr_wiki",
+   "title": "Spectator",
+   "url": "https://forgottenrealms.fandom.com/wiki/Spectator",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-09",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Spectator",
+   "present": true,
+   "chars": 1670,
+   "images": [
+    "bestiary/MM/Spectator.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Spectator",
+   "present": true,
+   "chars": 1080,
+   "images": [
+    "bestiary/XMM/Spectator.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "spectator.lore.01",
+   "category": "appearance",
+   "text": "Floating spherical body with one large central eye, a toothed mouth and four eyestalks.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Spectator",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Lords of Madness: The Book of Aberrations",
+     "Monstrous Manual",
+     "dragon/139/Ecology of the Spectator",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "spectator.lore.02",
+   "category": "appearance",
+   "text": "Lesser beholder kin; mottled brown and purple hide.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Spectator",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "spectator.lore.03",
+   "category": "scale",
+   "text": "Body 3 to 4 ft across, about 250 lb; modelled at 4 ft (122 cm) while hovering.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Spectator",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Lords of Madness: The Book of Aberrations",
+     "Monstrous Manual",
+     "dragon/139/Ecology of the Spectator",
+     "Monster Manual 5th edition"
+    ]
+   }
+  },
+  {
+   "id": "spectator.lore.04",
+   "category": "behaviour",
+   "text": "Summoned to guard a treasure for up to a century; uses eye rays and reflects spells.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Spectator",
+    "locator": "Behavior",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "I, Tyrant",
+     "Monster Manual 5th edition",
+     "dragon/139/Ecology of the Spectator",
+     "Lords of Madness: The Book of Aberrations"
+    ]
+   }
+  },
+  {
+   "id": "spectator.lore.05",
+   "category": "habitat",
+   "text": "The vault or room it was bound to guard.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Spectator",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Spectator"
+  ],
+  "scale": [
+   "wiki-Spectator"
+  ],
+  "behaviour": [
+   "wiki-Spectator"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

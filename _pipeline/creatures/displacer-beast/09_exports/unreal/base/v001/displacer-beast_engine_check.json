@@ -1,0 +1,76 @@
+{
+ "slug": "displacer-beast",
+ "asset": "DisplacerBeast",
+ "bounds_cm": [
+  141.14,
+  274.01,
+  152.2
+ ],
+ "render_bounds_after_nanite_cm": [
+  142.51,
+  275.67,
+  155.49
+ ],
+ "expect_cm": {
+  "axis": "length",
+  "value": 274
+ },
+ "measured_cm": 274.01,
+ "height_error_pct": 0.0,
+ "query_collision": true,
+ "simulate_physics": false,
+ "capsule": {
+  "radius": 70.6,
+  "half_height": 76.1,
+  "extra_capsules": [
+   {
+    "name": "Body_0",
+    "x_cm": -66.5,
+    "y_cm": -0.3
+   },
+   {
+    "name": "Body_1",
+    "x_cm": 66.4,
+    "y_cm": -0.3
+   }
+  ],
+  "collision": "QueryOnly, Pawn profile"
+ },
+ "mesh_yaw_deg": 90,
+ "head_offset_in_mesh_cm": [
+  32.64,
+  -95.79,
+  57.37
+ ],
+ "forward_ok": true,
+ "forward_note": "measured by ue_lineup.py in lineup_v002: head bone minus actor location",
+ "render_path": "nanite_skinned",
+ "nanite_ok": true,
+ "physics_asset": true,
+ "crowd_gpu_ms": null,
+ "crowd_note": "PD-01 crowd test not run yet (needs a rendering editor session)",
+ "facing": {
+  "head_bone": "bone_5",
+  "head_minus_actor_cm": [
+   96.0,
+   32.4,
+   57.4
+  ],
+  "forward_ok": true,
+  "mesh_yaw_deg": 90
+ },
+ "crowd": {
+  "frame_ms_empty": 8.99,
+  "frame_ms_24_copies": 8.76,
+  "delta_ms": -0.23,
+  "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+  "csv_order": [
+   "empty",
+   "24_copies"
+  ]
+ },
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v002\\displacer-beast.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w02\\lineup_v002\\lineup.png"
+ ]
+}

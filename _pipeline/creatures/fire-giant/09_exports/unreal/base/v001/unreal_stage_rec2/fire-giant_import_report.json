@@ -1,0 +1,81 @@
+{
+ "slug": "fire-giant",
+ "asset": "FireGiant",
+ "dest": "/Game/ASOT/Creatures/FireGiant",
+ "assets": {
+  "SKM": "/Game/ASOT/Creatures/FireGiant/SKM_FireGiant",
+  "SK": "/Game/ASOT/Creatures/FireGiant/SK_FireGiant",
+  "PHYS": "/Game/ASOT/Creatures/FireGiant/PHYS_FireGiant",
+  "ABP": "/Game/ASOT/Creatures/FireGiant/ABP_FireGiant",
+  "BP": "/Game/ASOT/Creatures/FireGiant/BP_FireGiant",
+  "MI": "/Game/ASOT/Creatures/FireGiant/Materials/MI_FireGiant",
+  "T_BC": "/Game/ASOT/Creatures/FireGiant/Textures/T_FireGiant_BC",
+  "T_N": "/Game/ASOT/Creatures/FireGiant/Textures/T_FireGiant_N",
+  "T_ORM": "/Game/ASOT/Creatures/FireGiant/Textures/T_FireGiant_ORM"
+ },
+ "notes": [],
+ "material_slots": [
+  "/Game/ASOT/Creatures/FireGiant/Materials/MI_FireGiant.MI_FireGiant"
+ ],
+ "missing_assets": [],
+ "external_references": [],
+ "clips": [
+  {
+   "id": "idle",
+   "asset": "/Game/ASOT/Creatures/FireGiant/Animations/AS_FireGiant_idle",
+   "length_s": 2.0,
+   "root_motion": false,
+   "hit_notify_s": null
+  },
+  {
+   "id": "move_walk",
+   "asset": "/Game/ASOT/Creatures/FireGiant/Animations/AS_FireGiant_move_walk",
+   "length_s": 1.633,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "attack_greatsword",
+   "asset": "/Game/ASOT/Creatures/FireGiant/Animations/AS_FireGiant_attack_greatsword",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_rock",
+   "asset": "/Game/ASOT/Creatures/FireGiant/Animations/AS_FireGiant_attack_rock",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_flame_sword",
+   "asset": "/Game/ASOT/Creatures/FireGiant/Animations/AS_FireGiant_attack_flame_sword",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "attack_hammer_throw",
+   "asset": "/Game/ASOT/Creatures/FireGiant/Animations/AS_FireGiant_attack_hammer_throw",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": 0.5
+  },
+  {
+   "id": "hit_react",
+   "asset": "/Game/ASOT/Creatures/FireGiant/Animations/AS_FireGiant_hit_react",
+   "length_s": 1.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  },
+  {
+   "id": "death",
+   "asset": "/Game/ASOT/Creatures/FireGiant/Animations/AS_FireGiant_death",
+   "length_s": 2.0,
+   "root_motion": true,
+   "hit_notify_s": null
+  }
+ ],
+ "ok": true
+}

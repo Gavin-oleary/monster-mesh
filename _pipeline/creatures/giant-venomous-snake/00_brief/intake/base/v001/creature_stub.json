@@ -1,0 +1,198 @@
+{
+ "format": "asot.creature_bible",
+ "schema_version": "1.0.0",
+ "kind": "creature",
+ "slug": "giant-venomous-snake",
+ "index_id": "giant-venomous-snake-creature",
+ "bible_version": 1,
+ "identity": {
+  "name": "Giant Venomous Snake",
+  "aliases": [],
+  "model_list_row": null,
+  "statblocks": [
+   {
+    "source": "XMM",
+    "file": "bestiary_xmm.json",
+    "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+    "pointer": "/monster/195",
+    "statblock_sha256": "7b4210d331941fc2ae78238c84bc8c17c4ea0755aac26fe08835fa39ff07e5f3",
+    "role": "primary"
+   }
+  ],
+  "creature_type": "beast",
+  "size_category": "M",
+  "cr": "1/4"
+ },
+ "scale": {
+  "primary_measure": "length",
+  "measures": {
+   "length": {
+    "cm": 300,
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-venomous-snake.lore.03",
+     "source_id": "wiki-Giant_poisonous_snake",
+     "locator": "Intro (size only)"
+    }
+   }
+  },
+  "stance": "serpentine",
+  "forward": "+X_actor",
+  "up": "+Z",
+  "origin": "ground_center",
+  "tolerance_pct": 5,
+  "space_ft": 5,
+  "capsule_cm": {
+   "radius": 34.0,
+   "half_height": 90.0
+  }
+ },
+ "appearance": {
+  "canon_edition": "5e/5.5e",
+  "canon_reason": "Pinned statblock edition; older-edition looks become variants (Gavin 2026-12-06)",
+  "features": [
+   {
+    "id": "giant-venomous-snake.lore.01",
+    "text": "Larger, deadlier version of an ordinary venomous snake, as long as or longer than a human.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-venomous-snake.lore.01",
+     "source_id": "wiki-Giant_poisonous_snake",
+     "locator": "Intro"
+    }
+   }
+  ],
+  "palette": [],
+  "materials": [
+   {
+    "part": "body",
+    "surface": "scales",
+    "shading": "default_lit"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "base",
+   "kind": "base",
+   "label": "Giant venomous snake",
+   "default": true,
+   "statblocks": [
+    "XMM"
+   ],
+   "asset_key": "creature.giant_venomous_snake.base",
+   "provenance": {
+    "status": "provisional_default",
+    "note": "single base variant"
+   }
+  }
+ ],
+ "behaviour": {
+  "movement_modes": {
+   "walk": 40,
+   "swim": 40
+  },
+  "clips": [
+   {
+    "id": "idle",
+    "category": "idle",
+    "status": "required",
+    "loop": true,
+    "root_motion": false
+   },
+   {
+    "id": "move_walk",
+    "category": "move",
+    "mode": "walk",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "move_swim",
+    "category": "move",
+    "mode": "swim",
+    "status": "required",
+    "loop": true,
+    "root_motion": true
+   },
+   {
+    "id": "attack_bite",
+    "category": "attack",
+    "status": "required",
+    "source_action": "action:Bite",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "hit_react",
+    "category": "hit_react",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "death",
+    "category": "death",
+    "status": "required",
+    "root_motion": true,
+    "loop": false
+   },
+   {
+    "id": "cast",
+    "category": "cast",
+    "status": "not_required",
+    "reason": "No spellcasting or innate magic in the pinned statblocks (PD-09)"
+   }
+  ],
+  "idle_notes": [
+   {
+    "id": "giant-venomous-snake.lore.02",
+    "text": "Roams in groups of up to six, biting with venom and swallowing prey whole.",
+    "provenance": {
+     "status": "provisional_lore",
+     "fact_id": "giant-venomous-snake.lore.02",
+     "source_id": "wiki-Giant_poisonous_snake",
+     "locator": "Behavior"
+    }
+   }
+  ]
+ },
+ "lore": {
+  "status": "provisional_lore",
+  "source_file": "giant-venomous-snake.lore.json",
+  "source_sha256": "2b836f418e7fd9a1ba4860ad369f16152bc1616d96babf51b20a9f0868a445dd",
+  "fact_ids": [
+   "giant-venomous-snake.lore.01",
+   "giant-venomous-snake.lore.02",
+   "giant-venomous-snake.lore.03",
+   "giant-venomous-snake.lore.04",
+   "giant-venomous-snake.lore.05"
+  ],
+  "conflicts_open": []
+ },
+ "references": {
+  "manifest": null,
+  "approved_views": [],
+  "required_views": [
+   "front",
+   "side_left",
+   "back",
+   "three_quarter_front",
+   "head_front",
+   "head_side",
+   "top"
+  ]
+ },
+ "production": {
+  "family": "serpentine",
+  "route": "G",
+  "budget_class": "M",
+  "render_path": "nanite_skinned"
+ },
+ "provisional": [
+  "PD-03",
+  "PD-04",
+  "PD-07"
+ ]
+}

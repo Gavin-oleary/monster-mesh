@@ -1,0 +1,168 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-10",
+ "creature": "Deinonychus",
+ "slug": "deinonychus",
+ "index_id": "deinonychus-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Deinonychus",
+   "source": "MPMM",
+   "file": "bestiary_mpmm.json",
+   "file_sha256": "681b829e67d6ab6dcbbd9d30a62ef933aae47bfde19015d908ee4a6ac16009e8",
+   "pointer": "/monster/58",
+   "statblock_sha256": "a5371d1e9c92c228200dfb64305d6c9d3e04474c7b211971f93297348f2f18fa",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": false,
+   "copy": false
+  },
+  {
+   "creature": "Deinonychus",
+   "source": "VGM",
+   "file": "bestiary_vgm.json",
+   "file_sha256": "e34941dead882d97a95073ab1394f0770ca70f4a2dcbd3eab61c3dead08afb5f",
+   "pointer": "/monster/39",
+   "statblock_sha256": "ef1e951bde01f79d45cd0c22fa2b426fd7854e579507e4126ddf60a85580a163",
+   "size": [
+    "M"
+   ],
+   "type": "beast",
+   "cr": "1",
+   "hasFluff": true,
+   "hasFluffImages": false,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "id": "wiki-Deinonychus",
+   "kind": "fr_wiki",
+   "title": "Deinonychus",
+   "url": "https://forgottenrealms.fandom.com/wiki/Deinonychus",
+   "revid": null,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+   "retrieved": "2026-12-10",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [],
+ "facts": [
+  {
+   "id": "deinonychus.lore.01",
+   "category": "appearance",
+   "text": "Feathered bipedal predatory dinosaur with a long stiff tail and large sickle claws on its feet.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deinonychus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters",
+     "Monster Manual 3.5",
+     "Elminster's Ecologies Appendix II/The Serpent Hills"
+    ]
+   }
+  },
+  {
+   "id": "deinonychus.lore.02",
+   "category": "behaviour",
+   "text": "Pack hunter.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deinonychus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters",
+     "Monster Manual 3.5",
+     "Elminster's Ecologies Appendix II/The Serpent Hills"
+    ]
+   }
+  },
+  {
+   "id": "deinonychus.lore.03",
+   "category": "scale",
+   "text": "Medium beast; modelled about 10 ft (300 cm) long (provisional).",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deinonychus",
+    "locator": "Description (size only)",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": []
+   }
+  },
+  {
+   "id": "deinonychus.lore.04",
+   "category": "combat",
+   "text": "Pounces, then bites and slashes with its claws.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deinonychus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters",
+     "Monster Manual 3.5",
+     "Elminster's Ecologies Appendix II/The Serpent Hills"
+    ]
+   }
+  },
+  {
+   "id": "deinonychus.lore.05",
+   "category": "habitat",
+   "text": "Jungles and lost worlds such as Chult.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Deinonychus",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=None",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Volo's Guide to Monsters",
+     "Monster Manual 3.5",
+     "Elminster's Ecologies Appendix II/The Serpent Hills"
+    ]
+   }
+  }
+ ],
+ "conflicts": [],
+ "coverage": {
+  "appearance": [
+   "wiki-Deinonychus"
+  ],
+  "scale": [
+   "wiki-Deinonychus"
+  ],
+  "behaviour": [
+   "wiki-Deinonychus"
+  ],
+  "habitat": [
+   "wiki-Deinonychus"
+  ],
+  "ecology": [],
+  "society": [],
+  "variants": [],
+  "uses": [],
+  "history": []
+ },
+ "gaps": [
+  "ecology",
+  "society",
+  "variants",
+  "uses",
+  "history"
+ ],
+ "notes": []
+}

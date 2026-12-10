@@ -1,0 +1,297 @@
+{
+ "format": "asot.creature_lore_interim",
+ "schema_version": "0.1.0",
+ "generated": "2026-12-07",
+ "creature": "Behir",
+ "slug": "behir",
+ "index_id": "behir-creature",
+ "lore_status": "provisional_lore",
+ "replace_policy": "Every fact is provisional. The knowledge base replaces facts by id or category; nothing here is canon for the bible until confirmed.",
+ "statblock_pins": [
+  {
+   "creature": "Behir",
+   "source": "MM",
+   "file": "bestiary_mm.json",
+   "file_sha256": "33c66fb77f173e5b85b7a769475246d470e3fea58f020e0d95c13375301d8d23",
+   "pointer": "/monster/50",
+   "statblock_sha256": "dc45e5a9a6d190a0cf54dd6ae3d5102bba389ad6f990255f2e1788d4dd6ade7a",
+   "size": [
+    "H"
+   ],
+   "type": "monstrosity",
+   "cr": "11",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  },
+  {
+   "creature": "Behir",
+   "source": "XMM",
+   "file": "bestiary_xmm.json",
+   "file_sha256": "21e10776cb49ae051500aa869180a7e316c9948b85ae8cee609bcacc45d01997",
+   "pointer": "/monster/59",
+   "statblock_sha256": "391c62039ad47bf10ebad2dc8a08f545a0b903b6f2de1f5e222bd04ff7739012",
+   "size": [
+    "H"
+   ],
+   "type": "monstrosity",
+   "cr": "11",
+   "hasFluff": true,
+   "hasFluffImages": true,
+   "copy": false
+  }
+ ],
+ "sources": [
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2014)",
+   "edition": "5e",
+   "file": "fluff-bestiary-mm.json",
+   "id": "5et-fluff-MM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+   "file_sha256": "b400a82c984e5ee24fdb9994340451da14cd1ee49670be4ef96fae483af3ad76",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "kind": "5etools_fluff",
+   "book": "Monster Manual (2025)",
+   "edition": "5.5e",
+   "file": "fluff-bestiary-xmm.json",
+   "id": "5et-fluff-XMM",
+   "url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+   "file_sha256": "557cc3360ad5825774bfe1e1414dcae2342106190b1516e2da3962a341676203",
+   "retrieved": "2026-12-07",
+   "licence_note": "WotC text via 5etools; paraphrased for private non-commercial ASOT use"
+  },
+  {
+   "id": "statblock-pins",
+   "kind": "statblock_pin",
+   "file": "Z:\\creatures-monsters\\_pipeline\\_inputs\\w01\\w01_statblock_pins.json",
+   "note": "Dnd-Engine 5etools bestiary snapshot 2025-11-12, pinned by sha256"
+  },
+  {
+   "id": "wiki-Behir",
+   "kind": "fr_wiki",
+   "title": "Behir",
+   "url": "https://forgottenrealms.fandom.com/wiki/Behir",
+   "revid": 1110667,
+   "permalink": "https://forgottenrealms.fandom.com/index.php?oldid=1110667",
+   "retrieved": "2026-12-07",
+   "licence_note": "Fandom text CC BY-SA; facts paraphrased, not copied"
+  }
+ ],
+ "fluff_presence": [
+  {
+   "book": "MM",
+   "name": "Behir",
+   "present": true,
+   "chars": 1887,
+   "images": [
+    "bestiary/MM/Behir.webp"
+   ]
+  },
+  {
+   "book": "XMM",
+   "name": "Behir",
+   "present": true,
+   "chars": 1154,
+   "images": [
+    "bestiary/XMM/Behir.webp"
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "behir.lore.01",
+   "category": "appearance",
+   "text": "Serpentine body like a cross of centipede and crocodile, with twelve legs; ultramarine to deep blue scales fading to pale blue below.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "intro",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "behir.lore.02",
+   "category": "appearance",
+   "text": "Long narrow crocodilian head with curved black horns; three-toed clawed feet; teeth translucent and gem-like.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Behir",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110667",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/156/The Ecology of the Behir",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "The Magehound/MMP"
+    ]
+   }
+  },
+  {
+   "id": "behir.lore.03",
+   "category": "scale",
+   "text": "Typical adult about 40 ft (1,219 cm) long; keeps growing through life.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Behir",
+    "locator": "Description",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110667",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "dragon/156/The Ecology of the Behir",
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "The Magehound/MMP"
+    ]
+   }
+  },
+  {
+   "id": "behir.lore.04",
+   "category": "behaviour",
+   "text": "Climbs walls on its twelve legs, folds them to slither faster, breathes lightning, constricts and swallows prey whole.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Cavern Predators",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "behir.lore.05",
+   "category": "behaviour",
+   "text": "After swallowing prey it goes dormant in a hiding place to digest.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Cavern Predators",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "behir.lore.06",
+   "category": "ecology",
+   "text": "Carnivore; hunts medium animals and has a taste for dragon eggs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Behir",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  },
+  {
+   "id": "behir.lore.07",
+   "category": "habitat",
+   "text": "Underdark caves and ruins; lairs reached only by hard climbs.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-MM",
+    "locator": "Cavern Predators",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-mm.json",
+    "edition": "5e"
+   }
+  },
+  {
+   "id": "behir.lore.08",
+   "category": "society",
+   "text": "Solitary or mated pairs; hates dragons and drives them from its territory.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Behir",
+    "locator": "Society",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110667",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Monster Manual 3.5",
+     "Monstrous Manual",
+     "dragon/156/The Ecology of the Behir"
+    ]
+   }
+  },
+  {
+   "id": "behir.lore.09",
+   "category": "variants",
+   "text": "Stormsteed (storm giant mount) and the small Halruaan breeds.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "wiki-Behir",
+    "locator": "Variations",
+    "source_url": "https://forgottenrealms.fandom.com/index.php?oldid=1110667",
+    "edition": "mixed (see underlying_cites)",
+    "underlying_cites": [
+     "Shining South"
+    ]
+   }
+  },
+  {
+   "id": "behir.lore.10",
+   "category": "history",
+   "text": "Made by storm giants from blue dragons as weapons in the giant-dragon war.",
+   "provenance": {
+    "status": "provisional_lore",
+    "source_id": "5et-fluff-XMM",
+    "locator": "Behir",
+    "source_url": "https://raw.githubusercontent.com/5etools-mirror-3/5etools-src/main/data/bestiary/fluff-bestiary-xmm.json",
+    "edition": "5.5e"
+   }
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "size category",
+   "claims": [
+    {
+     "text": "Huge in 5e/5.5e.",
+     "source_id": "statblock-pins"
+    },
+    {
+     "text": "Gargantuan in 2e, Large in 1e per the wiki infobox.",
+     "source_id": "wiki-Behir"
+    }
+   ],
+   "resolution": {
+    "status": "unresolved",
+    "decision": "note only"
+   }
+  }
+ ],
+ "coverage": {
+  "appearance": [
+   "5et-fluff-MM",
+   "wiki-Behir"
+  ],
+  "scale": [
+   "wiki-Behir"
+  ],
+  "behaviour": [
+   "5et-fluff-MM"
+  ],
+  "habitat": [
+   "5et-fluff-MM"
+  ],
+  "ecology": [
+   "5et-fluff-XMM"
+  ],
+  "society": [
+   "wiki-Behir"
+  ],
+  "variants": [
+   "wiki-Behir"
+  ],
+  "uses": [],
+  "history": [
+   "5et-fluff-XMM"
+  ]
+ },
+ "gaps": [
+  "uses"
+ ],
+ "notes": []
+}

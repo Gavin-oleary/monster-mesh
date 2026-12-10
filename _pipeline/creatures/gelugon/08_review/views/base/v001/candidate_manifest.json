@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "gelugon",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gelugon\\04_mesh\\finished\\base\\v001\\SM_gelugon.glb",
+  "sha256": "3a3f4770dd8ffca2f17c323c655d770fcc6349396b6e365a5b1b0800dda1e9eb"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gelugon\\08_review\\views\\base\\v001\\front.png",
+   "sha256": "00c44bd77f8fe9b49d223095151a938f2ee416f7f40c912c6bace318d8913d8f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gelugon\\08_review\\views\\base\\v001\\side_left.png",
+   "sha256": "e8b8de512b7a020e19638743e9a6ef87475e472360cc564db232352df947f1ab",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gelugon\\08_review\\views\\base\\v001\\back.png",
+   "sha256": "0bc6656f21dd6d2155107ea737cfdf80608c0c22f1398c9202089ec96d2e8f8f",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gelugon\\08_review\\views\\base\\v001\\three_quarter_front.png",
+   "sha256": "2e66496597965bb990f741a1f872685fdc2ba0ff8bcd95e26402ac41e11f2616",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gelugon\\08_review\\views\\base\\v001\\head_front.png",
+   "sha256": "d4dcdd19900ceff8a786fc8182899820f5f5c7ad17ebc144eea26518972716eb",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\gelugon\\08_review\\views\\base\\v001\\head_side.png",
+   "sha256": "f7a980a11917f79b679811123f3be63c5253abd5163ee1191536e3427c9384fa",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\gelugon\\08_review\\views\\base\\v001\\scale_check.png",
+ "bbox_cm": [
+  712.3,
+  444.2,
+  366.0
+ ]
+}

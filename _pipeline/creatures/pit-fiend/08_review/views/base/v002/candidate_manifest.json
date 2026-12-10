@@ -1,0 +1,80 @@
+{
+ "format": "asot.creature_candidate_manifest",
+ "schema_version": "0.1.0",
+ "slug": "pit-fiend",
+ "variant": "base",
+ "method": "3d_first_render",
+ "tool": "render_views.py 0.1.0 (Blender 5.3.0, Workbench flat studio light)",
+ "source_mesh": {
+  "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\04_mesh\\finished\\base\\v002\\SM_pit-fiend.glb",
+  "sha256": "c8da8a2523bcf2f882a551aaca168537790a808094800598f3ad5eadfd87d2dc"
+ },
+ "required_views": [
+  "front",
+  "side_left",
+  "back",
+  "three_quarter_front",
+  "head_front",
+  "head_side"
+ ],
+ "missing_views": [],
+ "min_long_side_px": 1024,
+ "background": "alpha",
+ "all_have_provenance": true,
+ "candidates": [
+  {
+   "view": "front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\08_review\\views\\base\\v002\\front.png",
+   "sha256": "ccff6c2c3ba0f3c8906f627101b59d9a7d6440bb92ec90c265ef83cbe61c4fc5",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "side_left",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\08_review\\views\\base\\v002\\side_left.png",
+   "sha256": "4ae96149725ee30ad7c65d5954684f3d831cc1ef5e9a2736f7c2c531e0ec0b41",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "back",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\08_review\\views\\base\\v002\\back.png",
+   "sha256": "ff6eb1b3aef8c8ac983448b10eca8abd0d7ecee29bb43a53f6523ceb5e93431e",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "three_quarter_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\08_review\\views\\base\\v002\\three_quarter_front.png",
+   "sha256": "c57c235f9a01dd0c93acf8a9c4a5e8db9646b927abf075c4e6df5be64e5d301c",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_front",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\08_review\\views\\base\\v002\\head_front.png",
+   "sha256": "46af3cb1ea6ab06d22028fb8d05aad443648957067f3181cc33bcff2c0e19ec7",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  },
+  {
+   "view": "head_side",
+   "path": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\08_review\\views\\base\\v002\\head_side.png",
+   "sha256": "1daaf42b747a2c4887b286f89ae5653717342ff6a8ce29a11f6d07e8facb9db6",
+   "origin": "generated",
+   "role": "candidate",
+   "licence_class": "derived_from_generated_mesh"
+  }
+ ],
+ "scale_check": "Z:\\creatures-monsters\\_pipeline\\creatures\\pit-fiend\\08_review\\views\\base\\v002\\scale_check.png",
+ "bbox_cm": [
+  373.6,
+  319.9,
+  366.1
+ ]
+}

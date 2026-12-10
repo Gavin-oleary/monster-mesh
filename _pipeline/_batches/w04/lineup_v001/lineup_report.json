@@ -1,0 +1,128 @@
+{
+ "screenshots": [
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v001\\lineup.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v001\\umber-hulk.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v001\\ettercap.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v001\\hydra.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v001\\winter-wolf.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v001\\worg.png",
+  "Z:\\creatures-monsters\\_pipeline\\_batches\\w04\\lineup_v001\\yeti.png"
+ ],
+ "crowd": {
+  "umber-hulk": {
+   "frame_ms_empty": 9.47,
+   "frame_ms_24_copies": 9.2,
+   "delta_ms": -0.28,
+   "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ]
+  },
+  "ettercap": {
+   "frame_ms_empty": 9.36,
+   "frame_ms_24_copies": 9.07,
+   "delta_ms": -0.29,
+   "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ]
+  },
+  "hydra": {
+   "frame_ms_empty": 9.05,
+   "frame_ms_24_copies": 9.6,
+   "delta_ms": 0.55,
+   "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ]
+  },
+  "winter-wolf": {
+   "frame_ms_empty": 9.92,
+   "frame_ms_24_copies": 8.65,
+   "delta_ms": -1.27,
+   "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ]
+  },
+  "worg": {
+   "frame_ms_empty": 8.89,
+   "frame_ms_24_copies": 9.76,
+   "delta_ms": 0.87,
+   "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ]
+  },
+  "yeti": {
+   "frame_ms_empty": 8.91,
+   "frame_ms_24_copies": 10.14,
+   "delta_ms": 1.23,
+   "method": "editor frame-time proxy (capped by editor), GPU time from csvprofile parsed afterwards",
+   "csv_order": [
+    "empty",
+    "24_copies"
+   ]
+  }
+ },
+ "facing": {
+  "umber-hulk": {
+   "error": "TypeError(\"SkeletalMeshComponent: Failed to convert parameter 'socket_name' when calling function 'SceneComponent.GetSocketLocation' on 'Mesh'\\n  TypeError: NativizeProperty: Cannot nativize 'NoneType' as 'InSocketName' (NameProperty)\\n    TypeError: Nativize: Cannot nativize 'NoneType' as 'Name'\")"
+  },
+  "ettercap": {
+   "head_bone": "bone_5",
+   "head_minus_actor_cm": [
+    -4.9,
+    10.7,
+    178.4
+   ],
+   "forward_ok": false,
+   "mesh_yaw_deg": -90
+  },
+  "hydra": {
+   "head_bone": "bone_27",
+   "head_minus_actor_cm": [
+    150.3,
+    157.2,
+    382.8
+   ],
+   "forward_ok": false,
+   "mesh_yaw_deg": -90
+  },
+  "winter-wolf": {
+   "head_bone": "bone_2",
+   "head_minus_actor_cm": [
+    58.6,
+    -18.6,
+    132.9
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": -90
+  },
+  "worg": {
+   "head_bone": "bone_17",
+   "head_minus_actor_cm": [
+    79.6,
+    -75.1,
+    55.5
+   ],
+   "forward_ok": true,
+   "mesh_yaw_deg": -90
+  },
+  "yeti": {
+   "head_bone": "bone_7",
+   "head_minus_actor_cm": [
+    -4.3,
+    24.8,
+    233.0
+   ],
+   "forward_ok": false,
+   "mesh_yaw_deg": -90
+  }
+ }
+}
