@@ -30,5 +30,8 @@ Get-ChildItem $Live -Directory | Where-Object { $_.Name -notlike '_*' -and $_.Na
         $csv | Copy-Item -Destination $d -Force
     }
 }
+# Public repo: swap home-network IPs for placeholders.
+if (Get-Command py -ErrorAction SilentlyContinue) { & py -I "$Repo\tools\scrub_private.py" $Repo } else { & python -I "$Repo\tools\scrub_private.py" $Repo }
+if ($LASTEXITCODE -ne 0) { throw 'IP scrub failed: do not commit' }
 $global:LASTEXITCODE = 0
 Write-Host "Snapshot synced into $Repo"
