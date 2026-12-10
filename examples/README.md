@@ -1,4 +1,25 @@
-# Example turnarounds
+# Examples
+
+## Look review sheets
+
+Source art on the left, finished mesh from four angles and a 180 cm scale figure on the right.
+
+- [pilot_animated-stove_base_v002](review_sheets/pilot_animated-stove_base_v002.jpg)
+- [pilot_griffon_base_v003](review_sheets/pilot_griffon_base_v003.jpg)
+- [pilot_guard-drake_base_v003](review_sheets/pilot_guard-drake_base_v003.jpg)
+- [pilot_troll_base_v002](review_sheets/pilot_troll_base_v002.jpg)
+- [w01_looks](review_sheets/w01_looks.jpg)
+- [w02_flameskull_look](review_sheets/w02_flameskull_look.jpg)
+- [w02_looks](review_sheets/w02_looks.jpg)
+- [w03_looks](review_sheets/w03_looks.jpg)
+- [w04_looks](review_sheets/w04_looks.jpg)
+- [w07_looks](review_sheets/w07_looks.jpg)
+- [w08_looks](review_sheets/w08_looks.jpg)
+- [w09_looks](review_sheets/w09_looks.jpg)
+- [w10_looks](review_sheets/w10_looks.jpg)
+- [w11_13_looks](review_sheets/w11_13_looks.jpg)
+
+## Turnarounds
 
 Mesh review renders for 169 creatures (latest finished mesh version each): front, three-quarter, side, back, top. Flat Workbench light from `render_views.py`, downscaled to JPG. Rebuild with `python tools/build_examples.py`.
 

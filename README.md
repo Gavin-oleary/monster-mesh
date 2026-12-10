@@ -11,9 +11,22 @@ git add -A; git commit -m "chore: snapshot $(Get-Date -Format yyyy-MM-dd)"; git 
 
 ## Examples
 
-[`examples/`](examples/README.md) has a turnaround strip (front, three-quarter, side, back, top) for each of the 169 creatures with a finished mesh so far, built from the mesh review renders by `tools/build_examples.py` (about 9 MB of JPGs).
+**Reference to mesh.** Each row of a review sheet is the source art on the left, then the finished mesh from four angles next to a 180 cm person for scale. This is wave 3:
 
+![wave 3 review sheet](examples/review_sheets/w03_looks.jpg)
+
+**Turnarounds.** A selection from the 169 finished meshes (front, three-quarter, side, back, top):
+
+![owlbear](examples/turnarounds/owlbear.jpg)
+![tarrasque](examples/turnarounds/tarrasque.jpg)
+![red-dragon](examples/turnarounds/red-dragon.jpg)
 ![beholder](examples/turnarounds/beholder.jpg)
+![purple-worm](examples/turnarounds/purple-worm.jpg)
+![umber-hulk](examples/turnarounds/umber-hulk.jpg)
+![treant](examples/turnarounds/treant.jpg)
+![mimic](examples/turnarounds/mimic.jpg)
+
+More in [`examples/`](examples/README.md): a turnaround strip for every finished mesh (`examples/turnarounds/`, built by `tools/build_examples.py`) and the look review sheets for the pilot and waves 1 to 13 (`examples/review_sheets/`).
 
 ## Where things are
 
@@ -56,4 +69,4 @@ All stages go through the runner: `python _pipeline/tools/creature_pipeline.py -
 
 ## What is not in here
 
-About 90 GB of generated and source binaries stay on the machines: images and renders (`.png`, `.jpg`, about 34 GB), meshes (`.glb`, `.fbx`, `.obj`, about 36 GB), `.blend` files (about 19 GB), videos, zips and logs. The only images kept are the downscaled turnaround strips in `examples/`. Also left out: third-party animation packs (`_tools/anim_sources`, Quaternius etc.), caches, and the source creature images in `Z:\creatures-monsters\<Creature>\`. The NAS backup plan (`00_governance/BACKUP_PLAN.md`) covers the binaries. If we later want meshes versioned, Git LFS is the route, but GitHub's LFS quota is far below 90 GB.
+About 90 GB of generated and source binaries stay on the machines: images and renders (`.png`, `.jpg`, about 34 GB), meshes (`.glb`, `.fbx`, `.obj`, about 36 GB), `.blend` files (about 19 GB), videos, zips and logs. The only images kept are the examples in `examples/` (about 14 MB). Also left out: third-party animation packs (`_tools/anim_sources`, Quaternius etc.), caches, and the source creature images in `Z:\creatures-monsters\<Creature>\`. The NAS backup plan (`00_governance/BACKUP_PLAN.md`) covers the binaries. If we later want meshes versioned, Git LFS is the route, but GitHub's LFS quota is far below 90 GB.
