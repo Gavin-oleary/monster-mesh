@@ -9,6 +9,12 @@ powershell -ExecutionPolicy Bypass -File tools\sync_snapshot.ps1
 git add -A; git commit -m "chore: snapshot $(Get-Date -Format yyyy-MM-dd)"; git push
 ```
 
+## Examples
+
+[`examples/`](examples/README.md) has a turnaround strip (front, three-quarter, side, back, top) for each of the 169 creatures with a finished mesh so far, built from the mesh review renders by `tools/build_examples.py` (about 9 MB of JPGs).
+
+![beholder](examples/turnarounds/beholder.jpg)
+
 ## Where things are
 
 | Folder | What it is |
@@ -50,4 +56,4 @@ All stages go through the runner: `python _pipeline/tools/creature_pipeline.py -
 
 ## What is not in here
 
-About 90 GB of generated and source binaries stay on the machines: images and renders (`.png`, `.jpg`, about 34 GB), meshes (`.glb`, `.fbx`, `.obj`, about 36 GB), `.blend` files (about 19 GB), videos, zips and logs. Also left out: third-party animation packs (`_tools/anim_sources`, Quaternius etc.), caches, and the source creature images in `Z:\creatures-monsters\<Creature>\`. The NAS backup plan (`00_governance/BACKUP_PLAN.md`) covers the binaries. If we later want meshes versioned, Git LFS is the route, but GitHub's LFS quota is far below 90 GB.
+About 90 GB of generated and source binaries stay on the machines: images and renders (`.png`, `.jpg`, about 34 GB), meshes (`.glb`, `.fbx`, `.obj`, about 36 GB), `.blend` files (about 19 GB), videos, zips and logs. The only images kept are the downscaled turnaround strips in `examples/`. Also left out: third-party animation packs (`_tools/anim_sources`, Quaternius etc.), caches, and the source creature images in `Z:\creatures-monsters\<Creature>\`. The NAS backup plan (`00_governance/BACKUP_PLAN.md`) covers the binaries. If we later want meshes versioned, Git LFS is the route, but GitHub's LFS quota is far below 90 GB.
