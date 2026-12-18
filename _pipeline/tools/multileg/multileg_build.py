@@ -190,7 +190,26 @@ for k in np.unique(tlab[thin & ~prot]):
     if grounded or (outside_frac > 0.3 and not rider_part):
         dele |= m
         if m.sum() > 200: n_leg_comps += 1
-report['segment'] = {'faces': NF, 'open_radius_m': round(S95, 4), 'voxel_m': round(vs_m, 4), 'core_faces': int(core.sum()), 'protected_faces': int(prot.sum()),
+# loose protrusions (Gavin 2026-12-18, drider ml_a4: a sword left standing on the abdomen after its arm was cut): thin parts
+# that stick out of the body shell, are not the rider's, and are longer than protrude_frac * H go too. Short spines and
+# ridges lying on the body stay.
+# judged on the part outside the body shell only: a rider's raised arm reaches the rider column outside the shell, a weapon
+# stuck on the abdomen joins the body only through surface ridges inside the shell
+out = thin & ~dele & ~prot & ~nearf
+col_top = float(FC[prot, 2].max()) if prot.any() else zmin + H
+olab = components(out); n_debris = 0
+for k in np.unique(olab[out]):
+    m = out & (olab == k); ext = float(np.linalg.norm(np.ptp(FC[m], axis=0)))
+    # a rider's arm joins the rider column at shoulder height; a weapon or limb left over from the cut joins it low (the waist)
+    # or only through other debris (drider v004 sword: joined at the waist, 0.55 m out)
+    cz = FC[m & padj, 2]
+    rider_arm = TAUR and len(cz) > 0 and float(np.median(cz)) > waist_z + 0.35 * (col_top - waist_z)
+    if ext > 0.1 * H: log('protrusion', int(m.sum()), 'ext', round(ext, 2), 'contact_z', round(float(np.median(cz)), 2) if len(cz) else None, 'rider_arm', rider_arm)
+    if ext > plan.get('protrude_frac', 0.12) * H and not rider_arm:
+        dele |= m; n_debris += 1
+if n_debris: report['warnings'].append(f'ML-8 removed {n_debris} loose protrusion(s) (detached weapon or limb debris): check debug_segment')
+log('debris removed', n_debris)
+report['segment'] = {'faces': NF, 'debris_removed': n_debris, 'open_radius_m': round(S95, 4), 'voxel_m': round(vs_m, 4), 'core_faces': int(core.sum()), 'protected_faces': int(prot.sum()),
                      'deleted_faces': int(dele.sum()), 'deleted_frac': round(float(dele.sum()) / NF, 4), 'leg_components': n_leg_comps}
 log('delete', int(dele.sum()), 'leg comps', n_leg_comps)
 
@@ -526,6 +545,9 @@ mind = min(((f1 - f2).length for i1, f1 in enumerate(feet) for f2 in feet[i1 + 1
 if mind < 0.08 * Lc: report['flags'].append(f'ML-4 two feet too close ({mind:.3f} m): legs would cross')
 if report['segment']['deleted_frac'] < 0.02: report['warnings'].append('ML-5 almost nothing cut: generated legs may still be fused to the body (check debug_segment)')
 if TAUR and len(arms) != exp.get('arms', 2): report['flags'].append('ML-1 rider arms missing')
+_bv = V if not TAUR else V[np.hypot(V[:, 0] - axis[0], V[:, 1] - axis[1]) > plan.get('torso_radius_frac', 0.11) * L0]
+if len(_bv) and _bv[:, 2].max() > np.percentile(_bv[:, 2], 98) + plan.get('protrude_frac', 0.12) * H:
+    report['flags'].append(f"ML-8 something still sticks up {(_bv[:, 2].max() - np.percentile(_bv[:, 2], 98)) * 100:.0f} cm above the body outside the rider (debris or a loose weapon)")
 report['legs'] = [{'role': g['role'], 'side': g['side'], 'pair': g['pair'], 'foot_m': [round(c, 3) for c in g['pts'][-1]],
                    'seg_len_m': [round((g['pts'][k + 1] - g['pts'][k]).length, 3) for k in range(4)]} for g in legs]
 report['bones'] = len(bones) + 1

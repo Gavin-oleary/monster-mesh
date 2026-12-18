@@ -20,6 +20,10 @@ body and rider. It does not fix the legs, because no single picture shows eight 
      is the body. A thin part counts as a leg if it reaches the floor or if more than 30% of it sticks out past the body.
      Thin ridges and spikes lying on the body stay. For taurs, a rider column is found where most of the filled volume
      stands high up (a raised sword weighs little), and the column is protected. Arms that touch the column stay.
+   - *Loose protrusions (ML-8, Gavin 2026-12-18).* A thin part sticking out of the body shell for more than
+     `protrude_frac`·H goes too, unless it is a rider's arm. An arm joins the rider column at shoulder height. A weapon
+     whose arm was lost joins only at the waist or through surface ridges. This caught the v004 sword left standing on
+     the abdomen.
    - *Cut and clean.* Delete the leg faces, drop leftover islands, fill the holes. The body is then yaw-aligned (rider
      to abdomen becomes +Y, or the long axis for spiders and beetles) and centred.
    - *Build legs* from `tools/multileg/bodyplans.json`: legs per side, attach ring, yaw per pair, segment lengths,
@@ -46,6 +50,7 @@ body and rider. It does not fix the legs, because no single picture shows eight 
 | ML-5 | warning: under 2% of faces cut, so generated legs may still be fused (look at debug_segment) |
 | ML-6 | warning: leg span vs bible length off by more than 10% (tune `leg_len_frac`) |
 | ML-7 | warning: body yaw over 60 degrees, so check the generator facing |
+| ML-8 | flag: something still stands more than `protrude_frac`·H above the body outside the rider (debris or a loose weapon). Warning: loose protrusions were removed, so check debug_segment |
 
 The usual gate then checks rig anatomy (legs and arms against anatomy_expect.json) and motion (MQ-1 to MQ-7).
 
@@ -55,14 +60,14 @@ The usual gate then checks rig anatomy (legs and arms against anatomy_expect.jso
 (8- and 12-legged reptiles: basilisk, aurumvorax, behir). Creatures map to plans under `creatures`, and per-creature
 `params` override any value. Not covered yet: crabs and scorpions (claws need their own generator) and myriapods.
 
-## Drider result (ml_a4 on v004)
+## Drider result (ml_a8 on v004)
 
 - Rig gate: 8 legs and 2 arms rigged (was 1 and 6). Walk, climb, idle, bite, foreleg, hit and death pass. Walk speed
   is within 1.8% of target.
-- Still flagged: the rider's sword, bow and poison-burst swings move the hand only 0.14 of H (MQ-5). The rider's arms
-  in the v004 mesh are mush, and its quality is limited by the input art. Rebuild from Gavin's new drider art: rerun
+- ml_a8 also removes the loose sword debris (ML-8), and the rig gate passes on motion_proof_ml_v002. The rider in the
+  v004 mesh is still crude and has no real arms; its quality is limited by the input art. Rebuild from Gavin's new drider art: rerun
   generate and finish, then this tool. The legs no longer depend on the art.
-- Files: `creatures/drider/04_mesh/multileg/base/ml_a4/`, `07_rig/base/multileg_a4/`, `07_rig/base/motion_proof_ml_v001/`.
+- Files: `creatures/drider/04_mesh/multileg/base/ml_a8/`, `07_rig/base/multileg_a8/`, `07_rig/base/motion_proof_ml_v002/`.
 
 ## Run it
 
