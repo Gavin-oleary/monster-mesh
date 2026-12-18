@@ -1,0 +1,80 @@
+{
+  "_about": "Many-legged addendum (ML route) body plans. Claude 2026-12-18. Fractions are of the body-core length Lc (legs removed) unless noted. yaw_deg: leg direction from straight out sideways, + = toward the front. pitch_deg: coxa, femur, tibia in the leg plane (+ = up); the last segment is solved so the foot lands on the floor, and the femur pitch is searched so that last segment keeps its planned length. leg_scale: per pair, front to back.",
+  "plans": {
+    "arachnid": {
+      "legs_per_side": 4,
+      "attach_y_frac": 0.3,
+      "attach_spread_frac": [-0.09, -0.03, 0.03, 0.09],
+      "attach_z_frac": 0.45,
+      "yaw_deg": [52, 18, -16, -48],
+      "leg_len_frac": 1.05,
+      "leg_scale": [1.0, 0.92, 0.86, 0.98],
+      "seg_frac": [0.08, 0.36, 0.3, 0.26],
+      "pitch_deg": [12, 42, -38, -72],
+      "radius_frac": [[0.034, 0.03], [0.03, 0.024], [0.024, 0.018], [0.017, 0.004]],
+      "spines": [0, 4, 3, 1],
+      "belly_clear_frac": 0.16,
+      "petiole_frac": 0.42,
+      "thick_r_frac": 0.045,
+      "vox_div": 160,
+      "belly_band_frac": 0.1,
+      "ground_frac": 0.07,
+      "upper_body": null,
+      "expect": {"legs": 8}
+    },
+    "arachnid_taur": {
+      "extends": "arachnid",
+      "attach_y_frac": 0.26,
+      "upper_body": "humanoid",
+      "torso_radius_frac": 0.11,
+      "leg_len_frac": 1.0,
+      "expect": {"legs": 8, "arms": 2}
+    },
+    "insect": {
+      "extends": "arachnid",
+      "legs_per_side": 3,
+      "attach_y_frac": 0.38,
+      "attach_spread_frac": [-0.1, 0.0, 0.1],
+      "yaw_deg": [40, -5, -45],
+      "leg_len_frac": 0.75,
+      "leg_scale": [0.9, 0.95, 1.05],
+      "seg_frac": [0.1, 0.34, 0.32, 0.24],
+      "pitch_deg": [8, 35, -45, -70],
+      "spines": [0, 2, 3, 0],
+      "petiole_frac": 0.5,
+      "expect": {"legs": 6}
+    },
+    "sprawler": {
+      "_about": "8- or 12-legged reptiles (basilisk, aurumvorax, behir): legs spread along the body, thick, three visible segments",
+      "extends": "arachnid",
+      "legs_per_side": 4,
+      "attach_y_frac": 0.5,
+      "attach_spread_frac": [-0.3, -0.1, 0.1, 0.3],
+      "attach_z_frac": 0.35,
+      "yaw_deg": [25, 8, -8, -25],
+      "leg_len_frac": 0.38,
+      "leg_scale": [1.0, 1.0, 1.0, 1.0],
+      "seg_frac": [0.12, 0.38, 0.32, 0.18],
+      "pitch_deg": [0, 10, -60, -85],
+      "radius_frac": [[0.05, 0.045], [0.045, 0.035], [0.034, 0.026], [0.028, 0.022]],
+      "spines": [0, 0, 0, 0],
+      "belly_clear_frac": 0.07,
+      "petiole_frac": 0.5,
+      "expect": {"legs": 8}
+    }
+  },
+  "creatures": {
+    "drider": {"plan": "arachnid_taur"},
+    "giant-spider": {"plan": "arachnid"},
+    "giant-wolf-spider": {"plan": "arachnid"},
+    "phase-spider": {"plan": "arachnid"},
+    "spider": {"plan": "arachnid"},
+    "chitine": {"plan": "arachnid_taur", "params": {"legs_per_side": 3, "attach_spread_frac": [-0.08, 0.0, 0.08], "yaw_deg": [40, 0, -40], "leg_scale": [1.0, 0.95, 1.0], "expect": {"legs": 6, "arms": 2}}},
+    "giant-fire-beetle": {"plan": "insect"},
+    "kruthik": {"plan": "insect"},
+    "ankheg": {"plan": "insect"},
+    "basilisk": {"plan": "sprawler"},
+    "aurumvorax": {"plan": "sprawler"},
+    "behir": {"plan": "sprawler", "params": {"legs_per_side": 6, "attach_spread_frac": [-0.36, -0.22, -0.08, 0.08, 0.22, 0.36], "yaw_deg": [20, 10, 3, -3, -10, -20], "leg_scale": [1, 1, 1, 1, 1, 1], "leg_len_frac": 0.2, "expect": {"legs": 12}}}
+  }
+}
